@@ -54,6 +54,15 @@ export default function MarkdownProse({ content }: { content: string }) {
               {children}
             </a>
           ),
+          /* Wrap Markdown pipe tables (`remarkGfm`) inside `.lore-table-wrap` so wide
+             transit schedules, character rosters, and dossier tables scroll or reflow
+             cleanly inside mobile screens without overflowing the viewport horizontally! */
+          table: ({ children }) => (
+            <div className="lore-table-wrap">
+              <table>{children}</table>
+            </div>
+          ),
+          th: ({ children }) => <th scope="col">{children}</th>,
         }}
       >
         {content}
