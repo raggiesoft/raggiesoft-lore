@@ -43195,11 +43195,11 @@
       "firstChapterUrl": "https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-aisle-four-cutback-transfers-and-ready-for-everything",
       "stats": {
         "scaleLabel": "Full-Length Novel",
-        "readingHours": 6.6,
-        "storyPages": 359,
+        "readingHours": 6.7,
+        "storyPages": 368,
         "eraCount": 2,
-        "chapterCount": 32,
-        "partCount": 81,
+        "chapterCount": 33,
+        "partCount": 83,
         "illustrationCount": 68
       },
       "dateSpan": "1999–2002",
@@ -43562,14 +43562,14 @@
           "eraNum": 2,
           "title": "Book Two: Vaeloria — Beyond the Studio Rift",
           "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift",
-          "wordCount": 8585,
+          "wordCount": 10892,
           "illustrationCount": 9,
           "dateSpan": "",
           "locations": [
             "Studio 205 at Harborview Towers in Norfolk to The Star-Moss Hollow, Vaeloria",
             "The Whispering Quartz Causeway, Borderland of Vaeloria",
             "The Sunken Three-Faced Milestone, Vaeloria Borderlands",
-            "The Twin-Moon Sleeping Alcove, Keepers' Hall, The Uncharted Waystation",
+            "The Twin-Moon Sleeping Alcove, Heart Suite of Keepers' Hall, The Uncharted Waystation",
             "Sun-Terrace Causeway & Cloudbrook Artisan Market, Inner Valley of Vaeloria"
           ],
           "chapters": [
@@ -43645,9 +43645,9 @@
                   "title": "Nolan in the Middle and the Cedar Canopy Bed",
                   "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-5-first-night-beneath-the-twin-moon-skylight/nolan-in-the-middle-and-the-cedar-canopy-bed",
                   "date": "",
-                  "location": "The Twin-Moon Sleeping Alcove, Keepers' Hall, The Uncharted Waystation",
+                  "location": "The Twin-Moon Sleeping Alcove, Heart Suite of Keepers' Hall, The Uncharted Waystation",
                   "excerpt": "Back in Virginia Beach, my own efficiency apartment had a galley counter thirty-six inches high designed exclusively for standing cooks, and Studio 205 in Norfolk squeezed Nolan's four-burner gas stove so tight…",
-                  "readingMinutes": 4,
+                  "readingMinutes": 5,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/e002/waystation_keepers_bed_peaceful_sleep.jpg",
                   "imageAlt": "Beneath a crystal twin-moon skylight inside honeyed-cedar Keepers' Hall, twenty-four-year-old Nolan Lennox (5-foot-7, navy tee) sleeps deeply and peacefully right in the middle of a wide nine-foot carved cedar canopy bed between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee) curled warmly on one side and his girlfriend Mallory Walsh (5-foot-5, copper-auburn braid, cream tee, silver glasses resting on the cedar shelf beside Grandpa Walter's back-angled framed photo) curled affectionately on his other side under cloud-wool quilts and Grandpa Walter's green-and-navy plaid wool blanket, with their two manual wheelchairs and four Lofstrand forearm crutches resting by the warm hearth.",
                   "eraNum": 2,
@@ -43697,24 +43697,62 @@
             },
             {
               "chapNum": 7,
-              "title": "Chapter 7: Sixteen Glowing Archways and the Open Horizon",
-              "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-sixteen-glowing-archways-and-the-open-horizon",
+              "title": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall",
+              "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Two Brass Arches and the Grand Star-Archive Library",
+                  "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall/part-1-two-brass-arches-and-the-grand-star-archive-library",
+                  "date": "",
+                  "location": "The Heart Suite & West Star-Archive Library Wing, Keepers' Hall, The Uncharted Waystation",
+                  "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated…",
+                  "readingMinutes": 5,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Book Two: Vaeloria — Beyond the Studio Rift",
+                  "chapNum": 7,
+                  "chapTitle": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Glass Winter Orchards, Water-Balanced Lifts, and Still Choosing One Bed",
+                  "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall/part-2-glass-winter-orchards-water-balanced-lifts-and-still-choosing-one-bed",
+                  "date": "",
+                  "location": "The Winter Orchard Conservatory & East Artisan Wings, Keepers' Hall, The Uncharted Waystation",
+                  "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Book Two: Vaeloria — Beyond the Studio Rift",
+                  "chapNum": 7,
+                  "chapTitle": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall"
+                }
+              ]
+            },
+            {
+              "chapNum": 8,
+              "title": "Chapter 8: Sixteen Glowing Archways and the Open Horizon",
+              "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-8-sixteen-glowing-archways-and-the-open-horizon",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Three Keepers on the Moon-Glass Parapet",
-                  "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-sixteen-glowing-archways-and-the-open-horizon/three-keepers-on-the-moon-glass-parapet",
+                  "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-8-sixteen-glowing-archways-and-the-open-horizon/three-keepers-on-the-moon-glass-parapet",
                   "date": "",
-                  "location": "The Moon-Glass Observatory & Star-Court Parapet, The Uncharted Waystation, Vaeloria",
-                  "excerpt": "Three weeks of Vaeloria sunrises had turned Keepers' Hall from an astonishing miracle into the warmest, most natural daily routine the three of us had ever known. Every morning began at our own unhurried pace…",
+                  "location": "The Moon-Glass Observatory & Star-Court Parapet, Keepers' Hall Mansion, Vaeloria",
+                  "excerpt": "Three weeks of Vaeloria sunrises had turned both our cozy Heart Suite and the sunlit outer wings of Keepers' Hall Mansion from an astonishing miracle into the warmest, most natural daily routine the three of us…",
                   "readingMinutes": 4,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_moon_glass_observatory_horizon.jpg",
                   "imageAlt": "At a luminous copper-and-violet 1980s fantasy sunset high on the rose-quartz Star-Court parapet of the Uncharted Waystation beneath two crystal-clear moons, nineteen-year-old Gwen Lennox (6-foot-1, burgundy tee, raising a brass star-sight spyglass) and her twenty-four-year-old brother Nolan Lennox (5-foot-7, navy tee and jeans) sit side by side in their two black manual wheelchairs cushioned with cream cloud-wool fleece—with their taller matte-charcoal and shorter matte-silver single-tube Lofstrand forearm crutches stowed upright behind their backrests—while Nolan's girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green cardigan over cream tee, holding a leather-bound Star-Ledger) stands warmly beside Nolan with her hand resting on his shoulder, looking out toward vast unexplored river valleys and shimmering seas of Vaeloria.",
                   "eraNum": 2,
                   "eraTitle": "Book Two: Vaeloria — Beyond the Studio Rift",
-                  "chapNum": 7,
-                  "chapTitle": "Chapter 7: Sixteen Glowing Archways and the Open Horizon"
+                  "chapNum": 8,
+                  "chapTitle": "Chapter 8: Sixteen Glowing Archways and the Open Horizon"
                 }
               ]
             }
