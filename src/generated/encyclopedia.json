@@ -43194,13 +43194,13 @@
       "tocUrl": "https://books.raggiesoft.com/waystation/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-polished-crutch-tips-cinnamon-oatmeal-and-four-flat-blocks-to-work",
       "stats": {
-        "scaleLabel": "Full-Length Novel",
-        "readingHours": 7.3,
-        "storyPages": 397,
+        "scaleLabel": "Epic Novel",
+        "readingHours": 7.4,
+        "storyPages": 404,
         "eraCount": 2,
-        "chapterCount": 33,
-        "partCount": 91,
-        "illustrationCount": 79
+        "chapterCount": 34,
+        "partCount": 93,
+        "illustrationCount": 82
       },
       "dateSpan": "1999–2002",
       "debutDate": "1999-10-23",
@@ -43577,9 +43577,9 @@
           "eraNum": 2,
           "title": "Book Two: Vaeloria — Beyond the Studio Rift",
           "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift",
-          "wordCount": 10892,
-          "illustrationCount": 11,
-          "dateSpan": "",
+          "wordCount": 12973,
+          "illustrationCount": 14,
+          "dateSpan": "2002-10-26 to 2002-12-01",
           "locations": [
             "Studio 205 at Harborview Towers in Norfolk to The Star-Moss Hollow, Vaeloria",
             "The Whispering Quartz Causeway, Borderland of Vaeloria",
@@ -43768,6 +43768,44 @@
                   "eraTitle": "Book Two: Vaeloria — Beyond the Studio Rift",
                   "chapNum": 8,
                   "chapTitle": "Chapter 8: Sixteen Glowing Archways and the Open Horizon"
+                }
+              ]
+            },
+            {
+              "chapNum": 9,
+              "title": "Chapter 9: Two Worlds in Lockstep and One King Bed in Ghent",
+              "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Overnight Eyebrows at Store Four-Twenty-One and Three Keys in Ghent",
+                  "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent/part-1-overnight-eyebrows-at-store-four-twenty-one-and-three-keys-in-ghent",
+                  "date": "2002-10-26",
+                  "location": "Studio 205, Emerald Creek Blue Tech, and The Maples on Westover in Ghent, Norfolk, Virginia",
+                  "excerpt": "Pouring three mugs of black coffee inside Studio 205 on Saturday morning felt like trying to fold a cathedral map back inside a matchbox. Eleven Earth hours earlier—at 9:15 PM on Friday night—Nolan, Gwen, and I…",
+                  "readingMinutes": 5,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/e002/e002_c009_p001_ghent_one_bedroom_keys.jpg",
+                  "imageAlt": "Inside the bright, sunny, step-free ground-floor living room and open accessible kitchen of Garden Apartment 1A in Ghent, Norfolk on moving afternoon, December 1, 2002, nineteen-year-old Gwen Lennox (burgundy knit sweater and jeans) and twenty-four-year-old Nolan Lennox (navy Henley shirt and jeans) sit happily side by side in their two black manual wheelchairs—with their matte-charcoal and matte-silver single-tube Lofstrand forearm crutches stowed upright behind their backrests—while twenty-four-year-old Mallory Walsh (copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, jeans) stands right beside Nolan holding his hand and raising a keyring with three gleaming brass apartment keys beside taped moving boxes.",
+                  "eraNum": 2,
+                  "eraTitle": "Book Two: Vaeloria — Beyond the Studio Rift",
+                  "chapNum": 9,
+                  "chapTitle": "Chapter 9: Two Worlds in Lockstep and One King Bed in Ghent"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Moving Doorway Sixteen and Sleeping in the Middle on Earth",
+                  "url": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-9-two-worlds-in-lockstep-and-one-king-bed-in-ghent/part-2-moving-doorway-sixteen-and-sleeping-in-the-middle-on-earth",
+                  "date": "2002-12-01",
+                  "location": "Empty Studio 205 at Harborview Towers to Bedroom of Apartment 1A in Ghent, Norfolk, Virginia",
+                  "excerpt": "Empty of every milk crate, wire microwave shelf, and plaid blanket, eleven-by-eighteen-foot Studio 205 echoed softly around our wheels like a clean sea shell—exactly one calendar year to the afternoon since Gwen…",
+                  "readingMinutes": 4,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/e002/e002_c009_p002_ghent_king_bed_peaceful_sleep.jpg",
+                  "imageAlt": "Inside the warm, lamp-lit bedroom of their step-free ground-floor Ghent one-bedroom apartment on rainy Sunday night, December 1, 2002—with Norfolk streetlamp rain outside a standard double-hung window, two parked black manual wheelchairs near the wide doorway, and their oak dresser holding the rabbit-ear CRT television, silver VCR/DVD combo, and Grandpa Walter's inward-angled portrait—twenty-four-year-old Nolan Lennox sleeps peacefully right in the middle of a wide seventy-six-inch solid-oak king-sized bed beneath cream quilts and Grandpa Walter's green-and-navy plaid wool blanket between taller nineteen-year-old sister Gwen Lennox curled warmly on his right side and twenty-four-year-old girlfriend Mallory Walsh curled affectionately on his left side holding his hand with her silver wire-rimmed glasses resting on the oak nightstand.",
+                  "eraNum": 2,
+                  "eraTitle": "Book Two: Vaeloria — Beyond the Studio Rift",
+                  "chapNum": 9,
+                  "chapTitle": "Chapter 9: Two Worlds in Lockstep and One King Bed in Ghent"
                 }
               ]
             }
@@ -45548,6 +45586,18 @@
           "summary": "5 chapters set across Virginia Dominion University (VDU), Norfolk, VA, Norfolk, VA (Greenway Court, Unit A5) & Virginia Beach, VA (Kemps River Drive & Cousin Maria's House)",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/michael-s-senior-year",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
+          "id": "book-waystation-e2",
+          "date": "2002-10-26",
+          "year": "2002",
+          "kind": "Later Storyline Era",
+          "title": "The Uncharted Waystation — Book Two: Vaeloria — Beyond the Studio Rift",
+          "summary": "7 chapters set across Studio 205 at Harborview Towers in Norfolk to The Star-Moss Hollow, Vaeloria, The Whispering Quartz Causeway, Borderland of Vaeloria, The Sunken Three-Faced Milestone, Vaeloria Borderlands",
+          "internalHref": "/books/waystation",
+          "externalUrl": "https://books.raggiesoft.com/waystation/book-two-vaeloria-beyond-the-studio-rift",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -47334,7 +47384,7 @@
         "externalUrl": "https://books.raggiesoft.com/waystation",
         "externalLabel": "Open in Book Reader",
         "summary": "Turning both of my matte-silver Lofstrand forearm crutches upside down across the edge of my made-up full-sized bed, I ran my thumb over the concentric rubber treads on each gray bottom tip to verify neither…",
-        "subtitle": "Full-Length Novel • 2 Eras"
+        "subtitle": "Epic Novel • 2 Eras"
       },
       {
         "id": "place:commonwealth-polytechnic-institute",
