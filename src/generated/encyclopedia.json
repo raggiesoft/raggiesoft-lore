@@ -3471,7 +3471,7 @@
       "debutDate": "1990-12-01",
       "debutLocation": "Virginia Dominion University (VDU), Norfolk, VA",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b001/stone_age_sports_1990.jpg",
-      "appearanceCount": 212,
+      "appearanceCount": 213,
       "bandSlugs": [],
       "placeSlugs": [
         "coastal-virginia-transit-cvta",
@@ -4276,26 +4276,32 @@
               "location": ""
             },
             {
-              "title": "Part 3: The Ascent & Stille Nacht",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht",
+              "title": "Part 3: The Ascent, The Air Mattress Barricade, & The Locked Bathroom",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom",
               "date": "2006-11-14",
-              "location": ""
+              "location": "Kent, Washington"
             },
             {
-              "title": "Part 1: The Locked Bathroom",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
+              "title": "Part 4: Gentle Bathwater & Stille Nacht",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-4-gentle-bathwater-stille-nacht",
+              "date": "2006-11-14",
+              "location": "Kent, Washington"
+            },
+            {
+              "title": "Part 1: The Kent Station Transfer",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
               "date": "2006-11-15",
               "location": "Kent, Washington"
             },
             {
-              "title": "Part 3: Jessica's Train Ride",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride",
+              "title": "Part 3: Off to Pierce County & Quantum Reunion",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-off-to-pierce-county-quantum-reunion",
               "date": "2006-11-15",
               "location": ""
             },
             {
-              "title": "Part 4: Off to Pierce County & Quantum Reunion",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-4-off-to-pierce-county-quantum-reunion",
+              "title": "Part 4: The Shattered Fog",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-4-the-shattered-fog",
               "date": "2006-11-15",
               "location": ""
             },
@@ -36236,10 +36242,10 @@
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
         "readingHours": 34.3,
-        "storyPages": 1873,
+        "storyPages": 1871,
         "eraCount": 26,
-        "chapterCount": 115,
-        "partCount": 227,
+        "chapterCount": 116,
+        "partCount": 228,
         "illustrationCount": 134
       },
       "dateSpan": "1990–2026",
@@ -38714,7 +38720,7 @@
           "eraNum": 15,
           "title": "The End of Hell",
           "url": "https://books.raggiesoft.com/rachel/the-end-of-hell",
-          "wordCount": 61268,
+          "wordCount": 60537,
           "illustrationCount": 9,
           "dateSpan": "2006-11-08 to 2006-11-18",
           "locations": [
@@ -38817,7 +38823,7 @@
               "chapNum": 5,
               "title": "The Pasco Lock",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock",
-              "partCount": 3,
+              "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
@@ -38851,12 +38857,27 @@
                 },
                 {
                   "partNum": 3,
-                  "title": "Part 3: The Ascent & Stille Nacht",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht",
+                  "title": "Part 3: The Ascent, The Air Mattress Barricade, & The Locked Bathroom",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom",
                   "date": "2006-11-14",
-                  "location": "",
+                  "location": "Kent, Washington",
                   "excerpt": "The empty pizza boxes sat on the coffee table, and the tense, radioactive atmosphere of the living room had finally drained the last of Jessica's battery. She checked her watch, her tactical mask slipping just…",
-                  "readingMinutes": 13,
+                  "readingMinutes": 10,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 15,
+                  "eraTitle": "The End of Hell",
+                  "chapNum": 5,
+                  "chapTitle": "The Pasco Lock"
+                },
+                {
+                  "partNum": 4,
+                  "title": "Part 4: Gentle Bathwater & Stille Nacht",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-4-gentle-bathwater-stille-nacht",
+                  "date": "2006-11-14",
+                  "location": "Kent, Washington",
+                  "excerpt": "Turning the bath tap on to a steady warm flow to chase the November chill out of the room, I waited while Jessica carefully got undressed on the closed toilet lid, then scooped her into my arms and lowered her…",
+                  "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 15,
@@ -38870,31 +38891,16 @@
               "chapNum": 6,
               "title": "The Escape Route",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route",
-              "partCount": 5,
+              "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Locked Bathroom",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
+                  "title": "Part 1: The Kent Station Transfer",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
                   "date": "2006-11-15",
                   "location": "Kent, Washington",
-                  "excerpt": "Morning arrived with the dull, gray light of the Pacific Northwest bleeding through the small upstairs bedroom window. I opened my eyes, the heavy comforter still wrapped tightly around me and my older sister on…",
-                  "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 15,
-                  "eraTitle": "The End of Hell",
-                  "chapNum": 6,
-                  "chapTitle": "The Escape Route"
-                },
-                {
-                  "partNum": 2,
-                  "title": "Part 2: The Kent Station Transfer",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-2-the-kent-station-transfer",
-                  "date": "2006-11-15",
-                  "location": "Kent, Washington",
-                  "excerpt": "Turning the bath tap on to a steady warm flow to chase the freezing November chill out of the air, I waited while Jessica carefully got undressed on the closed toilet lid, then scooped her back into my arms and…",
-                  "readingMinutes": 6,
+                  "excerpt": "Morning arrived with dull, gray Pacific Northwest light bleeding through the small upstairs bedroom window. Opening my eyes under the thick comforter on our Queen air mattress, the raw ammonia stench seeping…",
+                  "readingMinutes": 5,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
                   "imageAlt": "Delores reacts in terror to Jessica's embroidered Senior Technical Program Manager title",
                   "eraNum": 15,
@@ -38903,9 +38909,9 @@
                   "chapTitle": "The Escape Route"
                 },
                 {
-                  "partNum": 3,
-                  "title": "Part 3: Jessica's Train Ride",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride",
+                  "partNum": 2,
+                  "title": "Part 2: Jessica's Train Ride",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-2-jessica-s-train-ride",
                   "date": "2006-11-15",
                   "location": "",
                   "excerpt": "I wheeled up the mini-high platform, navigating the metal ramp so I could board the TAPS Commuter Rail at the designated accessible seating area. Logistically, taking the train into Seattle made absolutely no…",
@@ -38918,9 +38924,9 @@
                   "chapTitle": "The Escape Route"
                 },
                 {
-                  "partNum": 4,
-                  "title": "Part 4: Off to Pierce County & Quantum Reunion",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-4-off-to-pierce-county-quantum-reunion",
+                  "partNum": 3,
+                  "title": "Part 3: Off to Pierce County & Quantum Reunion",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-off-to-pierce-county-quantum-reunion",
                   "date": "2006-11-15",
                   "location": "",
                   "excerpt": "We stood on the freezing, windswept concrete of the Kent Station platform, watching my older sister wheel her chair up the sloped concrete mini-high platform toward the open doors of the TAPS Commuter Rail. The…",
@@ -38933,9 +38939,9 @@
                   "chapTitle": "The Escape Route"
                 },
                 {
-                  "partNum": 5,
-                  "title": "Part 5: The Shattered Fog",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-5-the-shattered-fog",
+                  "partNum": 4,
+                  "title": "Part 4: The Shattered Fog",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-4-the-shattered-fog",
                   "date": "2006-11-15",
                   "location": "",
                   "excerpt": "The glowing red numbers on the digital clock resting on Brandi’s dresser shifted to 11:45 PM. For the rest of the Pacific Northwest, it was just late Friday night. But for my exhausted, traumatized biology, it…",
@@ -39329,7 +39335,7 @@
           "eraNum": 17,
           "title": "A Few Small Repairs",
           "url": "https://books.raggiesoft.com/rachel/a-few-small-repairs",
-          "wordCount": 42902,
+          "wordCount": 42885,
           "illustrationCount": 4,
           "dateSpan": "2006-11-21 to 2006-12-24",
           "locations": [
@@ -39907,7 +39913,7 @@
           "eraNum": 19,
           "title": "The Eastern Anchor",
           "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor",
-          "wordCount": 12819,
+          "wordCount": 12820,
           "illustrationCount": 6,
           "dateSpan": "2009-05-11 to 2009-05-13",
           "locations": [],
