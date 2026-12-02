@@ -3471,7 +3471,7 @@
       "debutDate": "1990-12-01",
       "debutLocation": "Virginia Dominion University (VDU), Norfolk, VA",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b001/stone_age_sports_1990.jpg",
-      "appearanceCount": 207,
+      "appearanceCount": 212,
       "bandSlugs": [],
       "placeSlugs": [
         "coastal-virginia-transit-cvta",
@@ -4208,6 +4208,30 @@
               "url": "https://books.raggiesoft.com/rachel/delores/the-gateway/the-morning-call",
               "date": "2004-09-03",
               "location": ""
+            },
+            {
+              "title": "Part 1: The Arrival, Dry Cereal, & The Kitchen Ambush",
+              "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-1-the-arrival-dry-cereal-the-kitchen-ambush",
+              "date": "2004-11-24",
+              "location": "Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia"
+            },
+            {
+              "title": "Part 2: The Tactical Hotel Night & The Christmas Flight That Never Happened",
+              "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
+              "date": "2004-11-25",
+              "location": "Portsmouth & Hampton Roads, Virginia"
+            },
+            {
+              "title": "Part 1: The Middletown Motel & The Five-Foot-Seven Tripwire",
+              "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/part-1-the-middletown-motel-the-five-foot-seven-tripwire",
+              "date": "2005-12-22",
+              "location": "West Main Road, Middletown, & Newport, Rhode Island"
+            },
+            {
+              "title": "Part 2: The Cleared Screen & Route 60 North",
+              "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/part-2-the-cleared-screen-route-60-north",
+              "date": "2005-12-22",
+              "location": "Middletown, Newport, & Providence, Rhode Island"
             }
           ]
         },
@@ -4258,20 +4282,20 @@
               "location": ""
             },
             {
-              "title": "Part 1: The Kent Station Transfer",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
+              "title": "Part 1: The Locked Bathroom",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
+              "date": "2006-11-15",
+              "location": "Kent, Washington"
+            },
+            {
+              "title": "Part 3: Jessica's Train Ride",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride",
               "date": "2006-11-15",
               "location": ""
             },
             {
-              "title": "Part 3: Off to Pierce County & Quantum Reunion",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-off-to-pierce-county-quantum-reunion",
-              "date": "2006-11-15",
-              "location": ""
-            },
-            {
-              "title": "Part 4: The Shattered Fog",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-4-the-shattered-fog",
+              "title": "Part 4: Off to Pierce County & Quantum Reunion",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-4-off-to-pierce-county-quantum-reunion",
               "date": "2006-11-15",
               "location": ""
             },
@@ -4502,6 +4526,12 @@
               "url": "https://books.raggiesoft.com/rachel/a-few-small-repairs/the-weekend-shift/part-3-the-pantry-algorithm",
               "date": "2006-11-25",
               "location": ""
+            },
+            {
+              "title": "The Bargain Aisle Broadcast & The Christmas Truce",
+              "url": "https://books.raggiesoft.com/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
+              "date": "2006-12-24",
+              "location": "Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington"
             }
           ]
         },
@@ -36205,24 +36235,24 @@
       "firstChapterUrl": "https://books.raggiesoft.com/rachel/the-delaney-street-years/the-sabertooth-kitty/the-sensory-avalanche",
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
-        "readingHours": 33.2,
-        "storyPages": 1813,
+        "readingHours": 34.3,
+        "storyPages": 1873,
         "eraCount": 26,
-        "chapterCount": 107,
-        "partCount": 212,
-        "illustrationCount": 131
+        "chapterCount": 115,
+        "partCount": 227,
+        "illustrationCount": 134
       },
       "dateSpan": "1990–2026",
       "debutDate": "1990-12-01",
       "primaryLocations": [
         "Virginia Dominion University (VDU), Norfolk, VA",
         "Norfolk, VA (Greenway Court, Unit A5) & Virginia Beach, VA (Kemps River Drive & Cousin Maria's House)",
-        "Redmond, WA",
-        "Harbor House ('Building 2'), Dominion Village, Virginia Dominion University, Norfolk, VA",
-        "Building 2 (Harbor House — 1st-Floor Hallway & Laundry Room), Virginia Dominion University, Norfolk, VA",
-        "Department of Information Systems & Technology, Virginia Dominion University, Norfolk, VA",
-        "Hampton Roads Orthopedic Clinic & Moosewood Drive, Virginia Beach, VA",
-        "The Hotel at Poly, Commonwealth Mall, & Kincaid Student Center, Commonwealth Polytechnic Institute, Blacksburg, VA"
+        "Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia",
+        "Portsmouth & Hampton Roads, Virginia",
+        "West Main Road, Middletown, & Newport, Rhode Island",
+        "Middletown, Newport, & Providence, Rhode Island",
+        "Kent, Washington",
+        "Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington"
       ],
       "relatedBands": [],
       "backstageDossiers": [
@@ -36231,6 +36261,12 @@
           "subtitle": "November 26 – December 25, 1999 — Delaney Street, Virginia Beach, Virginia",
           "date": "1999-12-25",
           "url": "https://backstage.raggiesoft.com/books/rachel/black-friday-1999-and-toms-two-am-christmas-drop"
+        },
+        {
+          "title": "Building 35 Perimeter Alert: Guardian Rank, The Five-Foot-Seven Hoodie Tripwire, & The Kent Extraction",
+          "subtitle": "November 2004 – December 2006 — Behind Jessica Ragsdale's Three Holiday Crossroads Protocols Across Portsmouth, Rhode Island, & Kent",
+          "date": "2006-11-15",
+          "url": "https://backstage.raggiesoft.com/books/rachel/building-35-perimeter-alert-and-the-kent-extraction"
         },
         {
           "title": "The Canadian Arch Sanctuary, Deep-Pressure Anchor Rotation, & Returning to the Mat at Lynnhaven",
@@ -38525,10 +38561,15 @@
           "eraNum": 14,
           "title": "Delores",
           "url": "https://books.raggiesoft.com/rachel/delores",
-          "wordCount": 4594,
+          "wordCount": 8688,
           "illustrationCount": 3,
-          "dateSpan": "2004-09-02 to 2004-09-03",
-          "locations": [],
+          "dateSpan": "2004-09-02 to 2005-12-22",
+          "locations": [
+            "Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia",
+            "Portsmouth & Hampton Roads, Virginia",
+            "West Main Road, Middletown, & Newport, Rhode Island",
+            "Middletown, Newport, & Providence, Rhode Island"
+          ],
           "chapters": [
             {
               "chapNum": 1,
@@ -38590,6 +38631,82 @@
                   "chapTitle": "The Gateway"
                 }
               ]
+            },
+            {
+              "chapNum": 3,
+              "title": "The First Fracture",
+              "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: The Arrival, Dry Cereal, & The Kitchen Ambush",
+                  "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-1-the-arrival-dry-cereal-the-kitchen-ambush",
+                  "date": "2004-11-24",
+                  "location": "Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia",
+                  "excerpt": "Both of my hands gripped the steering wheel of my mother's sedan as the green highway signs for Norfolk International Airport flashed overhead along Interstate 64, my right leg bouncing lightly against the…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 14,
+                  "eraTitle": "Delores",
+                  "chapNum": 3,
+                  "chapTitle": "The First Fracture"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Tactical Hotel Night & The Christmas Flight That Never Happened",
+                  "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
+                  "date": "2004-11-25",
+                  "location": "Portsmouth & Hampton Roads, Virginia",
+                  "excerpt": "Jessica didn't raise her voice or give Delores the emotional outburst she had staged the scene to provoke. Instead, she addressed the stove like a senior program manager auditing a failed safety check. \"Delores…",
+                  "readingMinutes": 6,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 14,
+                  "eraTitle": "Delores",
+                  "chapNum": 3,
+                  "chapTitle": "The First Fracture"
+                }
+              ]
+            },
+            {
+              "chapNum": 4,
+              "title": "West Main Road",
+              "url": "https://books.raggiesoft.com/rachel/delores/west-main-road",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: The Middletown Motel & The Five-Foot-Seven Tripwire",
+                  "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/part-1-the-middletown-motel-the-five-foot-seven-tripwire",
+                  "date": "2005-12-22",
+                  "location": "West Main Road, Middletown, & Newport, Rhode Island",
+                  "excerpt": "Cold Atlantic wind rattled the aluminum frame of our ground-floor window at the budget roadside motel off West Main Road in Middletown, carrying the faint hum of evening traffic heading south toward Newport…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 14,
+                  "eraTitle": "Delores",
+                  "chapNum": 4,
+                  "chapTitle": "West Main Road"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Cleared Screen & Route 60 North",
+                  "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/part-2-the-cleared-screen-route-60-north",
+                  "date": "2005-12-22",
+                  "location": "Middletown, Newport, & Providence, Rhode Island",
+                  "excerpt": "Five paces outside the frosted glass window, the shadow of Delores's coat crossed the exterior security lamp. A cold wave of learned dread clamped around my sternum, whispering that even if Jessica read the code…",
+                  "readingMinutes": 2,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 14,
+                  "eraTitle": "Delores",
+                  "chapNum": 4,
+                  "chapTitle": "West Main Road"
+                }
+              ]
             }
           ]
         },
@@ -38597,10 +38714,12 @@
           "eraNum": 15,
           "title": "The End of Hell",
           "url": "https://books.raggiesoft.com/rachel/the-end-of-hell",
-          "wordCount": 61216,
+          "wordCount": 61268,
           "illustrationCount": 9,
           "dateSpan": "2006-11-08 to 2006-11-18",
-          "locations": [],
+          "locations": [
+            "Kent, Washington"
+          ],
           "chapters": [
             {
               "chapNum": 1,
@@ -38751,16 +38870,31 @@
               "chapNum": 6,
               "title": "The Escape Route",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route",
-              "partCount": 4,
+              "partCount": 5,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Kent Station Transfer",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
+                  "title": "Part 1: The Locked Bathroom",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-locked-bathroom",
                   "date": "2006-11-15",
-                  "location": "",
-                  "excerpt": "Morning arrived with the dull, gray light of the Pacific Northwest bleeding through the small bedroom window. I opened my eyes, the heavy comforter still wrapped tightly around me and my sister on the air…",
-                  "readingMinutes": 8,
+                  "location": "Kent, Washington",
+                  "excerpt": "Morning arrived with the dull, gray light of the Pacific Northwest bleeding through the small upstairs bedroom window. I opened my eyes, the heavy comforter still wrapped tightly around me and my older sister on…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 15,
+                  "eraTitle": "The End of Hell",
+                  "chapNum": 6,
+                  "chapTitle": "The Escape Route"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Kent Station Transfer",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-2-the-kent-station-transfer",
+                  "date": "2006-11-15",
+                  "location": "Kent, Washington",
+                  "excerpt": "Turning the bath tap on to a steady warm flow to chase the freezing November chill out of the air, I waited while Jessica carefully got undressed on the closed toilet lid, then scooped her back into my arms and…",
+                  "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
                   "imageAlt": "Delores reacts in terror to Jessica's embroidered Senior Technical Program Manager title",
                   "eraNum": 15,
@@ -38769,9 +38903,9 @@
                   "chapTitle": "The Escape Route"
                 },
                 {
-                  "partNum": 2,
-                  "title": "Part 2: Jessica's Train Ride",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-2-jessica-s-train-ride",
+                  "partNum": 3,
+                  "title": "Part 3: Jessica's Train Ride",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-jessica-s-train-ride",
                   "date": "2006-11-15",
                   "location": "",
                   "excerpt": "I wheeled up the mini-high platform, navigating the metal ramp so I could board the TAPS Commuter Rail at the designated accessible seating area. Logistically, taking the train into Seattle made absolutely no…",
@@ -38784,9 +38918,9 @@
                   "chapTitle": "The Escape Route"
                 },
                 {
-                  "partNum": 3,
-                  "title": "Part 3: Off to Pierce County & Quantum Reunion",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-3-off-to-pierce-county-quantum-reunion",
+                  "partNum": 4,
+                  "title": "Part 4: Off to Pierce County & Quantum Reunion",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-4-off-to-pierce-county-quantum-reunion",
                   "date": "2006-11-15",
                   "location": "",
                   "excerpt": "We stood on the freezing, windswept concrete of the Kent Station platform, watching my older sister wheel her chair up the sloped concrete mini-high platform toward the open doors of the TAPS Commuter Rail. The…",
@@ -38799,9 +38933,9 @@
                   "chapTitle": "The Escape Route"
                 },
                 {
-                  "partNum": 4,
-                  "title": "Part 4: The Shattered Fog",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-4-the-shattered-fog",
+                  "partNum": 5,
+                  "title": "Part 5: The Shattered Fog",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-5-the-shattered-fog",
                   "date": "2006-11-15",
                   "location": "",
                   "excerpt": "The glowing red numbers on the digital clock resting on Brandi’s dresser shifted to 11:45 PM. For the rest of the Pacific Northwest, it was just late Friday night. But for my exhausted, traumatized biology, it…",
@@ -39195,10 +39329,12 @@
           "eraNum": 17,
           "title": "A Few Small Repairs",
           "url": "https://books.raggiesoft.com/rachel/a-few-small-repairs",
-          "wordCount": 41695,
+          "wordCount": 42902,
           "illustrationCount": 4,
-          "dateSpan": "2006-11-21 to 2006-11-25",
-          "locations": [],
+          "dateSpan": "2006-11-21 to 2006-12-24",
+          "locations": [
+            "Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington"
+          ],
           "chapters": [
             {
               "chapNum": 1,
@@ -39464,6 +39600,29 @@
                   "chapTitle": "The Weekend Shift"
                 }
               ]
+            },
+            {
+              "chapNum": 6,
+              "title": "Christmas on the FM Dial",
+              "url": "https://books.raggiesoft.com/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Bargain Aisle Broadcast & The Christmas Truce",
+                  "url": "https://books.raggiesoft.com/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
+                  "date": "2006-12-24",
+                  "location": "Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington",
+                  "excerpt": "Fluorescent tubes buzzed softly above the high-stacked cardboard pallets of Sound Bargain Market up on Sunset Boulevard NE in the Renton Highlands, just a five-minute hop up the hill along the Route 105 corridor…",
+                  "readingMinutes": 5,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 17,
+                  "eraTitle": "A Few Small Repairs",
+                  "chapNum": 6,
+                  "chapTitle": "Christmas on the FM Dial"
+                }
+              ]
             }
           ]
         },
@@ -39471,7 +39630,7 @@
           "eraNum": 18,
           "title": "The Shallow End",
           "url": "https://books.raggiesoft.com/rachel/the-shallow-end",
-          "wordCount": 26179,
+          "wordCount": 26564,
           "illustrationCount": 19,
           "dateSpan": "2007-03-30 to 2009-05-08",
           "locations": [],
@@ -39603,7 +39762,7 @@
                   "date": "2007-04-06",
                   "location": "",
                   "excerpt": "Settling into their townhouse on Canadian Arch under the Open-Door Policy, Michael and Rachel earn their Midnight Blue Belts at Lynnhaven Academy.",
-                  "readingMinutes": 5,
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/adult_michael_and_rachel_lynnhaven_dojang.jpg",
                   "imageAlt": "Michael and Rachel in their Midnight Blue Belts at the Lynnhaven Academy of Seondu",
                   "eraNum": 18,
@@ -39748,7 +39907,7 @@
           "eraNum": 19,
           "title": "The Eastern Anchor",
           "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor",
-          "wordCount": 12049,
+          "wordCount": 12819,
           "illustrationCount": 6,
           "dateSpan": "2009-05-11 to 2009-05-13",
           "locations": [],
@@ -39795,10 +39954,10 @@
                   "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
                   "date": "2009-05-11",
                   "location": "",
-                  "excerpt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a terrifying flashback of Kent using deep-pressure grounding.",
-                  "readingMinutes": 7,
+                  "excerpt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a silent midnight wave of trauma using deep-pressure grounding.",
+                  "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b019/rich_court_trio_anchor.jpg",
-                  "imageAlt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a terrifying flashback of Kent using deep-pressure grounding.",
+                  "imageAlt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a midnight wave of panic using deep-pressure grounding.",
                   "eraNum": 19,
                   "eraTitle": "The Eastern Anchor",
                   "chapNum": 1,
@@ -39873,7 +40032,7 @@
           "eraNum": 20,
           "title": "The Director's Perimeter",
           "url": "https://books.raggiesoft.com/rachel/the-director-s-perimeter",
-          "wordCount": 12639,
+          "wordCount": 12936,
           "illustrationCount": 7,
           "dateSpan": "2009-05-18 to 2014-02-14",
           "locations": [
@@ -40015,7 +40174,7 @@
                   "date": "2014-02-14",
                   "location": "Redmond, WA",
                   "excerpt": "At the Zero-Proof Pavilion during the Quantum Food Truck Festival, Jessica sits beside CEO Cassandra Vance while Michael, Rachel, Kristin, and Ashley witness Cassandra protect Kelly and Ryan Madsen's sovereign workstation.",
-                  "readingMinutes": 9,
+                  "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b020/feb_2014_zero_proof_pavilion_cassandra_jessica_pack.jpg",
                   "imageAlt": "Cassandra Vance and Jessica Ragsdale in their manual wheelchairs at the Zero-Proof Pavilion wooden table with Jessica Taylor, Kelly and Ryan Madsen, and Michael, Rachel, Kristin, and Ashley nearby",
                   "eraNum": 20,
@@ -43195,12 +43354,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-1-polished-crutch-tips-cinnamon-oatmeal-and-four-flat-blocks-to-work",
       "stats": {
         "scaleLabel": "Epic Novel",
-        "readingHours": 9,
-        "storyPages": 490,
+        "readingHours": 9.3,
+        "storyPages": 508,
         "eraCount": 2,
-        "chapterCount": 34,
-        "partCount": 109,
-        "illustrationCount": 82
+        "chapterCount": 36,
+        "partCount": 115,
+        "illustrationCount": 84
       },
       "dateSpan": "1999–2002",
       "debutDate": "1999-10-23",
@@ -45775,7 +45934,7 @@
           "year": "2004",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — Delores",
-          "summary": "2 chapters",
+          "summary": "4 chapters set across Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia, Portsmouth & Hampton Roads, Virginia, West Main Road, Middletown, & Newport, Rhode Island",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/delores",
           "externalLabel": "Open Era in Book Reader",
@@ -45859,7 +46018,7 @@
           "year": "2006",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — The End of Hell",
-          "summary": "9 chapters",
+          "summary": "9 chapters set across Kent, Washington",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/the-end-of-hell",
           "externalLabel": "Open Era in Book Reader",
@@ -45895,7 +46054,7 @@
           "year": "2006",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — A Few Small Repairs",
-          "summary": "5 chapters",
+          "summary": "6 chapters set across Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/a-few-small-repairs",
           "externalLabel": "Open Era in Book Reader",
