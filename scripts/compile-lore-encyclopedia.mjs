@@ -758,7 +758,7 @@ const CURATED_PLACES_SPEC = [
     region: "Chesapeake & Norfolk, Virginia",
     debutNote: "Twin 1981 Tidewater shopping centers serving as key CVTA bus transfer hubs and teen gathering landmarks across Southside Hampton Roads.",
     sourceFiles: ["hampton-roads-1981-malls-emerald-creek-and-chesapeake-bay.md"],
-    relatedBookSlugs: ["rachel", "katie"],
+    relatedBookSlugs: ["rachel", "katie", "alex-chloe"],
     relatedBandSlugs: [],
   },
   {
@@ -836,7 +836,7 @@ const CURATED_PLACES_SPEC = [
     sourceFiles: [],
     synthesizedBody:
       "Located along Hampton Boulevard in Norfolk, Virginia, Virginia Dominion University (home of the Admirals) is an urban mid-century and contemporary campus anchored by wide concrete pedestrian plazas along Dominion Mall, crape myrtles and live oaks, Monarch Commons, the University Library, the VDU Fieldhouse and indoor Natatorium, and the upperclass apartments of Dominion Village (including Harbor House).\n\nAcross Ocean View Archives narratives, VDU hosts childhood summer camps in Katie & Nathaniel as well as undergraduate campus life and statewide student housing delegations in The Rachel Narrative.",
-    relatedBookSlugs: ["rachel", "katie"],
+    relatedBookSlugs: ["rachel", "katie", "alex-chloe"],
     relatedBandSlugs: [],
   },
   {
@@ -858,7 +858,7 @@ const CURATED_PLACES_SPEC = [
     region: "Braxton, Providence & Newport, Rhode Island",
     debutNote: "Northeastern coastal metropolis and statewide blue-and-white bus network bridging Braxton, Providence, and Newport.",
     sourceFiles: ["braxton-osta-transit.md", "braxton-ri-raw.md"],
-    relatedBookSlugs: ["katie", "quantum-directive-3-casey", "meredith"],
+    relatedBookSlugs: ["katie", "quantum-directive-3-casey", "meredith", "alex-chloe"],
     relatedBandSlugs: [],
   },
   {
@@ -878,7 +878,7 @@ const CURATED_PLACES_SPEC = [
     region: "Seattle, Tacoma & Puget Sound, Washington",
     debutNote: "Unified Puget Sound bus, rail, and passenger ferry network connecting Seattle, Redmond, Tacoma, and Kitsap County.",
     sourceFiles: ["taps.md", "evergreen-marine.md", "kcta.md"],
-    relatedBookSlugs: ["luna-leo", "quantum-directive-1-jessica", "quantum-directive-2-kelly", "quantum-directive-3-casey"],
+    relatedBookSlugs: ["luna-leo", "quantum-directive-1-jessica", "quantum-directive-2-kelly", "quantum-directive-3-casey", "alex-chloe"],
     relatedBandSlugs: ["the-paper-wall"],
   },
   {
@@ -908,7 +908,7 @@ const CURATED_PLACES_SPEC = [
     region: "Norfolk, Virginia to Seattle, Washington",
     debutNote: "Coast-to-coast intercity bus corridor linking Tidewater Virginia, Baltimore, Chicago, and the Pacific Northwest.",
     sourceFiles: ["pathfinder-norfolk-to-seattle-route.md", "chicago-transit.md"],
-    relatedBookSlugs: ["luna-leo", "katie", "ashley-tower"],
+    relatedBookSlugs: ["luna-leo", "katie", "ashley-tower", "alex-chloe"],
     relatedBandSlugs: ["the-paper-wall"],
   },
   {
@@ -1016,7 +1016,7 @@ const EXTRA_ORGANIZATIONS = [
     role: "Regional Shopping Mall Developer & Operator",
     meta: "Commercial Real Estate",
     sourceFiles: ["promenade-retail-properties.md"],
-    relatedBookSlugs: ["rachel", "katie"],
+    relatedBookSlugs: ["rachel", "katie", "alex-chloe"],
     relatedBandSlugs: [],
     externalUrl: null,
   },
@@ -1433,15 +1433,28 @@ const CHARACTER_SPECS = [
   },
   {
     slug: "alex-and-chloe",
-    name: "Alex Miller & Chloe",
+    name: "Alex Miller, Chloé Mason & Megan Carter",
     role: "Protagonists — Beyond Words",
+    vaultFile: "alex-and-chloe.md",
     debutSummary:
-      "Lifelong companions at the center of Beyond Words, bound by an unbreakable platonic and cousinship anchor from childhood onward.",
-    bookKeys: ["alex-chloe::alex miller", "alex-chloe::alex"],
+      "Childhood best friends Alex Miller and Chloé Mason alongside his fiercely protective older cousin Megan Carter—forming an unbreakable bilingual sanctuary across Coastal Virginia, Québec, and the Pacific Northwest.",
+    bookKeys: [
+      "alex-chloe::alex miller",
+      "alex-chloe::alex",
+      "alex-chloe::chloé mason",
+      "alex-chloe::chloe mason",
+      "alex-chloe::megan carter",
+    ],
     primaryBookSlug: "alex-chloe",
     bandSlugs: [],
-    placeSlugs: ["northwood-high-school"],
-    relatedCharacterSlugs: [],
+    placeSlugs: [
+      "northwood-high-school",
+      "virginia-dominion-university",
+      "braxton-and-ocean-state-transit",
+      "puget-sound-transit-taps",
+      "pathfinder-cross-country-corridor",
+    ],
+    relatedCharacterSlugs: ["leo-porter", "stella-porter"],
   },
   {
     slug: "bob-and-emily",

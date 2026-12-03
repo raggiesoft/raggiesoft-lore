@@ -26,23 +26,34 @@
 
 import type { Metadata } from "next";
 import Link from "next/link";
-// `next/font/google` downloads font files at *build time* and self-hosts them
-// alongside our static assets—preventing layout jump ("Cumulative Layout Shift")
-// and avoiding runtime requests to Google's font servers.
-import { Geist, Geist_Mono } from "next/font/google";
+// `next/font/local` bundles our committed local variable `.woff2` font files
+// directly at build time—preventing Cumulative Layout Shift (CLS), eliminating
+// runtime requests to external Google Font servers, and guaranteeing 100%
+// deterministic offline builds even when `fonts.googleapis.com` is unreachable.
+import localFont from "next/font/local";
 // Importing `./globals.css` here applies our Tailwind v4 + theme styles site-wide.
 import "./globals.css";
 
 // Configure CSS Custom Property names (`--font-geist-sans` & `--font-geist-mono`)
 // that get attached to `<html className={...}>` and referenced in `globals.css`.
-const geistSans = Geist({
+// Including both Latin and Latin-Extended variable `.woff2` subsets ensures crisp
+// rendering for English and accented Québécois French names across the encyclopedia.
+const geistSans = localFont({
+  src: [
+    { path: "./fonts/Geist-Latin.woff2", weight: "100 900", style: "normal" },
+    { path: "./fonts/Geist-LatinExt.woff2", weight: "100 900", style: "normal" },
+  ],
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
+  src: [
+    { path: "./fonts/GeistMono-Latin.woff2", weight: "100 900", style: "normal" },
+    { path: "./fonts/GeistMono-LatinExt.woff2", weight: "100 900", style: "normal" },
+  ],
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  display: "swap",
 });
 
 /**
