@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "stats": {
     "totalEntries": 117,
     "characterCount": 31,
@@ -3448,8 +3448,8 @@
           "eraTitle": "The End of Hell",
           "items": [
             {
-              "title": "Part 5: The Software Payload & The Physical Evidence",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence",
+              "title": "Part 3: The Software Payload & Welcome Home",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home",
               "date": "2006-11-16",
               "location": ""
             }
@@ -3471,7 +3471,7 @@
       "debutDate": "1990-12-01",
       "debutLocation": "Virginia Dominion University (VDU), Norfolk, VA",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b001/stone_age_sports_1990.jpg",
-      "appearanceCount": 213,
+      "appearanceCount": 219,
       "bandSlugs": [],
       "placeSlugs": [
         "coastal-virginia-transit-cvta",
@@ -3751,6 +3751,78 @@
               "title": "Part 2: The Internal Kihap & The Official Capacity",
               "url": "https://books.raggiesoft.com/rachel/base-camp/the-consecration-friday-october-20th-1995/part-2-the-internal-kihap-the-official-capacity",
               "date": "1995-10-20",
+              "location": ""
+            },
+            {
+              "title": "Ridiculous Costumes & The Candy Perimeter",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/homebound-halloween-tuesday-october-31-1995/ridiculous-costumes-the-candy-perimeter",
+              "date": "1995-10-31",
+              "location": ""
+            },
+            {
+              "title": "Part 1: The Draw-Sheet Boost & Mrs. Higgins’s Zero-Reaction Star",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-1-the-draw-sheet-boost-mrs-higgins-s-zero-reaction-star",
+              "date": "1995-11-09",
+              "location": ""
+            },
+            {
+              "title": "Part 2: Glossy Catalogs & The November Wall",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-2-glossy-catalogs-the-november-wall",
+              "date": "1995-11-18",
+              "location": ""
+            },
+            {
+              "title": "Marching Bands & Dinner on the Floor",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/homebound-thanksgiving-thursday-november-23-1995/marching-bands-dinner-on-the-floor",
+              "date": "1995-11-23",
+              "location": ""
+            },
+            {
+              "title": "Part 1: Twenty-Two Degrees & Featherlight Fleece",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-1-twenty-two-degrees-featherlight-fleece",
+              "date": "1995-12-12",
+              "location": ""
+            },
+            {
+              "title": "Part 2: Pine Needles Inside the Perimeter",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-2-pine-needles-inside-the-perimeter",
+              "date": "1995-12-25",
+              "location": ""
+            },
+            {
+              "title": "Part 1: Retiring the Wedges & The Core Shakes",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-1-retiring-the-wedges-the-core-shakes",
+              "date": "1995-12-28",
+              "location": ""
+            },
+            {
+              "title": "Part 2: Seven O’Clock Marshmallows & Early Crash",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-2-seven-o-clock-marshmallows-early-crash",
+              "date": "1995-12-31",
+              "location": ""
+            },
+            {
+              "title": "Five Minutes Before the Bell & Nurse Davies",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-return-to-northwood-wednesday-january-3-1996/five-minutes-before-the-bell-nurse-davies",
+              "date": "1996-01-03",
+              "location": ""
+            },
+            {
+              "title": "Part 1: Twenty Weeks & Lifting the Three-Pillow Wall",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-1-twenty-weeks-lifting-the-three-pillow-wall",
+              "date": "1996-01-06",
+              "location": ""
+            },
+            {
+              "title": "Part 2: The First Embrace Since August",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august",
+              "date": "1996-01-06",
+              "location": ""
+            },
+            {
+              "title": "Thirteen Steps & Keeping Base Camp",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-stairs-refusal-friday-january-26-1996/thirteen-steps-keeping-base-camp",
+              "date": "1996-01-26",
               "location": ""
             }
           ]
@@ -4138,48 +4210,6 @@
               "location": "Virginia Dominion University (VDU), Norfolk, VA"
             },
             {
-              "title": "Part 1: The Last Morning & The Baldwin Briefing",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-empty-shell/part-1-the-last-morning-the-baldwin-briefing",
-              "date": "2003-07-14",
-              "location": ""
-            },
-            {
-              "title": "Part 2: The Frictionless Trap & The Logistical Paradox",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-empty-shell/part-2-the-frictionless-trap-the-logistical-paradox",
-              "date": "2003-07-14",
-              "location": ""
-            },
-            {
-              "title": "Part 3: The Extraction Plan & The Bare Mechanics",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-empty-shell/part-3-the-extraction-plan-the-bare-mechanics",
-              "date": "2003-07-14",
-              "location": ""
-            },
-            {
-              "title": "Part 1: The Best Tech Ambush & The Hardware Check",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-digital-mirage/part-1-the-best-tech-ambush-the-hardware-check",
-              "date": "2003-07-15",
-              "location": ""
-            },
-            {
-              "title": "Part 2: The Holding Pattern & The On-Us Override",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-digital-mirage/part-2-the-holding-pattern-the-on-us-override",
-              "date": "2003-07-15",
-              "location": ""
-            },
-            {
-              "title": "Part 3: The Initial Provisioning & The New Parameter",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-digital-mirage/part-3-the-initial-provisioning-the-new-parameter",
-              "date": "2003-07-15",
-              "location": ""
-            },
-            {
-              "title": "The Morning Perimeter",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-extraction/the-morning-perimeter",
-              "date": "2003-07-16",
-              "location": ""
-            },
-            {
               "title": "Three Buses to Kemps River Drive, Crown Burger, & Sharing Cousin Maria's Twin Bed",
               "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation/three-buses-to-kemps-river-drive-crown-burger-sharing-cousin-maria-s-twin-bed",
               "date": "2003-09-17",
@@ -4220,6 +4250,12 @@
               "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
               "date": "2004-11-25",
               "location": "Portsmouth & Hampton Roads, Virginia"
+            },
+            {
+              "title": "Part 3: The Canceled Flight & The Sixteen-Word Lifeline",
+              "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline",
+              "date": "2004-12-20",
+              "location": "Portsmouth, Virginia"
             },
             {
               "title": "Part 1: The Middletown Motel & The Five-Foot-Seven Tripwire",
@@ -4318,26 +4354,26 @@
               "location": ""
             },
             {
-              "title": "Part 3: The Broil's Run & The Corporate Perimeter",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-3-the-broil-s-run-the-corporate-perimeter",
+              "title": "Part 1: The Broil's Run & The Corporate Perimeter",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-1-the-broil-s-run-the-corporate-perimeter",
               "date": "2006-11-16",
               "location": ""
             },
             {
-              "title": "Part 4: The Clarity Upgrade",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade",
+              "title": "Part 2: The Clarity Upgrade",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade",
               "date": "2006-11-16",
               "location": ""
             },
             {
-              "title": "Part 5: The Software Payload & The Physical Evidence",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence",
+              "title": "Part 3: The Software Payload & Welcome Home",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home",
               "date": "2006-11-16",
               "location": ""
             },
             {
-              "title": "Part 6: The Pack Secures the Perimeter",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-6-the-pack-secures-the-perimeter",
+              "title": "Part 4: The Pack Secures the Perimeter",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-4-the-pack-secures-the-perimeter",
               "date": "2006-11-16",
               "location": ""
             },
@@ -8840,9 +8876,9 @@
       "primaryBookUrl": "https://books.raggiesoft.com/alex-chloe",
       "firstAppearanceUrl": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
       "debutDate": "1987-07-13",
-      "debutLocation": "Carter Residence, Middletown, Rhode Island",
+      "debutLocation": "Carter Residence, Virginia Beach, Virginia",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
-      "appearanceCount": 114,
+      "appearanceCount": 119,
       "bandSlugs": [],
       "placeSlugs": [
         "northwood-high-school",
@@ -8864,19 +8900,25 @@
               "title": "The First Meeting",
               "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
               "date": "1987-07-13",
-              "location": "Carter Residence, Middletown, Rhode Island"
+              "location": "Carter Residence, Virginia Beach, Virginia"
             },
             {
               "title": "Part 1: The First Day of Kindergarten & The Nickname",
               "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname",
               "date": "1990-09-04",
-              "location": "Elementary School & Carter Residence, Middletown, Rhode Island"
+              "location": "Elementary School & Carter Residence, Virginia Beach, Virginia"
             },
             {
-              "title": "Part 2: A Quiet Place in the Chaos & The Grand Prix",
-              "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix",
+              "title": "Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's",
+              "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
+              "date": "1992-11-12",
+              "location": "Carter Residence, Virginia Beach, Virginia"
+            },
+            {
+              "title": "Part 3: The Grand Prix",
+              "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix",
               "date": "1996-05-04",
-              "location": "Carter & Miller Residences, Virginia Beach, Virginia"
+              "location": "Miller Residence & The Twin Barrows, Virginia Beach, Virginia"
             },
             {
               "title": "Part 1: The Dare and The Setup & The Fizzle",
@@ -9149,10 +9191,16 @@
               "location": "CCHR Virginia Beach & Portsmouth, Virginia"
             },
             {
-              "title": "Part 2: How I Met Her Mother & The Presentation and the Aftermath",
-              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-the-presentation-and-the-aftermath",
+              "title": "Part 2: How I Met Her Mother & A Lifeline Offered",
+              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered",
               "date": "2003-08-29",
               "location": "Portsmouth, Lisa Court & CCHR Library, Virginia"
+            },
+            {
+              "title": "Part 3: The Presentation and the Friday Invitation",
+              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-3-the-presentation-and-the-friday-invitation",
+              "date": "2003-09-19",
+              "location": "CCHR Virginia Beach, Virginia"
             },
             {
               "title": "Part 1: A Doubt Starts to Form & A Debrief at Lisa Court",
@@ -9443,14 +9491,20 @@
           "eraTitle": "Winter Ice & Gold",
           "items": [
             {
-              "title": "Part 1: The Matchup is Set & The Spoils of Victory",
-              "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory",
+              "title": "Part 1: The Matchup is Set & The Overtime Bet",
+              "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
               "date": "2010-02-26",
               "location": "Stanstead & Montréal, Québec"
             },
             {
-              "title": "Part 2: The Uniform of Defeat & The Preclearance Predicament",
-              "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament",
+              "title": "Part 2: Sudden-Death Glory & The Spoils of Victory",
+              "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory",
+              "date": "2010-02-28",
+              "location": "La Taverne des Voyageurs, Montréal & Stanstead, Québec"
+            },
+            {
+              "title": "Part 3: The Uniform of Defeat & The Preclearance Predicament",
+              "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament",
               "date": "2010-03-01",
               "location": "Stanstead & Montréal-Trudeau Airport (YUL), Québec"
             },
@@ -9611,9 +9665,15 @@
               "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington"
             },
             {
-              "title": "Part 2: The Rejection & The Rejection Letter",
-              "url": "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter",
+              "title": "Part 2: The Inquiry From Pinnacle",
+              "url": "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle",
               "date": "2028-07-18",
+              "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington"
+            },
+            {
+              "title": "Part 3: The Rejection Letter",
+              "url": "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up/part-3-the-rejection-letter",
+              "date": "2028-07-19",
               "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington"
             },
             {
@@ -9629,10 +9689,16 @@
           "eraTitle": "The Long Quiet",
           "items": [
             {
-              "title": "A Quiet Question",
-              "url": "https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question",
+              "title": "Part 1: A Quiet Question",
+              "url": "https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
               "date": "2030-08-20",
               "location": "Leclerc Residence, Stanstead, Québec"
+            },
+            {
+              "title": "Part 2: The Eastern Sanctuary & Home on Lake Memphremagog",
+              "url": "https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships/part-2-the-eastern-sanctuary-home-on-lake-memphremagog",
+              "date": "2032-09-18",
+              "location": "Magog & Stanstead, Eastern Townships, Québec"
             }
           ]
         },
@@ -11789,27 +11855,27 @@
       "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
       "heroImageAlt": "Beyond Words cover artwork",
       "debutIntro": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to…",
-      "debutSettingNote": "Opens in Alex’s Childhood (1987-07-13) in Carter Residence, Middletown, Rhode Island",
+      "debutSettingNote": "Opens in Alex’s Childhood (1987-07-13) in Carter Residence, Virginia Beach, Virginia",
       "shortDescription": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just…",
-      "fullSeriesSynopsis": "A lifelong coming-of-age journey of resilience, connection, and found family—tracing childhood best friends Alex Miller and Chloé Mason whose bond grows across a lifetime alongside his fiercely loyal cousin Megan Carter.",
+      "fullSeriesSynopsis": "A lifelong coming-of-age Story Crossroads interactive novel of resilience, connection, and found family—tracing childhood best friends Alex Miller and Chloé Mason whose bond grows across six decades alongside his fiercely loyal cousin Megan Carter, with seven Crossroads signposts letting you shape their road from Virginia Beach to Puget Sound and the Eastern Townships of Québec.",
       "bookReaderUrl": "https://books.raggiesoft.com/alex-chloe",
       "tocUrl": "https://books.raggiesoft.com/alex-chloe/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
-        "readingHours": 18.1,
-        "storyPages": 985,
+        "readingHours": 20.6,
+        "storyPages": 1124,
         "eraCount": 19,
-        "chapterCount": 71,
-        "partCount": 117,
-        "illustrationCount": 10
+        "chapterCount": 92,
+        "partCount": 145,
+        "illustrationCount": 38
       },
       "dateSpan": "1987–2057",
       "debutDate": "1987-07-13",
       "primaryLocations": [
-        "Carter Residence, Middletown, Rhode Island",
-        "Elementary School & Carter Residence, Middletown, Rhode Island",
-        "Carter & Miller Residences, Virginia Beach, Virginia",
+        "Carter Residence, Virginia Beach, Virginia",
+        "Elementary School & Carter Residence, Virginia Beach, Virginia",
+        "Miller Residence & The Twin Barrows, Virginia Beach, Virginia",
         "Northwood Middle School & Chesapeake Bay Mall, Virginia Beach, Virginia",
         "Chesapeake Bay Mall & Carter Residence, Virginia Beach, Virginia",
         "Lisa Court, Virginia Beach, Virginia",
@@ -11835,18 +11901,6 @@
           "subtitle": "From the Black Boundary Line Across the Library Floor and Banned Koko-Kapsels to the 2010 Overtime Golden Goal, Boston's 2011 Black-and-Gold Payback Parade, and Lake Memphremagog",
           "date": "2011-06-17",
           "url": "https://backstage.raggiesoft.com/books/alex-chloe/the-two-beanies-and-a-toque-cross-border-field-guide"
-        },
-        {
-          "title": "Alternate 'What If' Dossier: What If Alex & Megan Moved West to Lynnwood in 2004 Instead of Chloé Leaving NPU?",
-          "subtitle": "What Unfolds on Thanksgiving Eve 2003 If the Millers Refuse to Send Alex Back Near Portsmouth—Keeping Chloé at North Pacific University and Accelerating Their Cascadia Dream by Three Years",
-          "date": "2003-11-26",
-          "url": "https://backstage.raggiesoft.com/books/alex-chloe/what-if-alex-and-megan-moved-west-to-lynnwood-in-january-2004"
-        },
-        {
-          "title": "Alternate 'What If' Dossier: What If Megan Met Vera Kowalski at Lisa Court Before the Cross-Country Bus Nightmare?",
-          "subtitle": "How an Unannounced Friday Takeout Drop From Norfolk Exposes Vera's Isolation Play in October 2003—Sparing Alex the Pathfinder Ordeal to Kent While Keeping the Trio's Future Intact",
-          "date": "2003-10-17",
-          "url": "https://backstage.raggiesoft.com/books/alex-chloe/what-if-megan-intercepted-vera-at-lisa-court-october-2003"
         }
       ],
       "eras": [
@@ -11854,13 +11908,13 @@
           "eraNum": 1,
           "title": "Alex’s Childhood",
           "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood",
-          "wordCount": 12693,
-          "illustrationCount": 1,
+          "wordCount": 13524,
+          "illustrationCount": 2,
           "dateSpan": "1987-07-13 to 1999-04-08",
           "locations": [
-            "Carter Residence, Middletown, Rhode Island",
-            "Elementary School & Carter Residence, Middletown, Rhode Island",
-            "Carter & Miller Residences, Virginia Beach, Virginia",
+            "Carter Residence, Virginia Beach, Virginia",
+            "Elementary School & Carter Residence, Virginia Beach, Virginia",
+            "Miller Residence & The Twin Barrows, Virginia Beach, Virginia",
             "Northwood Middle School & Chesapeake Bay Mall, Virginia Beach, Virginia",
             "Chesapeake Bay Mall & Carter Residence, Virginia Beach, Virginia"
           ],
@@ -11876,7 +11930,7 @@
                   "title": "The First Meeting",
                   "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
                   "date": "1987-07-13",
-                  "location": "Carter Residence, Middletown, Rhode Island",
+                  "location": "Carter Residence, Virginia Beach, Virginia",
                   "excerpt": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to…",
                   "readingMinutes": 3,
                   "image": null,
@@ -11892,14 +11946,14 @@
               "chapNum": 2,
               "title": "Elementary School",
               "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Part 1: The First Day of Kindergarten & The Nickname",
                   "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname",
                   "date": "1990-09-04",
-                  "location": "Elementary School & Carter Residence, Middletown, Rhode Island",
+                  "location": "Elementary School & Carter Residence, Virginia Beach, Virginia",
                   "excerpt": "The first day of kindergarten was a sensory assault. The room was a riot of primary colors, the air thick with the unfamiliar smells of chalk dust, paste, and the slightly sweet scent of dozens of nervous…",
                   "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
@@ -11911,12 +11965,27 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: A Quiet Place in the Chaos & The Grand Prix",
-                  "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix",
-                  "date": "1996-05-04",
-                  "location": "Carter & Miller Residences, Virginia Beach, Virginia",
+                  "title": "Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's",
+                  "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
+                  "date": "1992-11-12",
+                  "location": "Carter Residence, Virginia Beach, Virginia",
                   "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters—Jessica, Megan, and…",
-                  "readingMinutes": 5,
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                  "imageAlt": "Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, ten-year-old Megan Carter sleeps with her arm wrapped protectively around seven-year-old cousin Alex Miller's shoulders beneath a patchwork quilt beside a hardcover copy of The Griffin's Apprentice and his youth manual wheelchair while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway.",
+                  "eraNum": 1,
+                  "eraTitle": "Alex’s Childhood",
+                  "chapNum": 2,
+                  "chapTitle": "Elementary School"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Grand Prix",
+                  "url": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix",
+                  "date": "1996-05-04",
+                  "location": "Miller Residence & The Twin Barrows, Virginia Beach, Virginia",
+                  "excerpt": "In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's…",
+                  "readingMinutes": 2,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
@@ -11993,8 +12062,8 @@
           "eraNum": 2,
           "title": "Summer of Discovery 1999",
           "url": "https://books.raggiesoft.com/alex-chloe/summer-of-discovery-1999",
-          "wordCount": 16156,
-          "illustrationCount": 1,
+          "wordCount": 16159,
+          "illustrationCount": 3,
           "dateSpan": "1999-06-29 to 1999-09-06",
           "locations": [
             "Lisa Court & Woods Corner, Virginia Beach, Virginia",
@@ -12062,8 +12131,8 @@
                   "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
                   "excerpt": "The rhythm of Alex and Chloé's summer continued its easy, companionable beat. As August approached, bringing with it the tangible reality of high school registration, a new layer was added to their shared world…",
                   "readingMinutes": 13,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_chloe_mirror_protective_embrace.jpg",
+                  "imageAlt": "In soft Sunday dawn light inside Alex Miller's Lisa Court bedroom in September 1999, fourteen-year-old Chloé Mason sleeps peacefully with her arm wrapped protectively around fourteen-year-old Alex's shoulders—an unmistakable mirror of how cousin Megan guarded him in childhood—while Emily and James Miller peek tenderly through the cracked doorway.",
                   "eraNum": 2,
                   "eraTitle": "Summer of Discovery 1999",
                   "chapNum": 1,
@@ -12077,8 +12146,8 @@
                   "location": "Lisa Court & Virginia Beach Oceanfront, Virginia",
                   "excerpt": "The first light of Sunday morning filtered softly into Alex Miller’s bedroom. Outside, the neighborhood was still quiet. Inside, a profound peace reigned. Alex was still deeply asleep, the remnants of his…",
                   "readingMinutes": 15,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/1999_virginia_beach_boardwalk_slushies.jpg",
+                  "imageAlt": "Along the sunlit Virginia Beach Boardwalk overlooking Atlantic waves in late summer 1999, fourteen-year-old Alex Miller in his manual wheelchair shares blue raspberry slushies and laughter with fourteen-year-old Chloé Mason and seventeen-year-old cousin Megan Carter.",
                   "eraNum": 2,
                   "eraTitle": "Summer of Discovery 1999",
                   "chapNum": 1,
@@ -12108,7 +12177,7 @@
           "title": "Fresh Meat",
           "url": "https://books.raggiesoft.com/alex-chloe/fresh-meat",
           "wordCount": 34136,
-          "illustrationCount": 1,
+          "illustrationCount": 2,
           "dateSpan": "1999-09-07 to 2000-07-17",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
@@ -12336,8 +12405,8 @@
                   "location": "Leclerc Residence, Stanstead, Québec & Canusa Border Inn, Vermont",
                   "excerpt": "Thomas turned the minivan onto a quiet, tree-lined street in Stanstead and pulled up to a cheerful-looking house with a wide front porch and a big backyard, from which the sounds of music and lively chatter…",
                   "readingMinutes": 12,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2000_stanstead_leclerc_petanque_reunion.jpg",
+                  "imageAlt": "In the sunlit Stanstead, Québec backyard of the Leclerc family home in July 2000, fifteen-year-old Alex Miller prepares to toss a silver steel pétanque boule from his manual wheelchair while Chloé and her Québécois cousins cheer beside the maple trees.",
                   "eraNum": 3,
                   "eraTitle": "Fresh Meat",
                   "chapNum": 4,
@@ -12352,7 +12421,7 @@
           "title": "Sophomore Year",
           "url": "https://books.raggiesoft.com/alex-chloe/sophomore-year",
           "wordCount": 7605,
-          "illustrationCount": 0,
+          "illustrationCount": 1,
           "dateSpan": "2000-09-05 to 2000-10-31",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
@@ -12374,8 +12443,8 @@
                   "location": "Northwood High School, Virginia Beach, Virginia",
                   "excerpt": "The first day of their sophomore year at Northwood High felt both comfortingly familiar and strangely new. The hallways were the same, the faces were mostly the same, but the entire structure of their day had…",
                   "readingMinutes": 4,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2000_northwood_purple_day_navigators.jpg",
+                  "imageAlt": "Moving side by side down a busy Northwood High School locker hallway in September 2000, fifteen-year-old Alex Miller propels his manual wheelchair with an angled communicator tablet on his tray while Chloé Mason walks beside him holding their color-coded Purple and Gold block schedule binder.",
                   "eraNum": 4,
                   "eraTitle": "Sophomore Year",
                   "chapNum": 1,
@@ -12482,7 +12551,7 @@
           "title": "Juniors, They Are",
           "url": "https://books.raggiesoft.com/alex-chloe/juniors-they-are",
           "wordCount": 6156,
-          "illustrationCount": 0,
+          "illustrationCount": 1,
           "dateSpan": "2001-10-15 to 2002-04-17",
           "locations": [
             "Miller Residence, Lisa Court, Virginia Beach, Virginia"
@@ -12502,8 +12571,8 @@
                   "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
                   "excerpt": "The fall semester of their junior year presented a new and frustrating technical hurdle for Alex. The school district, in its slow but steady technological march, had mandated that certain AP-level science and…",
                   "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2001_virtual_machine_floppy_unboxing.jpg",
+                  "imageAlt": "In Alex's warm lamp-lit Virginia Beach bedroom in October 2001, sixteen-year-old Alex Miller in his manual wheelchair grins beside his beige CRT desktop computer holding up a vintage floppy disk and software jewel case while Chloé Mason laughs beside him.",
                   "eraNum": 5,
                   "eraTitle": "Juniors, They Are",
                   "chapNum": 1,
@@ -12555,8 +12624,8 @@
           "eraNum": 6,
           "title": "Seniors Rule the School",
           "url": "https://books.raggiesoft.com/alex-chloe/seniors-rule-the-school",
-          "wordCount": 10973,
-          "illustrationCount": 0,
+          "wordCount": 10912,
+          "illustrationCount": 1,
           "dateSpan": "2002-09-03 to 2003-05-10",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
@@ -12618,8 +12687,8 @@
                   "location": "Northwood High School Computer Lab, Virginia Beach, Virginia",
                   "excerpt": "The first day of AP Computer Science was a quiet affair. The teacher, Mr. Davies, a man with a genuine passion for technology, had been briefed by the guidance department: he would have a non-verbal student…",
                   "readingMinutes": 6,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2002_ap_cs_fanfare_prank.jpg",
+                  "imageAlt": "Inside Northwood High School's computer lab in September 2002, seventeen-year-old Alex Miller sits innocently in his manual wheelchair beside his angled tablet computer while his startled AP Computer Science teacher freezes mid-lecture at the chalkboard and classmates grin at the unexpected startup fanfare.",
                   "eraNum": 6,
                   "eraTitle": "Seniors Rule the School",
                   "chapNum": 2,
@@ -12640,7 +12709,7 @@
                   "date": "2002-10-27",
                   "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
                   "excerpt": "The fall of their senior year at Northwood High was a pressure cooker of college applications, SAT scores, and the constant, looming question of \"what's next?\" For Alex and Chloé, the question was even more…",
-                  "readingMinutes": 4,
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 6,
@@ -12662,7 +12731,7 @@
                   "url": "https://books.raggiesoft.com/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
                   "date": "2002-12-10",
                   "location": "Northwood High School Computer Lab, Virginia Beach, Virginia",
-                  "excerpt": "The winter semester of their senior year had settled into a familiar, if still slightly uncomfortable, rhythm. The ninety minutes of 4th period on Purple Days, when Alex was in AP Computer Science and Chloé was…",
+                  "excerpt": "Ever since that October Sunday evening in the Millers' living room—when Chloé had swallowed hard, left her backup brochures zipped inside her bag, and promised Alex daily video calls and every holiday flight…",
                   "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
@@ -12726,7 +12795,7 @@
           "title": "One Last Summer",
           "url": "https://books.raggiesoft.com/alex-chloe/one-last-summer",
           "wordCount": 5336,
-          "illustrationCount": 0,
+          "illustrationCount": 1,
           "dateSpan": "2003-07-21 to 2003-08-24",
           "locations": [
             "North Pacific University, Seattle & Lynnwood, Washington",
@@ -12747,8 +12816,8 @@
                   "location": "North Pacific University, Seattle & Lynnwood, Washington",
                   "excerpt": "The summer after high school graduation stretched before Alex Miller and Chloé Mason, a bittersweet expanse of freedom before the major life change of Chloé heading off to Northwest Pacific University in…",
                   "readingMinutes": 12,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_puget_sound_ferry_deck_breeze.jpg",
+                  "imageAlt": "Out on the sunlit open passenger deck of a green-and-white Puget Sound ferry in July 2003 with the Seattle skyline and snow-capped Mount Rainier in the distance, eighteen-year-old Alex Miller in his manual wheelchair holds hands at the railing with Chloé Mason in the sea breeze.",
                   "eraNum": 7,
                   "eraTitle": "One Last Summer",
                   "chapNum": 1,
@@ -12785,22 +12854,22 @@
           "eraNum": 8,
           "title": "Separate Coast, Separate Lives",
           "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives",
-          "wordCount": 58145,
-          "illustrationCount": 1,
+          "wordCount": 58402,
+          "illustrationCount": 3,
           "dateSpan": "2003-08-25 to 2004-01-05",
           "locations": [
             "CCHR Virginia Beach & Portsmouth, Virginia",
             "Portsmouth, Lisa Court & CCHR Library, Virginia",
+            "CCHR Virginia Beach, Virginia",
             "Portsmouth & Lisa Court, Virginia Beach, Virginia",
-            "Lisa Court, Virginia Beach & Portsmouth, Virginia",
-            "Miller Residence, Lisa Court & Portsmouth, Virginia"
+            "Lisa Court, Virginia Beach & Portsmouth, Virginia"
           ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "A Community College Beginning",
               "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-community-college-beginning",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -12819,12 +12888,27 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: How I Met Her Mother & The Presentation and the Aftermath",
-                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-the-presentation-and-the-aftermath",
+                  "title": "Part 2: How I Met Her Mother & A Lifeline Offered",
+                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered",
                   "date": "2003-08-29",
                   "location": "Portsmouth, Lisa Court & CCHR Library, Virginia",
                   "excerpt": "Alex, still caught in the confusing swirl of new physical intimacy and the underlying guilt about Chloé, looked at Vera. Meet her mother? The thought sent a fresh wave of nervousness through him. This was all…",
-                  "readingMinutes": 8,
+                  "readingMinutes": 6,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 8,
+                  "eraTitle": "Separate Coast, Separate Lives",
+                  "chapNum": 1,
+                  "chapTitle": "A Community College Beginning"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Presentation and the Friday Invitation",
+                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-3-the-presentation-and-the-friday-invitation",
+                  "date": "2003-09-19",
+                  "location": "CCHR Virginia Beach, Virginia",
+                  "excerpt": "Conditioned caution won out over relief. Gathering his books from the library carrel, Alex typed quickly on his Quantum Communicator XT: I have to go. Vera is waiting for me. As he said his goodbyes and wheeled…",
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 8,
@@ -12924,8 +13008,8 @@
                   "location": "Dominion Village & Monarch Commons (VDU), Norfolk, Virginia",
                   "excerpt": "After the plates from their home-cooked dinner were cleared and loaded into the dishwasher, Megan’s mission of healing continued. She scrolled through a small collection of DVDs she kept by her television…",
                   "readingMinutes": 15,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
+                  "imageAlt": "Beneath golden October foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his manual wheelchair.",
                   "eraNum": 8,
                   "eraTitle": "Separate Coast, Separate Lives",
                   "chapNum": 4,
@@ -13066,7 +13150,7 @@
                   "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-new-plan/part-2-a-quiet-thanksgiving",
                   "date": "2003-11-27",
                   "location": "Chloé's Apartment, Lynnwood, Washington",
-                  "excerpt": "The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chloé Mason’s small one-bedroom Lynnwood apartment. Alex Miller stirred beside her in the king-sized bed, surfacing slowly from a…",
+                  "excerpt": "The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chloé Mason’s small one-bedroom Lynnwood apartment. Last evening's video call had ended in unanimous, tearful agreement: Chloé…",
                   "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
@@ -13182,8 +13266,8 @@
                   "location": "Mason & Miller Residences, Lisa Court, Virginia Beach, Virginia",
                   "excerpt": "The Mason house on Lisa Court had been completely transformed. It was no longer a quiet suburban home; it was a bustling, fragrant outpost of Québec, filled with the boisterous, happy sounds of a family…",
                   "readingMinutes": 15,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
+                  "imageAlt": "In a festive Christmas Eve living room on Lisa Court in December 2003 with homemade Québécois tourtière and holiday cookies on the coffee table, Chloé Mason and Megan Carter laugh on the floral sofa beside Alex Miller in his manual wheelchair while their fathers debate hockey by the lit tree.",
                   "eraNum": 8,
                   "eraTitle": "Separate Coast, Separate Lives",
                   "chapNum": 10,
@@ -13213,7 +13297,7 @@
           "title": "A Fresh Start",
           "url": "https://books.raggiesoft.com/alex-chloe/a-fresh-start",
           "wordCount": 28994,
-          "illustrationCount": 0,
+          "illustrationCount": 1,
           "dateSpan": "2004-01-08 to 2004-10-12",
           "locations": [
             "CCHR Bookstore & Lisa Court, Virginia Beach, Virginia",
@@ -13443,8 +13527,8 @@
                   "location": "Buckner Boulevard Apartment & CCHR Library, Virginia Beach, Virginia",
                   "excerpt": "The summer of 2004 settled over Virginia Beach with a familiar, hazy warmth. For Alex, Chloé, and Megan, it was their first summer as a truly independent household, and their small apartment had become a perfect…",
                   "readingMinutes": 16,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2004_silver_holt_wayfarer_ramp_freedom.jpg",
+                  "imageAlt": "Inside a bright mobility conversion bay in summer 2004, nineteen-year-old Alex Miller in his manual wheelchair smiles at the base of the fold-out right-side passenger ramp of a silver Holt Wayfarer minivan while Chloé holds up the keys alongside Megan and his father.",
                   "eraNum": 9,
                   "eraTitle": "A Fresh Start",
                   "chapNum": 8,
@@ -13473,8 +13557,8 @@
           "eraNum": 10,
           "title": "Young Adults, New Worlds",
           "url": "https://books.raggiesoft.com/alex-chloe/young-adults-new-worlds",
-          "wordCount": 20262,
-          "illustrationCount": 1,
+          "wordCount": 20454,
+          "illustrationCount": 3,
           "dateSpan": "2005-10-28 to 2006-08-20",
           "locations": [
             "Buckner Boulevard Apartment & CCHR Campus, Virginia Beach, Virginia",
@@ -13521,8 +13605,8 @@
                   "location": "CCHR Campus & Tidewater Convention Center, Virginia",
                   "excerpt": "The CCHR Virginia Beach campus in the spring of 2006 was Alex and Chloé's kingdom. Alex, now twenty, was a master of his \"Quantum Glide\" power chair, navigating the busy hallways of the Advanced Technology…",
                   "readingMinutes": 12,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2006_cchr_commencement_caps_and_gowns.jpg",
+                  "imageAlt": "Outside a sunlit convention plaza in spring 2006, Alex Miller and Chloé Mason wear matching navy commencement caps and gowns holding ribbon-tied diplomas—Alex seated proudly in his matte-black motorized power wheelchair—while older cousin Megan Carter applauds in a tailored navy blazer.",
                   "eraNum": 10,
                   "eraTitle": "Young Adults, New Worlds",
                   "chapNum": 2,
@@ -13559,8 +13643,8 @@
                   "location": "Stanstead, Québec, Derby Line, Vermont & Montréal, Québec",
                   "excerpt": "After finishing their Koko-Bons on the park bench, a sense of satisfaction settled over the three of them. \"So,\" Chloé said, checking the time. \"Still four and a half hours to kill before we can check in. What's…",
                   "readingMinutes": 14,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg",
+                  "imageAlt": "Inside a classic wood-paneled Montréal delicatessen in July 2006 with stacked smoked-meat rye sandwiches and kosher dill pickles on the table, Alex Miller in his matte-black motorized power wheelchair grins beside Chloé Mason and Megan Carter as an older waiter takes their order.",
                   "eraNum": 10,
                   "eraTitle": "Young Adults, New Worlds",
                   "chapNum": 3,
@@ -13643,7 +13727,7 @@
           "title": "Forging a Future",
           "url": "https://books.raggiesoft.com/alex-chloe/forging-a-future",
           "wordCount": 8780,
-          "illustrationCount": 0,
+          "illustrationCount": 1,
           "dateSpan": "2006-08-21 to 2007-04-14",
           "locations": [
             "Virginia Beach, Virginia to Cedar Park, Lynnwood, Washington",
@@ -13681,8 +13765,8 @@
                   "location": "Downtown Seattle & Lynnwood, Washington",
                   "excerpt": "The TAPS Route 511 express bus dropped them off in the heart of downtown Seattle, directly in front of Westlake Plaza, a bustling, modern shopping center. The energy of the city was a vibrant, chaotic symphony…",
                   "readingMinutes": 7,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                  "imageAlt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chloé Mason and Megan Carter.",
                   "eraNum": 11,
                   "eraTitle": "Forging a Future",
                   "chapNum": 1,
@@ -13742,11 +13826,12 @@
           "eraNum": 12,
           "title": "Winter Ice & Gold",
           "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold",
-          "wordCount": 8351,
+          "wordCount": 8397,
           "illustrationCount": 1,
           "dateSpan": "2010-02-26 to 2010-03-27",
           "locations": [
             "Stanstead & Montréal, Québec",
+            "La Taverne des Voyageurs, Montréal & Stanstead, Québec",
             "Stanstead & Montréal-Trudeau Airport (YUL), Québec",
             "Cedar Park Apartment, Lynnwood, Washington"
           ],
@@ -13755,16 +13840,16 @@
               "chapNum": 1,
               "title": "A House Divided",
               "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Matchup is Set & The Spoils of Victory",
-                  "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-spoils-of-victory",
+                  "title": "Part 1: The Matchup is Set & The Overtime Bet",
+                  "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
                   "date": "2010-02-26",
                   "location": "Stanstead & Montréal, Québec",
                   "excerpt": "The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Québécois…",
-                  "readingMinutes": 13,
+                  "readingMinutes": 6,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 12,
@@ -13774,8 +13859,23 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Uniform of Defeat & The Preclearance Predicament",
-                  "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-2-the-uniform-of-defeat-the-preclearance-predicament",
+                  "title": "Part 2: Sudden-Death Glory & The Spoils of Victory",
+                  "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-2-sudden-death-glory-the-spoils-of-victory",
+                  "date": "2010-02-28",
+                  "location": "La Taverne des Voyageurs, Montréal & Stanstead, Québec",
+                  "excerpt": "The game went to sudden-death overtime. The tension inside La Taverne des Voyageurs was now a religious fervor. Two minutes in, a Canadian forward streaked down the side, took a pass, and fired the sudden-death…",
+                  "readingMinutes": 8,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 12,
+                  "eraTitle": "Winter Ice & Gold",
+                  "chapNum": 1,
+                  "chapTitle": "A House Divided"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Uniform of Defeat & The Preclearance Predicament",
+                  "url": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold/a-house-divided/part-3-the-uniform-of-defeat-the-preclearance-predicament",
                   "date": "2010-03-01",
                   "location": "Stanstead & Montréal-Trudeau Airport (YUL), Québec",
                   "excerpt": "The morning after the overtime golden goal, Alex Miller and Megan Carter woke in their Stanstead hotel room to the sight of two bright red piles of fleece and polyester lying on two chairs. Their sentences. With…",
@@ -13878,8 +13978,8 @@
           "eraNum": 14,
           "title": "Our Real Beginning",
           "url": "https://books.raggiesoft.com/alex-chloe/our-real-beginning",
-          "wordCount": 18771,
-          "illustrationCount": 1,
+          "wordCount": 18983,
+          "illustrationCount": 2,
           "dateSpan": "2010-08-18 to 2010-10-09",
           "locations": [
             "Cedar Park Apartment, Lynnwood, Washington",
@@ -13926,8 +14026,8 @@
                   "location": "Lynnwood & Seattle, Washington",
                   "excerpt": "The week following their joyful announcement was a whirlwind of happy, chaotic, and completely overwhelming preliminary planning. The first official \"Wedding Summit\" took place on a Saturday morning, a massive…",
                   "readingMinutes": 16,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2010_seattle_bespoke_tuxedo_standing_mirror.jpg",
+                  "imageAlt": "Inside a wood-paneled Seattle custom tailor shop in August 2010, twenty-five-year-old Alex Miller stands tall in the motorized upright standing mode of his power wheelchair wearing a bespoke charcoal tuxedo before a three-way mirror as the master tailor adjusts his lapel while Megan, James, and Thomas watch proudly.",
                   "eraNum": 14,
                   "eraTitle": "Our Real Beginning",
                   "chapNum": 2,
@@ -14016,7 +14116,7 @@
                   "date": "2010-10-08",
                   "location": "Portsmouth, Virginia",
                   "excerpt": "In a small, dimly lit apartment in Portsmouth, Virginia, the glow of a laptop screen cast long shadows on the wall. Vera Kowalski, now in her late thirties, sat hunched forward, a look of grim, obsessive focus…",
-                  "readingMinutes": 3,
+                  "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 14,
@@ -14092,7 +14192,7 @@
           "title": "When the World Stopped",
           "url": "https://books.raggiesoft.com/alex-chloe/when-the-world-stopped",
           "wordCount": 8533,
-          "illustrationCount": 0,
+          "illustrationCount": 1,
           "dateSpan": "2020-03-20 to 2020-05-16",
           "locations": [
             "Stanstead, Québec, Burlington, Vermont & Virginia Beach, Virginia",
@@ -14176,8 +14276,8 @@
                   "location": "Lynnwood & Snohomish County, Washington",
                   "excerpt": "The weeks after their recovery were a slow, cautious re-emergence, not into the world they had known, but into a changed and wary version of it. The news began to speak of a \"phased reopening.\" It wasn’t a…",
                   "readingMinutes": 4,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2020_snohomish_country_drive_open_windows.jpg",
+                  "imageAlt": "Driving along a sunlit Snohomish County country road past green pastures and grazing horses in May 2020 with the minivan windows rolled down, Chloé Mason smiles from the U.S. left-hand driver's seat while Alex Miller in his motorized power wheelchair rests peacefully beside Megan Carter in the accessible second row.",
                   "eraNum": 16,
                   "eraTitle": "When the World Stopped",
                   "chapNum": 3,
@@ -14191,8 +14291,8 @@
           "eraNum": 17,
           "title": "A Dream Built",
           "url": "https://books.raggiesoft.com/alex-chloe/a-dream-built",
-          "wordCount": 16504,
-          "illustrationCount": 0,
+          "wordCount": 16679,
+          "illustrationCount": 2,
           "dateSpan": "2022-04-19 to 2029-07-14",
           "locations": [
             "Lynnwood, Washington",
@@ -14320,7 +14420,7 @@
               "chapNum": 6,
               "title": "From the Ground Up",
               "url": "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -14330,6 +14430,21 @@
                   "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
                   "excerpt": "The year following the groundbreaking was a study in controlled chaos and relentless forward motion. The ten-acre plot in Lynnwood transformed from a quiet, wooded lot into a bustling construction zone, and the…",
                   "readingMinutes": 15,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2025_ldcc_river_otter_habitat_gallery.jpg",
+                  "imageAlt": "Inside the cedar-and-stone aquatic gallery of the Lynnwood Discovery and Care Center, founders Alex Miller in his motorized power wheelchair, Chloé Mason, and Megan Carter watch rescued North American river otters swim playfully past an underwater viewing window.",
+                  "eraNum": 17,
+                  "eraTitle": "A Dream Built",
+                  "chapNum": 6,
+                  "chapTitle": "From the Ground Up"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Inquiry From Pinnacle",
+                  "url": "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle",
+                  "date": "2028-07-18",
+                  "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
+                  "excerpt": "A few months after Alex’s new \"Quantum Design Studio Pro\" arrived, the three of them were in their shared office at the LDCC, a space now buzzing with the energy of a real, functioning enterprise. The initial…",
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 17,
@@ -14338,15 +14453,15 @@
                   "chapTitle": "From the Ground Up"
                 },
                 {
-                  "partNum": 2,
-                  "title": "Part 2: The Rejection & The Rejection Letter",
-                  "url": "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-rejection-the-rejection-letter",
-                  "date": "2028-07-18",
+                  "partNum": 3,
+                  "title": "Part 3: The Rejection Letter",
+                  "url": "https://books.raggiesoft.com/alex-chloe/a-dream-built/from-the-ground-up/part-3-the-rejection-letter",
+                  "date": "2028-07-19",
                   "location": "Lynnwood Discovery and Care Center, Lynnwood, Washington",
-                  "excerpt": "A few months after Alex’s new \"Quantum Design Studio Pro\" arrived, the three of them were in their shared office at the LDCC, a space now buzzing with the energy of a real, functioning enterprise. The initial…",
-                  "readingMinutes": 5,
-                  "image": null,
-                  "imageAlt": "",
+                  "excerpt": "The next morning, the atmosphere in their shared office was not one of anger, but of a cold, quiet resolve. Alex had cooled off. The three of them gathered around Megan's desk, a single, unified leadership team…",
+                  "readingMinutes": 2,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2028_echo_bridge_rejection_letter_send_it.jpg",
+                  "imageAlt": "In their sunlit timber-framed Echo Bridge founders' office overlooking Pacific Northwest evergreens in July 2028, Megan Carter sits poised at her workstation ready to send their refusal to Pinnacle Health Assurance while Alex Miller in his motorized power wheelchair and Chloé Mason stand united beside her.",
                   "eraNum": 17,
                   "eraTitle": "A Dream Built",
                   "chapNum": 6,
@@ -14383,29 +14498,45 @@
           "eraNum": 18,
           "title": "The Long Quiet",
           "url": "https://books.raggiesoft.com/alex-chloe/the-long-quiet",
-          "wordCount": 695,
+          "wordCount": 1721,
           "illustrationCount": 1,
-          "dateSpan": "2030-08-20",
+          "dateSpan": "2030-08-20 to 2032-09-18",
           "locations": [
-            "Leclerc Residence, Stanstead, Québec"
+            "Leclerc Residence, Stanstead, Québec",
+            "Magog & Stanstead, Eastern Townships, Québec"
           ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "A Future in the Townships",
               "url": "https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships",
-              "partCount": 1,
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "A Quiet Question",
-                  "url": "https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships/a-quiet-question",
+                  "title": "Part 1: A Quiet Question",
+                  "url": "https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
                   "date": "2030-08-20",
                   "location": "Leclerc Residence, Stanstead, Québec",
                   "excerpt": "The late summer of 2030 found Alex, Chloé, and Megan, now in their mid-forties, taking a rare and much-needed vacation. They were back in the Eastern Townships of Québec, staying with Chloé's cousins, Mathieu…",
                   "readingMinutes": 3,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2030_stanstead_porch_french_declaration.jpg",
                   "imageAlt": "On the wide wooden back porch of the Leclerc farmhouse in Stanstead overlooking rolling green Eastern Townships hills in late summer 2030, forty-five-year-old Alex Miller sits in his sleek matte-black eye-gaze motorized power wheelchair smiling tenderly between astonished, tear-shining Chloé and Megan.",
+                  "eraNum": 18,
+                  "eraTitle": "The Long Quiet",
+                  "chapNum": 1,
+                  "chapTitle": "A Future in the Townships"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Eastern Sanctuary & Home on Lake Memphremagog",
+                  "url": "https://books.raggiesoft.com/alex-chloe/the-long-quiet/a-future-in-the-townships/part-2-the-eastern-sanctuary-home-on-lake-memphremagog",
+                  "date": "2032-09-18",
+                  "location": "Magog & Stanstead, Eastern Townships, Québec",
+                  "excerpt": "The crisp September breeze rolling off Lake Memphremagog smelled of cedar shavings, damp pine needles, and ripe McIntosh apples from the neighboring orchards. On the wide, step-free wraparound porch of their new…",
+                  "readingMinutes": 5,
+                  "image": null,
+                  "imageAlt": "",
                   "eraNum": 18,
                   "eraTitle": "The Long Quiet",
                   "chapNum": 1,
@@ -14420,7 +14551,7 @@
           "title": "The Final Chapter",
           "url": "https://books.raggiesoft.com/alex-chloe/the-final-chapter",
           "wordCount": 4025,
-          "illustrationCount": 0,
+          "illustrationCount": 1,
           "dateSpan": "2057-01-24 to 2057-02-03",
           "locations": [
             "Magog, Eastern Townships, Québec",
@@ -14456,8 +14587,8 @@
                   "location": "Lake Memphremagog, Québec & The Orchard District",
                   "excerpt": "The large, sunlit multipurpose room of Le Centre de Découverte et de Soin des Cantons-de-l’Est was filled to capacity. Through the large windows, the snow-covered shores of Lake Memphremagog sparkled, a…",
                   "readingMinutes": 7,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
+                  "imageAlt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chloé Mason in her red-and-white Montréal Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.",
                   "eraNum": 19,
                   "eraTitle": "The Final Chapter",
                   "chapNum": 1,
@@ -24354,7 +24485,7 @@
           "eraNum": 4,
           "title": "Seventeen, Senior Year, Greenway Court, & The Ten-Campus Summer Tour",
           "url": "https://books.raggiesoft.com/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour",
-          "wordCount": 32553,
+          "wordCount": 32610,
           "illustrationCount": 16,
           "dateSpan": "2002-04-13 to 2004-10-09",
           "locations": [
@@ -37070,12 +37201,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/rachel/the-delaney-street-years/the-sabertooth-kitty/the-sensory-avalanche",
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
-        "readingHours": 34.4,
-        "storyPages": 1877,
+        "readingHours": 34.7,
+        "storyPages": 1891,
         "eraCount": 26,
-        "chapterCount": 116,
-        "partCount": 228,
-        "illustrationCount": 137
+        "chapterCount": 126,
+        "partCount": 244,
+        "illustrationCount": 136
       },
       "dateSpan": "1990–2026",
       "debutDate": "1990-12-01",
@@ -37084,10 +37215,10 @@
         "Norfolk, VA (Greenway Court, Unit A5) & Virginia Beach, VA (Kemps River Drive & Cousin Maria's House)",
         "Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia",
         "Portsmouth & Hampton Roads, Virginia",
+        "Portsmouth, Virginia",
         "West Main Road, Middletown, & Newport, Rhode Island",
         "Middletown, Newport, & Providence, Rhode Island",
-        "Kent, Washington",
-        "Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington"
+        "Kent, Washington"
       ],
       "relatedBands": [],
       "backstageDossiers": [
@@ -37685,9 +37816,9 @@
           "eraNum": 3,
           "title": "Base Camp",
           "url": "https://books.raggiesoft.com/rachel/base-camp",
-          "wordCount": 42066,
+          "wordCount": 50146,
           "illustrationCount": 6,
-          "dateSpan": "1995-08-21 to 1995-10-20",
+          "dateSpan": "1995-08-21 to 1996-01-26",
           "locations": [],
           "chapters": [
             {
@@ -37991,6 +38122,250 @@
                   "eraTitle": "Base Camp",
                   "chapNum": 8,
                   "chapTitle": "The Consecration – Friday, October 20th, 1995"
+                }
+              ]
+            },
+            {
+              "chapNum": 9,
+              "title": "Homebound Halloween – Tuesday, October 31, 1995",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/homebound-halloween-tuesday-october-31-1995",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Ridiculous Costumes & The Candy Perimeter",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/homebound-halloween-tuesday-october-31-1995/ridiculous-costumes-the-candy-perimeter",
+                  "date": "1995-10-31",
+                  "location": "",
+                  "excerpt": "By six o'clock on Tuesday evening, the crisp October twilight outside our front windows on Delaney Street was alive with flashlights, crinkling plastic treat bags, and the muffled chatter of neighborhood kids…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 9,
+                  "chapTitle": "Homebound Halloween – Tuesday, October 31, 1995"
+                }
+              ]
+            },
+            {
+              "chapNum": 10,
+              "title": "The Tutor’s Breakthrough & The November Wall",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: The Draw-Sheet Boost & Mrs. Higgins’s Zero-Reaction Star",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-1-the-draw-sheet-boost-mrs-higgins-s-zero-reaction-star",
+                  "date": "1995-11-09",
+                  "location": "",
+                  "excerpt": "Halfway through Thursday morning's Homebound instruction block, gravity quietly collected its hourly tax. Lying propped at forty-five degrees on vinyl-covered polyurethane foam wedges meant that over ninety…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 10,
+                  "chapTitle": "The Tutor’s Breakthrough & The November Wall"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Glossy Catalogs & The November Wall",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-tutor-s-breakthrough-the-november-wall/part-2-glossy-catalogs-the-november-wall",
+                  "date": "1995-11-18",
+                  "location": "",
+                  "excerpt": "By the third Saturday in November, the adrenaline of surviving August and winning the October eviction had completely burned off, leaving behind the heavy, colorless grind of Week Thirteen. Outside, cold gray…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 10,
+                  "chapTitle": "The Tutor’s Breakthrough & The November Wall"
+                }
+              ]
+            },
+            {
+              "chapNum": 11,
+              "title": "Homebound Thanksgiving – Thursday, November 23, 1995",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/homebound-thanksgiving-thursday-november-23-1995",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Marching Bands & Dinner on the Floor",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/homebound-thanksgiving-thursday-november-23-1995/marching-bands-dinner-on-the-floor",
+                  "date": "1995-11-23",
+                  "location": "",
+                  "excerpt": "Bright morning sunlight slanted across the frost-rimmed grass outside Delaney Street as brass sousaphones and giant tethered cartoon balloons floated down Manhattan avenues on The Hudson's Thanksgiving Day…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 11,
+                  "chapTitle": "Homebound Thanksgiving – Thursday, November 23, 1995"
+                }
+              ]
+            },
+            {
+              "chapNum": 12,
+              "title": "The First Cold Snap & Homebound Christmas",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-first-cold-snap-homebound-christmas",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Twenty-Two Degrees & Featherlight Fleece",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-1-twenty-two-degrees-featherlight-fleece",
+                  "date": "1995-12-12",
+                  "location": "",
+                  "excerpt": "On Tuesday night, December twelfth, winter stopped knocking politely at the coast and drove straight through the single-pane glass on Delaney Street. Outside, an Arctic front plunged the temperature across…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 12,
+                  "chapTitle": "The First Cold Snap & Homebound Christmas"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Pine Needles Inside the Perimeter",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-first-cold-snap-homebound-christmas/part-2-pine-needles-inside-the-perimeter",
+                  "date": "1995-12-25",
+                  "location": "",
+                  "excerpt": "When I blinked my eyes open at eight o'clock on Monday morning, December twenty-fifth, the living room was glowing in soft red, green, amber, and sapphire light. Tucked securely into the corner between the…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 12,
+                  "chapTitle": "The First Cold Snap & Homebound Christmas"
+                }
+              ]
+            },
+            {
+              "chapNum": 13,
+              "title": "The Medical Thaw & Homebound New Year’s Eve",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Retiring the Wedges & The Core Shakes",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-1-retiring-the-wedges-the-core-shakes",
+                  "date": "1995-12-28",
+                  "location": "",
+                  "excerpt": "Three mornings after Christmas, the pediatric surgical review delivered the best late holiday present either of us could have asked for. Standing at the foot of the pull-out sofa bed with Dr. Young's updated…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 13,
+                  "chapTitle": "The Medical Thaw & Homebound New Year’s Eve"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Seven O’Clock Marshmallows & Early Crash",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-medical-thaw-homebound-new-year-s-eve/part-2-seven-o-clock-marshmallows-early-crash",
+                  "date": "1995-12-31",
+                  "location": "",
+                  "excerpt": "By New Year's Eve Sunday, three days of practicing upright sits and taking slow, shuffling laps around the flat downstairs loop between the sofa bed and the kitchen fridge had left every muscle between our…",
+                  "readingMinutes": 2,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 13,
+                  "chapTitle": "The Medical Thaw & Homebound New Year’s Eve"
+                }
+              ]
+            },
+            {
+              "chapNum": 14,
+              "title": "The Return to Northwood – Wednesday, January 3, 1996",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-return-to-northwood-wednesday-january-3-1996",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Five Minutes Before the Bell & Nurse Davies",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-return-to-northwood-wednesday-january-3-1996/five-minutes-before-the-bell-nurse-davies",
+                  "date": "1996-01-03",
+                  "location": "",
+                  "excerpt": "Stepping out through the heavy front door of Delaney Street into the gray January wind on Wednesday morning felt like walking onto the surface of Mars without a helmet. For nineteen and a half weeks, every…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 14,
+                  "chapTitle": "The Return to Northwood – Wednesday, January 3, 1996"
+                }
+              ]
+            },
+            {
+              "chapNum": 15,
+              "title": "The Blizzard of ’96 & The Ultimate Cuddle – Saturday, January 6, 1996",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Twenty Weeks & Lifting the Three-Pillow Wall",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-1-twenty-weeks-lifting-the-three-pillow-wall",
+                  "date": "1996-01-06",
+                  "location": "",
+                  "excerpt": "Just seventy-two hours after forcing us back into the fluorescent noise of Northwood Elementary, the sky over Virginia Beach dropped an iron curtain of white across the entire Mid-Atlantic and locked the outside…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 15,
+                  "chapTitle": "The Blizzard of ’96 & The Ultimate Cuddle – Saturday, January 6, 1996"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The First Embrace Since August",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august",
+                  "date": "1996-01-06",
+                  "location": "",
+                  "excerpt": "Understanding the moment didn't belong to spectators, Dad quietly picked up his coffee mug and steered Mom and Grandma Loretta into the dining room to check on the pot of chicken noodle soup simmering on the…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 15,
+                  "chapTitle": "The Blizzard of ’96 & The Ultimate Cuddle – Saturday, January 6, 1996"
+                }
+              ]
+            },
+            {
+              "chapNum": 16,
+              "title": "The Stairs Refusal – Friday, January 26, 1996",
+              "url": "https://books.raggiesoft.com/rachel/base-camp/the-stairs-refusal-friday-january-26-1996",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Thirteen Steps & Keeping Base Camp",
+                  "url": "https://books.raggiesoft.com/rachel/base-camp/the-stairs-refusal-friday-january-26-1996/thirteen-steps-keeping-base-camp",
+                  "date": "1996-01-26",
+                  "location": "",
+                  "excerpt": "Three Fridays after the Blizzard of '96—following three steady weeks of empty-hallway transitions at Northwood Elementary and three Friday afternoon dobok sessions on the living room carpet with Master April—Dr…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Base Camp",
+                  "chapNum": 16,
+                  "chapTitle": "The Stairs Refusal – Friday, January 26, 1996"
                 }
               ]
             }
@@ -39219,8 +39594,8 @@
           "eraNum": 13,
           "title": "Michael’s Senior Year",
           "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year",
-          "wordCount": 20921,
-          "illustrationCount": 3,
+          "wordCount": 2969,
+          "illustrationCount": 2,
           "dateSpan": "2002-10-18 to 2003-09-17",
           "locations": [
             "Virginia Dominion University (VDU), Norfolk, VA",
@@ -39252,135 +39627,6 @@
             },
             {
               "chapNum": 2,
-              "title": "The Empty Shell",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-empty-shell",
-              "partCount": 3,
-              "parts": [
-                {
-                  "partNum": 1,
-                  "title": "Part 1: The Last Morning & The Baldwin Briefing",
-                  "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-empty-shell/part-1-the-last-morning-the-baldwin-briefing",
-                  "date": "2003-07-14",
-                  "location": "",
-                  "excerpt": "I opened my eyes, the morning light filtering harshly through the plastic blinds. I wasn't in my own room. I was lying fully dressed on the bottom mattress of the bunk bed in what used to be my sisters’ room…",
-                  "readingMinutes": 11,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b013/last_morning_delaney_sentinel_hug_2003.jpg",
-                  "imageAlt": "Eighteen-year-old Ashley Raybourn wrapping eighteen-year-old Michael in a steady, protective Sentinel hug on the bottom mattress of the nearly empty Delaney Street bedroom on moving morning.",
-                  "eraNum": 13,
-                  "eraTitle": "Michael’s Senior Year",
-                  "chapNum": 2,
-                  "chapTitle": "The Empty Shell"
-                },
-                {
-                  "partNum": 2,
-                  "title": "Part 2: The Frictionless Trap & The Logistical Paradox",
-                  "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-empty-shell/part-2-the-frictionless-trap-the-logistical-paradox",
-                  "date": "2003-07-14",
-                  "location": "",
-                  "excerpt": "The heavy, crushing pressure of Ashley’s arms around my ribs slowly bled the buzzing panic out of my muscles. We sat on the edge of the queen-sized bed for a long time, the stifling heat of the Virginia summer…",
-                  "readingMinutes": 14,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 13,
-                  "eraTitle": "Michael’s Senior Year",
-                  "chapNum": 2,
-                  "chapTitle": "The Empty Shell"
-                },
-                {
-                  "partNum": 3,
-                  "title": "Part 3: The Extraction Plan & The Bare Mechanics",
-                  "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-empty-shell/part-3-the-extraction-plan-the-bare-mechanics",
-                  "date": "2003-07-14",
-                  "location": "",
-                  "excerpt": "The suffocating tension from the kitchen had followed us upstairs. Ashley and I were sitting cross-legged on the queen-sized bed, the door firmly shut against the rest of the condo. We hadn't spoken since we…",
-                  "readingMinutes": 11,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 13,
-                  "eraTitle": "Michael’s Senior Year",
-                  "chapNum": 2,
-                  "chapTitle": "The Empty Shell"
-                }
-              ]
-            },
-            {
-              "chapNum": 3,
-              "title": "The Digital Mirage",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-digital-mirage",
-              "partCount": 3,
-              "parts": [
-                {
-                  "partNum": 1,
-                  "title": "Part 1: The Best Tech Ambush & The Hardware Check",
-                  "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-digital-mirage/part-1-the-best-tech-ambush-the-hardware-check",
-                  "date": "2003-07-15",
-                  "location": "",
-                  "excerpt": "The extraction plan started flawlessly but quickly deteriorated into another logistical dead end. By Tuesday afternoon, Mom’s sedan had traced a meticulous grid pattern through the tree-lined streets of Ghent…",
-                  "readingMinutes": 14,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 13,
-                  "eraTitle": "Michael’s Senior Year",
-                  "chapNum": 3,
-                  "chapTitle": "The Digital Mirage"
-                },
-                {
-                  "partNum": 2,
-                  "title": "Part 2: The Holding Pattern & The On-Us Override",
-                  "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-digital-mirage/part-2-the-holding-pattern-the-on-us-override",
-                  "date": "2003-07-15",
-                  "location": "",
-                  "excerpt": "The standard-hardware world was almost entirely built on red tape, invisible prerequisites, and corporate holding periods. Independent, mom-and-pop logistics were infinitely better, but they still operated on…",
-                  "readingMinutes": 12,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 13,
-                  "eraTitle": "Michael’s Senior Year",
-                  "chapNum": 3,
-                  "chapTitle": "The Digital Mirage"
-                },
-                {
-                  "partNum": 3,
-                  "title": "Part 3: The Initial Provisioning & The New Parameter",
-                  "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-digital-mirage/part-3-the-initial-provisioning-the-new-parameter",
-                  "date": "2003-07-15",
-                  "location": "",
-                  "excerpt": "MegaMart was a sensory nightmare of fluorescent lights, echoing aisles, and chaotic foot traffic, but for the first time in weeks, my processor wasn't redlining. I wasn't scanning the aisles for a predatory…",
-                  "readingMinutes": 8,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 13,
-                  "eraTitle": "Michael’s Senior Year",
-                  "chapNum": 3,
-                  "chapTitle": "The Digital Mirage"
-                }
-              ]
-            },
-            {
-              "chapNum": 4,
-              "title": "The Extraction",
-              "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-extraction",
-              "partCount": 1,
-              "parts": [
-                {
-                  "partNum": 1,
-                  "title": "The Morning Perimeter",
-                  "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/the-extraction/the-morning-perimeter",
-                  "date": "2003-07-16",
-                  "location": "",
-                  "excerpt": "When the morning sunlight finally broke through the small front window of Unit A5, it illuminated a completely empty room, a glass patio table, and a blue air mattress. The apartment looked exactly the same. But…",
-                  "readingMinutes": 6,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 13,
-                  "eraTitle": "Michael’s Senior Year",
-                  "chapNum": 4,
-                  "chapTitle": "The Extraction"
-                }
-              ]
-            },
-            {
-              "chapNum": 5,
               "title": "Hurricane Isabel & The Three-Bus Evacuation",
               "url": "https://books.raggiesoft.com/rachel/michael-s-senior-year/hurricane-isabel-the-three-bus-evacuation",
               "partCount": 1,
@@ -39392,12 +39638,12 @@
                   "date": "2003-09-17",
                   "location": "Norfolk, VA (Greenway Court, Unit A5) & Virginia Beach, VA (Kemps River Drive & Cousin Maria's House)",
                   "excerpt": "Missing Ashley terribly as Hurricane Isabel approaches Norfolk, eighteen-year-old Michael Ragsdale steps past Dave and Deb's two layers of sandbags at the top of the lobby ramp on Greenway Court, says goodbye to Katie, Nathaniel, and David Prairie across the hall, and rides three CVTA buses (Route 2, Route 6, and Route 12) to Kemps River Drive—where his cousin Maria takes him to Crown Burger before the overnight rainbands arrive and they ride out the two-week Midtown Tunnel power outage sharing a twin bed in her downstairs bedroom.",
-                  "readingMinutes": 9,
+                  "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b013/sep_2003_hurricane_isabel_kemps_river_crown_burger_michael_maria.jpg",
                   "imageAlt": "Inside a brightly lit Crown Burger near Kemps River Drive in Virginia Beach on Wednesday afternoon, September 17, 2003 as overcast gray clouds gather and the wind begins picking up in the dry trees outside the window ahead of Hurricane Isabel, eighteen-year-old Michael Ragsdale sits in a booth with his canvas backpack beside his cousin Maria over a tray of warm burgers and french fries.",
                   "eraNum": 13,
                   "eraTitle": "Michael’s Senior Year",
-                  "chapNum": 5,
+                  "chapNum": 2,
                   "chapTitle": "Hurricane Isabel & The Three-Bus Evacuation"
                 }
               ]
@@ -39408,12 +39654,13 @@
           "eraNum": 14,
           "title": "Delores",
           "url": "https://books.raggiesoft.com/rachel/delores",
-          "wordCount": 8688,
+          "wordCount": 8931,
           "illustrationCount": 3,
           "dateSpan": "2004-09-02 to 2005-12-22",
           "locations": [
             "Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia",
             "Portsmouth & Hampton Roads, Virginia",
+            "Portsmouth, Virginia",
             "West Main Road, Middletown, & Newport, Rhode Island",
             "Middletown, Newport, & Providence, Rhode Island"
           ],
@@ -39483,7 +39730,7 @@
               "chapNum": 3,
               "title": "The First Fracture",
               "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -39507,7 +39754,22 @@
                   "date": "2004-11-25",
                   "location": "Portsmouth & Hampton Roads, Virginia",
                   "excerpt": "Jessica didn't raise her voice or give Delores the emotional outburst she had staged the scene to provoke. Instead, she addressed the stove like a senior program manager auditing a failed safety check. \"Delores…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 5,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 14,
+                  "eraTitle": "Delores",
+                  "chapNum": 3,
+                  "chapTitle": "The First Fracture"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Canceled Flight & The Sixteen-Word Lifeline",
+                  "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline",
+                  "date": "2004-12-20",
+                  "location": "Portsmouth, Virginia",
+                  "excerpt": "Worn down to raw nerves after seventy-two hours of slammed doors and terrified of detonating my entire living situation five days before December twenty-fifth, I swallowed past a lump like gravel in my throat…",
+                  "readingMinutes": 2,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 14,
@@ -39800,7 +40062,7 @@
               "chapNum": 7,
               "title": "Morning Hell",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell",
-              "partCount": 6,
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
@@ -39831,11 +40093,19 @@
                   "eraTitle": "The End of Hell",
                   "chapNum": 7,
                   "chapTitle": "Morning Hell"
-                },
+                }
+              ]
+            },
+            {
+              "chapNum": 8,
+              "title": "The Clarity Command Center",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center",
+              "partCount": 4,
+              "parts": [
                 {
-                  "partNum": 3,
-                  "title": "Part 3: The Broil's Run & The Corporate Perimeter",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-3-the-broil-s-run-the-corporate-perimeter",
+                  "partNum": 1,
+                  "title": "Part 1: The Broil's Run & The Corporate Perimeter",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-1-the-broil-s-run-the-corporate-perimeter",
                   "date": "2006-11-16",
                   "location": "",
                   "excerpt": "12:15 PM rolled around and Jessica gently prodded me awake. \"Ready for lunch, sleepyhead?\" Jessica asked, a soft, encouraging smile on her face. \"Yeah, I think so,\" I mumbled, rubbing the exhaustion from my…",
@@ -39844,13 +40114,13 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 7,
-                  "chapTitle": "Morning Hell"
+                  "chapNum": 8,
+                  "chapTitle": "The Clarity Command Center"
                 },
                 {
-                  "partNum": 4,
-                  "title": "Part 4: The Clarity Upgrade",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade",
+                  "partNum": 2,
+                  "title": "Part 2: The Clarity Upgrade",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade",
                   "date": "2006-11-16",
                   "location": "",
                   "excerpt": "We unlocked the door to the Edmonds Avenue apartment, stepping out of the damp Renton chill and back into the quiet, perfectly organized sanctuary of my sister's living room. The heavy deadbolt clicked into…",
@@ -39859,13 +40129,13 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 7,
-                  "chapTitle": "Morning Hell"
+                  "chapNum": 8,
+                  "chapTitle": "The Clarity Command Center"
                 },
                 {
-                  "partNum": 5,
-                  "title": "Part 5: The Software Payload & The Physical Evidence",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence",
+                  "partNum": 3,
+                  "title": "Part 3: The Software Payload & Welcome Home",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home",
                   "date": "2006-11-16",
                   "location": "",
                   "excerpt": "The pristine, ethereal desktop of Quantum OS Clarity glowed flawlessly on the 17-inch widescreen, completely connected and activated. I sat back in the chair, my hands resting on my knees, just soaking in the…",
@@ -39874,13 +40144,13 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 7,
-                  "chapTitle": "Morning Hell"
+                  "chapNum": 8,
+                  "chapTitle": "The Clarity Command Center"
                 },
                 {
-                  "partNum": 6,
-                  "title": "Part 6: The Pack Secures the Perimeter",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-6-the-pack-secures-the-perimeter",
+                  "partNum": 4,
+                  "title": "Part 4: The Pack Secures the Perimeter",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-4-the-pack-secures-the-perimeter",
                   "date": "2006-11-16",
                   "location": "",
                   "excerpt": "Jessica stacked the empty plates on her lap tray and wheeled out to the kitchen, leaving Rachel, Kristin, and me in the bedroom. The exhaustion was finally catching up to all of us. The adrenaline of the escape…",
@@ -39889,13 +40159,13 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 7,
-                  "chapTitle": "Morning Hell"
+                  "chapNum": 8,
+                  "chapTitle": "The Clarity Command Center"
                 }
               ]
             },
             {
-              "chapNum": 8,
+              "chapNum": 9,
               "title": "Decompression Day",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/decompression-day",
               "partCount": 3,
@@ -39912,7 +40182,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 8,
+                  "chapNum": 9,
                   "chapTitle": "Decompression Day"
                 },
                 {
@@ -39927,7 +40197,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 8,
+                  "chapNum": 9,
                   "chapTitle": "Decompression Day"
                 },
                 {
@@ -39942,13 +40212,13 @@
                   "imageAlt": "Kristin, Rachel, Michael, and Jessica relaxing barefoot in thin cotton undershirts and soft cotton jersey drawstring lounge pants in Jessica's warm Renton living room after their Franklin's Market run",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 8,
+                  "chapNum": 9,
                   "chapTitle": "Decompression Day"
                 }
               ]
             },
             {
-              "chapNum": 9,
+              "chapNum": 10,
               "title": "The Southern Route",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-southern-route",
               "partCount": 3,
@@ -39965,7 +40235,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 9,
+                  "chapNum": 10,
                   "chapTitle": "The Southern Route"
                 },
                 {
@@ -39980,7 +40250,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 9,
+                  "chapNum": 10,
                   "chapTitle": "The Southern Route"
                 },
                 {
@@ -39995,7 +40265,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 9,
+                  "chapNum": 10,
                   "chapTitle": "The Southern Route"
                 }
               ]
@@ -40176,7 +40446,7 @@
           "eraNum": 17,
           "title": "A Few Small Repairs",
           "url": "https://books.raggiesoft.com/rachel/a-few-small-repairs",
-          "wordCount": 43043,
+          "wordCount": 43301,
           "illustrationCount": 5,
           "dateSpan": "2006-11-21 to 2006-12-24",
           "locations": [
@@ -40461,7 +40731,7 @@
                   "date": "2006-12-24",
                   "location": "Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington",
                   "excerpt": "Fluorescent tubes buzzed softly above the high-stacked cardboard pallets of Sound Bargain Market up on Sunset Boulevard NE in the Renton Highlands, just a five-minute hop up the hill along the Route 105 corridor…",
-                  "readingMinutes": 5,
+                  "readingMinutes": 6,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 17,
@@ -40477,7 +40747,7 @@
           "eraNum": 18,
           "title": "The Shallow End",
           "url": "https://books.raggiesoft.com/rachel/the-shallow-end",
-          "wordCount": 26799,
+          "wordCount": 28007,
           "illustrationCount": 19,
           "dateSpan": "2007-03-30 to 2009-05-08",
           "locations": [],
@@ -40495,7 +40765,7 @@
                   "date": "2007-03-30",
                   "location": "",
                   "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
-                  "readingMinutes": 7,
+                  "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/norfolk_tarmac_homecoming_hug.jpg",
                   "imageAlt": "Rachel leaning across the aircraft armrest to hold Michael as they land at Norfolk International Airport",
                   "eraNum": 18,
@@ -40609,7 +40879,7 @@
                   "date": "2007-04-06",
                   "location": "",
                   "excerpt": "Settling into their townhouse on Canadian Arch under the Open-Door Policy, Michael and Rachel reclaim their Second-Geup Brown Belts at Lynnhaven Academy.",
-                  "readingMinutes": 7,
+                  "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/adult_michael_and_rachel_lynnhaven_dojang.jpg",
                   "imageAlt": "Michael and Rachel in crisp white Lynnhaven Academy of Seondu doboks and Second-Geup Brown Belts",
                   "eraNum": 18,
@@ -40647,7 +40917,7 @@
                   "date": "2007-08-24",
                   "location": "",
                   "excerpt": "Heather Bouchard meets Michael in the CCHR cafeteria on the first day of Fall 2007 classes, launching their daily Route 25 bus commute.",
-                  "readingMinutes": 10,
+                  "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/cchr_first_day_cafeteria_hug.jpg",
                   "imageAlt": "Michael pulls Heather Bouchard into a tight, hopeful first embrace in the CCHR cafeteria",
                   "eraNum": 18,
@@ -40662,7 +40932,7 @@
                   "date": "2007-08-27",
                   "location": "",
                   "excerpt": "That Monday over lunch at CCHR, Rachel meets Heather Bouchard and extends the first invitation to visit Canadian Arch.",
-                  "readingMinutes": 8,
+                  "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/cchr_rachel_meets_heather_lounge.jpg",
                   "imageAlt": "Rachel meets Heather Bouchard over Monday lunch in the CCHR student lounge and extends the first invitation to Canadian Arch",
                   "eraNum": 18,
@@ -40754,7 +41024,7 @@
           "eraNum": 19,
           "title": "The Eastern Anchor",
           "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor",
-          "wordCount": 12820,
+          "wordCount": 13365,
           "illustrationCount": 6,
           "dateSpan": "2009-05-11 to 2009-05-13",
           "locations": [],
@@ -40802,7 +41072,7 @@
                   "date": "2009-05-11",
                   "location": "",
                   "excerpt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a silent midnight wave of trauma using deep-pressure grounding.",
-                  "readingMinutes": 10,
+                  "readingMinutes": 12,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b019/rich_court_trio_anchor.jpg",
                   "imageAlt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a midnight wave of panic using deep-pressure grounding.",
                   "eraNum": 19,
@@ -40825,7 +41095,7 @@
                   "date": "2009-05-12",
                   "location": "",
                   "excerpt": "Waking to The Stardust Engine on Rich Court, the reunited trio prepares to file Ashley's fault-based divorce and reclaim her name.",
-                  "readingMinutes": 13,
+                  "readingMinutes": 14,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b019/rich_court_trio_anchor.jpg",
                   "imageAlt": "Rachel lying stomach-to-stomach on top of Michael as a grounding anchor while Ashley rests beside them on Rich Court",
                   "eraNum": 19,
@@ -40879,7 +41149,7 @@
           "eraNum": 20,
           "title": "The Director's Perimeter",
           "url": "https://books.raggiesoft.com/rachel/the-director-s-perimeter",
-          "wordCount": 12936,
+          "wordCount": 13085,
           "illustrationCount": 7,
           "dateSpan": "2009-05-18 to 2014-02-14",
           "locations": [
@@ -41037,7 +41307,7 @@
           "eraNum": 21,
           "title": "The GIH Pilot & The Heel Cord Surgery (2015–2016)",
           "url": "https://books.raggiesoft.com/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016",
-          "wordCount": 6782,
+          "wordCount": 8048,
           "illustrationCount": 10,
           "dateSpan": "2015-05-01 to 2016-02-10",
           "locations": [
@@ -41105,8 +41375,8 @@
                   "url": "https://books.raggiesoft.com/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-4-our-shared-academic-track-information-systems-technology-haunted-by-the-past-sitting-side-by-side",
                   "date": "2015-08-26",
                   "location": "Department of Information Systems & Technology, Virginia Dominion University, Norfolk, VA",
-                  "excerpt": "Still haunted by the ghosts of Delores and Heather Bouchard, Michael wants Rachel at his side as much as possible—so they pursue the exact same Bachelor of Science in Information Systems & Technology at VDU and sit side-by-side in every single class.",
-                  "readingMinutes": 6,
+                  "excerpt": "Haunted by past campus scars, Michael wants Rachel at his side as much as possible—so they pursue the exact same Bachelor of Science in Information Systems & Technology at VDU and sit side-by-side in every single class.",
+                  "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b021_vdu_gih_achilles_2015_2016/aug_2015_vdu_ist_shared_academic_track_classroom.jpg",
                   "imageAlt": "Inside a modern computer lab and lecture classroom at Virginia Dominion University in Fall 2015, Michael and Rachel sit side-by-side at adjacent computer workstations in matching royal-blue VDU t-shirts and jeans, holding hands with their fingers laced together between their keyboards while looking warmly at each other",
                   "eraNum": 21,
@@ -41145,7 +41415,7 @@
           "eraNum": 22,
           "title": "The Mountain Conference (SAACURC 2016)",
           "url": "https://books.raggiesoft.com/rachel/the-mountain-conference-saacurc-2016",
-          "wordCount": 5628,
+          "wordCount": 5953,
           "illustrationCount": 4,
           "dateSpan": "2016-02-12 to 2016-02-14",
           "locations": [
@@ -41167,7 +41437,7 @@
                   "date": "2016-02-12",
                   "location": "The Hotel at Poly, Commonwealth Mall, & Kincaid Student Center, Commonwealth Polytechnic Institute, Blacksburg, VA",
                   "excerpt": "Arriving at CPI in Blacksburg for SAACURC 2016, Rachel struggles to push Michael's post-op wheelchair up the steep mountain hills before they settle into their school-sanctioned two-queen GIH hotel room at The Hotel at Poly—and share one bed in private.",
-                  "readingMinutes": 10,
+                  "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b021/feb_2016_saacurc_cpi_steep_hill_rachel_struggling_push.jpg",
                   "imageAlt": "Rachel leaning her body weight forward and straining against the rear push-handles as she struggles to push Michael in his manual wheelchair up a steep limestone hill on the CPI campus in Blacksburg during SAACURC 2016, surrounded by visiting students in their school colors",
                   "eraNum": 22,
@@ -41496,7 +41766,7 @@
           "eraNum": 26,
           "title": "Code Susquehanna",
           "url": "https://books.raggiesoft.com/rachel/code-susquehanna",
-          "wordCount": 8667,
+          "wordCount": 8901,
           "illustrationCount": 8,
           "dateSpan": "2024-03-13 to 2026-10-02",
           "locations": [
@@ -41535,7 +41805,7 @@
                   "date": "2024-03-13",
                   "location": "Moosewood Drive, Virginia Beach, VA",
                   "excerpt": "Back inside the single-family home on Moosewood Drive on March 13, 2024, Michael cries in Rachel's arms as she promises she is his sister and she is right here, agreeing to keep the pain of Heather's memory strictly between the two of them.",
-                  "readingMinutes": 5,
+                  "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b023/march_2024_crying_in_rachels_arms_secret_pact.jpg",
                   "imageAlt": "Inside the living room of their Moosewood Drive home, Michael in his royal blue Fairlawn Rec Center polo shirt cries in Rachel's arms on the sofa as she holds him tightly against her shoulder, promising she is his sister and agreeing to keep the secret strictly between the two of them",
                   "eraNum": 26,
@@ -41550,7 +41820,7 @@
                   "date": "2024-04-19",
                   "location": "Front Desk & Back Office, Fairlawn Recreation Center, Virginia Beach, VA",
                   "excerpt": "Five weeks after the March 13 shock, Heather walks into Fairlawn Rec Center on Friday, April 19, 2024 at 5:31 PM—locking eyes with Michael in a startled mutual double-take as Ms. Susan reaches for the radio.",
-                  "readingMinutes": 5,
+                  "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b023/april_2024_mutual_double_take_scan_station.jpg",
                   "imageAlt": "At the Fairlawn Recreation Center Scan Station, Michael seated in his royal blue polo shirt and Heather Bouchard lock eyes in a startled mutual double-take across the front counter while coworker Ms. Susan sits beside him at her register",
                   "eraNum": 26,
@@ -45312,7 +45582,7 @@
       "region": "Braxton, Providence & Newport, Rhode Island",
       "debutNote": "Northeastern coastal metropolis and statewide blue-and-white bus network bridging Braxton, Providence, and Newport.",
       "shortDescription": "Northeastern coastal metropolis and statewide blue-and-white bus network bridging Braxton, Providence, and Newport.",
-      "bodyMarkdown": "# Ocean State Transit Authority (OSTA) - East Bay Transit Spine\n\nThis document outlines the core transit spine bridging the \"Wickford Void\" and connecting Braxton, Newport, and Providence via OSTA (Ocean State Transit Authority).\n\n## The Hub: Jamestown Bridge Park & Ride\n**Location:** I-895 at Route 1A (Corresponds to the real-life Route 138 at Route 1A interchange / North Kingstown Park & Ride).\n**Function:** The critical transfer point and border checkpoint where the state's regional routes converge.\n\n## OSTA Core Routes\n\n### OSTA Route 14: The Braxton Express\n* **Route:** Braxton Central Terminal ↔ Jamestown Bridge Park & Ride ↔ PVD Airport ↔ Kennedy Plaza (Providence).\n* **Service Pattern:** Operates **Express** from Braxton Central Terminal to the Jamestown Bridge Park & Ride. After the Park & Ride, it operates **Local** straight up the US-1 corridor to PVD Airport and Providence Kennedy Plaza.\n\n### OSTA Route 12: The Newport/Providence Link\n* **Route:** Newport Gateway Center ↔ Jamestown Bridge Park & Ride ↔ PVD Airport ↔ Kennedy Plaza (Providence).\n* **Service Pattern:** Operates **Express** out of Newport, crossing both the Newport Pell Bridge and the Jamestown Bridge (I-895 \"The Waiver\") to reach the Jamestown Bridge Park & Ride. After the Park & Ride, it turns North and operates **Local**, serving the exact same stops as Route 14 up the US-1 corridor to PVD and Providence.\n\n### OSTA Route 64: The URI / Kingston Connector\n* **Route:** A direct 1:1 functional equivalent of the real-life RIPTA Route 64, with the vital addition of servicing the **Jamestown Bridge Park & Ride**. Connects Newport to Rhode Island State University and Kingston Station.\n\nBraxton: World Bible\n1. Overview & Geography\n\t•\tThe Valley & The Point (The Public): The city center and the public university sit on a flat, expansive peninsula jutting into the Narraganset Bay. This area is modern, accessible, and integrated with transit.\n\t•\tThe Hill (The Elite): To the North, a steep ridge known as Mount Regalis (locally \"The Knob\") looms over the city. This is where the old money lives, physically looking down on the rest of the population.\n\t•\tThe South Shore (The Retreat): Far to the south, separated by the river delta and industrial zones, are the quiet, spacious coastal suburbs where the Fortress resides.\n2. The Universities: \"Built vs. Bought\"\nBraxton State University (BSU)\n\t•\tNickname: \"The Bulls.\"\n\t•\tLocation: Beacon Point Peninsula. A massive, modern campus at the water's edge.\n\t•\tMotto: Ex Terra Vires (Strength from the Earth).\n\t•\tIdentity: Public, diverse, gritty, and universally accessible.\n\t•\tThe Campus: A \"Universal Design\" paradise. Automatic doors, ramps integrated into architecture, and the car-free Esplanade waterfront park.\nKing’s College\n\t•\tNickname: \"The Royals.\"\n\t•\tRival Name for BSU: \"Bull S**t U\" or \"The Barn.\"\n\t•\tLocation: The summit of Mount Regalis.\n\t•\tMotto: Corona Non Cadit (The Crown Does Not Fall).\n\t•\tIdentity: Private, snobby, pre-Revolutionary (founded 1755).\n\t•\tAthletics: Known for \"The King’s Fellowship\"—a legal loophole used to \"buy\" star athletes with massive endowments. They send scouts (\"King's Men\") to high schools to recruit talent.\n\t•\tAccess: A gated fortress of privilege, accessible primarily by luxury cars.\n3. The Braxton Transit Authority (BTA)\nNickname: \"Better Take Alternatives\" or \"Broken Train Again.\"\nThe maps are logical, the system is extensive, and it is his path to independence.\nA. The Metro (Subway/Heavy Rail)\n\t•\tAccessibility: 100% Universal. All stations have elevators.\n\t•\tThe Blue Line (East-West Spine):\n\t•\tConnects Narraganset Esplanade (BSU) to Beacon Central (Downtown) and the western suburbs.\n\t•\tThe Red Line (The \"J-Loop\"):\n\t•\tRoute: Starts North at Regalis Park (base of King's College hill), runs South along the coast to BSU, turns inland to Downtown, then hooks Southwest to the Airport.\n\t•\tSpeed: Slow/Local. 55 minutes from BSU to Airport.\n\t•\tFunction: Neighborhood hopper.\nB. The Regional Rail (The Express)\n\t•\tLine: The South Shore Line.\n\t•\tEquipment: BiLevel Coaches with \"Low Floor\" boarding (roll-on/roll-off).\n\t•\tRoute: A diagonal \"Hypotenuse\" express track.\n\t•\tStops: Iron Point (Home) --> BCI Airport --> Beacon Central --> Narraganset Esplanade (BSU).\n\t•\tSpeed: 22 minutes from Airport to Campus.\n\t•\tFunction: The \"Teleporter.\"\nC. The Bus Network\n\t•\tThe Core Network: Key routes in the city center run 24 Hours a Day, 7 Days a Week. High frequency (every 10-15 mins).\n\t•\tRoute 99 (The Scrub Bus): The only bus that goes near King’s College. It stops outside the gate. Used exclusively by service staff.\nD. The Hub: Narraganset Esplanade Station\nLocated on the BSU campus.\n\t•\tLevel 2 (Elevated): Regional Rail (South Shore Line). Beautiful view of Narraganset Bay and the Newport Bridge.\n\t•\tLevel 1 (Street Level Plaza): Bus Terminal & The Esplanade (Car-free zone).\n\t•\tLevel B-M (Underground 1): Blue Line Metro.\n\t•\tLevel B-R (Underground 2): Red Line Metro.\nBraxton Transit Authority (BTA)\nOfficial Tariff & Fare Guide\nEffective Date: July 1, 2006\n1. Fare Categories\n\t•\tAdult Fare: Standard pricing for riders ages 18–64.\n\t•\tReduced Fare: Available to Seniors (65+), Medicare Card Holders, Persons with Disabilities, and Youth (5–17).\n\t•\tCalculation Rule: 50% of Adult Fare, rounded DOWN to the nearest $0.25.\n\t•\tID Requirement: Proof of age or BTA Reduced Fare ID required upon request.\n\t•\tStudent Fare: FREE. Valid K-12 Public School ID or Braxton State University ID required.\n2. Urban Services (Fixed Route)\nPay-Per-Ride Fares. Transfers valid for 2 hours.\nService Mode\nAdult Fare\nReduced Fare\nNotes\nLocal Bus\n$2.00\n$1.00\nIncludes \"The Bull Run\" (if no ID).\nMetro Subway\n$2.75\n$1.25\nBlue, Red, Silver Lines.\nExpress Bus\n$3.00\n$1.50\nHighway commuter routes.\nHarbor Ferry\n$4.00\n$2.00\nPortside & Navy Yard.\nBTA MOBILITY\n$4.00\n$4.00\nParatransit. No discount.\n\n3. Regional Rail (Zone Fares)\nFares are One-Way based on distance from Braxton Central (Zone 1).\nPeak Hours: 06:00 AM – 09:30 AM | 04:00 PM – 07:00 PM (Weekdays).\nOff-Peak: All other times, Weekends, and Holidays.\nZone\nDestination Example\nAdult Off-Peak\nAdult Peak\nReduced (Flat)*\nZone 1\nNarraganset Esplanade\n$4.00\n$5.00\n$2.00\nZone 2\nBCI Airport\n$6.00\n$7.50\n$3.00\nZone 4\nRegalis Park\n$9.25\n$11.50\n$4.50\nZone 6\nIron Point\n$12.50\n$15.00\n$6.25\nZone 15\nPort Wyndham\n$25.00\n$30.00\n$12.50\n*Note: Reduced Fare riders do not pay Peak Surcharges.\n4. Monthly Passes (LinkPass Products)\nAll monthly passes include unlimited travel for 31 days.\nA. StreetLink (Bus Only)\n\t•\tCost: $55.00 (Adult) / $27.50 (Reduced).\n\t•\tValid On: Local Bus, Express Bus.\n\t•\tNOT Valid: Metro, Rail, Ferry.\nB. UrbanLink (The \"City Key\")\n\t•\tCost: $75.00 (Adult) / $37.50 (Reduced).\n\t•\tValid On:\n\t•\tAll Buses.\n\t•\tAll Metro Lines.\n\t•\tHarbor Ferries.\n\t•\tRegional Rail (Zone 1 & Zone 2 Airport ONLY).\n\t•\tNote: This pass covers the Airport Flyer and South Shore Line to BCI.\nC. RegionLink (The Commuter)\nIncludes all UrbanLink benefits + Travel up to the selected Zone.\nPass Zone\nCost (Monthly)\nReduced Monthly\nZone 4 (Regalis)\n$260.00\n$130.00\nZone 6 (Iron Point)\n$395.00\n$197.50\nZone 15 (The End)\n$585.00\n$292.50\n\n5. Transfer Policy (The \"Smart\" Rules)\nThe Window: Transfers are valid for 120 Minutes (2 Hours) from initial Tap On.\nRule A: Lateral Transfer (Same or Lower Price)\n\t•\tExample: Bus ($2.00) --> Bus ($2.00).\n\t•\tCost: Free.\n\t•\tTime: The 2-hour clock continues counting down. It does not reset.\nRule B: Step-Up Transfer (Higher Price)\n\t•\tExample: Bus ($2.00) --> Metro ($2.75).\n\t•\tCost: Pay the difference ($0.75).\n\t•\tTime: The 2-hour clock RESETS to zero.\n\t•\tWhy: Because you paid \"New Money\" into the system, you get \"New Time.\"\nRule C: The \"Ghost\" Penalty (Rail Only)\n\t•\tYou must Tap On and Tap Off for Regional Rail.\n\t•\tFailure to Tap Off: The system assumes you rode to Zone 15.\n\t•\tPenalty Charge: $30.00 (Maximum Peak Fare) deducted from LinkPass balance.\n\nBTA / BSU Policy: The \"Bull Pass\" Identity\n1. What is it?\n\t•\tOfficial Name: The Braxton State University Identification Card.\n\t•\tColloquial Name: \"The Bull Pass.\"\n\t•\tFunction: It is a 4-in-1 Smart Card.\n\t•\tBuilding Key: Access to dorms, labs, and practice rooms.\n\t•\tMeal Plan: Swipe for dining halls.\n\t•\tLibrary Card: Check out materials.\n\t•\tTransit Pass: Hard-coded as a Zone 15 Unlimited LinkPass.\n2. Activation\n\t•\tStatus: Instant.\n\t•\tThe Process: The moment the card is printed at the ID Office and handed to the student/staff member, the RFID chip is live. You can walk out of the office, walk onto a bus, and it works.\n3. The \"Lost Card\" Penalty\nBecause the card is worth roughly $600/month in transit value alone, losing it is a crisis.\n\t•\tReplacement Fee: $25.00 (University Fee).\n\t•\tThe Real Cost: You have to pay standard BTA fares (cash or vanilla LinkPass) until you get the new one.\n\n4. Key Locations\n\nBraxton International Airport (BCI)\n\t•\tLocation: 25 miles Southwest of the city.\n\t•\tTransit: Served by both the Red Line (Local/Underground) and South Shore Line (Express/Elevated).\n\t•\tFeatures: The \"Transfer Core\"—glass elevators connecting the two rail systems.\nLocation Profile: Narraganset Esplanade Station\n1. Overview\n\t•\tOfficial Name: Narraganset Esplanade Transit Center.\n\t•\tRank: #2 Busiest Station in the BTA System (behind Braxton Central).\n\t•\tNickname: \"The Lantern\" or \"The Point.\"\n\t•\tLocation: The eastern tip of the Braxton Point Peninsula, marking the boundary between the Braxton State University (BSU) campus and Narraganset Bay.\n\t•\tArchitectural Style: Marine Modernism.\n\t•\tDesign: Soaring white tensile fabric roofs (evoking sails) and floor-to-ceiling glass walls facing the Narraganset. At night, it glows like a beacon visible from ships entering the harbor.\n\t•\tSignificance: It is the primary interchange for the Eastern Zone of the metropolis. It doesn't just serve students; it serves tourists, festival-goers, and commuters transferring from the ferries.\n2. The Layout: \"The Stack\"\nThe station is a masterclass in density, built into the slope of the reclaimed parkland to allow seamless transitions between levels.\nLevel 2: The Sky Platform (Regional Rail Terminus)\n\t•\tStructure: An elevated viaduct running parallel to the coastline.\n\t•\tService:\n\t•\tThe South Shore Line: (The Fortress Commute). Terminates here.\n\t•\tThe North Coast Line: Terminates here.\n\t•\tCapacity: 4 Tracks. It handles the volume of a major city terminal.\n\t•\tThe Experience: Waiting for the train means staring out at the open Narraganset. Leo loves this platform because on stormy days, he can watch the waves crash against the sea wall from the safety of the heated glass shelter.\n\t•\tAccessibility: 100% Level Boarding. The platform is raised to match the floor height of the BiLevel coaches perfectly.\nLevel 1: The Plaza & Bus Terminal (Street Level)\n\t•\tThe Hub: A semi-circular, covered bus port with 12 Bays.\n\t•\tService:\n\t•\tBTA City Bus: Eastern routes connecting the beach neighborhoods.\n\t•\tThe Bull Run: The BSU campus circulator shuttles (Routes 80, 81, 82).\n\t•\tThe \"No Car\" Zone: The plaza opens directly onto the Esplanade. No private cars are allowed within 500 feet of the station entrance. It is a pedestrian fortress.\nLevel C: The Concourse (Underground)\n\t•\tFunction: The ticket hall, retail promenade, and BSU Welcome Center.\n\t•\tThe Feature: \"The Reclamation Wall.\" A massive mural depicting the history of the site—from the toxic fires of the Braxton Steel Works to the green park of today.\n\t•\tThe Meeting Point: \"The Bull Pen.\" A bronze statue of the BSU Bull near the fare gates where the Fortress meets up.\nLevel M: The Deep (Metro Terminus, also underground)\n\t•\tService:\n\t•\t(Level M-B, upper level Metro) Blue Line: Terminates here (East-West Spine to Downtown).\n\t•\t(Level M-RS, lower level Metro) Red Line / Silver Line: Through-service (North-South).\n\t•\tDesign: Features a massive \"light well\"—a glass skylight in the plaza above that lets natural daylight filter down 60 feet to the subway platform.\n3. The Ferry Dock: \"The Sea Gate\"\nIntegrated directly into the station’s sea wall is the BTA Harbor Ferry Terminal.\n\t•\tRoutes:\n\t•\tNavy Yard Shuttle: Connects BSU Engineering students to internships at the shipyard across the river.\n\t•\tPortside Connector: Connects to the industrial district.\n\t•\tNewport Flyer: Connects to Perotti Park in Newport, RI\n\t•\tThe Vibe: It smells of diesel and salt water. The gangways are hydraulic and perfectly level (to the best of the BTA’s ability given we are on the Narraganset Bay).\n4. Audio Script: The \"End of the Line\"\nBecause this is a major terminus, the announcements carry a sense of finality and transition.\nContext: On board the South Shore Line as it glides into the elevated station. The bay fills the windows.\nThe Announcement:\n(Ding-Dong)\n\"Now arriving at... Narraganset Esplanade.\n\"This is the final stop for this train. Please check around for personal belongings.\n\"Transfer here for Blue, Red, and Silver Metro lines.\n\"Connection to BTA Local Bus and Harbor Ferry services on the Plaza Level.\n\"Welcome to Braxton State University and the Narraganset Esplanade.\n\"Please exit to the Right toward the bay.\"\nLocation Profile: Braxton Central Terminal (BCT)\n1. Overview\n\t•\tOfficial Name: The Braxton Central Intermodal Terminal.\n\t•\tNickname: \"The Glass Cathedral,\" \"The Central,\" or simply \"The Hub.\"\n\t•\tOpened: October 15, 2005. (It still smells like new steel and ozone when the family arrives in 2006).\n\t•\tLocation: Downtown Braxton, bridging the gap between the Financial District and the Historic Riverfront.\n\t•\tArchitectural Style: High-Tech Modernism.\n\t•\tInspiration: Berlin Hauptbahnhof (Berlin Central Station).\n\t•\tThe Design: A massive, transparent exoskeleton of curved glass and tubular steel. There are no dark corners. Natural light filters from the roof all the way down to the subway platforms 60 feet below ground.\n\t•\tThe Philosophy: \"Visible Motion.\" From the central atrium, you can see trains moving East-West in the sky, and trains moving North-South in the earth.\n2. The \"Layer Cake\" Layo",
+      "bodyMarkdown": "# Rhode Island & Southern New England Transit — Three Separate Agency Passes (BTA, OSTA, & BSTA)\n\nUnlike unified smart-card grids such as Puget Sound's TAPS or the Bay Area's BayPass, **Rhode Island requires riders to carry three separate, non-interchangeable transit passes depending on which agency operates their vehicle**:\n\n1. **BTA (*Braxton Transit Authority* — Greater Braxton, Narragansett Bay, & South Shore):**\n   * **Fare Media:** **BTA LinkPass** (and Braxton State University's student **Bull Pass**). Through the federal **BTA Overlay** shared-track agreement, a valid LinkPass or Bull Pass is also honored in Coach Class aboard **ARTS *The Patriot*** strictly between **Iron Point** and **Regalis Park** (never on high-speed **ARTS *The Velocity***).\n   * **Modes:** BTA Regional Rail (*North Shore Line* terminating north at Wickford Junction), BTA Metro (*Red, Blue, & Silver Lines*), BTA Local Buses (including Route 99 up Mount Regalis), and the hydraulic-gangway **BTA Harbor Ferry** (*The Newport Flyer* connecting Newport's Perrotti Park to Narraganset Esplanade Station).\n2. **OSTA (*Ocean State Transit Authority* — East Bay, Aquidneck Island, & South County Bus Spine):**\n   * **Fare Media:** Separate **OSTA passes** . OSTA and BTA operate as institutional *\"frenemies\"*—**OSTA passes do NOT work on BTA trains or subways, and BTA LinkPasses do NOT work on OSTA coaches**.\n   * **Modes:** Regional express and island surface coaches bridging the *\"Wickford Void\"* between Braxton, Newport/Middletown, Warwick (PVD T. F. Green Airport), and Providence Kennedy Plaza.\n3. **BSTA (*Bay State Transit Authority* — Providence Line Commuter Rail & Greater Boston):**\n\n---\n\n## OSTA East Bay & South County Core Routes\n\n### The Hub: Jamestown Bridge Park & Ride\n**Location:** I-895 at Route 1A (*corresponds to the real-life Route 138 at Route 1A interchange / North Kingstown Park & Ride*).\n**Function:** The critical transfer point and border checkpoint where regional routes converge.\n\n### OSTA Route 14: The Braxton Express\n* **Route:** Braxton Central Terminal ↔ Jamestown Bridge Park & Ride ↔ PVD Airport ↔ Kennedy Plaza (Providence).\n* **Service Pattern:** Operates **Express** from Braxton Central Terminal to the Jamestown Bridge Park & Ride, then **Local** straight up the US-1 corridor to PVD Airport and Providence Kennedy Plaza.\n\n### OSTA Route 12: The Newport/Providence Link\n* **Route:** Newport Gateway Center ↔ Jamestown Bridge Park & Ride ↔ PVD Airport ↔ Kennedy Plaza (Providence).\n* **Service Pattern:** Operates **Express** out of Newport across both the Newport Pell Bridge and Jamestown Bridge (I-895) to Jamestown Bridge Park & Ride, then turns north to operate **Local** up US-1 to PVD and Providence.\n\n### OSTA Route 60: Aquidneck Island / West Main Road Spine\n* **Route:** Newport Gateway Center ↔ Middletown (West Main Road) ↔ Portsmouth, RI ↔ Providence Kennedy Plaza (blue-and-white accessible surface coaches featured in *The Rachel Narrative* and *Katie & Nathaniel*).\n\n### OSTA Route 64: The Kingston Connector\n\nBraxton: World Bible\n1. Overview & Geography\n\t•\tThe Valley & The Point (The Public): The city center and the public university sit on a flat, expansive peninsula jutting into the Narraganset Bay. This area is modern, accessible, and integrated with transit.\n\t•\tThe Hill (The Elite): To the North, a steep ridge known as Mount Regalis (locally \"The Knob\") looms over the city. This is where the old money lives, physically looking down on the rest of the population.\n\t•\tThe South Shore (The Retreat): Far to the south, separated by the river delta and industrial zones, are the quiet, spacious coastal suburbs where the Fortress resides.\n2. The Universities: \"Built vs. Bought\"\nBraxton State University (BSU)\n\t•\tNickname: \"The Bulls.\"\n\t•\tLocation: Beacon Point Peninsula. A massive, modern campus at the water's edge.\n\t•\tMotto: Ex Terra Vires (Strength from the Earth).\n\t•\tIdentity: Public, diverse, gritty, and universally accessible.\n\t•\tThe Campus: A \"Universal Design\" paradise. Automatic doors, ramps integrated into architecture, and the car-free Esplanade waterfront park.\nKing’s College\n\t•\tNickname: \"The Royals.\"\n\t•\tRival Name for BSU: \"Bull S**t U\" or \"The Barn.\"\n\t•\tLocation: The summit of Mount Regalis.\n\t•\tMotto: Corona Non Cadit (The Crown Does Not Fall).\n\t•\tIdentity: Private, snobby, pre-Revolutionary (founded 1755).\n\t•\tAthletics: Known for \"The King’s Fellowship\"—a legal loophole used to \"buy\" star athletes with massive endowments. They send scouts (\"King's Men\") to high schools to recruit talent.\n\t•\tAccess: A gated fortress of privilege, accessible primarily by luxury cars.\n3. The Braxton Transit Authority (BTA)\nNickname: \"Better Take Alternatives\" or \"Broken Train Again.\"\nThe maps are logical, the system is extensive, and it is his path to independence.\nA. The Metro (Subway/Heavy Rail)\n\t•\tAccessibility: 100% Universal. All stations have elevators.\n\t•\tThe Blue Line (East-West Spine):\n\t•\tConnects Narraganset Esplanade (BSU) to Beacon Central (Downtown) and the western suburbs.\n\t•\tThe Red Line (The \"J-Loop\"):\n\t•\tRoute: Starts North at Regalis Park (base of King's College hill), runs South along the coast to BSU, turns inland to Downtown, then hooks Southwest to the Airport.\n\t•\tSpeed: Slow/Local. 55 minutes from BSU to Airport.\n\t•\tFunction: Neighborhood hopper.\nB. The Regional Rail (The Express)\n\t•\tLine: The South Shore Line.\n\t•\tEquipment: BiLevel Coaches with \"Low Floor\" boarding (roll-on/roll-off).\n\t•\tRoute: A diagonal \"Hypotenuse\" express track.\n\t•\tStops: Iron Point (Home) --> BCI Airport --> Beacon Central --> Narraganset Esplanade (BSU).\n\t•\tSpeed: 22 minutes from Airport to Campus.\n\t•\tFunction: The \"Teleporter.\"\nC. The Bus Network\n\t•\tThe Core Network: Key routes in the city center run 24 Hours a Day, 7 Days a Week. High frequency (every 10-15 mins).\n\t•\tRoute 99 (The Scrub Bus): The only bus that goes near King’s College. It stops outside the gate. Used exclusively by service staff.\nD. The Hub: Narraganset Esplanade Station\nLocated on the BSU campus.\n\t•\tLevel 2 (Elevated): Regional Rail (South Shore Line). Beautiful view of Narraganset Bay and the Newport Bridge.\n\t•\tLevel 1 (Street Level Plaza): Bus Terminal & The Esplanade (Car-free zone).\n\t•\tLevel B-M (Underground 1): Blue Line Metro.\n\t•\tLevel B-R (Underground 2): Red Line Metro.\nBraxton Transit Authority (BTA)\nOfficial Tariff & Fare Guide\nEffective Date: July 1, 2006\n1. Fare Categories\n\t•\tAdult Fare: Standard pricing for riders ages 18–64.\n\t•\tReduced Fare: Available to Seniors (65+), Medicare Card Holders, Persons with Disabilities, and Youth (5–17).\n\t•\tCalculation Rule: 50% of Adult Fare, rounded DOWN to the nearest $0.25.\n\t•\tID Requirement: Proof of age or BTA Reduced Fare ID required upon request.\n\t•\tStudent Fare: FREE. Valid K-12 Public School ID or Braxton State University ID required.\n2. Urban Services (Fixed Route)\nPay-Per-Ride Fares. Transfers valid for 2 hours.\nService Mode\nAdult Fare\nReduced Fare\nNotes\nLocal Bus\n$2.00\n$1.00\nIncludes \"The Bull Run\" (if no ID).\nMetro Subway\n$2.75\n$1.25\nBlue, Red, Silver Lines.\nExpress Bus\n$3.00\n$1.50\nHighway commuter routes.\nHarbor Ferry\n$4.00\n$2.00\nPortside & Navy Yard.\nBTA MOBILITY\n$4.00\n$4.00\nParatransit. No discount.\n\n3. Regional Rail (Zone Fares)\nFares are One-Way based on distance from Braxton Central (Zone 1).\nPeak Hours: 06:00 AM – 09:30 AM | 04:00 PM – 07:00 PM (Weekdays).\nOff-Peak: All other times, Weekends, and Holidays.\nZone\nDestination Example\nAdult Off-Peak\nAdult Peak\nReduced (Flat)*\nZone 1\nNarraganset Esplanade\n$4.00\n$5.00\n$2.00\nZone 2\nBCI Airport\n$6.00\n$7.50\n$3.00\nZone 4\nRegalis Park\n$9.25\n$11.50\n$4.50\nZone 6\nIron Point\n$12.50\n$15.00\n$6.25\nZone 15\nPort Wyndham\n$25.00\n$30.00\n$12.50\n*Note: Reduced Fare riders do not pay Peak Surcharges.\n4. Monthly Passes (LinkPass Products)\nAll monthly passes include unlimited travel for 31 days.\nA. StreetLink (Bus Only)\n\t•\tCost: $55.00 (Adult) / $27.50 (Reduced).\n\t•\tValid On: Local Bus, Express Bus.\n\t•\tNOT Valid: Metro, Rail, Ferry.\nB. UrbanLink (The \"City Key\")\n\t•\tCost: $75.00 (Adult) / $37.50 (Reduced).\n\t•\tValid On:\n\t•\tAll Buses.\n\t•\tAll Metro Lines.\n\t•\tHarbor Ferries.\n\t•\tRegional Rail (Zone 1 & Zone 2 Airport ONLY).\n\t•\tNote: This pass covers the Airport Flyer and South Shore Line to BCI.\nC. RegionLink (The Commuter)\nIncludes all UrbanLink benefits + Travel up to the selected Zone.\nPass Zone\nCost (Monthly)\nReduced Monthly\nZone 4 (Regalis)\n$260.00\n$130.00\nZone 6 (Iron Point)\n$395.00\n$197.50\nZone 15 (The End)\n$585.00\n$292.50\n\n5. Transfer Policy (The \"Smart\" Rules)\nThe Window: Transfers are valid for 120 Minutes (2 Hours) from initial Tap On.\nRule A: Lateral Transfer (Same or Lower Price)\n\t•\tExample: Bus ($2.00) --> Bus ($2.00).\n\t•\tCost: Free.\n\t•\tTime: The 2-hour clock continues counting down. It does not reset.\nRule B: Step-Up Transfer (Higher Price)\n\t•\tExample: Bus ($2.00) --> Metro ($2.75).\n\t•\tCost: Pay the difference ($0.75).\n\t•\tTime: The 2-hour clock RESETS to zero.\n\t•\tWhy: Because you paid \"New Money\" into the system, you get \"New Time.\"\nRule C: The \"Ghost\" Penalty (Rail Only)\n\t•\tYou must Tap On and Tap Off for Regional Rail.\n\t•\tFailure to Tap Off: The system assumes you rode to Zone 15.\n\t•\tPenalty Charge: $30.00 (Maximum Peak Fare) deducted from LinkPass balance.\n\nBTA / BSU Policy: The \"Bull Pass\" Identity\n1. What is it?\n\t•\tOfficial Name: The Braxton State University Identification Card.\n\t•\tColloquial Name: \"The Bull Pass.\"\n\t•\tFunction: It is a 4-in-1 Smart Card.\n\t•\tBuilding Key: Access to dorms, labs, and practice rooms.\n\t•\tMeal Plan: Swipe for dining halls.\n\t•\tLibrary Card: Check out materials.\n\t•\tTransit Pass: Hard-coded as a Zone 15 Unlimited LinkPass.\n2. Activation\n\t•\tStatus: Instant.\n\t•\tThe Process: The moment the card is printed at the ID Office and handed to the student/staff member, the RFID chip is live. You can walk out of the office, walk onto a bus, and it works.\n3. The \"Lost Card\" Penalty\nBecause the card is worth roughly $600/month in transit value alone, losing it is a crisis.\n\t•\tReplacement Fee: $25.00 (University Fee).\n\t•\tThe Real Cost: You have to pay standard BTA fares (cash or vanilla LinkPass) until you get the new one.\n\n4. Key Locations\n\nBraxton International Airport (BCI)\n\t•\tLocation: 25 miles Southwest of the city.\n\t•\tTransit: Served by both the Red Line (Local/Underground) and South Shore Line (Express/Elevated).\n\t•\tFeatures: The \"Transfer Core\"—glass elevators connecting the two rail systems.\nLocation Profile: Narraganset Esplanade Station\n1. Overview\n\t•\tOfficial Name: Narraganset Esplanade Transit Center.\n\t•\tRank: #2 Busiest Station in the BTA System (behind Braxton Central).\n\t•\tNickname: \"The Lantern\" or \"The Point.\"\n\t•\tLocation: The eastern tip of the Braxton Point Peninsula, marking the boundary between the Braxton State University (BSU) campus and Narraganset Bay.\n\t•\tArchitectural Style: Marine Modernism.\n\t•\tDesign: Soaring white tensile fabric roofs (evoking sails) and floor-to-ceiling glass walls facing the Narraganset. At night, it glows like a beacon visible from ships entering the harbor.\n\t•\tSignificance: It is the primary interchange for the Eastern Zone of the metropolis. It doesn't just serve students; it serves tourists, festival-goers, and commuters transferring from the ferries.\n2. The Layout: \"The Stack\"\nThe station is a masterclass in density, built into the slope of the reclaimed parkland to allow seamless transitions between levels.\nLevel 2: The Sky Platform (Regional Rail Terminus)\n\t•\tStructure: An elevated viaduct running parallel to the coastline.\n\t•\tService:\n\t•\tThe South Shore Line: (The Fortress Commute). Terminates here.\n\t•\tThe North Coast Line: Terminates here.\n\t•\tCapacity: 4 Tracks. It handles the volume of a major city terminal.\n\t•\tThe Experience: Waiting for the train means staring out at the open Narraganset. Leo loves this platform because on stormy days, he can watch the waves crash against the sea wall from the safety of the heated glass shelter.\n\t•\tAccessibility: 100% Level Boarding. The platform is raised to match the floor height of the BiLevel coaches perfectly.\nLevel 1: The Plaza & Bus Terminal (Street Level)\n\t•\tThe Hub: A semi-circular, covered bus port with 12 Bays.\n\t•\tService:\n\t•\tBTA City Bus: Eastern routes connecting the beach neighborhoods.\n\t•\tThe Bull Run: The BSU campus circulator shuttles (Routes 80, 81, 82).\n\t•\tThe \"No Car\" Zone: The plaza opens directly onto the Esplanade. No private cars are allowed within 500 feet of the station entrance. It is a pedestrian fortress.\nLevel C: The Concourse (Underground)\n\t•\tFunction: The ticket hall, retail promenade, and BSU Welcome Center.\n\t•\tThe Feature: \"The Reclamation Wall.\" A massive mural depicting the history of the site—from the toxic fires of the Braxton Steel Works to the green park of today.\n\t•\tThe Meeting Point: \"The Bull Pen.\" A bronze statue of the BSU Bull near the fare gates where the Fortress meets up.\nLevel M: The Deep (Metro Terminus, also underground)\n\t•\tService:\n\t•\t(Level M-B, upper level Metro) Blue Line: Terminates here (East-West Spine to Downtown).\n\t•\t(Level M-RS, lower level Metro) Red Line / Silver Line: Through-service (North-South).\n\t•\tDesign: Features a massive \"light well\"—a glass skylight in the plaza above that lets natural daylight filter down 60 feet to the subway platform.\n3. The Ferry Dock: \"The Sea Gate\"\nIntegrated directly into the station’s sea wall is the BTA Harbor Ferry Terminal.\n\t•\tRoutes:\n\t•\tNavy Yard Shuttle: Connects BSU Engineering students to internships at the shipyard across the river.\n\t•\tPortside Connector: Connects to the industrial district.\n\t•\tNewport Flyer: Connects to Perotti Park in Newport, RI\n\t•\tThe Vibe: It smells of diesel and salt water. The gangways are hydraulic and perfectly level (to the best of the BTA’s ability given we are on the Narraganset Bay).\n4. Audio Script: The \"End of the Line\"\nBecause this is a major terminus, the announcements carry a sense of finality and transition.\nContext: On board the South",
       "relatedBookSlugs": [
         "katie",
         "quantum-directive-3-casey",
@@ -45346,7 +45616,7 @@
       "region": "Seattle, Tacoma & Puget Sound, Washington",
       "debutNote": "Unified Puget Sound bus, rail, and passenger ferry network connecting Seattle, Redmond, Tacoma, and Kitsap County.",
       "shortDescription": "Unified Puget Sound bus, rail, and passenger ferry network connecting Seattle, Redmond, Tacoma, and Kitsap County.",
-      "bodyMarkdown": "# Lore Dossier: TAPS (Transit Authority of the Puget Sound)\n\n## Overview\n\n## Route Naming Convention\nTAPS [jurisdiction] Route [number]\n*   **Jurisdiction options:** Pierce County, King County, Snohomish County, or Everett (since Everett Transit is historically separate from Community Transit).\n*   *Example:* Jessica lives on TAPS King County Route 105 (the in-universe representation of the real-life KC Metro Route 105).\n\n## Fare Media\n*   **Cascade Card:** The regional smart card (the 1:1 ORCA card counterpart).\n    *   *Lore Note:* The joint transit board initially pitched \"e-pass\" (Electronic Pass) during brainstorming, but the TAPS legal team immediately shot it down. After researching the trademark, TAPS legal realized it was too close to **ExpressToll (e-toll)**—the massive East Coast tolling system—and they did not want to invite a lawsuit from the **ETN (Eastern Toll Network)**.\n*   **TAPS Pass:** The hard plastic monthly pass, or stored value, that is loaded onto the Cascade Card (equivalent to the real-life PugetPass).\n*   **Regional Reduced Fare Permit (RRFP):** A specialized photo ID card issued to seniors (65+) and persons with disabilities. It acts as universal proof of eligibility for reduced fares across all TAPS agencies. Out-of-state visitors without an RRFP (even if visibly disabled or using wheelchairs) must pay full adult fare unless they apply for a temporary RRFP.\n\n## Fleet & Visual Identity\n*   **Fleet Vehicles:**\n    *   **Prairie Coachworks C40LF:** 40-foot low-floor CNG bus.\n    *   **Prairie Coachworks C60LF:** 60-foot articulated low-floor CNG bus.\n    *   **Atlas Motorcoach:** Over-the-road commuter coach. For use ONLY on routes operated out of Pierce County (Routes 574, 586, 590, 591, 592, 594, 595), which directly reflects real-life operations out of the Pierce Transit garage in Lakewood, WA.\n\n## Critical Narrative Points (The Quantum Tax District)\n\nQuantum enters into a specialized municipal tax district, directly funding and integrating the TAPS light rail expansion right into the heart of the Redmond campus. Cassandra is fiercely committed to public transit over private jets/motorcades, viewing a robust public grid as the ultimate equalizer and the true mark of a functioning empire. When she commutes, she actively uses her wheelchair ramp on TAPS buses.\n\n## The TAPS Rail Network\n\n*   **TAPS East Corridor**  ➔ Everyday name: **TAPS East**\n*   **TAPS Central Corridor**  ➔ Everyday name: **TAPS South**\n*   **TAPS Central Corridor Airport Extension** ➔ Everyday name: **TAPS Airport**\n*   **TAPS North Corridor** (Northgate, Lynnwood, Everett) ➔ Everyday name: **TAPS North**\n*   **TAPS Tacoma Corridor** (Tacoma Link) ➔ Everyday name: **TAPS Tacoma**\n\n## Historical Timeline: The Central Corridor & Airport Delay\nA critical piece of TAPS operational lore is the staggered opening of its foundational line. Mirroring real-world events, the launch of the TAPS Central Corridor (TAPS South) did not initially reach the airport.\n\n*   **July 2009:** The initial 14-mile segment of the **TAPS Central Corridor** officially opens, running from downtown Seattle down to Tukwila.\n*   **December 2009:** Exactly five months later, the **TAPS Central Corridor Airport Extension** finally opens. This final 1.7-mile segment provides the crucial, highly anticipated direct rail connection into the SeaTac/Airport Station. During the five-month gap, riders were forced to disembark at Tukwila and rely on shuttle buses to reach the airport terminals.\n\n## Narrative Tributes & Easter Eggs\n### Zack \"BusDude\" Whitmore and the Centaurus I\n\nZack is a close personal friend of Quantum CEO Cassandra Vance. Because Cassandra famously rejects armored corporate motorcades in favor of utilizing the municipal transit grid, she and Zack quickly bonded over their shared dedication to accessibility and public infrastructure. Whenever Quantum requires a specialized charter for executive engineering retreats, Cassandra refuses to hire luxury private coaches; instead, she personally charters Zack's perfectly maintained Centaurus I, taking full advantage of its modernized mechanical wheelchair lift. He is a guardian of transit history and an unwavering advocate for the accessibility and connectivity of the grid.\n\nTragically, Zack's life was cut short in December 2017 during the ARTS Cascades train derailment near DuPont. His passing sent shockwaves through both the TAPS network and the executive floors of Quantum. Following his death, Zack's family ensured the Centaurus I passed directly into Cassandra's care. Rather than locking the historic bus away in a museum, Cassandra honors his legacy by utilizing it as her primary personal vehicle. To legally operate the heavy-duty transit coach, both her brother David and his wife Liz acquired Class B Commercial Driver's Licenses (CDLs) complete with Passenger and Air Brake endorsements, ensuring Zack's beloved bus remains actively rolling on the Puget Sound grid.\n\n### Tom Tierney and the Tacoma Corridor\n\n# Lore Dossier: Evergreen Marine\n\n## Overview\n\n## Fares & Integration (The CASCADE Anomaly)\nWhile the TAPS network (buses and light rail) operates seamlessly on the CASCADE smart card system, the State of Washington fiercely protects its maritime vehicle boarding revenue.\n*   **Passenger Fares:** Walk-on passengers can tap their CASCADE card (or Sterling Pass) to board an Evergreen Marine vessel seamlessly.\n*   **Vehicle Fares:** The CASCADE system is **not** accepted for vehicle boarding. Drivers are forced into massive, archaic tollbooth lines at the terminals where they must pay separate state fares. This causes massive bottlenecks, specifically at major terminals like Anacortes.\n\n## The Anacortes Terminal & Route 96\nThe Anacortes ferry terminal serves as the westernmost origin point for the unfinished **Interstate 96**. This terminal is specifically designed to swallow up heavy international and island vehicle traffic and shoot it east. It is here that Johnny Vance makes landfall when escaping Friday Harbor, where the Vance Vanguard's Ridgebacks wait to extract him.\n\n# KCTA (Kitsap County Transit Authority)\n\n**Overview**\nThe Kitsap County Transit Authority (KCTA) operates the public transportation network across the Kitsap Peninsula, including Bremerton, Silverdale, and Poulsbo. Unlike TAPS (which covers the eastern side of the Puget Sound), KCTA is an entirely independent agency.\n\n**Fleet and Aesthetics**\nKCTA coaches are painted in a distinctive green-and-white livery. The primary transit hub is the Bremerton Transportation Center, located immediately outside the Evergreen Marine Ferry Terminal, allowing for seamless transfers from the cross-sound ferries to inland peninsula routes.\n\n**Fare Media & Accessibility**\n*   **No TAPS Integration:** Because KCTA is independent, it does *not* accept TAPS Passes, nor does it recognize the Quantum Blue Badge for subsidized fare. Passengers arriving from Seattle must pay with cash, debit, or a distinct KCTA transit card.\n*   **RRFP Acceptance:** Like all Washington State transit agencies, KCTA legally honors the **Regional Reduced Fare Permit (RRFP)** for seniors and persons with disabilities. Cassandra Vance and David Vance utilize their RRFPs when crossing into Kitsap County.\n*   **Accessibility:** All KCTA coaches are fully equipped with kneeling suspensions and ramps, and feature federal dual-tie-down bays for wheelchair users.",
+      "bodyMarkdown": "# Lore Dossier: TAPS (Transit Authority of the Puget Sound)\n\n## Overview\n\n## Route Naming Convention\nTAPS [jurisdiction] Route [number]\n*   **Jurisdiction options:** Pierce County, King County, Snohomish County, or Everett (since Everett Transit is historically separate from Community Transit).\n*   *Example:* Jessica lives on TAPS King County Route 105 (the in-universe representation of the real-life KC Metro Route 105).\n\n## Fare Media\n*   **Cascade Card:** The regional smart card (the 1:1 ORCA card counterpart).\n    *   *Lore Note:* The joint transit board initially pitched \"e-pass\" (Electronic Pass) during brainstorming, but the TAPS legal team immediately shot it down. After researching the trademark, TAPS legal realized it was too close to **ExpressToll (e-toll)**—the massive East Coast tolling system—and they did not want to invite a lawsuit from the **ETN (Eastern Toll Network)**.\n*   **TAPS Pass:** The hard plastic monthly pass, or stored value, that is loaded onto the Cascade Card (equivalent to the real-life PugetPass).\n*   **Regional Reduced Fare Permit (RRFP):** A specialized photo ID card issued to seniors (65+) and persons with disabilities. It acts as universal proof of eligibility for reduced fares across all TAPS agencies. Out-of-state visitors without an RRFP (even if visibly disabled or using wheelchairs) must pay full adult fare unless they apply for a temporary RRFP.\n\n## Fleet & Visual Identity\n*   **Fleet Vehicles:**\n    *   **Prairie Coachworks C40LF:** 40-foot low-floor CNG bus .\n    *   **Prairie Coachworks C60LF:** 60-foot articulated low-floor CNG bus .\n    *   **Atlas Motorcoach:** Over-the-road commuter coach. For use ONLY on routes operated out of Pierce County (Routes 574, 586, 590, 591, 592, 594, 595), which directly reflects real-life operations out of the Pierce Transit garage in Lakewood, WA.\n\n## Critical Narrative Points (The Quantum Tax District)\n\nQuantum enters into a specialized municipal tax district, directly funding and integrating the TAPS light rail expansion right into the heart of the Redmond campus. Cassandra is fiercely committed to public transit over private jets/motorcades, viewing a robust public grid as the ultimate equalizer and the true mark of a functioning empire. When she commutes, she actively uses her wheelchair ramp on TAPS buses.\n\n## The TAPS Rail Network\n\n*   **TAPS East Corridor**  ➔ Everyday name: **TAPS East**\n*   **TAPS Central Corridor**  ➔ Everyday name: **TAPS South**\n*   **TAPS Central Corridor Airport Extension** ➔ Everyday name: **TAPS Airport**\n*   **TAPS North Corridor** (Northgate, Lynnwood, Everett) ➔ Everyday name: **TAPS North**\n*   **TAPS Tacoma Corridor** (Tacoma Link) ➔ Everyday name: **TAPS Tacoma**\n\n## Historical Timeline: The Central Corridor & Airport Delay\nA critical piece of TAPS operational lore is the staggered opening of its foundational line. Mirroring real-world events, the launch of the TAPS Central Corridor (TAPS South) did not initially reach the airport.\n\n*   **July 2009:** The initial 14-mile segment of the **TAPS Central Corridor** officially opens, running from downtown Seattle down to Tukwila.\n*   **December 2009:** Exactly five months later, the **TAPS Central Corridor Airport Extension** finally opens. This final 1.7-mile segment provides the crucial, highly anticipated direct rail connection into the SeaTac/Airport Station. During the five-month gap, riders were forced to disembark at Tukwila and rely on shuttle buses to reach the airport terminals.\n\n## Narrative Tributes & Easter Eggs\n### Zack \"BusDude\" Whitmore and the Centaurus I\n\nZack is a close personal friend of Quantum CEO Cassandra Vance. Because Cassandra famously rejects armored corporate motorcades in favor of utilizing the municipal transit grid, she and Zack quickly bonded over their shared dedication to accessibility and public infrastructure. Whenever Quantum requires a specialized charter for executive engineering retreats, Cassandra refuses to hire luxury private coaches; instead, she personally charters Zack's perfectly maintained Centaurus I, taking full advantage of its modernized mechanical wheelchair lift. He is a guardian of transit history and an unwavering advocate for the accessibility and connectivity of the grid.\n\nTragically, Zack's life was cut short in December 2017 during the ARTS Cascades train derailment near DuPont. His passing sent shockwaves through both the TAPS network and the executive floors of Quantum. Following his death, Zack's family ensured the Centaurus I passed directly into Cassandra's care. Rather than locking the historic bus away in a museum, Cassandra honors his legacy by utilizing it as her primary personal vehicle. To legally operate the heavy-duty transit coach, both her brother David and his wife Liz acquired Class B Commercial Driver's Licenses (CDLs) complete with Passenger and Air Brake endorsements, ensuring Zack's beloved bus remains actively rolling on the Puget Sound grid.\n\n### Tom Tierney and the Tacoma Corridor\n\n## TAPS Pierce County Division: Lakewood Transit Center, Fort Steilacoom Community College (FSCC), & The 212A vs. 214 Rule\nOperating across Tacoma, Lakewood, Steilacoom, and University Place in **bright green and blue geometric wave livery on a white base**, the **TAPS Pierce County Division** anchors key student and retail corridors in *The Rachel Narrative*:\n*   **Route 3 (*Tacoma Mall ↔ Lakewood Transit Center*):** Connects the Tacoma Mall retail district south to the bus bays at **Lakewood Transit Center** (directly across the parking lot from ***The Spot***).\n*   **Route 2 (*University Place / Bridgeport Way ↔ Lakewood Transit Center*):** Connects **Franklin's Market** and **Chambers Creek Estates** in University Place directly south into **Lakewood Transit Center**.\n*   **Kristin's Lakewood Island Rule — *\"Take the 212A, Never Take the 214\"***:\n    *   Both **Route 212A** and **Route 214** serve **Fort Steilacoom Community College (FSCC)**  out of **Lakewood Transit Center**, but only locals know the trap: **Route 214** wanders the long, circuitous way via the **VA Hospital**, whereas **Route 212A** is the fast straight shot directly down **Steilacoom Boulevard** into the college bus loop.\n    *   **Sidewalk-Level Side Entrance & Elevator to the Testing Center:** Because FSCC's sprawling, multi-level hillside concrete building presents a steep main exterior staircase at the front entrance, mobility-conscious commuters (such as Kristin guiding Rachel—and Michael on the Unified-Custody Crossroads!) walk in through the **level side entrance right off the sidewalk**, which leads directly to an **elevator up to the main floor** outside the **Testing Center**, restrooms, and student cafeteria.\n\n# Lore Dossier: Evergreen Marine\n\n## Overview\n\n## Fares & Integration (The CASCADE Anomaly)\nWhile the TAPS network (buses and light rail) operates seamlessly on the CASCADE smart card system, the State of Washington fiercely protects its maritime vehicle boarding revenue.\n*   **Passenger Fares:** Walk-on passengers can tap their CASCADE card (or Sterling Pass) to board an Evergreen Marine vessel seamlessly.\n*   **Vehicle Fares:** The CASCADE system is **not** accepted for vehicle boarding. Drivers are forced into massive, archaic tollbooth lines at the terminals where they must pay separate state fares. This causes massive bottlenecks, specifically at major terminals like Anacortes.\n\n## The Anacortes Terminal & Route 96\nThe Anacortes ferry terminal serves as the westernmost origin point for the unfinished **Interstate 96**. This terminal is specifically designed to swallow up heavy international and island vehicle traffic and shoot it east. It is here that Johnny Vance makes landfall when escaping Friday Harbor, where the Vance Vanguard's Ridgebacks wait to extract him.\n\n# KCTA (Kitsap County Transit Authority)\n\n**Overview**\nThe Kitsap County Transit Authority (KCTA) operates the public transportation network across the Kitsap Peninsula, including Bremerton, Silverdale, and Poulsbo. Unlike TAPS (which covers the eastern side of the Puget Sound), KCTA is an entirely independent agency.\n\n**Fleet and Aesthetics**\nKCTA coaches are painted in a distinctive green-and-white livery. The primary transit hub is the Bremerton Transportation Center, located immediately outside the Evergreen Marine Ferry Terminal, allowing for seamless transfers from the cross-sound ferries to inland peninsula routes.\n\n**Fare Media & Accessibility**\n*   **No TAPS Integration:** Because KCTA is independent, it does *not* accept TAPS Passes, nor does it recognize the Quantum Blue Badge for subsidized fare. Passengers arriving from Seattle must pay with cash, debit, or a distinct KCTA transit card.\n*   **RRFP Acceptance:** Like all Washington State transit agencies, KCTA legally honors the **Regional Reduced Fare Permit (RRFP)** for seniors and persons with disabilities. Cassandra Vance and David Vance utilize their RRFPs when crossing into Kitsap County.\n*   **Accessibility:** All KCTA coaches are fully equipped with kneeling suspensions and ramps, and feature federal dual-tie-down bays for wheelchair users.",
       "relatedBookSlugs": [
         "luna-leo",
         "quantum-directive-1-jessica",
@@ -46308,7 +46578,7 @@
           "year": "1995",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — Base Camp",
-          "summary": "8 chapters",
+          "summary": "16 chapters",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/base-camp",
           "externalLabel": "Open Era in Book Reader",
@@ -46916,7 +47186,7 @@
           "year": "2002",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — Michael’s Senior Year",
-          "summary": "5 chapters set across Virginia Dominion University (VDU), Norfolk, VA, Norfolk, VA (Greenway Court, Unit A5) & Virginia Beach, VA (Kemps River Drive & Cousin Maria's House)",
+          "summary": "2 chapters set across Virginia Dominion University (VDU), Norfolk, VA, Norfolk, VA (Greenway Court, Unit A5) & Virginia Beach, VA (Kemps River Drive & Cousin Maria's House)",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/michael-s-senior-year",
           "externalLabel": "Open Era in Book Reader",
@@ -47012,7 +47282,7 @@
           "year": "2003",
           "kind": "Later Storyline Era",
           "title": "Beyond Words — Separate Coast, Separate Lives",
-          "summary": "10 chapters set across CCHR Virginia Beach & Portsmouth, Virginia, Portsmouth, Lisa Court & CCHR Library, Virginia, Portsmouth & Lisa Court, Virginia Beach, Virginia",
+          "summary": "10 chapters set across CCHR Virginia Beach & Portsmouth, Virginia, Portsmouth, Lisa Court & CCHR Library, Virginia, CCHR Virginia Beach, Virginia",
           "internalHref": "/books/alex-chloe",
           "externalUrl": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives",
           "externalLabel": "Open Era in Book Reader",
@@ -47144,7 +47414,7 @@
           "year": "2004",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — Delores",
-          "summary": "4 chapters set across Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia, Portsmouth & Hampton Roads, Virginia, West Main Road, Middletown, & Newport, Rhode Island",
+          "summary": "4 chapters set across Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia, Portsmouth & Hampton Roads, Virginia, Portsmouth, Virginia",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/delores",
           "externalLabel": "Open Era in Book Reader",
@@ -47252,7 +47522,7 @@
           "year": "2006",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — The End of Hell",
-          "summary": "9 chapters set across Kent, Washington",
+          "summary": "10 chapters set across Kent, Washington",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/the-end-of-hell",
           "externalLabel": "Open Era in Book Reader",
@@ -47536,7 +47806,7 @@
           "year": "2010",
           "kind": "Later Storyline Era",
           "title": "Beyond Words — Winter Ice & Gold",
-          "summary": "2 chapters set across Stanstead & Montréal, Québec, Stanstead & Montréal-Trudeau Airport (YUL), Québec, Cedar Park Apartment, Lynnwood, Washington",
+          "summary": "2 chapters set across Stanstead & Montréal, Québec, La Taverne des Voyageurs, Montréal & Stanstead, Québec, Stanstead & Montréal-Trudeau Airport (YUL), Québec",
           "internalHref": "/books/alex-chloe",
           "externalUrl": "https://books.raggiesoft.com/alex-chloe/winter-ice-gold",
           "externalLabel": "Open Era in Book Reader",
@@ -47940,7 +48210,7 @@
           "year": "2030",
           "kind": "Later Storyline Era",
           "title": "Beyond Words — The Long Quiet",
-          "summary": "1 chapters set across Leclerc Residence, Stanstead, Québec",
+          "summary": "1 chapters set across Leclerc Residence, Stanstead, Québec, Magog & Stanstead, Eastern Townships, Québec",
           "internalHref": "/books/alex-chloe",
           "externalUrl": "https://books.raggiesoft.com/alex-chloe/the-long-quiet",
           "externalLabel": "Open Era in Book Reader",
