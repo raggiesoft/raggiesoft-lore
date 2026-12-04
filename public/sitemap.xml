@@ -469,6 +469,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://lore.raggiesoft.com/characters/the-timekeeper</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lore.raggiesoft.com/characters/tyler-wright</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -697,6 +703,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://lore.raggiesoft.com/places/grand-concourse-zero-and-the-great-beyond</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lore.raggiesoft.com/places/hampton-roads-regional-malls</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -740,6 +752,12 @@
   </url>
   <url>
     <loc>https://lore.raggiesoft.com/places/san-francisco-baypass-network</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lore.raggiesoft.com/places/the-orchard-district-and-harbor-quarter</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

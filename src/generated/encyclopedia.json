@@ -1,15 +1,15 @@
 {
   "generatedAt": "2026-12-04",
   "stats": {
-    "totalEntries": 120,
-    "characterCount": 31,
+    "totalEntries": 123,
+    "characterCount": 32,
     "bandCount": 8,
     "albumCount": 40,
     "bookCount": 36,
-    "placeCount": 20,
+    "placeCount": 22,
     "organizationCount": 25,
-    "graphNodeCount": 120,
-    "graphEdgeCount": 306
+    "graphNodeCount": 123,
+    "graphEdgeCount": 316
   },
   "characters": [
     {
@@ -9868,6 +9868,31 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "the-timekeeper",
+      "name": "The Timekeeper",
+      "role": "Stationmaster & Steward — Grand Concourse Zero & The Great Beyond",
+      "debutSummary": "Seven-foot skeletal stationmaster (they/them) in a midnight-teal waistcoat who welcomes every soul at Grand Concourse Zero, sets clocks to cherished prime years, dispatches celestial trains, coaches, streetcars, and ferries, and tends the Unbreakable Sanctuary Firewall.",
+      "shortDescription": "Seven-foot skeletal stationmaster (they/them) in a midnight-teal waistcoat who welcomes every soul at Grand Concourse Zero, sets clocks to cherished…",
+      "extendedBioMarkdown": "Towering seven feet tall behind the circular mahogany Check-In Pavilion at the heart of **Grand Concourse Zero (\"The Cathedral of Transit\")**, **The Timekeeper** (`they/them/their`) is the timeless, kindly skeletal stationmaster and steward of **The Great Beyond** across every world in the RaggieSoft literary universe.\n\n## Appearance & Voice\n\nDressed in a slightly rumpled midnight-teal wool stationmaster waistcoat draped with burnished brass pocket-watch chains over rolled ivory shirt-sleeves, The Timekeeper writes in the grand brass-hinged **Cosmic Ledger** with long, expressive ivory-bone fingers stained faintly at the tips with gold fountain-pen ink. Their voice sounds like dry autumn leaves and turning vellum pages—half welcoming evening emcee, half beloved veteran transit dispatcher who has never once lost a single passenger. While The Timekeeper's own gender is unknown (`they/them`), they greet every arriving traveler with that person's accurate name, pronouns, and unhurried warmth.\n\n## Stewardship Beyond the Check-In Desk\n\nChecking travelers in at the Main Lobby pavilion—winding each person's clock to their cherished prime year and lifting only the pain or limitations they wish removed, without ever asking for a single form—is only the beginning of The Timekeeper's work. They also dispatch the celestial transit network (kneeling low-floor coaches, sleeper trains, open-air orchard streetcars, accessible Harbor Line ferries, and glass-dome mountain excursion loops), maintain the **Unbreakable Sanctuary Firewall** that keeps every survivor's home forever separated from harm, keep complimentary stovetop hot chocolate steaming on the District Departures Promenade, and run the official concourse portal at **greatbeyond.raggiesoft.com**.",
+      "primaryBookSlug": "orchard-light",
+      "primaryBookTitle": "Orchard Light",
+      "primaryBookUrl": "https://books.raggiesoft.com/orchard-light",
+      "firstAppearanceUrl": "https://books.raggiesoft.com/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane",
+      "debutDate": "2057-02-04",
+      "debutLocation": "The Orchard District & Starlight Amphitheater Green, The Great Beyond",
+      "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/orchard-light.jpg",
+      "appearanceCount": 0,
+      "bandSlugs": [],
+      "placeSlugs": [
+        "grand-concourse-zero-and-the-great-beyond",
+        "the-orchard-district-and-harbor-quarter"
+      ],
+      "relatedCharacterSlugs": [
+        "alex-and-chloe"
+      ],
+      "eraMilestones": []
     }
   ],
   "bands": [
@@ -37478,7 +37503,7 @@
         "eraCount": 26,
         "chapterCount": 129,
         "partCount": 248,
-        "illustrationCount": 139
+        "illustrationCount": 137
       },
       "dateSpan": "1990–2026",
       "debutDate": "1990-12-01",
@@ -38089,7 +38114,7 @@
           "title": "Base Camp",
           "url": "https://books.raggiesoft.com/rachel/base-camp",
           "wordCount": 50152,
-          "illustrationCount": 8,
+          "illustrationCount": 6,
           "dateSpan": "1995-08-21 to 1996-01-26",
           "locations": [],
           "chapters": [
@@ -38609,8 +38634,8 @@
                   "location": "",
                   "excerpt": "During the Blizzard of '96, with the three-pillow barrier finally retired after twenty weeks, ten-year-old Michael and eight-year-old Rachel share their first real embrace since August 1995.",
                   "readingMinutes": 4,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg",
-                  "imageAlt": "Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress",
+                  "image": null,
+                  "imageAlt": "",
                   "eraNum": 3,
                   "eraTitle": "Base Camp",
                   "chapNum": 15,
@@ -38632,8 +38657,8 @@
                   "location": "",
                   "excerpt": "Cleared to climb stairs again in late January 1996, ten-year-old Michael and eight-year-old Rachel choose to keep sleeping together on the living-room pull-out sofa Base Camp.",
                   "readingMinutes": 3,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg",
-                  "imageAlt": "Inside the wood-paneled Delaney Street living room in late January 1996, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands at the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open",
+                  "image": null,
+                  "imageAlt": "",
                   "eraNum": 3,
                   "eraTitle": "Base Camp",
                   "chapNum": 16,
@@ -46081,6 +46106,39 @@
       ],
       "relatedBandSlugs": [],
       "backstageUrl": null
+    },
+    {
+      "slug": "grand-concourse-zero-and-the-great-beyond",
+      "name": "Grand Concourse Zero & The Great Beyond",
+      "kind": "Universal Intermodal Sanctuary",
+      "region": "Beyond Mortal Time (All RaggieSoft Worlds)",
+      "debutNote": "Handcrafted stop-motion Art-Nouveau transit cathedral where travelers arrive pain-free by low-floor coach or sleeper train to check in with The Timekeeper.",
+      "shortDescription": "Handcrafted stop-motion Art-Nouveau transit cathedral where travelers arrive pain-free by low-floor coach or sleeper train to check in with The…",
+      "bodyMarkdown": "# Universal Lore: The Great Beyond, Grand Concourse Zero & The Timekeeper\n\nAcross **every** story world in the RaggieSoft, Ocean View Archives, and RaggieSoft Story Crossroads literary multiverse—whether contemporary North America, twin-moon Vaeloria, deep-space vessels, or branching timelines—every soul who passes on crosses into **The Great Beyond** through **Grand Concourse Zero (\"The Cathedral of Transit\")** and checks in at the Main Lobby pavilion with **The Timekeeper**.\n\n> **Extended Master Specification:** See [lore/great-beyond/great-beyond-and-the-timekeeper-master-lore.md](../lore/great-beyond/great-beyond-and-the-timekeeper-master-lore.md) and [backstage/universal/the-great-beyond-and-grand-concourse-zero.md](../backstage/universal/the-great-beyond-and-grand-concourse-zero.md).\n\n## Core Canon Rules\n\n1. **Medium Shift Into Handcrafted Stop-Motion Miniature:** Crossing into The Great Beyond shifts the visual medium itself—leaving camera photorealism behind for warm, tactile handcrafted stop-motion miniature craft (felt wool, carved mahogany, brushed brass, backlit emerald-and-amber stained glass, and warm human stop-motion figures at true 5'5\"–5'10\" cathedral scale).\n2. **The Timekeeper (they/them/their):** Towering 7'0\" behind the circular mahogany Check-In Pavilion in a midnight-teal stationmaster waistcoat with brass pocket-watch chains, The Timekeeper's gender is unknown (they/them/their in all narration and reference material), while they address every traveler with that person's own cherished pronouns and warmth.\n3. **Spatial Separation of Outer Platforms & Main Lobby:** Trains and buses never enter the Main Lobby. Travelers disembark on the outer **Bus Bays** (right-hand-traffic kneeling low-floor coaches with 00 / FARE PAID IN FULL headsigns) or **Rail Platforms** (zero-gap level-boarding brass-and-mahogany sleeper trains), pass beneath stained-glass archways into the **Main Lobby** to check in, and step out the rear doors onto the **District Departures Promenade** (home to the complimentary stovetop HOT COCOA kiosk and level-boarding streetcars).\n4. **Two-Stage Crossing & Effortless Knowing:**\n   - **Stage 1 — Pain-Free, Worry-Free Transit:** Physical pain, illness, exhaustion, and traumatic fear lift the instant the coach or railcar doors close (for example, veiling traumatic memories so survivors can close their eyes and rest peacefully on the ride in). Travelers step into the Main Lobby at the peaceful age they left mortal life.\n   - **Stage 2 — Check-In Timeline Adjustment:** Without forms or interrogation, The Timekeeper already knows each soul's wishes—winding their clock to their chosen prime year and removing only the limitations they wish removed, while honoring wheelchair riders and <aac> communicators who choose to keep their cherished chairs and voices pain-free forever.\n5. **Unbreakable Sanctuary Firewall:** Harm-doers and abusers are routed at Check-In to a permanently sealed ward with zero transit connections or sightlines, ensuring survivors never encounter them anywhere in The Great Beyond.\n6. **The Great Beyond Library & greatbeyond.raggiesoft.com:** Volumes set inside The Great Beyond (Orchard Light, Harbor Line, The Early Train Home) live on **The Great Beyond Library** shelf in RaggieSoft Book Reader (books.raggiesoft.com), each linked back to the book(s) where those characters lived in life, and are showcased alongside the live concourse guide run by The Timekeeper at **https://greatbeyond.raggiesoft.com**.",
+      "relatedBookSlugs": [
+        "orchard-light",
+        "harbor-line-bennetts",
+        "early-train-home",
+        "alex-chloe"
+      ],
+      "relatedBandSlugs": [],
+      "backstageUrl": "https://backstage.raggiesoft.com/universal/the-great-beyond-and-grand-concourse-zero"
+    },
+    {
+      "slug": "the-orchard-district-and-harbor-quarter",
+      "name": "The Orchard District, Harbor Quarter & Infinite Archive",
+      "kind": "Sanctuary Districts",
+      "region": "The Great Beyond",
+      "debutNote": "Blossom-lined streetcar lanes, accessible Harbor Line ferry piers, the Starlight Amphitheater, and maker workbenches beyond Grand Concourse Zero.",
+      "shortDescription": "Blossom-lined streetcar lanes, accessible Harbor Line ferry piers, the Starlight Amphitheater, and maker workbenches beyond Grand Concourse Zero.",
+      "bodyMarkdown": "Beyond the rear stained-glass doors of Grand Concourse Zero and the complimentary stovetop Hot Cocoa kiosk on the District Departures Promenade stretch the residential and creative sanctuaries of The Great Beyond.\n\nIn The Orchard District, open-air streetcars glide along flush stone rails past pink apple blossoms, step-free cedar-and-brick cottages, and a tranquil sapphire-and-gold lake. Along The Harbor Quarter and Hearthwood Glades, hydraulic-gangway Harbor Line ferries and level counterweight gondolas connect lantern-lit waterfront workshops with star-moss forest sanctuaries. Nearby, the stained-glass Starlight Amphitheater hosts sensory-safe concerts without curfews, while The Infinite Archive and Maker Observatory offer boundless libraries, tabletop game parlors, woodworking and electronics benches, and glass-dome scenic excursion trains looping across mountain river viaducts.",
+      "relatedBookSlugs": [
+        "orchard-light",
+        "harbor-line-bennetts",
+        "early-train-home"
+      ],
+      "relatedBandSlugs": [],
+      "backstageUrl": "https://backstage.raggiesoft.com/universal/the-great-beyond-and-grand-concourse-zero"
     }
   ],
   "organizations": [
@@ -49031,6 +49089,18 @@
         "subtitle": "Cousin Protagonists — The Heart-Hum"
       },
       {
+        "id": "char:the-timekeeper",
+        "slug": "the-timekeeper",
+        "name": "The Timekeeper",
+        "group": "character",
+        "val": 8,
+        "href": "/characters/the-timekeeper",
+        "externalUrl": "https://books.raggiesoft.com/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane",
+        "externalLabel": "Read Debut Chapter",
+        "summary": "Seven-foot skeletal stationmaster (they/them) in a midnight-teal waistcoat who welcomes every soul at Grand Concourse Zero, sets clocks to cherished prime years, dispatches celestial trains, coaches, streetcars, and ferries, and tends the Unbreakable Sanctuary Firewall.",
+        "subtitle": "Stationmaster & Steward — Grand Concourse Zero & The Great Beyond"
+      },
+      {
         "id": "band:the-stardust-engine",
         "slug": "the-stardust-engine",
         "name": "The Stardust Engine",
@@ -49797,6 +49867,30 @@
         "externalLabel": null,
         "summary": "Gilded Age coastal Bellevue Avenue estate in Newport and historic residential sanctuary in West Cambridge.",
         "subtitle": "Historic New England Estates • Newport, Rhode Island & West Cambridge, Massachusetts"
+      },
+      {
+        "id": "place:grand-concourse-zero-and-the-great-beyond",
+        "slug": "grand-concourse-zero-and-the-great-beyond",
+        "name": "Grand Concourse Zero & The Great Beyond",
+        "group": "place",
+        "val": 9,
+        "href": "/places/grand-concourse-zero-and-the-great-beyond",
+        "externalUrl": "https://backstage.raggiesoft.com/universal/the-great-beyond-and-grand-concourse-zero",
+        "externalLabel": "View Backstage Dossier",
+        "summary": "Handcrafted stop-motion Art-Nouveau transit cathedral where travelers arrive pain-free by low-floor coach or sleeper train to check in with The Timekeeper.",
+        "subtitle": "Universal Intermodal Sanctuary • Beyond Mortal Time (All RaggieSoft Worlds)"
+      },
+      {
+        "id": "place:the-orchard-district-and-harbor-quarter",
+        "slug": "the-orchard-district-and-harbor-quarter",
+        "name": "The Orchard District, Harbor Quarter & Infinite Archive",
+        "group": "place",
+        "val": 9,
+        "href": "/places/the-orchard-district-and-harbor-quarter",
+        "externalUrl": "https://backstage.raggiesoft.com/universal/the-great-beyond-and-grand-concourse-zero",
+        "externalLabel": "View Backstage Dossier",
+        "summary": "Blossom-lined streetcar lanes, accessible Harbor Line ferry piers, the Starlight Amphitheater, and maker workbenches beyond Grand Concourse Zero.",
+        "subtitle": "Sanctuary Districts • The Great Beyond"
       },
       {
         "id": "org:the-oconnell-family-revocable-trust",
@@ -50959,6 +51053,24 @@
         "context": "Bob & Emily anchors The Heart-Hum."
       },
       {
+        "source": "char:the-timekeeper",
+        "target": "book:orchard-light",
+        "type": "protagonist",
+        "context": "The Timekeeper anchors Orchard Light."
+      },
+      {
+        "source": "char:the-timekeeper",
+        "target": "place:grand-concourse-zero-and-the-great-beyond",
+        "type": "setting",
+        "context": "The Timekeeper's journey connects through this setting."
+      },
+      {
+        "source": "char:the-timekeeper",
+        "target": "place:the-orchard-district-and-harbor-quarter",
+        "type": "setting",
+        "context": "The Timekeeper's journey connects through this setting."
+      },
+      {
         "source": "band:the-stardust-engine",
         "target": "org:engine-room-records-llc",
         "type": "roster",
@@ -51497,6 +51609,48 @@
         "target": "book:meredith",
         "type": "setting",
         "context": "Featured setting in meredith."
+      },
+      {
+        "source": "place:grand-concourse-zero-and-the-great-beyond",
+        "target": "book:orchard-light",
+        "type": "setting",
+        "context": "Featured setting in orchard-light."
+      },
+      {
+        "source": "place:grand-concourse-zero-and-the-great-beyond",
+        "target": "book:harbor-line-bennetts",
+        "type": "setting",
+        "context": "Featured setting in harbor-line-bennetts."
+      },
+      {
+        "source": "place:grand-concourse-zero-and-the-great-beyond",
+        "target": "book:early-train-home",
+        "type": "setting",
+        "context": "Featured setting in early-train-home."
+      },
+      {
+        "source": "place:grand-concourse-zero-and-the-great-beyond",
+        "target": "book:alex-chloe",
+        "type": "setting",
+        "context": "Featured setting in alex-chloe."
+      },
+      {
+        "source": "place:the-orchard-district-and-harbor-quarter",
+        "target": "book:orchard-light",
+        "type": "setting",
+        "context": "Featured setting in orchard-light."
+      },
+      {
+        "source": "place:the-orchard-district-and-harbor-quarter",
+        "target": "book:harbor-line-bennetts",
+        "type": "setting",
+        "context": "Featured setting in harbor-line-bennetts."
+      },
+      {
+        "source": "place:the-orchard-district-and-harbor-quarter",
+        "target": "book:early-train-home",
+        "type": "setting",
+        "context": "Featured setting in early-train-home."
       },
       {
         "source": "org:the-oconnell-family-revocable-trust",

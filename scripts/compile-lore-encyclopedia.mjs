@@ -921,6 +921,30 @@ const CURATED_PLACES_SPEC = [
     relatedBookSlugs: ["quantum-directive-3-casey", "meredith"],
     relatedBandSlugs: [],
   },
+  {
+    slug: "grand-concourse-zero-and-the-great-beyond",
+    name: "Grand Concourse Zero & The Great Beyond",
+    kind: "Universal Intermodal Sanctuary",
+    region: "Beyond Mortal Time (All RaggieSoft Worlds)",
+    debutNote: "Handcrafted stop-motion Art-Nouveau transit cathedral where travelers arrive pain-free by low-floor coach or sleeper train to check in with The Timekeeper.",
+    sourceFiles: ["the-great-beyond.md"],
+    backstageUrl: "https://backstage.raggiesoft.com/universal/the-great-beyond-and-grand-concourse-zero",
+    relatedBookSlugs: ["orchard-light", "harbor-line-bennetts", "early-train-home", "alex-chloe"],
+    relatedBandSlugs: [],
+  },
+  {
+    slug: "the-orchard-district-and-harbor-quarter",
+    name: "The Orchard District, Harbor Quarter & Infinite Archive",
+    kind: "Sanctuary Districts",
+    region: "The Great Beyond",
+    debutNote: "Blossom-lined streetcar lanes, accessible Harbor Line ferry piers, the Starlight Amphitheater, and maker workbenches beyond Grand Concourse Zero.",
+    sourceFiles: [],
+    synthesizedBody:
+      "Beyond the rear stained-glass doors of Grand Concourse Zero and the complimentary stovetop Hot Cocoa kiosk on the District Departures Promenade stretch the residential and creative sanctuaries of The Great Beyond.\n\nIn The Orchard District, open-air streetcars glide along flush stone rails past pink apple blossoms, step-free cedar-and-brick cottages, and a tranquil sapphire-and-gold lake. Along The Harbor Quarter and Hearthwood Glades, hydraulic-gangway Harbor Line ferries and level counterweight gondolas connect lantern-lit waterfront workshops with star-moss forest sanctuaries. Nearby, the stained-glass Starlight Amphitheater hosts sensory-safe concerts without curfews, while The Infinite Archive and Maker Observatory offer boundless libraries, tabletop game parlors, woodworking and electronics benches, and glass-dome scenic excursion trains looping across mountain river viaducts.",
+    backstageUrl: "https://backstage.raggiesoft.com/universal/the-great-beyond-and-grand-concourse-zero",
+    relatedBookSlugs: ["orchard-light", "harbor-line-bennetts", "early-train-home"],
+    relatedBandSlugs: [],
+  },
 ];
 
 // Materialize each `PlaceEntry` by combining optional hand-written `synthesizedBody`
@@ -1467,6 +1491,22 @@ const CHARACTER_SPECS = [
     bandSlugs: [],
     placeSlugs: [],
     relatedCharacterSlugs: [],
+  },
+  {
+    slug: "the-timekeeper",
+    name: "The Timekeeper",
+    role: "Stationmaster & Steward — Grand Concourse Zero & The Great Beyond",
+    vaultFile: "the-timekeeper.md",
+    debutSummary:
+      "Seven-foot skeletal stationmaster (they/them) in a midnight-teal waistcoat who welcomes every soul at Grand Concourse Zero, sets clocks to cherished prime years, dispatches celestial trains, coaches, streetcars, and ferries, and tends the Unbreakable Sanctuary Firewall.",
+    bookKeys: [],
+    primaryBookSlug: "orchard-light",
+    bandSlugs: [],
+    placeSlugs: [
+      "grand-concourse-zero-and-the-great-beyond",
+      "the-orchard-district-and-harbor-quarter",
+    ],
+    relatedCharacterSlugs: ["alex-and-chloe"],
   },
 ];
 
