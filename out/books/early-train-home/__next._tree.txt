@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/41_an43_treqh.css","style"]
+:HL["/_next/static/media/GeistMono_Latin-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/GeistMono_LatinExt-s.p.1rgnod-3esatf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Geist_Latin-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Geist_LatinExt-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261125g","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"early-train-home","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"books","h":131136,"c":"$Q2"}]]
+0:{"b":"yf4w6KH2pbrod1XO44roH","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

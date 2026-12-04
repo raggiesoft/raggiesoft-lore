@@ -1,14 +1,14 @@
 {
   "generatedAt": "2026-12-04",
   "stats": {
-    "totalEntries": 117,
+    "totalEntries": 120,
     "characterCount": 31,
     "bandCount": 8,
     "albumCount": 40,
-    "bookCount": 33,
+    "bookCount": 36,
     "placeCount": 20,
     "organizationCount": 25,
-    "graphNodeCount": 117,
+    "graphNodeCount": 120,
     "graphEdgeCount": 306
   },
   "characters": [
@@ -21677,6 +21677,74 @@
       ]
     },
     {
+      "slug": "early-train-home",
+      "title": "The Early Train Home",
+      "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/early-train-home.jpg",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/early-train-home/e001-c001-p001-waiting-bench-and-maker-archive.jpg",
+      "heroImageAlt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather with ceramic cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden machinist workbench, and a glass conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain river viaduct.",
+      "debutIntro": "Shavings of sweet aromatic cedar curled cleanly off Walter Lennox's hand plane, dropping onto a workshop floor that smelled just like his old Chesapeake garage on a crisp October afternoon—minus the damp…",
+      "debutSettingNote": "Opens in Episode 1: Voices of the Waiting Bench (2031-10-19) in The Infinite Archive & District Departures Promenade, The Great Beyond",
+      "shortDescription": "Shavings of sweet aromatic cedar curled cleanly off Walter Lennox's hand plane, dropping onto a workshop floor that smelled just like his old…",
+      "fullSeriesSynopsis": "Long before the kids they raised ever finish their mortal chapters, the parents, grandparents, aunts, and uncles who left too soon step off low-floor coaches and sleeper trains at Grand Concourse Zero to begin the quietest, proudest work in The Great Beyond: getting home ready. Anchored by retired Chesapeake Navy machinist Walter Lennox reuniting at the Main Lobby Waiting Bench with his beloved wife Maggie and their son Arthur and daughter-in-law Claire, The Early Train Home follows the guardians across the RaggieSoft universe—including Uncle Richard Jenkins, Drew and Maggie's father, and transit engineer David Prairie—as they set up woodworking and coach-restoration benches in The Infinite Archive, share stovetop hot chocolate on the Departures Promenade, rest easy knowing The Timekeeper's unbreakable Sanctuary Firewall keeps every survivor's family forever untouched by harm, and savor every single unhurried decade while their kids live full, joyful lives down below.",
+      "bookReaderUrl": "https://books.raggiesoft.com/early-train-home",
+      "tocUrl": "https://books.raggiesoft.com/early-train-home/toc",
+      "firstChapterUrl": "https://books.raggiesoft.com/early-train-home/episode-1-voices-of-the-waiting-bench/the-machinist-s-bench-and-the-cocoa-table/no-rush-on-either-side-of-the-clock",
+      "stats": {
+        "scaleLabel": "Short Fiction",
+        "readingHours": 1,
+        "storyPages": 2,
+        "eraCount": 1,
+        "chapterCount": 1,
+        "partCount": 1,
+        "illustrationCount": 2
+      },
+      "dateSpan": "2031–2031",
+      "debutDate": "2031-10-19",
+      "primaryLocations": [
+        "The Infinite Archive & District Departures Promenade, The Great Beyond"
+      ],
+      "relatedBands": [],
+      "backstageDossiers": [],
+      "eras": [
+        {
+          "eraNum": 1,
+          "title": "Episode 1: Voices of the Waiting Bench",
+          "url": "https://books.raggiesoft.com/early-train-home/episode-1-voices-of-the-waiting-bench",
+          "wordCount": 681,
+          "illustrationCount": 2,
+          "dateSpan": "2031-10-19",
+          "locations": [
+            "The Infinite Archive & District Departures Promenade, The Great Beyond"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "The Machinist's Bench and the Cocoa Table",
+              "url": "https://books.raggiesoft.com/early-train-home/episode-1-voices-of-the-waiting-bench/the-machinist-s-bench-and-the-cocoa-table",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "No Rush on Either Side of the Clock",
+                  "url": "https://books.raggiesoft.com/early-train-home/episode-1-voices-of-the-waiting-bench/the-machinist-s-bench-and-the-cocoa-table/no-rush-on-either-side-of-the-clock",
+                  "date": "2031-10-19",
+                  "location": "The Infinite Archive & District Departures Promenade, The Great Beyond",
+                  "excerpt": "Shavings of sweet aromatic cedar curled cleanly off Walter Lennox's hand plane, dropping onto a workshop floor that smelled just like his old Chesapeake garage on a crisp October afternoon—minus the damp…",
+                  "readingMinutes": 3,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/early-train-home/e001-c001-p001-waiting-bench-and-maker-archive.jpg",
+                  "imageAlt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather with ceramic cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden machinist workbench, and a glass conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain river viaduct.",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: Voices of the Waiting Bench",
+                  "chapNum": 1,
+                  "chapTitle": "The Machinist's Bench and the Cocoa Table"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "erin",
       "title": "Before the Distance: The Story of John & Erin",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/erin.jpg",
@@ -22068,6 +22136,74 @@
               "url": "https://books.raggiesoft.com/fractured-prisms/book-5-a-new-dawn/chapter-6-the-turning-of-the-tide",
               "partCount": 0,
               "parts": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "harbor-line-bennetts",
+      "title": "Harbor Line",
+      "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/harbor-line-bennetts.jpg",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/harbor-line-bennetts/e001-c001-p001-arrivals-platform-feb-2058.jpg",
+      "heroImageAlt": "Handcrafted stop-motion miniature diorama of the outer arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform as an elder brother and his twin sister in a manual wheelchair roll peacefully toward the warm golden doorway marked TO MAIN LOBBY.",
+      "debutIntro": "The rhythmic, mechanical hum of the Portsmouth oxygen concentrator was gone. That was the very first variable Nichole registered as her eyes opened inside the warm mahogany sleeper compartment—not silence…",
+      "debutSettingNote": "Opens in Episode 1: The Closed Loop (2058-02-14) in Outer Rail Platforms, Main Lobby & The Harbor Quarter, The Great Beyond",
+      "shortDescription": "The rhythmic, mechanical hum of the Portsmouth oxygen concentrator was gone. That was the very first variable Nichole registered as her eyes opened…",
+      "fullSeriesSynopsis": "Moments after closing their eyes together in Portsmouth, Rhode Island on Valentine's Day 2058, seventy-two-year-old fraternal twins Patrick and Nichole Bennett wake side by side aboard a whisper-quiet brass-and-mahogany sleeper train gliding into Grand Concourse Zero—every trace of heart failure, shallow lungs, oxygen tubing, and seventy-two years of bodily wear gone before the brakes even sigh. Stepping into the stained-glass Main Lobby to check in with The Timekeeper, the twins find their wishes already known: clocks wound back to twenty-eight, Patrick's back and hands steady as forged steel, and Nichole seated pain-free in her cherished brushed-titanium manual chair with effortless breath, zero spasticity, and an upgraded brass-and-glass Apex ConvertiBook resting lightly on her lap. Boarding the accessible Harbor Line ferry across mirror-calm starlit water, the Bennett Machine opens a waterfront workshop cottage where nothing ever breaks down unless they feel like tinkering with it.",
+      "bookReaderUrl": "https://books.raggiesoft.com/harbor-line-bennetts",
+      "tocUrl": "https://books.raggiesoft.com/harbor-line-bennetts/toc",
+      "firstChapterUrl": "https://books.raggiesoft.com/harbor-line-bennetts/episode-1-the-closed-loop/zero-friction-on-pier-four/protocol-check-at-grand-concourse-zero",
+      "stats": {
+        "scaleLabel": "Short Fiction",
+        "readingHours": 1,
+        "storyPages": 3,
+        "eraCount": 1,
+        "chapterCount": 1,
+        "partCount": 1,
+        "illustrationCount": 2
+      },
+      "dateSpan": "2058–2058",
+      "debutDate": "2058-02-14",
+      "primaryLocations": [
+        "Outer Rail Platforms, Main Lobby & The Harbor Quarter, The Great Beyond"
+      ],
+      "relatedBands": [],
+      "backstageDossiers": [],
+      "eras": [
+        {
+          "eraNum": 1,
+          "title": "Episode 1: The Closed Loop",
+          "url": "https://books.raggiesoft.com/harbor-line-bennetts/episode-1-the-closed-loop",
+          "wordCount": 744,
+          "illustrationCount": 2,
+          "dateSpan": "2058-02-14",
+          "locations": [
+            "Outer Rail Platforms, Main Lobby & The Harbor Quarter, The Great Beyond"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Zero Friction on Pier Four",
+              "url": "https://books.raggiesoft.com/harbor-line-bennetts/episode-1-the-closed-loop/zero-friction-on-pier-four",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Protocol Check at Grand Concourse Zero",
+                  "url": "https://books.raggiesoft.com/harbor-line-bennetts/episode-1-the-closed-loop/zero-friction-on-pier-four/protocol-check-at-grand-concourse-zero",
+                  "date": "2058-02-14",
+                  "location": "Outer Rail Platforms, Main Lobby & The Harbor Quarter, The Great Beyond",
+                  "excerpt": "The rhythmic, mechanical hum of the Portsmouth oxygen concentrator was gone. That was the very first variable Nichole registered as her eyes opened inside the warm mahogany sleeper compartment—not silence…",
+                  "readingMinutes": 3,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/harbor-line-bennetts/e001-c001-p001-arrivals-platform-feb-2058.jpg",
+                  "imageAlt": "Handcrafted stop-motion miniature diorama of the outer arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform as an elder brother and his twin sister in a manual wheelchair roll peacefully toward the warm golden doorway marked TO MAIN LOBBY.",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: The Closed Loop",
+                  "chapNum": 1,
+                  "chapTitle": "Zero Friction on Pier Four"
+                }
+              ]
             }
           ]
         }
@@ -32069,6 +32205,74 @@
       ]
     },
     {
+      "slug": "orchard-light",
+      "title": "Orchard Light",
+      "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/orchard-light.jpg",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/orchard-light/e001-c001-p001-orchard-district-homecoming.jpg",
+      "heroImageAlt": "Handcrafted stop-motion miniature diorama of The Orchard District in eternal golden-hour light: Alex Miller, coppery-haired Chloé Mason, and Megan Carter walk arm-in-arm along a smooth flagstone lane past cedar-and-brick cottages with step-free timber porch ramps, pink apple blossoms, a sapphire-and-gold lake, and a midnight-teal streetcar crossing a stone arch bridge.",
+      "debutIntro": "Warm apple-blossom wind drifted across the cedar porch rail, carrying the faint, cheerful two-note chime of the Orchard Line streetcar rounding the stone arch bridge down by the lake. Alex stood bare-ankled on…",
+      "debutSettingNote": "Opens in Episode 1: First Morning in the Blossoms (2057-02-04) in The Orchard District & Starlight Amphitheater Green, The Great Beyond",
+      "shortDescription": "Warm apple-blossom wind drifted across the cedar porch rail, carrying the faint, cheerful two-note chime of the Orchard Line streetcar rounding the…",
+      "fullSeriesSynopsis": "Picking up on the sunlit-meets-starlight flagstone lanes of The Orchard District right after their check-in at Grand Concourse Zero, Orchard Light follows twenty-five-year-old Alex Miller, coppery-haired Chloé Mason, and twenty-eight-year-old Megan Carter into the first morning of forever. Settled inside the cedar-and-brick twin of their cherished first Lynnwood ground-floor apartment—complete with three wooden rocking chairs, a wide porch ramp, and a sapphire-and-gold lake shimmering beyond the apple blossoms—Alex discovers the everyday wonder of speaking out loud in two languages, riding open-air streetcars and glass-dome excursion trains purely for the joy of transit, sharing stovetop hot chocolate on the Departures Promenade, and losing every vote in a joyful, endless debate over whether Chloé's red-and-white striped knit hat is a beanie or a toque.",
+      "bookReaderUrl": "https://books.raggiesoft.com/orchard-light",
+      "tocUrl": "https://books.raggiesoft.com/orchard-light/toc",
+      "firstChapterUrl": "https://books.raggiesoft.com/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane",
+      "stats": {
+        "scaleLabel": "Short Fiction",
+        "readingHours": 1,
+        "storyPages": 2,
+        "eraCount": 1,
+        "chapterCount": 1,
+        "partCount": 1,
+        "illustrationCount": 2
+      },
+      "dateSpan": "2057–2057",
+      "debutDate": "2057-02-04",
+      "primaryLocations": [
+        "The Orchard District & Starlight Amphitheater Green, The Great Beyond"
+      ],
+      "relatedBands": [],
+      "backstageDossiers": [],
+      "eras": [
+        {
+          "eraNum": 1,
+          "title": "Episode 1: First Morning in the Blossoms",
+          "url": "https://books.raggiesoft.com/orchard-light/episode-1-first-morning-in-the-blossoms",
+          "wordCount": 674,
+          "illustrationCount": 2,
+          "dateSpan": "2057-02-04",
+          "locations": [
+            "The Orchard District & Starlight Amphitheater Green, The Great Beyond"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Three Rocking Chairs on the Porch",
+              "url": "https://books.raggiesoft.com/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "First Morning on Blossom Lane",
+                  "url": "https://books.raggiesoft.com/orchard-light/episode-1-first-morning-in-the-blossoms/three-rocking-chairs-on-the-porch/first-morning-on-blossom-lane",
+                  "date": "2057-02-04",
+                  "location": "The Orchard District & Starlight Amphitheater Green, The Great Beyond",
+                  "excerpt": "Warm apple-blossom wind drifted across the cedar porch rail, carrying the faint, cheerful two-note chime of the Orchard Line streetcar rounding the stone arch bridge down by the lake. Alex stood bare-ankled on…",
+                  "readingMinutes": 3,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/orchard-light/e001-c001-p001-orchard-district-homecoming.jpg",
+                  "imageAlt": "Handcrafted stop-motion miniature diorama of The Orchard District in eternal golden-hour light: Alex Miller, coppery-haired Chloé Mason, and Megan Carter walk arm-in-arm along a smooth flagstone lane past cedar-and-brick cottages with step-free timber porch ramps, pink apple blossoms, a sapphire-and-gold lake, and a midnight-teal streetcar crossing a stone arch bridge.",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: First Morning in the Blossoms",
+                  "chapNum": 1,
+                  "chapTitle": "Three Rocking Chairs on the Porch"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "paige",
       "title": "Paige",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/paige.jpg",
@@ -37274,7 +37478,7 @@
         "eraCount": 26,
         "chapterCount": 129,
         "partCount": 248,
-        "illustrationCount": 137
+        "illustrationCount": 139
       },
       "dateSpan": "1990–2026",
       "debutDate": "1990-12-01",
@@ -37884,8 +38088,8 @@
           "eraNum": 3,
           "title": "Base Camp",
           "url": "https://books.raggiesoft.com/rachel/base-camp",
-          "wordCount": 50146,
-          "illustrationCount": 6,
+          "wordCount": 50152,
+          "illustrationCount": 8,
           "dateSpan": "1995-08-21 to 1996-01-26",
           "locations": [],
           "chapters": [
@@ -38403,10 +38607,10 @@
                   "url": "https://books.raggiesoft.com/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august",
                   "date": "1996-01-06",
                   "location": "",
-                  "excerpt": "Understanding the moment didn't belong to spectators, Dad quietly picked up his coffee mug and steered Mom and Grandma Loretta into the dining room to check on the pot of chicken noodle soup simmering on the…",
+                  "excerpt": "During the Blizzard of '96, with the three-pillow barrier finally retired after twenty weeks, ten-year-old Michael and eight-year-old Rachel share their first real embrace since August 1995.",
                   "readingMinutes": 4,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg",
+                  "imageAlt": "Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress",
                   "eraNum": 3,
                   "eraTitle": "Base Camp",
                   "chapNum": 15,
@@ -38426,10 +38630,10 @@
                   "url": "https://books.raggiesoft.com/rachel/base-camp/the-stairs-refusal-friday-january-26-1996/thirteen-steps-keeping-base-camp",
                   "date": "1996-01-26",
                   "location": "",
-                  "excerpt": "Three Fridays after the Blizzard of '96—following three steady weeks of empty-hallway transitions at Northwood Elementary and three Friday afternoon dobok sessions on the living room carpet with Master April—Dr…",
+                  "excerpt": "Cleared to climb stairs again in late January 1996, ten-year-old Michael and eight-year-old Rachel choose to keep sleeping together on the living-room pull-out sofa Base Camp.",
                   "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg",
+                  "imageAlt": "Inside the wood-paneled Delaney Street living room in late January 1996, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands at the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open",
                   "eraNum": 3,
                   "eraTitle": "Base Camp",
                   "chapNum": 16,
@@ -48304,6 +48508,42 @@
           "isSpoiler": false
         },
         {
+          "id": "book-early-train-home-e1",
+          "date": "2031-10-19",
+          "year": "2031",
+          "kind": "Series Debut Era",
+          "title": "The Early Train Home — Episode 1: Voices of the Waiting Bench",
+          "summary": "Shavings of sweet aromatic cedar curled cleanly off Walter Lennox's hand plane, dropping onto a workshop floor that smelled just like his old Chesapeake garage on a crisp October afternoon—minus the damp…",
+          "internalHref": "/books/early-train-home",
+          "externalUrl": "https://books.raggiesoft.com/early-train-home/episode-1-voices-of-the-waiting-bench",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
+        },
+        {
+          "id": "book-orchard-light-e1",
+          "date": "2057-02-04",
+          "year": "2057",
+          "kind": "Series Debut Era",
+          "title": "Orchard Light — Episode 1: First Morning in the Blossoms",
+          "summary": "Warm apple-blossom wind drifted across the cedar porch rail, carrying the faint, cheerful two-note chime of the Orchard Line streetcar rounding the stone arch bridge down by the lake. Alex stood bare-ankled on…",
+          "internalHref": "/books/orchard-light",
+          "externalUrl": "https://books.raggiesoft.com/orchard-light/episode-1-first-morning-in-the-blossoms",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
+        },
+        {
+          "id": "book-harbor-line-bennetts-e1",
+          "date": "2058-02-14",
+          "year": "2058",
+          "kind": "Series Debut Era",
+          "title": "Harbor Line — Episode 1: The Closed Loop",
+          "summary": "The rhythmic, mechanical hum of the Portsmouth oxygen concentrator was gone. That was the very first variable Nichole registered as her eyes opened inside the warm mahogany sleeper compartment—not silence…",
+          "internalHref": "/books/harbor-line-bennetts",
+          "externalUrl": "https://books.raggiesoft.com/harbor-line-bennetts/episode-1-the-closed-loop",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
+        },
+        {
           "id": "cosmic-caelum-iv-49601",
           "date": "Stardate 49601",
           "year": "49601",
@@ -49007,6 +49247,18 @@
         "subtitle": "Novella • 3 Eras"
       },
       {
+        "id": "book:early-train-home",
+        "slug": "early-train-home",
+        "name": "The Early Train Home",
+        "group": "book",
+        "val": 9,
+        "href": "/books/early-train-home",
+        "externalUrl": "https://books.raggiesoft.com/early-train-home",
+        "externalLabel": "Open in Book Reader",
+        "summary": "Shavings of sweet aromatic cedar curled cleanly off Walter Lennox's hand plane, dropping onto a workshop floor that smelled just like his old Chesapeake garage on a crisp October afternoon—minus the damp…",
+        "subtitle": "Short Fiction • 1 Eras"
+      },
+      {
         "id": "book:erin",
         "slug": "erin",
         "name": "Before the Distance: The Story of John & Erin",
@@ -49029,6 +49281,18 @@
         "externalLabel": "Open in Book Reader",
         "summary": "A mind-bending thriller where protagonists piece together fragmented realities and shifting shards of truth.",
         "subtitle": "Lore & Outline • 5 Eras"
+      },
+      {
+        "id": "book:harbor-line-bennetts",
+        "slug": "harbor-line-bennetts",
+        "name": "Harbor Line",
+        "group": "book",
+        "val": 9,
+        "href": "/books/harbor-line-bennetts",
+        "externalUrl": "https://books.raggiesoft.com/harbor-line-bennetts",
+        "externalLabel": "Open in Book Reader",
+        "summary": "The rhythmic, mechanical hum of the Portsmouth oxygen concentrator was gone. That was the very first variable Nichole registered as her eyes opened inside the warm mahogany sleeper compartment—not silence…",
+        "subtitle": "Short Fiction • 1 Eras"
       },
       {
         "id": "book:heather",
@@ -49137,6 +49401,18 @@
         "externalLabel": "Open in Book Reader",
         "summary": "The heat in Newport wasn't like the heat in Virginia. In Virginia, the heat was a wet blanket that smelled of asphalt and swamp. Here, on Washington Street, the heat was salty. It stuck to your skin, smelling of…",
         "subtitle": "Epic Novel • 14 Eras"
+      },
+      {
+        "id": "book:orchard-light",
+        "slug": "orchard-light",
+        "name": "Orchard Light",
+        "group": "book",
+        "val": 9,
+        "href": "/books/orchard-light",
+        "externalUrl": "https://books.raggiesoft.com/orchard-light",
+        "externalLabel": "Open in Book Reader",
+        "summary": "Warm apple-blossom wind drifted across the cedar porch rail, carrying the faint, cheerful two-note chime of the Orchard Line streetcar rounding the stone arch bridge down by the lake. Alex stood bare-ankled on…",
+        "subtitle": "Short Fiction • 1 Eras"
       },
       {
         "id": "book:paige",
