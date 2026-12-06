@@ -6814,7 +6814,7 @@
       "debutDate": "1992-10-30",
       "debutLocation": "The Digital Rift",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/runebreaker.jpg",
-      "appearanceCount": 27,
+      "appearanceCount": 28,
       "bandSlugs": [
         "mana-canvas"
       ],
@@ -6853,13 +6853,13 @@
               "title": "Part 3: The Crystal Sage",
               "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-3-the-crystal-sage",
               "date": "",
-              "location": "The Crystal Sage's Observatory"
+              "location": "The Crystal Sage's Astral Observatory"
             },
             {
               "title": "Part 4: Half a Medallion",
               "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-4-half-a-medallion",
               "date": "",
-              "location": "The Crystal Sage's Observatory"
+              "location": "The Observatory Vault & Starlight Cavern"
             },
             {
               "title": "Part 5: Sanctuary Inn",
@@ -6868,32 +6868,44 @@
               "location": "Sanctuary Inn"
             },
             {
-              "title": "Part 1: Glitch Phantoms",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-1-glitch-phantoms",
+              "title": "Part 1: The Sky-Waterfall Isles",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-1-the-sky-waterfall-isles",
               "date": "",
-              "location": "The Jagged Wastes"
+              "location": "The Sky-Waterfall Isles"
             },
             {
-              "title": "Part 2: The Iron Sentinels",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-2-the-iron-sentinels",
+              "title": "Part 2: Glitch Phantoms of the Jagged Wastes",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-2-glitch-phantoms-of-the-jagged-wastes",
+              "date": "",
+              "location": "The Jagged Wireframe Wastes"
+            },
+            {
+              "title": "Part 3: The Clockwork Causeway",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-3-the-clockwork-causeway",
+              "date": "",
+              "location": "The Clockwork Causeway"
+            },
+            {
+              "title": "Part 4: The Iron Sentinels",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-4-the-iron-sentinels",
               "date": "",
               "location": "Outer Perimeter of the Obsidian Spire"
             },
             {
               "title": "Part 5: Golden Data",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-5-golden-data",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-5-golden-data",
               "date": "",
               "location": "The Subterranean Basement Closet"
             },
             {
               "title": "Part 6: The Sabotaged Scroll",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-6-the-sabotaged-scroll",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-6-the-sabotaged-scroll",
               "date": "",
               "location": "The Subterranean Basement Closet"
             },
             {
               "title": "Part 7: Fractures in the Armor",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-7-fractures-in-the-armor",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-7-fractures-in-the-armor",
               "date": "",
               "location": "The Subterranean Basement Closet"
             },
@@ -6950,12 +6962,6 @@
               "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-10-the-true-form",
               "date": "",
               "location": "The Abyssal Core of the Obsidian Spire"
-            },
-            {
-              "title": "Part 3: Tay's Theme (The Hollow Apprentice)",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-3-tay-s-theme-the-hollow-apprentice",
-              "date": "",
-              "location": "The Subterranean Basement Closet"
             },
             {
               "title": "Part 8: The Wizard's Ruin",
@@ -43518,21 +43524,21 @@
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/runebreaker.jpg",
       "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/runebreaker.jpg",
       "heroImageAlt": "Runebreaker: The Dream Kingdom cover artwork",
-      "debutIntro": "Ocea tucked her bare feet underneath her faded denim jeans on the soft, worn living room carpet, leaning her shoulder against Tay's arm as the sixteen-bit fanfare of Super Pixel Plumbers chimed from the speakers…",
+      "debutIntro": "\"Watch the wind-up on the third moving platform,\" Tay murmured, his right thumb hovering half a millimeter over the crimson jump button on Player One's grey plastic controller. \"Wait for the bass note to drop…",
       "debutSettingNote": "Opens in Era 1: The Era of the Crystal (1992-10-30) in The Living Room",
-      "shortDescription": "Ocea tucked her bare feet underneath her faded denim jeans on the soft, worn living room carpet, leaning her shoulder against Tay's arm as the…",
+      "shortDescription": "\"Watch the wind-up on the third moving platform,\" Tay murmured, his right thumb hovering half a millimeter over the crimson jump button on Player…",
       "fullSeriesSynopsis": "For four hundred and four years of the Era of the Crystal, the inhabitants of the Dream Kingdom whispered of an ancient legend: that the Sundered Crystal—one half crimson, one half sapphire—would one day return to reunite the fractured code of their world. Over the centuries, as the tyrannical Grand Wizard seized the Great Directory and no trace of the two halves was ever found, the people came to believe the Crystal was nothing more than a myth. Then, on a quiet Friday night in October 1992, eighteen-year-old fraternal twins Ocea and Tay are pulled through the glass of their living room CRT television—each carrying half of the painted clay summer-camp medallion they made together in the real world. Set to the 23-track Runebreaker (Original Soundtrack) by Mana Canvas, this chronicle follows Ocea's barefoot quest in her t-shirt and jeans to rescue her older twin brother and usher in the Era of the Restored Realm.",
       "bookReaderUrl": "https://books.raggiesoft.com/runebreaker",
       "tocUrl": "https://books.raggiesoft.com/runebreaker/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-1-main-theme-the-living-room",
       "stats": {
-        "scaleLabel": "Short Fiction",
-        "readingHours": 0.9,
-        "storyPages": 51,
+        "scaleLabel": "Novella",
+        "readingHours": 1.2,
+        "storyPages": 66,
         "eraCount": 2,
         "chapterCount": 5,
         "partCount": 29,
-        "illustrationCount": 0
+        "illustrationCount": 8
       },
       "dateSpan": "1992–1992",
       "debutDate": "1992-10-30",
@@ -43542,9 +43548,9 @@
         "Edge of the Crystal Plains",
         "The Crystal Plains",
         "Sanctuary Village",
-        "The Crystal Sage's Observatory",
-        "Sanctuary Inn",
-        "The Jagged Wastes"
+        "The Crystal Sage's Astral Observatory",
+        "The Observatory Vault & Starlight Cavern",
+        "Sanctuary Inn"
       ],
       "relatedBands": [
         {
@@ -43559,8 +43565,8 @@
           "eraNum": 1,
           "title": "Era 1: The Era of the Crystal",
           "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal",
-          "wordCount": 13181,
-          "illustrationCount": 0,
+          "wordCount": 17166,
+          "illustrationCount": 8,
           "dateSpan": "1992-10-30",
           "locations": [
             "The Living Room",
@@ -43582,8 +43588,8 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-1-main-theme-the-living-room",
                   "date": "1992-10-30",
                   "location": "The Living Room",
-                  "excerpt": "Ocea tucked her bare feet underneath her faded denim jeans on the soft, worn living room carpet, leaning her shoulder against Tay's arm as the sixteen-bit fanfare of Super Pixel Plumbers chimed from the speakers…",
-                  "readingMinutes": 2,
+                  "excerpt": "\"Watch the wind-up on the third moving platform,\" Tay murmured, his right thumb hovering half a millimeter over the crimson jump button on Player One's grey plastic controller. \"Wait for the bass note to drop…",
+                  "readingMinutes": 5,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
@@ -43597,10 +43603,10 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-2-insert-coin",
                   "date": "1992-10-30",
                   "location": "The Living Room",
-                  "excerpt": "\"Wait a second,\" Tay said, leaning forward on his knees toward the entertainment stand. \"Where did this one come from?\" Ocea sat up on the carpet, brushing a lock of hair behind her ear as Tay picked up a heavy…",
+                  "excerpt": "\"Wait a second,\" Tay said, shifting forward onto his knees in front of the oak television stand. \"Where did this one come from? Did you stop by the rental shop on Elm after seventh period?\" \"No, I walked…",
                   "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c001-p002-living-room-portal.jpg",
+                  "imageAlt": "Cozy October 1992 wood-paneled living room at night where a curved-glass CRT television flares into a swirling golden and violet pixel portal above two retro wired controllers on a braided rug.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 1,
@@ -43612,8 +43618,8 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-3-static-and-pixels",
                   "date": "",
                   "location": "The Digital Rift",
-                  "excerpt": "There was no floor, no ceiling, and no air—only a roaring tunnel of static and pixels hurtling past at impossible speed. Ocea clung to Tay's hand with everything she had as they tumbled through the fractured…",
-                  "readingMinutes": 2,
+                  "excerpt": "There was no floor, no ceiling, and no gravity—only a roaring vertical tunnel of static and pixels hurtling past them at impossible speed. Ocea clung to Tay's right hand with white-knuckled ferocity as they…",
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
@@ -43627,10 +43633,10 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-4-ocea-s-theme-barefoot-on-the-crystal-grass",
                   "date": "",
                   "location": "Edge of the Crystal Plains",
-                  "excerpt": "Ocea woke to the sensation of cool, dewy blades of grass tickling the soles of her bare feet. She gasped, pushing herself up on her palms and blinking against a sky that could never have belonged to Earth…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
+                  "excerpt": "Cool, dewy blades of grass tickled the arches of Ocea's bare feet. She sucked in a sharp, trembling breath that smelled of wild mint, wet limestone, and crisp mountain snowmelt, pushing herself up on her palms…",
+                  "readingMinutes": 3,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/ocea-quest.jpg",
+                  "imageAlt": "Barefoot eighteen-year-old Ocea in her grey cotton t-shirt, crossbody tan satchel, and rolled-cuff blue jeans standing on a mossy cliff edge overlooking floating waterfall islands and a glowing crystal citadel under green and violet auroras.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 1,
@@ -43650,10 +43656,10 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-1-the-crystal-plains",
                   "date": "",
                   "location": "The Crystal Plains",
-                  "excerpt": "Morning broke across the Dream Kingdom not with a single rising sun, but with a choir of prismatic light refracting through miles of towering, translucent quartz monoliths. Ocea shielded her eyes with her…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
+                  "excerpt": "Morning broke across the Dream Kingdom not with a single blinding sun, but with a chorus of prismatic dawn light refracting through miles of towering, translucent turquoise quartz monoliths. Ocea shielded her…",
+                  "readingMinutes": 3,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c002-p001-crystal-plains.jpg",
+                  "imageAlt": "Cobblestone path winding across the twilight Crystal Plains past giant glowing turquoise quartz clusters, cascading waterfalls, and lantern-lit stone arches beneath green northern lights.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 2,
@@ -43665,10 +43671,10 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-2-sanctuary-village",
                   "date": "",
                   "location": "Sanctuary Village",
-                  "excerpt": "Stepping through the timber arch of Sanctuary Village felt like walking into the warmest town theme of an RPG after hours in the wilderness. The air smelled of fresh-baked hearth bread, roasted chestnuts, and…",
-                  "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
+                  "excerpt": "Stepping beneath the lantern-hung stone arch of Sanctuary Village felt like walking straight into the safest, warmest town theme Ocea had ever heard after a long night in the dark. Sweet woodsmoke, crusty hearth…",
+                  "readingMinutes": 4,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c002-p002-sanctuary-village.jpg",
+                  "imageAlt": "Twilight view of Sanctuary Village with warm lantern-lit half-timber cottages, an arched stone bridge over a crystal-lined stream, and the Crystal Sage's brass-domed observatory overlooking distant purple spires.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 2,
@@ -43679,11 +43685,11 @@
                   "title": "Part 3: The Crystal Sage",
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-3-the-crystal-sage",
                   "date": "",
-                  "location": "The Crystal Sage's Observatory",
-                  "excerpt": "The interior of the Crystal Sage's observatory looked like a cross between an medieval alchemist's tower and an electronics repair shop. Towering brass astrolabes and rotating quartz prisms shared workbench…",
-                  "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
+                  "location": "The Crystal Sage's Astral Observatory",
+                  "excerpt": "Inside the domed heights of the Astral Observatory, gothic stone arches met retro-futuristic arcane engineering in a symphony of humming brass and turquoise light. At the center of the inlaid star-compass floor…",
+                  "readingMinutes": 4,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c002-p003-astral-observatory.jpg",
+                  "imageAlt": "Interior of the Crystal Sage's domed Gothic astral observatory with a giant rotating golden brass armillary astrolabe, glowing rune tome on a stone lectern, and arched windows overlooking aurora-lit clouds.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 2,
@@ -43694,11 +43700,11 @@
                   "title": "Part 4: Half a Medallion",
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-4-half-a-medallion",
                   "date": "",
-                  "location": "The Crystal Sage's Observatory",
-                  "excerpt": "\"They always think the code is written in stone!\" the Crystal Sage laughed, practically dancing across the laboratory as he unlocked a heavy chest of polished star-metal. As he lifted the lid, a groovy…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
+                  "location": "The Observatory Vault & Starlight Cavern",
+                  "excerpt": "\"Everybody keeps telling this Kingdom the code is carved in stone!\" the Crystal Sage crowed, practically two-stepping across the candlelit vault floor as a sudden, infectious sixteen-bit funk-rock groove—all…",
+                  "readingMinutes": 4,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c002-p004-runebreaker-gauntlet.jpg",
+                  "imageAlt": "Candlelit stone sanctuary inside the Crystal Sage's vault where the golden-and-turquoise Runebreaker gauntlet rests on a carved altar flanked by glowing amber and cyan crystals.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 2,
@@ -43710,8 +43716,8 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-5-sanctuary-inn",
                   "date": "",
                   "location": "Sanctuary Inn",
-                  "excerpt": "That evening, the innkeeper of the Sanctuary Inn refused to accept a single coin for the corner room under the eaves, insisting that anyone brave enough to walk toward the Obsidian Spire deserved the softest…",
-                  "readingMinutes": 2,
+                  "excerpt": "Downstairs in the cedar-beamed common room of the Sanctuary Inn, a solo wooden flute and fingerpicked acoustic guitar wove a slow, tender sixteen-bit lullaby that drifted up through the warm oak floorboards—the…",
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
@@ -43723,74 +43729,74 @@
             },
             {
               "chapNum": 3,
-              "title": "Chapter 3: The Analog Jammer – 30th Day of the Last Frost, Year 404 EC",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec",
+              "title": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec",
               "partCount": 7,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: Glitch Phantoms",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-1-glitch-phantoms",
+                  "title": "Part 1: The Sky-Waterfall Isles",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-1-the-sky-waterfall-isles",
                   "date": "",
-                  "location": "The Jagged Wastes",
-                  "excerpt": "Five miles north of Sanctuary Village, the singing turquoise quartz of the plains abruptly gave way to the Jagged Wastes—a scarred expanse of grey basalt and exposed copper cabling where the Grand Wizard's…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
+                  "location": "The Sky-Waterfall Isles",
+                  "excerpt": "Cool turquoise mist sprayed upward across Ocea's bare ankles as she stood on the broken stone threshold of the Sky-Gate five hundred feet above Sanctuary Village. Ahead of her, there was no mountain road—only…",
+                  "readingMinutes": 3,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c003-p001-sky-waterfall-isles.jpg",
+                  "imageAlt": "Barefoot Ocea in her grey cotton t-shirt, crossbody satchel, and rolled-cuff blue jeans leaping across glowing golden pixel stepping-stones between mossy floating sky-islands and turquoise waterfalls beneath green and violet northern lights.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Analog Jammer – 30th Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Iron Sentinels",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-2-the-iron-sentinels",
+                  "title": "Part 2: Glitch Phantoms of the Jagged Wastes",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-2-glitch-phantoms-of-the-jagged-wastes",
                   "date": "",
-                  "location": "Outer Perimeter of the Obsidian Spire",
-                  "excerpt": "CLANG. CLANG. CLANG. The ground vibrated beneath Ocea's bare soles with the rigid, mechanical cadence of a marching drum machine. Guarding the sunken subterranean service grate at the base of the Obsidian Spire…",
-                  "readingMinutes": 2,
+                  "location": "The Jagged Wireframe Wastes",
+                  "excerpt": "Five miles north of the Sky-Waterfall cliffs, the singing turquoise quartz and emerald moss of the highlands stopped as abruptly as if someone had drawn a ruler across the map and pressed Delete. Before Ocea…",
+                  "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Analog Jammer – 30th Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 3,
-                  "title": "Part 3: Tay's Theme (The Hollow Apprentice)",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-3-tay-s-theme-the-hollow-apprentice",
+                  "title": "Part 3: The Clockwork Causeway",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-3-the-clockwork-causeway",
                   "date": "",
-                  "location": "The Subterranean Basement Closet",
-                  "excerpt": "Inside the windowless stone box that served as his quarters, Tay sat on the edge of the narrow wooden cot, staring without blinking at the cracked glass screen of a gutted scrying terminal on the floor. Beneath…",
+                  "location": "The Clockwork Causeway",
+                  "excerpt": "Every stone arch of the Clockwork Causeway shuddered in time with a thirty-foot bronze clock-wheel grinding steadily above a river of liquid golden mana. Standing inside the western purple-rune archway where the…",
                   "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c003-p003-clockwork-causeway.jpg",
+                  "imageAlt": "Vast subterranean-and-gorge viaduct of giant interlocking bronze clockwork gears, arched stone bridges, glowing purple rune portals, and a river of golden molten mana far below.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Analog Jammer – 30th Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 4,
-                  "title": "Part 4: The Grand Decree",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-4-the-grand-decree",
+                  "title": "Part 4: The Iron Sentinels",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-4-the-iron-sentinels",
                   "date": "",
-                  "location": "High Altar of the Obsidian Spire",
-                  "excerpt": "High atop the vaulted pinnacle of the Obsidian Spire, the Grand Wizard stood before the Great Directory—a towering, thirty-foot wall of suspended purple runes and cascading hexadecimal crystal matrices that…",
-                  "readingMinutes": 3,
+                  "location": "Outer Perimeter of the Obsidian Spire",
+                  "excerpt": "CLANG. CLANG. CLANG. Every flagstone across the outer perimeter courtyard vibrated beneath Ocea's bare soles with the rigid, unforgiving cadence of an industrial drum machine. Directly ahead, sunken into an…",
+                  "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Analog Jammer – 30th Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 5,
                   "title": "Part 5: Golden Data",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-5-golden-data",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-5-golden-data",
                   "date": "",
                   "location": "The Subterranean Basement Closet",
                   "excerpt": "Ocea shifted her weight on the unforgiving wooden slats of the tiny cot, her shoulder pressing against the rough, heavy fabric of Tay's drab grey tunic. The basement closet was a windowless, suffocating box…",
@@ -43800,12 +43806,12 @@
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Analog Jammer – 30th Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 6,
                   "title": "Part 6: The Sabotaged Scroll",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-6-the-sabotaged-scroll",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-6-the-sabotaged-scroll",
                   "date": "",
                   "location": "The Subterranean Basement Closet",
                   "excerpt": "Ocea clamped her hands over her mouth, her knees pressed hard against her chest behind the cracked beige casing of the scrying terminal. The heavy oak door didn't just open; it exploded inward, the iron hinges…",
@@ -43815,12 +43821,12 @@
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Analog Jammer – 30th Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 7,
                   "title": "Part 7: Fractures in the Armor",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-7-fractures-in-the-armor",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-7-fractures-in-the-armor",
                   "date": "",
                   "location": "The Subterranean Basement Closet",
                   "excerpt": "The tiny wooden cot creaked in protest as they both climbed onto the thin, lumpy mattress. It was impossibly cramped, significantly narrower than the cozy sofa bed they used to share back home in 1992 when…",
@@ -43830,7 +43836,7 @@
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Analog Jammer – 30th Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
                 }
               ]
             },
@@ -44078,12 +44084,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 2.1,
-        "storyPages": 116,
+        "readingHours": 2.4,
+        "storyPages": 133,
         "eraCount": 4,
-        "chapterCount": 9,
-        "partCount": 14,
-        "illustrationCount": 20
+        "chapterCount": 11,
+        "partCount": 17,
+        "illustrationCount": 23
       },
       "dateSpan": "1998–2001",
       "debutDate": "1998-07-12",
@@ -44110,6 +44116,12 @@
           "subtitle": "April 25 – May 11, 2000 — Statewide Rankings, Federal STEM Grants, the $14,000 Counteroffer, and Toby's Unmovable Rule",
           "date": "2000-05-11",
           "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-ocean-lakes-panicked"
+        },
+        {
+          "title": "The $42,151 Rooftop Flagpole: How Real 1994 Microfilm History Armed Toby Mercer's Final Argument",
+          "subtitle": "July 1994 – May 11, 2000 — Pyramid Skylights, Photocell Winches, Dam Neck Winds, $3,000 Bucket Cranes, and Virginia Beach's $12.1 Million Fiscal Scandal",
+          "date": "2000-05-11",
+          "url": "https://backstage.raggiesoft.com/books/samantha/the-forty-two-thousand-dollar-flagpole-truth-stranger-than-fiction"
         },
         {
           "title": "Zero-Fulcrum Torque: The Structural Physics & Psychological Geometry of Abbey's 2x4 Snap",
@@ -44254,7 +44266,7 @@
           "eraNum": 2,
           "title": "Book 2: Toby’s 8th Grade Year",
           "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year",
-          "wordCount": 9591,
+          "wordCount": 9600,
           "illustrationCount": 6,
           "dateSpan": "2000-04-25 to 2000-05-11",
           "locations": [
@@ -44376,11 +44388,14 @@
           "eraNum": 3,
           "title": "Book 3: The Environmental Doctrine",
           "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
-          "wordCount": 2265,
-          "illustrationCount": 1,
-          "dateSpan": "2000-07-11",
+          "wordCount": 6968,
+          "illustrationCount": 4,
+          "dateSpan": "2000-07-11 to 2000-08-03",
           "locations": [
-            "Virginia Beach, VA (Galaxy Fitness)"
+            "Virginia Beach, VA (Galaxy Fitness)",
+            "Virginia Beach, VA (Grandmother Eleanor's House)",
+            "Northwood High School, Virginia Beach, VA (Fine Arts Loading Bay)",
+            "Northwood High School, Virginia Beach, VA (Band Room)"
           ],
           "chapters": [
             {
@@ -44403,6 +44418,67 @@
                   "eraTitle": "Book 3: The Environmental Doctrine",
                   "chapNum": 1,
                   "chapTitle": "Chapter 1: The Cosmic Collapse (Tuesday, July 11, 2000)"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Chapter 2: The Sixty-Day Finding (Thursday, July 13, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Sixty-Day Finding",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000/the-sixty-day-finding",
+                  "date": "2000-07-13",
+                  "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
+                  "excerpt": "The brass letter slot beside the front door clattered twice, dropping two thick white envelopes onto the foyer mat. Forty-eight hours after the strobe klaxon at Galaxy Fitness had thrown me out of my chair onto…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c002-p001-sixty-day-vdoe-finding.jpg",
+                  "imageAlt": "Around the sunlit Rueger Street dining table, silver-haired Grandmother Eleanor Whitmore holds a multi-page Virginia Department of Education Letter of Findings beside a highlighted Northwood High School schedule while fourteen-year-old Toby Mercer sits in his wheelchair beside Samantha, flanked by six-foot-four twins Abbey and Sarah Callahan.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Environmental Doctrine",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: The Sixty-Day Finding (Thursday, July 13, 2000)"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 3: Ten Feet of Quiet Air (July 18 – August 3, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: The Open Loading Bay & Three Clicks on the Ratchet",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000/part-1-the-open-loading-bay-three-clicks-on-the-ratchet",
+                  "date": "2000-07-18",
+                  "location": "Northwood High School, Virginia Beach, VA (Fine Arts Loading Bay)",
+                  "excerpt": "Both steel loading-bay doors at the back of Northwood High School's Fine Arts wing stood propped wide open against rubber wedges, letting a rectangle of bright July sunlight spill six feet across the flat…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c003-p002-panoff-terray-ten-foot-buffer.jpg",
+                  "imageAlt": "Inside the sunlit Northwood High School band room with the wide rear loading-bay double doors propped open to green summer grass, fourteen-year-old Toby Mercer sits calmly in his manual wheelchair behind a lowered silver concert vibraphone holding yarn mallets beside sixteen-year-old Samantha at the copper timpani while Band Director Mr. Steven Panoff checks a conductor's score ten feet back and Assistant Director Mr. David Terray jots a quiet note by the equipment rack.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Environmental Doctrine",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Ten Feet of Quiet Air (July 18 – August 3, 2000)"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Measure Twelve & Nothing Special",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000/part-2-measure-twelve-nothing-special",
+                  "date": "2000-08-03",
+                  "location": "Northwood High School, Virginia Beach, VA (Band Room)",
+                  "excerpt": "By our third visit—ten days before Freshman Percussion Pre-Camp—Abbey and Sarah didn't even leave the engine idling at the curb. They parked beneath the willow oak with the windows down and a thick kinesiology…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c003-p002-panoff-terray-ten-foot-buffer.jpg",
+                  "imageAlt": "Inside the sunlit Northwood High School band room with the wide rear loading-bay double doors propped open to green summer grass, fourteen-year-old Toby Mercer sits calmly in his manual wheelchair behind a lowered silver concert vibraphone holding yarn mallets beside sixteen-year-old Samantha at the copper timpani while Band Director Mr. Steven Panoff checks a conductor's score ten feet back and Assistant Director Mr. David Terray jots a quiet note by the equipment rack.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Environmental Doctrine",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Ten Feet of Quiet Air (July 18 – August 3, 2000)"
                 }
               ]
             }
@@ -47087,7 +47163,7 @@
           "year": "1992",
           "kind": "Series Debut Era",
           "title": "Runebreaker: The Dream Kingdom — Era 1: The Era of the Crystal",
-          "summary": "Ocea tucked her bare feet underneath her faded denim jeans on the soft, worn living room carpet, leaning her shoulder against Tay's arm as the sixteen-bit fanfare of Super Pixel Plumbers chimed from the speakers…",
+          "summary": "\"Watch the wind-up on the third moving platform,\" Tay murmured, his right thumb hovering half a millimeter over the crimson jump button on Player One's grey plastic controller. \"Wait for the bass note to drop…",
           "internalHref": "/books/runebreaker",
           "externalUrl": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal",
           "externalLabel": "Read Opening Era",
@@ -47805,7 +47881,7 @@
           "year": "2000",
           "kind": "Later Storyline Era",
           "title": "Samantha — Book 3: The Environmental Doctrine",
-          "summary": "1 chapters set across Virginia Beach, VA (Galaxy Fitness)",
+          "summary": "3 chapters set across Virginia Beach, VA (Galaxy Fitness), Virginia Beach, VA (Grandmother Eleanor's House), Northwood High School, Virginia Beach, VA (Fine Arts Loading Bay)",
           "internalHref": "/books/samantha",
           "externalUrl": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
           "externalLabel": "Open Era in Book Reader",
@@ -50049,8 +50125,8 @@
         "href": "/books/runebreaker",
         "externalUrl": "https://books.raggiesoft.com/runebreaker",
         "externalLabel": "Open in Book Reader",
-        "summary": "Ocea tucked her bare feet underneath her faded denim jeans on the soft, worn living room carpet, leaning her shoulder against Tay's arm as the sixteen-bit fanfare of Super Pixel Plumbers chimed from the speakers…",
-        "subtitle": "Short Fiction • 2 Eras"
+        "summary": "\"Watch the wind-up on the third moving platform,\" Tay murmured, his right thumb hovering half a millimeter over the crimson jump button on Player One's grey plastic controller. \"Wait for the bass note to drop…",
+        "subtitle": "Novella • 2 Eras"
       },
       {
         "id": "book:samantha",
