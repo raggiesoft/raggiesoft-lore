@@ -44078,12 +44078,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 1.9,
-        "storyPages": 105,
+        "readingHours": 2.1,
+        "storyPages": 116,
         "eraCount": 4,
         "chapterCount": 9,
-        "partCount": 13,
-        "illustrationCount": 18
+        "partCount": 14,
+        "illustrationCount": 20
       },
       "dateSpan": "1998–2001",
       "debutDate": "1998-07-12",
@@ -44104,6 +44104,12 @@
           "subtitle": "July 13, 1998 – August 13, 2001 — Inside the Overnight Extraction Relay, the Living-Room Fortress, Fairlawn Pool & Band Camp",
           "date": "1998-07-13",
           "url": "https://backstage.raggiesoft.com/books/samantha/nine-hours-east-extraction-shifts-and-sanctuary-protocols"
+        },
+        {
+          "title": "Number One of 76,400: Why Virginia Beach Central Office Was Desperate for Toby Mercer — And Why Only Samantha Mattered",
+          "subtitle": "April 25 – May 11, 2000 — Statewide Rankings, Federal STEM Grants, the $14,000 Counteroffer, and Toby's Unmovable Rule",
+          "date": "2000-05-11",
+          "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-ocean-lakes-panicked"
         },
         {
           "title": "Zero-Fulcrum Torque: The Structural Physics & Psychological Geometry of Abbey's 2x4 Snap",
@@ -44248,8 +44254,8 @@
           "eraNum": 2,
           "title": "Book 2: Toby’s 8th Grade Year",
           "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year",
-          "wordCount": 6698,
-          "illustrationCount": 4,
+          "wordCount": 9579,
+          "illustrationCount": 6,
           "dateSpan": "2000-04-25 to 2000-05-11",
           "locations": [
             "Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House)",
@@ -44270,7 +44276,7 @@
                   "date": "2000-04-25",
                   "location": "Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House)",
                   "excerpt": "The intercom speaker mounted high on the cinderblock wall crackled. I felt the sharp burst of static in my teeth a split second before the administrative voice actually spoke. \"Pardon the interruption. Will…",
-                  "readingMinutes": 11,
+                  "readingMinutes": 12,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c001-p001-morrison-dismissal-phalanx.jpg",
                   "imageAlt": "Outside the brick main entrance doors of Morrison Middle School during a sunny Spring 2000 afternoon dismissal, eighth-grade students with backpacks part respectfully on both sides of the concrete walkway as six-foot-four identical twins Abbey and Sarah Callahan guide fourteen-year-old Toby Mercer's manual wheelchair.",
                   "eraNum": 2,
@@ -44292,7 +44298,7 @@
                   "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-28-2000/the-intent-to-enroll",
                   "date": "2000-04-28",
                   "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
-                  "excerpt": "Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held a small stack of Friday mail, dominated entirely by a thick…",
+                  "excerpt": "Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held the afternoon mail, dominated entirely by a rigid, oversized…",
                   "readingMinutes": 4,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c002-p001-intent-to-enroll-no.jpg",
                   "imageAlt": "Around the sunlit wooden kitchen table in Virginia Beach, silver-haired Grandmother Eleanor Whitmore marks NO on the district Intent to Enroll form with her fountain pen beside a manila envelope and brochure while Toby sits in his wheelchair behind his lap-tray speech board with Samantha's hand on his shoulder, flanked by towering twins Abbey and Sarah Callahan.",
@@ -44305,14 +44311,14 @@
             },
             {
               "chapNum": 3,
-              "title": "Chapter 3: The Bureaucratic Disbelief (Wednesday, May 3, 2000)",
-              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000",
-              "partCount": 1,
+              "title": "Chapter 3: The Bureaucratic Disbelief (May 3–5, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-may-3-5-2000",
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "The Bureaucratic Disbelief",
-                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000/the-bureaucratic-disbelief",
+                  "title": "Part 1: The Bureaucratic Disbelief",
+                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-may-3-5-2000/part-1-the-bureaucratic-disbelief",
                   "date": "2000-05-03",
                   "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
                   "excerpt": "The wall-mounted telephone in the kitchen rang, shattering the mid-morning quiet of the house. Abbey, who was at the counter prepping a massive caloric meal for herself and Sarah, wiped her hands on a towel and…",
@@ -44322,7 +44328,22 @@
                   "eraNum": 2,
                   "eraTitle": "Book 2: Toby’s 8th Grade Year",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Bureaucratic Disbelief (Wednesday, May 3, 2000)"
+                  "chapTitle": "Chapter 3: The Bureaucratic Disbelief (May 3–5, 2000)"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Certified Counteroffer",
+                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-may-3-5-2000/part-2-the-certified-counteroffer",
+                  "date": "2000-05-05",
+                  "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
+                  "excerpt": "Two sharp raps against the storm door brought Abbey and Sarah into the foyer before the brass knocker even settled. Through the narrow sidelight window beside the deadbolt, a uniformed postal carrier stood on…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c003-p002-certified-counteroffer-samantha.jpg",
+                  "imageAlt": "In the warm bedside-lamp glow of their bedroom on a rainy May evening, fourteen-year-old Toby Mercer sits propped against headboard pillows on a blue-and-cream patchwork quilt tapping his angled speech board with calm certainty while sixteen-year-old Samantha sits cross-legged beside her open marching-band percussion binder, wiping a relieved tear behind her glasses with a warm half-smile.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: Toby’s 8th Grade Year",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: The Bureaucratic Disbelief (May 3–5, 2000)"
                 }
               ]
             },
@@ -44339,9 +44360,9 @@
                   "date": "2000-05-11",
                   "location": "Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)",
                   "excerpt": "The final bell had rung twenty minutes ago. The chaotic tide of eighth graders had already washed out of the building, leaving the main lobby of Morrison Middle School echoing and mostly empty. I sat in my…",
-                  "readingMinutes": 11,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-morrison-conference-flagpole.jpg",
-                  "imageAlt": "Inside a cinderblock conference room at Morrison Middle School, fourteen-year-old Toby Mercer sits in his wheelchair tapping his lap-tray speech board across the laminate table from three speechless school-district administrators in suits while Grandmother Eleanor Whitmore, Samantha, and six-foot-four twins Abbey and Sarah Callahan stand behind him in an unbroken five-person phalanx.",
+                  "readingMinutes": 14,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
+                  "imageAlt": "Inside Morrison Middle School's windowless cinderblock conference room at 3:39 PM, flustered school-district director Dr. Richard Wallace leans earnestly across a scarred laminate table spread with Ocean Lakes recruitment folders toward fourteen-year-old Toby Mercer in his manual wheelchair while Toby calmly taps his speech board beside Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.",
                   "eraNum": 2,
                   "eraTitle": "Book 2: Toby’s 8th Grade Year",
                   "chapNum": 4,
