@@ -43980,9 +43980,9 @@
       "tocUrl": "https://books.raggiesoft.com/samantha/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle",
       "stats": {
-        "scaleLabel": "Novella",
+        "scaleLabel": "Compact Novel",
         "readingHours": 2.7,
-        "storyPages": 145,
+        "storyPages": 146,
         "eraCount": 4,
         "chapterCount": 12,
         "partCount": 19,
@@ -44291,7 +44291,7 @@
           "eraNum": 3,
           "title": "Book 3: The Environmental Doctrine",
           "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
-          "wordCount": 10231,
+          "wordCount": 10607,
           "illustrationCount": 6,
           "dateSpan": "2000-07-11 to 2000-08-03",
           "locations": [
@@ -44376,9 +44376,9 @@
                   "date": "2000-07-15",
                   "location": "Virginia Beach, VA (1977 Fairlawn Recreation Center, Marlborough Drive)",
                   "excerpt": "The right front tire of Abbey's sedan dipped through an honest, weathered pothole at five miles an hour as we turned off Marlborough Drive into the parking lot of the Fairlawn Recreation Center, rocking me…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c003-p001-fairlawn-pool-zero-gravity.jpg",
-                  "imageAlt": "Inside the warm, sunlit 1977 Fairlawn Recreation Center indoor natatorium with its reddish-brown quarry-tile deck, elevated aluminum bleachers, and two-tier Marlborough Drive windows, fourteen-year-old Toby Mercer in a modest royal-blue swim shirt and navy trunks floats peacefully on his back in the shallow end supported by Samantha in a plum athletic one-piece while six-foot-four Abbey and Sarah stand guard on either side.",
+                  "imageAlt": "Inside the sunlit 1977 Fairlawn Recreation Center indoor natatorium—with colorful towels draped along the two-tier window railings, four roped daytime lap lanes on the right beneath the main elevated lifeguard stand, and lively open swim on the left below the third-floor bleachers—fourteen-year-old Toby Mercer floats peacefully on his back in the three-foot-six shallow end beside the white drop-in stairway, supported by Samantha in a plum athletic one-piece between Abbey and Sarah.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Environmental Doctrine",
                   "chapNum": 3,
@@ -50080,7 +50080,7 @@
         "externalUrl": "https://books.raggiesoft.com/samantha",
         "externalLabel": "Open in Book Reader",
         "summary": "The suffocating heat of the car was absolute. I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant, vibrating state of terror. In the front seats, Richard and…",
-        "subtitle": "Novella • 4 Eras"
+        "subtitle": "Compact Novel • 4 Eras"
       },
       {
         "id": "book:stardust-engine",
