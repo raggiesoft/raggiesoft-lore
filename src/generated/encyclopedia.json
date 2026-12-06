@@ -7082,7 +7082,7 @@
       "debutDate": "1990-06-16",
       "debutLocation": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p001-childhood-farm-ramp.jpg",
-      "appearanceCount": 77,
+      "appearanceCount": 80,
       "bandSlugs": [],
       "placeSlugs": [
         "roosevelt-rehabilitation-center"
@@ -7286,10 +7286,16 @@
               "location": "Sherry’s Farmhouse, Shenandoah Valley, Virginia"
             },
             {
-              "title": "Part 4: The Morning Report & The Pivot",
-              "url": "https://books.raggiesoft.com/nichole/college-tours/the-institution/part-4-the-morning-report-the-pivot",
+              "title": "Part 4: The Morning Report & Sherry's Table",
+              "url": "https://books.raggiesoft.com/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table",
               "date": "2003-06-28",
               "location": "Sherry’s Farmhouse, Shenandoah Valley, Virginia"
+            },
+            {
+              "title": "Part 5: The Drive East & The Putney Prospectus",
+              "url": "https://books.raggiesoft.com/nichole/college-tours/the-institution/part-5-the-drive-east-the-putney-prospectus",
+              "date": "2003-06-28",
+              "location": "Interstate 64 East to Virginia Beach, Virginia"
             },
             {
               "title": "Part 1: The Thirteen-Hour Problem & The Tower of Words",
@@ -7346,14 +7352,20 @@
               "location": "Merritt Parkway, Connecticut to Aunt Carol’s House, New Jersey"
             },
             {
-              "title": "Part 2: The Juggernaut & The Ocean State Option",
-              "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-the-ocean-state-option",
+              "title": "Part 2: The Juggernaut & Aunt Carol's Offer",
+              "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer",
               "date": "2003-07-05",
               "location": "Raritan State University & Route 18 Diner, New Brunswick, New Jersey"
             },
             {
-              "title": "Part 3: The Ocean State Arrival",
-              "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-3-the-ocean-state-arrival",
+              "title": "Part 3: The Napkin Math & The Ocean State Option",
+              "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-3-the-napkin-math-the-ocean-state-option",
+              "date": "2003-07-05",
+              "location": "Route 18 Diner, New Brunswick, New Jersey"
+            },
+            {
+              "title": "Part 4: The Ocean State Arrival",
+              "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-4-the-ocean-state-arrival",
               "date": "2003-07-05",
               "location": "Interstate 95 North to Aquidneck Island, Rhode Island"
             },
@@ -7436,9 +7448,15 @@
               "location": "Office of Disability Services, Braxton State University, Braxton, Rhode Island"
             },
             {
-              "title": "Part 2: The Bridge Fund & The Zero-Barrier Routine",
-              "url": "https://books.raggiesoft.com/nichole/the-gap-year/the-commuter-protocol/part-2-the-bridge-fund-the-zero-barrier-routine",
+              "title": "Part 2: The Triple Crown & The Bridge Fund",
+              "url": "https://books.raggiesoft.com/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund",
               "date": "2004-03-18",
+              "location": "The Fortress, West Main Road, Portsmouth, Rhode Island"
+            },
+            {
+              "title": "Part 3: The Foundry & The Zero-Barrier Routine",
+              "url": "https://books.raggiesoft.com/nichole/the-gap-year/the-commuter-protocol/part-3-the-foundry-the-zero-barrier-routine",
+              "date": "2004-03-19",
               "location": "Portsmouth & Unit 404, The Foundry Lofts, Braxton, Rhode Island"
             },
             {
@@ -7595,7 +7613,7 @@
               "title": "The Incorporation & The Tablet Revolution",
               "url": "https://books.raggiesoft.com/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution",
               "date": "2010-04-03",
-              "location": "Bennett Dynamics Home Office, Unit 404, The Foundry Lofts, Braxton, Rhode Island"
+              "location": "Bennett Dynamics Home Office, Rhode Island"
             }
           ]
         },
@@ -30645,17 +30663,17 @@
       "debutIntro": "The white rails flickered past the van window like a picket drumbeat—flash, green, flash, green—under a tunnel of oak branches so wide their leaves brushed the roof rack. Five-year-old Nichole pressed her cheek…",
       "debutSettingNote": "Opens in Early Childhood & Elementary School (1990-06-16) in Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
       "shortDescription": "The white rails flickered past the van window like a picket drumbeat—flash, green, flash, green—under a tunnel of oak branches so wide their leaves…",
-      "fullSeriesSynopsis": "Discover the extraordinary life and mind of Nichole Bennett in this sweeping narrative. From the salty air of Newport to the high-stakes world of technological innovation, Nichole chronicles the creation of the revolutionary Bennett Machine and the unbreakable, defining bond she shares with her brother Patrick. It is a story of genius, family, and leaving a lasting legacy.",
+      "fullSeriesSynopsis": "A sixty-eight-year Story Crossroads interactive novel chronicling fraternal twins Nichole and Patrick Bennett—the indivisible two-person operating unit known as the Bennett Machine. Across every single route on the map, Patrick and Nichole never separate: from childhood summers on Sherry and Aunt Carol's Shenandoah Valley farm to five life-shaping Crossroads combining full regional life horizons (Shenandoah Valley University on the Annex farm, Virginia Dominion University from Delaney Street, or Aunt Carol's step-free Raritan State condo) with Rhode Island diamond reconvergences (thirty-eight lively years in Uncle Mark's Portsmouth Fortress and turning Patrick's 1995 cutting-board keyboard into the global Cornerstone Voice tablet app).",
       "bookReaderUrl": "https://books.raggiesoft.com/nichole",
       "tocUrl": "https://books.raggiesoft.com/nichole/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp",
       "stats": {
-        "scaleLabel": "Epic Novel",
-        "readingHours": 12.8,
-        "storyPages": 701,
+        "scaleLabel": "Multi-Volume Omnibus",
+        "readingHours": 13.4,
+        "storyPages": 730,
         "eraCount": 14,
-        "chapterCount": 39,
-        "partCount": 77,
+        "chapterCount": 52,
+        "partCount": 94,
         "illustrationCount": 34
       },
       "dateSpan": "1990–2058",
@@ -31204,7 +31222,7 @@
           "eraNum": 6,
           "title": "College Tours",
           "url": "https://books.raggiesoft.com/nichole/college-tours",
-          "wordCount": 69149,
+          "wordCount": 69923,
           "illustrationCount": 10,
           "dateSpan": "2003-06-21 to 2003-11-18",
           "locations": [
@@ -31212,7 +31230,7 @@
             "Roosevelt Rehabilitation Center, Fishersville, Virginia",
             "Roosevelt Rehabilitation Center & Shenandoah Valley Farmhouse, Fishersville, Virginia",
             "Sherry’s Farmhouse, Shenandoah Valley, Virginia",
-            "Delaney Street & Virginia Dominion University, Norfolk, Virginia"
+            "Interstate 64 East to Virginia Beach, Virginia"
           ],
           "chapters": [
             {
@@ -31242,7 +31260,7 @@
               "chapNum": 2,
               "title": "The Institution",
               "url": "https://books.raggiesoft.com/nichole/college-tours/the-institution",
-              "partCount": 4,
+              "partCount": 5,
               "parts": [
                 {
                   "partNum": 1,
@@ -31291,14 +31309,29 @@
                 },
                 {
                   "partNum": 4,
-                  "title": "Part 4: The Morning Report & The Pivot",
-                  "url": "https://books.raggiesoft.com/nichole/college-tours/the-institution/part-4-the-morning-report-the-pivot",
+                  "title": "Part 4: The Morning Report & Sherry's Table",
+                  "url": "https://books.raggiesoft.com/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table",
                   "date": "2003-06-28",
                   "location": "Sherry’s Farmhouse, Shenandoah Valley, Virginia",
                   "excerpt": "The sun was already high, cutting through the sheer curtains and warming the dust motes dancing in the air. Sherry came down the stairs first, tying the sash of her robe. She moved quietly, intending to check on…",
-                  "readingMinutes": 7,
+                  "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e006-c002-p004-farmhouse-barnaby-watch.jpg",
                   "imageAlt": "Golden morning sunbeams cutting across Sherry’s Shenandoah farmhouse living room as exhausted Nichole and Patrick sleep curled safely under a patchwork quilt on the pull-out sofa bed while Barnaby the fluffy orange cat stands sentry on the armrest beside Nichole’s purple manual wheelchair.",
+                  "eraNum": 6,
+                  "eraTitle": "College Tours",
+                  "chapNum": 2,
+                  "chapTitle": "The Institution"
+                },
+                {
+                  "partNum": 5,
+                  "title": "Part 5: The Drive East & The Putney Prospectus",
+                  "url": "https://books.raggiesoft.com/nichole/college-tours/the-institution/part-5-the-drive-east-the-putney-prospectus",
+                  "date": "2003-06-28",
+                  "location": "Interstate 64 East to Virginia Beach, Virginia",
+                  "excerpt": "Patrick stared out the screen window at the pasture for a long ten seconds, genuinely tempted by the clean Valley math, before looking back at Sherry with a crooked, grateful smile. \"Don't think I'm not keeping…",
+                  "readingMinutes": 5,
+                  "image": null,
+                  "imageAlt": "",
                   "eraNum": 6,
                   "eraTitle": "College Tours",
                   "chapNum": 2,
@@ -31454,7 +31487,7 @@
               "chapNum": 6,
               "title": "An Ocean of an Idea",
               "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea",
-              "partCount": 3,
+              "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
@@ -31473,12 +31506,12 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Juggernaut & The Ocean State Option",
-                  "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-the-ocean-state-option",
+                  "title": "Part 2: The Juggernaut & Aunt Carol's Offer",
+                  "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-aunt-carol-s-offer",
                   "date": "2003-07-05",
                   "location": "Raritan State University & Route 18 Diner, New Brunswick, New Jersey",
                   "excerpt": "The fog of the previous day had burned off, leaving behind a brilliant, sunny Saturday. Nichole sat in the purple Titan AeroMotion outside the Raritan State University Welcome Center, soaking in the July heat…",
-                  "readingMinutes": 13,
+                  "readingMinutes": 7,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 6,
@@ -31488,8 +31521,23 @@
                 },
                 {
                   "partNum": 3,
-                  "title": "Part 3: The Ocean State Arrival",
-                  "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-3-the-ocean-state-arrival",
+                  "title": "Part 3: The Napkin Math & The Ocean State Option",
+                  "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-3-the-napkin-math-the-ocean-state-option",
+                  "date": "2003-07-05",
+                  "location": "Route 18 Diner, New Brunswick, New Jersey",
+                  "excerpt": "\"Because of the logistics,\" Patrick said softly. Everyone looked at Patrick. He was staring at the napkin. \"I looked at the schedule on the wall at the bus shelter during the tour,\" Patrick said. \"If you ended…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 6,
+                  "eraTitle": "College Tours",
+                  "chapNum": 6,
+                  "chapTitle": "An Ocean of an Idea"
+                },
+                {
+                  "partNum": 4,
+                  "title": "Part 4: The Ocean State Arrival",
+                  "url": "https://books.raggiesoft.com/nichole/college-tours/an-ocean-of-an-idea/part-4-the-ocean-state-arrival",
                   "date": "2003-07-05",
                   "location": "Interstate 95 North to Aquidneck Island, Rhode Island",
                   "excerpt": "The drive up I-95 from New Jersey was a blur of exhaustion and sudden, renewed adrenaline. They crossed the state line from Connecticut into Rhode Island as the sun was setting, the sky bruising a deep purple…",
@@ -31653,7 +31701,7 @@
           "eraNum": 7,
           "title": "The Gap Year",
           "url": "https://books.raggiesoft.com/nichole/the-gap-year",
-          "wordCount": 24291,
+          "wordCount": 23981,
           "illustrationCount": 3,
           "dateSpan": "2003-12-15 to 2004-08-14",
           "locations": [
@@ -31721,7 +31769,7 @@
               "chapNum": 2,
               "title": "The Commuter Protocol",
               "url": "https://books.raggiesoft.com/nichole/the-gap-year/the-commuter-protocol",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -31740,12 +31788,27 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Bridge Fund & The Zero-Barrier Routine",
-                  "url": "https://books.raggiesoft.com/nichole/the-gap-year/the-commuter-protocol/part-2-the-bridge-fund-the-zero-barrier-routine",
+                  "title": "Part 2: The Triple Crown & The Bridge Fund",
+                  "url": "https://books.raggiesoft.com/nichole/the-gap-year/the-commuter-protocol/part-2-the-triple-crown-the-bridge-fund",
                   "date": "2004-03-18",
-                  "location": "Portsmouth & Unit 404, The Foundry Lofts, Braxton, Rhode Island",
+                  "location": "The Fortress, West Main Road, Portsmouth, Rhode Island",
                   "excerpt": "The mail arrived at 4:00 PM. By 4:30 PM, the kitchen table at the Fortress was covered in confetti, and Uncle Mark was pouring sparkling cider into everyone's glasses. Sitting in the center of the table were not…",
-                  "readingMinutes": 15,
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 7,
+                  "eraTitle": "The Gap Year",
+                  "chapNum": 2,
+                  "chapTitle": "The Commuter Protocol"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Foundry & The Zero-Barrier Routine",
+                  "url": "https://books.raggiesoft.com/nichole/the-gap-year/the-commuter-protocol/part-3-the-foundry-the-zero-barrier-routine",
+                  "date": "2004-03-19",
+                  "location": "Portsmouth & Unit 404, The Foundry Lofts, Braxton, Rhode Island",
+                  "excerpt": "Nichole looked at Uncle Mark with deep affection, then tapped her screen toward the glossy brick mill brochure: Call. The. Landlord. Underground. Grid. First. \"Nine months of rent, paid in full,\" Patrick nodded…",
+                  "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e007-c002-p002-foundry-garage-carry.jpg",
                   "imageAlt": "Inside the sheltered red-brick parking garage of The Foundry Lofts on a snowy late-winter day, Patrick carries Nichole in his arms from their open silver commercial van toward her purple manual wheelchair with a plaid wool blanket draped over its backrest.",
                   "eraNum": 7,
@@ -32171,7 +32234,7 @@
           "eraNum": 10,
           "title": "Braxton Senior Year",
           "url": "https://books.raggiesoft.com/nichole/braxton-senior-year",
-          "wordCount": 2029,
+          "wordCount": 2026,
           "illustrationCount": 1,
           "dateSpan": "2008-05-17",
           "locations": [
@@ -32207,11 +32270,11 @@
           "eraNum": 11,
           "title": "Bennett Dynamics",
           "url": "https://books.raggiesoft.com/nichole/bennett-dynamics",
-          "wordCount": 882,
+          "wordCount": 943,
           "illustrationCount": 1,
           "dateSpan": "2010-04-03",
           "locations": [
-            "Bennett Dynamics Home Office, Unit 404, The Foundry Lofts, Braxton, Rhode Island"
+            "Bennett Dynamics Home Office, Rhode Island"
           ],
           "chapters": [
             {
@@ -32225,7 +32288,7 @@
                   "title": "The Incorporation & The Tablet Revolution",
                   "url": "https://books.raggiesoft.com/nichole/bennett-dynamics/an-idea/the-incorporation-the-tablet-revolution",
                   "date": "2010-04-03",
-                  "location": "Bennett Dynamics Home Office, Unit 404, The Foundry Lofts, Braxton, Rhode Island",
+                  "location": "Bennett Dynamics Home Office, Rhode Island",
                   "excerpt": "The morning sun flooded through the floor-to-ceiling windows of Unit 404. Patrick sat at his desk—a massive, L-shaped setup he had built himself. He had three monitors, a soldering station, and a server rack…",
                   "readingMinutes": 4,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e011-c001-p001-bennett-dynamics-tablet.jpg",
@@ -32243,7 +32306,7 @@
           "eraNum": 12,
           "title": "The Twilight Years",
           "url": "https://books.raggiesoft.com/nichole/the-twilight-years",
-          "wordCount": 2532,
+          "wordCount": 2257,
           "illustrationCount": 1,
           "dateSpan": "2042-10-18 to 2046-05-14",
           "locations": [
@@ -32262,8 +32325,8 @@
                   "url": "https://books.raggiesoft.com/nichole/the-twilight-years/the-long-retreat/the-last-funeral-the-return",
                   "date": "2042-10-18",
                   "location": "The Fortress, West Main Road, Portsmouth, Rhode Island",
-                  "excerpt": "The house was quiet. The kind of quiet that feels heavy, like a dust sheet draped over furniture. Patrick wheeled Nichole into the living room. They were both wearing black. They had just come from the cemetery…",
-                  "readingMinutes": 5,
+                  "excerpt": "They officially closed Bennett Dynamics to new outside consulting contracts, living comfortably on their Bennett Haptic Interface patent royalties and four decades of careful Portsmouth savings. That night in…",
+                  "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 12,
@@ -32302,7 +32365,7 @@
           "eraNum": 13,
           "title": "The End",
           "url": "https://books.raggiesoft.com/nichole/the-end",
-          "wordCount": 1703,
+          "wordCount": 1762,
           "illustrationCount": 1,
           "dateSpan": "2058-02-14",
           "locations": [
@@ -32322,7 +32385,7 @@
                   "date": "2058-02-14",
                   "location": "The Master Suite, West Main Road, Portsmouth, Rhode Island",
                   "excerpt": "The winter of 2058 was cold outside the ranch on West Main Road in Portsmouth, Rhode Island, but inside the Fortress, at seventy-two years old, Patrick and Nichole were warm. Patrick and Nichole lay in the King…",
-                  "readingMinutes": 7,
+                  "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e013-c001-p001-legacy-nightstand.jpg",
                   "imageAlt": "Golden winter sunrise over Narragansett Bay illuminating a warm oak nightstand holding Nichole’s black synthetic cutting-board Travel Keyboard—with its left oval handle, green YES and red NO strips, four corner labels, yellow QWERTY keys, and bottom spacebar—beside her closed dark-gray laptop and glass tablet.",
                   "eraNum": 13,
@@ -43996,23 +44059,23 @@
       "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/samantha.jpg",
       "heroImageAlt": "Samantha cover artwork",
       "debutIntro": "The suffocating heat of the car was absolute. I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant, vibrating state of terror. In the front seats, Richard and…",
-      "debutSettingNote": "Opens in Book 1: Toby’s 6th Grade (1997-07-13) in Interstate 81, Virginia & Fern Lake, Kentucky",
+      "debutSettingNote": "Opens in Book 1: Toby’s 6th Grade (1998-07-12) in Interstate 81, Virginia & Fern Lake, Kentucky",
       "shortDescription": "The suffocating heat of the car was absolute. I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant…",
-      "fullSeriesSynopsis": "Samantha begins with a terrifying July 1997 abduction across the Appalachian Mountains and unfolds into a story of unbreakable sibling devotion and fiercely guarded sanctuary. When Samantha Mercer refuses to let her younger brother Toby be taken alone, she leaves a desperate trail of payphone breadcrumbs that brings their towering maternal cousins Abbey and Sarah Callahan crashing through the storm—forging an impenetrable Virginia Beach matriarchy with Grandmother Eleanor Whitmore that follows Samantha and Toby all the way to the Northwood High School front ensemble.",
+      "fullSeriesSynopsis": "Samantha begins with a terrifying July 1998 abduction across the Appalachian Mountains and unfolds into a story of unbreakable sibling devotion and fiercely guarded sanctuary. When Samantha Mercer refuses to let her younger brother Toby be taken alone, she leaves a desperate trail of payphone breadcrumbs that brings their towering maternal cousins Abbey and Sarah Callahan crashing through the storm—forging an impenetrable Virginia Beach matriarchy with Grandmother Eleanor Whitmore that follows Samantha and Toby all the way to the Northwood High School front ensemble.",
       "bookReaderUrl": "https://books.raggiesoft.com/samantha",
       "tocUrl": "https://books.raggiesoft.com/samantha/toc",
-      "firstChapterUrl": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-13-1997/the-father-and-the-uncle",
+      "firstChapterUrl": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 1.7,
-        "storyPages": 91,
+        "readingHours": 1.9,
+        "storyPages": 105,
         "eraCount": 4,
-        "chapterCount": 8,
-        "partCount": 11,
+        "chapterCount": 9,
+        "partCount": 13,
         "illustrationCount": 0
       },
-      "dateSpan": "1997–1999",
-      "debutDate": "1997-07-13",
+      "dateSpan": "1998–2001",
+      "debutDate": "1998-07-12",
       "primaryLocations": [
         "Interstate 81, Virginia & Fern Lake, Kentucky",
         "Fern Lake, KY to Hampton Roads, VA (US-25E, US-58, I-81, & I-64)",
@@ -44030,9 +44093,9 @@
           "eraNum": 1,
           "title": "Book 1: Toby’s 6th Grade",
           "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade",
-          "wordCount": 16177,
+          "wordCount": 16186,
           "illustrationCount": 0,
-          "dateSpan": "1997-07-13 to 1997-07-15",
+          "dateSpan": "1998-07-12 to 1998-07-14",
           "locations": [
             "Interstate 81, Virginia & Fern Lake, Kentucky",
             "Fern Lake, KY to Hampton Roads, VA (US-25E, US-58, I-81, & I-64)",
@@ -44043,15 +44106,15 @@
           "chapters": [
             {
               "chapNum": 1,
-              "title": "Chapter 1: The Father and the Uncle (Sunday, July 13, 1997)",
-              "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-13-1997",
+              "title": "Chapter 1: The Father and the Uncle (Sunday, July 12, 1998)",
+              "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Father and the Uncle",
-                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-13-1997/the-father-and-the-uncle",
-                  "date": "1997-07-13",
+                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle",
+                  "date": "1998-07-12",
                   "location": "Interstate 81, Virginia & Fern Lake, Kentucky",
                   "excerpt": "The suffocating heat of the car was absolute. I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant, vibrating state of terror. In the front seats, Richard and…",
                   "readingMinutes": 12,
@@ -44060,21 +44123,21 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Toby’s 6th Grade",
                   "chapNum": 1,
-                  "chapTitle": "Chapter 1: The Father and the Uncle (Sunday, July 13, 1997)"
+                  "chapTitle": "Chapter 1: The Father and the Uncle (Sunday, July 12, 1998)"
                 }
               ]
             },
             {
               "chapNum": 2,
-              "title": "Chapter 2: The Extraction (Monday, July 14, 1997)",
-              "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997",
+              "title": "Chapter 2: The Extraction (Monday, July 13, 1998)",
+              "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998",
               "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Part 1: The Night Flight Across Virginia",
-                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997/part-1-the-night-flight-across-virginia",
-                  "date": "1997-07-14",
+                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998/part-1-the-night-flight-across-virginia",
+                  "date": "1998-07-13",
                   "location": "Fern Lake, KY to Hampton Roads, VA (US-25E, US-58, I-81, & I-64)",
                   "excerpt": "The heavy wooden door to the cellar shut with a sickening thud, permanently sealing my father and my uncle in the dark. I couldn't stop crying. The tears were blinding, burning my eyes and soaking my face. My…",
                   "readingMinutes": 16,
@@ -44083,13 +44146,13 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Toby’s 6th Grade",
                   "chapNum": 2,
-                  "chapTitle": "Chapter 2: The Extraction (Monday, July 14, 1997)"
+                  "chapTitle": "Chapter 2: The Extraction (Monday, July 13, 1998)"
                 },
                 {
                   "partNum": 2,
                   "title": "Part 2: Safe Harbor in Virginia Beach",
-                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997/part-2-safe-harbor-in-virginia-beach",
-                  "date": "1997-07-14",
+                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998/part-2-safe-harbor-in-virginia-beach",
+                  "date": "1998-07-13",
                   "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
                   "excerpt": "We emerged from the Hampton Roads Bridge-Tunnel, bursting out of the tiled, fluorescent descent and back into the gray, overcast daylight of the Norfolk side. The rain had completely stopped, leaving the coastal…",
                   "readingMinutes": 13,
@@ -44098,13 +44161,13 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Toby’s 6th Grade",
                   "chapNum": 2,
-                  "chapTitle": "Chapter 2: The Extraction (Monday, July 14, 1997)"
+                  "chapTitle": "Chapter 2: The Extraction (Monday, July 13, 1998)"
                 },
                 {
                   "partNum": 3,
                   "title": "Part 3: The Emergency Room",
-                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997/part-3-the-emergency-room",
-                  "date": "1997-07-14",
+                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998/part-3-the-emergency-room",
+                  "date": "1998-07-13",
                   "location": "Virginia Beach, VA (Grandmother Eleanor's House & Emergency Trauma Unit)",
                   "excerpt": "After the staggering amount of food we had just consumed, the house settled into a heavy, quiet lull. But Abbey and Sarah weren't built to simply sit still. Abbey pushed my custom manual wheelchair through the…",
                   "readingMinutes": 15,
@@ -44113,13 +44176,13 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Toby’s 6th Grade",
                   "chapNum": 2,
-                  "chapTitle": "Chapter 2: The Extraction (Monday, July 14, 1997)"
+                  "chapTitle": "Chapter 2: The Extraction (Monday, July 13, 1998)"
                 },
                 {
                   "partNum": 4,
                   "title": "Part 4: Pediatric Recovery",
-                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-14-1997/part-4-pediatric-recovery",
-                  "date": "1997-07-14",
+                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998/part-4-pediatric-recovery",
+                  "date": "1998-07-13",
                   "location": "Virginia Beach, VA (Pediatric Trauma & Recovery Unit)",
                   "excerpt": "Coming up from the twilight sedation was slow and heavy. There was no sudden jolt of awareness, just a gradual, soft return to the bright lights of the trauma bay. The first thing I noticed was the absolute…",
                   "readingMinutes": 7,
@@ -44128,21 +44191,21 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Toby’s 6th Grade",
                   "chapNum": 2,
-                  "chapTitle": "Chapter 2: The Extraction (Monday, July 14, 1997)"
+                  "chapTitle": "Chapter 2: The Extraction (Monday, July 13, 1998)"
                 }
               ]
             },
             {
               "chapNum": 3,
-              "title": "Chapter 3: The Night Watch (Tuesday, July 15, 1997)",
-              "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-15-1997",
+              "title": "Chapter 3: The Night Watch (Tuesday, July 14, 1998)",
+              "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-14-1998",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Night Watch",
-                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-15-1997/the-night-watch",
-                  "date": "1997-07-15",
+                  "url": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-14-1998/the-night-watch",
+                  "date": "1998-07-14",
                   "location": "Virginia Beach, VA (Pediatric Recovery Unit)",
                   "excerpt": "The heavy, narcotic sleep was dreamless, acting as a thick chemical wall between my brain and the trauma of the day. As the heavy sedatives began to cycle through my system, the distant hum of the hospital…",
                   "readingMinutes": 4,
@@ -44151,7 +44214,7 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Toby’s 6th Grade",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Night Watch (Tuesday, July 15, 1997)"
+                  "chapTitle": "Chapter 3: The Night Watch (Tuesday, July 14, 1998)"
                 }
               ]
             }
@@ -44163,7 +44226,7 @@
           "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year",
           "wordCount": 6698,
           "illustrationCount": 0,
-          "dateSpan": "1999-04-20 to 1999-05-06",
+          "dateSpan": "2000-04-25 to 2000-05-11",
           "locations": [
             "Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House)",
             "Virginia Beach, VA (Grandmother Eleanor's House)",
@@ -44172,15 +44235,15 @@
           "chapters": [
             {
               "chapNum": 1,
-              "title": "Chapter 1: The Matrix Anomaly (Tuesday, April 20, 1999)",
-              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-20-1999",
+              "title": "Chapter 1: The Matrix Anomaly (Tuesday, April 25, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-25-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Matrix Anomaly",
-                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-20-1999/the-matrix-anomaly",
-                  "date": "1999-04-20",
+                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-25-2000/the-matrix-anomaly",
+                  "date": "2000-04-25",
                   "location": "Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House)",
                   "excerpt": "The intercom speaker mounted high on the cinderblock wall crackled. I felt the sharp burst of static in my teeth a split second before the administrative voice actually spoke. \"Pardon the interruption. Will…",
                   "readingMinutes": 11,
@@ -44189,21 +44252,21 @@
                   "eraNum": 2,
                   "eraTitle": "Book 2: Toby’s 8th Grade Year",
                   "chapNum": 1,
-                  "chapTitle": "Chapter 1: The Matrix Anomaly (Tuesday, April 20, 1999)"
+                  "chapTitle": "Chapter 1: The Matrix Anomaly (Tuesday, April 25, 2000)"
                 }
               ]
             },
             {
               "chapNum": 2,
-              "title": "Chapter 2: The Intent to Enroll (Friday, April 23, 1999)",
-              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-23-1999",
+              "title": "Chapter 2: The Intent to Enroll (Friday, April 28, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-28-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Intent to Enroll",
-                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-23-1999/the-intent-to-enroll",
-                  "date": "1999-04-23",
+                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-28-2000/the-intent-to-enroll",
+                  "date": "2000-04-28",
                   "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
                   "excerpt": "Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held a small stack of Friday mail, dominated entirely by a thick…",
                   "readingMinutes": 4,
@@ -44212,21 +44275,21 @@
                   "eraNum": 2,
                   "eraTitle": "Book 2: Toby’s 8th Grade Year",
                   "chapNum": 2,
-                  "chapTitle": "Chapter 2: The Intent to Enroll (Friday, April 23, 1999)"
+                  "chapTitle": "Chapter 2: The Intent to Enroll (Friday, April 28, 2000)"
                 }
               ]
             },
             {
               "chapNum": 3,
-              "title": "Chapter 3: The Bureaucratic Disbelief (Wednesday, April 28, 1999)",
-              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-april-28-1999",
+              "title": "Chapter 3: The Bureaucratic Disbelief (Wednesday, May 3, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Bureaucratic Disbelief",
-                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-april-28-1999/the-bureaucratic-disbelief",
-                  "date": "1999-04-28",
+                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000/the-bureaucratic-disbelief",
+                  "date": "2000-05-03",
                   "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
                   "excerpt": "The wall-mounted telephone in the kitchen rang, shattering the mid-morning quiet of the house. Abbey, who was at the counter prepping a massive caloric meal for herself and Sarah, wiped her hands on a towel and…",
                   "readingMinutes": 3,
@@ -44235,21 +44298,21 @@
                   "eraNum": 2,
                   "eraTitle": "Book 2: Toby’s 8th Grade Year",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Bureaucratic Disbelief (Wednesday, April 28, 1999)"
+                  "chapTitle": "Chapter 3: The Bureaucratic Disbelief (Wednesday, May 3, 2000)"
                 }
               ]
             },
             {
               "chapNum": 4,
-              "title": "Chapter 4: The Morrison Stand-Off (Thursday, May 6, 1999)",
-              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-6-1999",
+              "title": "Chapter 4: The Morrison Stand-Off (Thursday, May 11, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Morrison Stand-Off",
-                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-6-1999/the-morrison-stand-off",
-                  "date": "1999-05-06",
+                  "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000/the-morrison-stand-off",
+                  "date": "2000-05-11",
                   "location": "Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)",
                   "excerpt": "The final bell had rung twenty minutes ago. The chaotic tide of eighth graders had already washed out of the building, leaving the main lobby of Morrison Middle School echoing and mostly empty. I sat in my…",
                   "readingMinutes": 11,
@@ -44258,7 +44321,7 @@
                   "eraNum": 2,
                   "eraTitle": "Book 2: Toby’s 8th Grade Year",
                   "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Morrison Stand-Off (Thursday, May 6, 1999)"
+                  "chapTitle": "Chapter 4: The Morrison Stand-Off (Thursday, May 11, 2000)"
                 }
               ]
             }
@@ -44270,22 +44333,22 @@
           "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
           "wordCount": 2265,
           "illustrationCount": 0,
-          "dateSpan": "1999-07-13",
+          "dateSpan": "2000-07-11",
           "locations": [
             "Virginia Beach, VA (Galaxy Fitness)"
           ],
           "chapters": [
             {
               "chapNum": 1,
-              "title": "Chapter 1: The Cosmic Collapse (Tuesday, July 13, 1999)",
-              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-13-1999",
+              "title": "Chapter 1: The Cosmic Collapse (Tuesday, July 11, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Cosmic Collapse",
-                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-13-1999/the-cosmic-collapse",
-                  "date": "1999-07-13",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000/the-cosmic-collapse",
+                  "date": "2000-07-11",
                   "location": "Virginia Beach, VA (Galaxy Fitness)",
                   "excerpt": "We arrived in the sprawling asphalt of the strip mall parking lot. Abbey cut the engine of her sedan. I could feel the vibrations of the car fade, replaced immediately by the tight, familiar hum of my own locked…",
                   "readingMinutes": 10,
@@ -44294,7 +44357,7 @@
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Environmental Doctrine",
                   "chapNum": 1,
-                  "chapTitle": "Chapter 1: The Cosmic Collapse (Tuesday, July 13, 1999)"
+                  "chapTitle": "Chapter 1: The Cosmic Collapse (Tuesday, July 11, 2000)"
                 }
               ]
             }
@@ -44304,11 +44367,53 @@
           "eraNum": 4,
           "title": "Book 4: Silent Whispers",
           "url": "https://books.raggiesoft.com/samantha/book-4-silent-whispers",
-          "wordCount": 0,
+          "wordCount": 3817,
           "illustrationCount": 0,
-          "dateSpan": "",
-          "locations": [],
-          "chapters": []
+          "dateSpan": "2001-08-13",
+          "locations": [
+            "Northwood High School, Virginia Beach, VA (Band Room & Practice Field)",
+            "Northwood High School & Rueger Street, Virginia Beach, VA"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Chapter 1: Zero-Eight-Hundred (Monday, August 13, 2001)",
+              "url": "https://books.raggiesoft.com/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Fifty Feet Away & The Fence Line",
+                  "url": "https://books.raggiesoft.com/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001/part-1-fifty-feet-away-the-fence-line",
+                  "date": "2001-08-13",
+                  "location": "Northwood High School, Virginia Beach, VA (Band Room & Practice Field)",
+                  "excerpt": "The heavy trunk lid of Samantha's used sedan clicked open in the humid Virginia Beach morning, and the familiar metallic clack of my folding wheelchair frame locking into place cut cleanly through the cicada…",
+                  "readingMinutes": 9,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Silent Whispers",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Zero-Eight-Hundred (Monday, August 13, 2001)"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Thirteen-Hundred Hours & The Spatial Geometry of Safe People",
+                  "url": "https://books.raggiesoft.com/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001/part-2-thirteen-hundred-hours-the-spatial-geometry-of-safe-people",
+                  "date": "2001-08-13",
+                  "location": "Northwood High School & Rueger Street, Virginia Beach, VA",
+                  "excerpt": "The twelve o'clock whistle cleared the practice field in less than ninety seconds, sending forty sweaty drummers and color guard members bolting for parent minivans at the curb. Samantha and I followed our own…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Silent Whispers",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Zero-Eight-Hundred (Monday, August 13, 2001)"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -47089,8 +47194,8 @@
         },
         {
           "id": "book-samantha-e1",
-          "date": "1997-07-13",
-          "year": "1997",
+          "date": "1998-07-12",
+          "year": "1998",
           "kind": "Series Debut Era",
           "title": "Samantha — Book 1: Toby’s 6th Grade",
           "summary": "The suffocating heat of the car was absolute. I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant, vibrating state of terror. In the front seats, Richard and…",
@@ -47270,18 +47375,6 @@
           "isSpoiler": true
         },
         {
-          "id": "book-samantha-e2",
-          "date": "1999-04-20",
-          "year": "1999",
-          "kind": "Later Storyline Era",
-          "title": "Samantha — Book 2: Toby’s 8th Grade Year",
-          "summary": "4 chapters set across Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House), Virginia Beach, VA (Grandmother Eleanor's House), Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)",
-          "internalHref": "/books/samantha",
-          "externalUrl": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year",
-          "externalLabel": "Open Era in Book Reader",
-          "isSpoiler": true
-        },
-        {
           "id": "book-rachel-e4",
           "date": "1999-05-14",
           "year": "1999",
@@ -47302,18 +47395,6 @@
           "summary": "1 chapters set across Lisa Court & Woods Corner, Virginia Beach, Virginia, Miller Residence, Lisa Court, Virginia Beach, Virginia, Fairlawn Recreation Center & Lisa Court, Virginia Beach, Virginia",
           "internalHref": "/books/alex-chloe",
           "externalUrl": "https://books.raggiesoft.com/alex-chloe/summer-of-discovery-1999",
-          "externalLabel": "Open Era in Book Reader",
-          "isSpoiler": true
-        },
-        {
-          "id": "book-samantha-e3",
-          "date": "1999-07-13",
-          "year": "1999",
-          "kind": "Later Storyline Era",
-          "title": "Samantha — Book 3: The Environmental Doctrine",
-          "summary": "1 chapters set across Virginia Beach, VA (Galaxy Fitness)",
-          "internalHref": "/books/samantha",
-          "externalUrl": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -47662,6 +47743,30 @@
           "isSpoiler": true
         },
         {
+          "id": "book-samantha-e2",
+          "date": "2000-04-25",
+          "year": "2000",
+          "kind": "Later Storyline Era",
+          "title": "Samantha — Book 2: Toby’s 8th Grade Year",
+          "summary": "4 chapters set across Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House), Virginia Beach, VA (Grandmother Eleanor's House), Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)",
+          "internalHref": "/books/samantha",
+          "externalUrl": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
+          "id": "book-samantha-e3",
+          "date": "2000-07-11",
+          "year": "2000",
+          "kind": "Later Storyline Era",
+          "title": "Samantha — Book 3: The Environmental Doctrine",
+          "summary": "1 chapters set across Virginia Beach, VA (Galaxy Fitness)",
+          "internalHref": "/books/samantha",
+          "externalUrl": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-rachel-e7",
           "date": "2000-08-17",
           "year": "2000",
@@ -47718,6 +47823,18 @@
           "summary": "1 chapters",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/the-delaney-street-fracture",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
+          "id": "book-samantha-e4",
+          "date": "2001-08-13",
+          "year": "2001",
+          "kind": "Later Storyline Era",
+          "title": "Samantha — Book 4: Silent Whispers",
+          "summary": "1 chapters set across Northwood High School, Virginia Beach, VA (Band Room & Practice Field), Northwood High School & Rueger Street, Virginia Beach, VA",
+          "internalHref": "/books/samantha",
+          "externalUrl": "https://books.raggiesoft.com/samantha/book-4-silent-whispers",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -48539,7 +48656,7 @@
           "year": "2010",
           "kind": "Later Storyline Era",
           "title": "Nichole — Bennett Dynamics",
-          "summary": "1 chapters set across Bennett Dynamics Home Office, Unit 404, The Foundry Lofts, Braxton, Rhode Island",
+          "summary": "1 chapters set across Bennett Dynamics Home Office, Rhode Island",
           "internalHref": "/books/nichole",
           "externalUrl": "https://books.raggiesoft.com/nichole/bennett-dynamics",
           "externalLabel": "Open Era in Book Reader",
@@ -49780,7 +49897,7 @@
         "externalUrl": "https://books.raggiesoft.com/nichole",
         "externalLabel": "Open in Book Reader",
         "summary": "The white rails flickered past the van window like a picket drumbeat—flash, green, flash, green—under a tunnel of oak branches so wide their leaves brushed the roof rack. Five-year-old Nichole pressed her cheek…",
-        "subtitle": "Epic Novel • 14 Eras"
+        "subtitle": "Multi-Volume Omnibus • 14 Eras"
       },
       {
         "id": "book:orchard-light",
