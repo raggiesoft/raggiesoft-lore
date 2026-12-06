@@ -44098,7 +44098,20 @@
         "Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)"
       ],
       "relatedBands": [],
-      "backstageDossiers": [],
+      "backstageDossiers": [
+        {
+          "title": "Nine Hours East: Driving Shifts, Deep-Pressure Grounding & Rebuilding Sanctuary from Kentucky to Northwood High",
+          "subtitle": "July 13, 1998 – August 13, 2001 — Inside the Overnight Extraction Relay, the Living-Room Fortress, Fairlawn Pool & Band Camp",
+          "date": "1998-07-13",
+          "url": "https://backstage.raggiesoft.com/books/samantha/nine-hours-east-extraction-shifts-and-sanctuary-protocols"
+        },
+        {
+          "title": "Zero-Fulcrum Torque: The Structural Physics & Psychological Geometry of Abbey's 2x4 Snap",
+          "subtitle": "July 12, 1998 (11:15 PM) — Why Snapping Framing Lumber in Dead Air Shatters Normal Fight Math in the Fern Lake Cellar",
+          "date": "1998-07-12",
+          "url": "https://backstage.raggiesoft.com/books/samantha/zero-fulcrum-torque-and-the-fern-lake-cellar"
+        }
+      ],
       "eras": [
         {
           "eraNum": 1,
