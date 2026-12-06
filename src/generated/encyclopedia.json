@@ -30600,7 +30600,7 @@
         "eraCount": 14,
         "chapterCount": 52,
         "partCount": 94,
-        "illustrationCount": 40
+        "illustrationCount": 44
       },
       "dateSpan": "1990–2058",
       "debutDate": "1990-06-16",
@@ -31162,7 +31162,7 @@
           "title": "College Tours",
           "url": "https://books.raggiesoft.com/nichole/college-tours",
           "wordCount": 69923,
-          "illustrationCount": 10,
+          "illustrationCount": 12,
           "dateSpan": "2003-06-21 to 2003-11-18",
           "locations": [
             "TechStream Institute & Greenwich Road, Norfolk, Virginia",
@@ -31269,8 +31269,8 @@
                   "location": "Interstate 64 East to Virginia Beach, Virginia",
                   "excerpt": "Patrick stared out the screen window at the pasture for a long ten seconds, genuinely tempted by the clean Valley math, before looking back at Sherry with a crooked, grateful smile. \"Don't think I'm not keeping…",
                   "readingMinutes": 5,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e006-c002-p005-farmhouse-driveway-farewell.jpg",
+                  "imageAlt": "In bright late-morning Shenandoah sunlight on the limestone gravel turnaround outside Aunt Sherry’s white clapboard farmhouse and its single weathered pine porch ramp, Sherry—flanked by loyal Border Collies Buster and Scout—hands a vintage biscuit tin and shiny red apples to eighteen-year-old Patrick and Nichole at the open passenger doorway of the family’s silver accessible van while Ellen smiles from the front passenger window and Tom waits behind the steering wheel.",
                   "eraNum": 6,
                   "eraTitle": "College Tours",
                   "chapNum": 2,
