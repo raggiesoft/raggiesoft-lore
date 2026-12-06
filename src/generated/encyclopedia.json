@@ -6814,7 +6814,7 @@
       "debutDate": "1992-10-30",
       "debutLocation": "The Digital Rift",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/runebreaker.jpg",
-      "appearanceCount": 28,
+      "appearanceCount": 22,
       "bandSlugs": [
         "mana-canvas"
       ],
@@ -6892,82 +6892,46 @@
               "location": "Outer Perimeter of the Obsidian Spire"
             },
             {
-              "title": "Part 5: Golden Data",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-5-golden-data",
+              "title": "Part 1: Shadows of Sector Four",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec/part-1-shadows-of-sector-four",
+              "date": "",
+              "location": "Subterranean Sorting Vaults, Sector 04"
+            },
+            {
+              "title": "Part 4: Golden Data & The Sabotaged Scroll",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec/part-4-golden-data-the-sabotaged-scroll",
               "date": "",
               "location": "The Subterranean Basement Closet"
             },
             {
-              "title": "Part 6: The Sabotaged Scroll",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-6-the-sabotaged-scroll",
-              "date": "",
-              "location": "The Subterranean Basement Closet"
-            },
-            {
-              "title": "Part 7: Fractures in the Armor",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-7-fractures-in-the-armor",
-              "date": "",
-              "location": "The Subterranean Basement Closet"
-            },
-            {
-              "title": "Part 1: Supposed to Be Dead",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-1-supposed-to-be-dead",
-              "date": "",
-              "location": "The Subterranean Basement Closet"
-            },
-            {
-              "title": "Part 2: Shield of Normalcy",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-2-shield-of-normalcy",
-              "date": "",
-              "location": "The Subterranean Basement Closet"
-            },
-            {
-              "title": "Part 3: A Little Bit Like Home",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-3-a-little-bit-like-home",
-              "date": "",
-              "location": "The Subterranean Basement Closet"
-            },
-            {
-              "title": "Part 4: Dungeon Escape",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-4-dungeon-escape",
+              "title": "Part 1: Dungeon Escape",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-1-dungeon-escape",
               "date": "",
               "location": "Subterranean Corridors of the Obsidian Spire"
             },
             {
-              "title": "Part 5: Guardian of the Gate",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-5-guardian-of-the-gate",
+              "title": "Part 2: Guardian of the Gate & The Spark in the Dark",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-2-guardian-of-the-gate-the-spark-in-the-dark",
               "date": "",
-              "location": "The Great Portcullis of the Obsidian Spire"
+              "location": "The Great Portcullis & Eastern Holding Tower"
             },
             {
-              "title": "Part 6: Game Over (The Spark in the Dark)",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-6-game-over-the-spark-in-the-dark",
-              "date": "",
-              "location": "High Tower Holding Cell"
-            },
-            {
-              "title": "Part 7: The Corrupted Ceremony",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-7-the-corrupted-ceremony",
+              "title": "Part 3: The Corrupted Ceremony & The Wizard's Ruin",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-3-the-corrupted-ceremony-the-wizard-s-ruin",
               "date": "",
               "location": "The Grand Cathedral of the Obsidian Spire"
             },
             {
-              "title": "Part 9: The Wizard's Lair",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-9-the-wizard-s-lair",
+              "title": "Part 4: The Wizard's Lair & The True Form",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-4-the-wizard-s-lair-the-true-form",
               "date": "",
               "location": "The Inner Core of the Obsidian Spire"
             },
             {
-              "title": "Part 10: The True Form",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-10-the-true-form",
+              "title": "Part 2: Tay's Theme (The Hollow Apprentice)",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec/part-2-tay-s-theme-the-hollow-apprentice",
               "date": "",
-              "location": "The Abyssal Core of the Obsidian Spire"
-            },
-            {
-              "title": "Part 8: The Wizard's Ruin",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-8-the-wizard-s-ruin",
-              "date": "",
-              "location": "The Grand Cathedral of the Obsidian Spire"
+              "location": "The Subterranean Basement Closet"
             },
             {
               "title": "Part 1: Main Theme (The Living Room)",
@@ -43534,11 +43498,11 @@
       "stats": {
         "scaleLabel": "Novella",
         "readingHours": 1.2,
-        "storyPages": 66,
+        "storyPages": 67,
         "eraCount": 2,
-        "chapterCount": 5,
-        "partCount": 29,
-        "illustrationCount": 8
+        "chapterCount": 6,
+        "partCount": 24,
+        "illustrationCount": 10
       },
       "dateSpan": "1992–1992",
       "debutDate": "1992-10-30",
@@ -43565,8 +43529,8 @@
           "eraNum": 1,
           "title": "Era 1: The Era of the Crystal",
           "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal",
-          "wordCount": 17166,
-          "illustrationCount": 8,
+          "wordCount": 17153,
+          "illustrationCount": 10,
           "dateSpan": "1992-10-30",
           "locations": [
             "The Living Room",
@@ -43731,7 +43695,7 @@
               "chapNum": 3,
               "title": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC",
               "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec",
-              "partCount": 7,
+              "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
@@ -43792,224 +43756,157 @@
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 3,
                   "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 5,
-                  "title": "Part 5: Golden Data",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-5-golden-data",
-                  "date": "",
-                  "location": "The Subterranean Basement Closet",
-                  "excerpt": "Ocea shifted her weight on the unforgiving wooden slats of the tiny cot, her shoulder pressing against the rough, heavy fabric of Tay's drab grey tunic. The basement closet was a windowless, suffocating box…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 3,
-                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 6,
-                  "title": "Part 6: The Sabotaged Scroll",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-6-the-sabotaged-scroll",
-                  "date": "",
-                  "location": "The Subterranean Basement Closet",
-                  "excerpt": "Ocea clamped her hands over her mouth, her knees pressed hard against her chest behind the cracked beige casing of the scrying terminal. The heavy oak door didn't just open; it exploded inward, the iron hinges…",
-                  "readingMinutes": 4,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 3,
-                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 7,
-                  "title": "Part 7: Fractures in the Armor",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-7-fractures-in-the-armor",
-                  "date": "",
-                  "location": "The Subterranean Basement Closet",
-                  "excerpt": "The tiny wooden cot creaked in protest as they both climbed onto the thin, lumpy mattress. It was impossibly cramped, significantly narrower than the cozy sofa bed they used to share back home in 1992 when…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 3,
-                  "chapTitle": "Chapter 3: Across the Fractured Realm – 30th Day of the Last Frost, Year 404 EC"
                 }
               ]
             },
             {
               "chapNum": 4,
-              "title": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC",
-              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec",
-              "partCount": 11,
+              "title": "Chapter 4: The Analog Jammer – Night of the 30th Day of the Last Frost, Year 404 EC",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec",
+              "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: Supposed to Be Dead",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-1-supposed-to-be-dead",
+                  "title": "Part 1: Shadows of Sector Four",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec/part-1-shadows-of-sector-four",
                   "date": "",
-                  "location": "The Subterranean Basement Closet",
-                  "excerpt": "The darkness of the basement closet was absolute, heavy and suffocating. Ocea lay perfectly still on her side, her arm still draped cautiously across her twin brother's waist. Though the sputtering purple…",
-                  "readingMinutes": 2,
+                  "location": "Subterranean Sorting Vaults, Sector 04",
+                  "excerpt": "Cold dungeon stone pressed against the soles of Ocea's bare feet as she dropped silently from the bottom rung of the ventilation shaft into a narrow service alcove deep inside Sector Four. Immediately, the…",
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 4: The Analog Jammer – Night of the 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: Shield of Normalcy",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-2-shield-of-normalcy",
+                  "title": "Part 2: Tay's Theme (The Hollow Apprentice)",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec/part-2-tay-s-theme-the-hollow-apprentice",
                   "date": "",
                   "location": "The Subterranean Basement Closet",
-                  "excerpt": "\"I can't sleep in this,\" Ocea whispered into the suffocating darkness, shifting uncomfortably on the narrow mattress. The stolen tunic was driving her crazy. She had swiped the coarse, ill-fitting garment off a…",
+                  "excerpt": "Inside the windowless stone box that the Grand Wizard called his apprentice quarters, Tay sat hunched on the edge of a narrow wooden cot, staring without blinking at the cracked glass face of a gutted scrying…",
                   "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 4: The Analog Jammer – Night of the 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 3,
-                  "title": "Part 3: A Little Bit Like Home",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-3-a-little-bit-like-home",
+                  "title": "Part 3: The Grand Decree",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec/part-3-the-grand-decree",
                   "date": "",
-                  "location": "The Subterranean Basement Closet",
-                  "excerpt": "Ocea shifted again on the lumpy mattress, suppressing a frustrated groan. The heavy, stiff denim of her jeans immediately bunched up around her knees, the thick seams digging painfully into her skin. Beside her…",
+                  "location": "High Altar of the Obsidian Spire",
+                  "excerpt": "High atop the vaulted pinnacle of the Obsidian Spire, three thousand feet above the darkened valleys of the Dream Kingdom, the Grand Wizard stood before the Great Directory—a thirty-foot suspended cathedral wall…",
                   "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c004-p003-obsidian-spire-portal.jpg",
+                  "imageAlt": "Panoramic 16-bit view across the Dream Kingdom contrasting the distant golden portal arch and turquoise Crystal Plains against the towering purple battlements of the Obsidian Spire under green auroras.",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 4: The Analog Jammer – Night of the 30th Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 4,
-                  "title": "Part 4: Dungeon Escape",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-4-dungeon-escape",
+                  "title": "Part 4: Golden Data & The Sabotaged Scroll",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec/part-4-golden-data-the-sabotaged-scroll",
                   "date": "",
-                  "location": "Subterranean Corridors of the Obsidian Spire",
-                  "excerpt": "A piercing, sixteen-bit klaxon shattered the silence of the basement closet, and the heavy iron hinges of the oak door flared to a blinding, incandescent crimson. Ocea bolted upright on the narrow cot, her heart…",
-                  "readingMinutes": 2,
+                  "location": "The Subterranean Basement Closet",
+                  "excerpt": "Ocea shifted her weight on the creaking wooden slats of the narrow dungeon cot, pressing her shoulder gently against the stiff grey wool of Tay's apprentice tunic. Even after four whispered hours behind the…",
+                  "readingMinutes": 5,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
                   "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
+                  "chapTitle": "Chapter 4: The Analog Jammer – Night of the 30th Day of the Last Frost, Year 404 EC"
+                }
+              ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 5: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC",
+              "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec",
+              "partCount": 5,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Dungeon Escape",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-1-dungeon-escape",
+                  "date": "",
+                  "location": "Subterranean Corridors of the Obsidian Spire",
+                  "excerpt": "A piercing sixteen-bit klaxon shattered the quiet of Basement Closet Zero-Four-B, and both iron hinges of the oak door flared to a blinding, furnace-hot crimson. Ocea bolted upright on the narrow wooden cot, her…",
+                  "readingMinutes": 3,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 1,
+                  "eraTitle": "Era 1: The Era of the Crystal",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Guardian of the Gate & The Spark in the Dark",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-2-guardian-of-the-gate-the-spark-in-the-dark",
+                  "date": "",
+                  "location": "The Great Portcullis & Eastern Holding Tower",
+                  "excerpt": "With an ear-splitting crash of iron against granite, the outer portcullis slammed shut inches from freedom—and down from the shadowed murder-holes of the gatehouse vault dropped the Guardian of the Gate. It…",
+                  "readingMinutes": 5,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 1,
+                  "eraTitle": "Era 1: The Era of the Crystal",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Corrupted Ceremony & The Wizard's Ruin",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-3-the-corrupted-ceremony-the-wizard-s-ruin",
+                  "date": "",
+                  "location": "The Grand Cathedral of the Obsidian Spire",
+                  "excerpt": "Twin bronze doors thirty feet tall swung inward, and a stately sixteen-bit ceremonial march rolled down the vaulted nave from the towering crystal organ pipes lining the Grand Cathedral walls. With every…",
+                  "readingMinutes": 4,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/runebreaker/e001-c005-p003-grand-cathedral-pipes.jpg",
+                  "imageAlt": "Vaulted midnight-indigo cathedral hall framed by towering glowing turquoise crystal organ pipes and brass lanterns on the left and amber vacuum-tube resonance meters beside an aurora-lit gothic arch on the right.",
+                  "eraNum": 1,
+                  "eraTitle": "Era 1: The Era of the Crystal",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
+                },
+                {
+                  "partNum": 4,
+                  "title": "Part 4: The Wizard's Lair & The True Form",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-4-the-wizard-s-lair-the-true-form",
+                  "date": "",
+                  "location": "The Inner Core of the Obsidian Spire",
+                  "excerpt": "Side by side, bare feet and retro sneakers touched down cleanly on a wide hexagonal platform of translucent turquoise crystal hovering above the swirling violet vortex of the Spire's central core. Across the…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 1,
+                  "eraTitle": "Era 1: The Era of the Crystal",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
                 },
                 {
                   "partNum": 5,
-                  "title": "Part 5: Guardian of the Gate",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-5-guardian-of-the-gate",
-                  "date": "",
-                  "location": "The Great Portcullis of the Obsidian Spire",
-                  "excerpt": "The iron portcullis slammed down with a deafening crash, and from the shadowed vault above dropped the Guardian of the Gate—a thirty-foot colossus of fused obsidian armor, six mechanical arms, and a roaring…",
-                  "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 6,
-                  "title": "Part 6: Game Over (The Spark in the Dark)",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-6-game-over-the-spark-in-the-dark",
-                  "date": "",
-                  "location": "High Tower Holding Cell",
-                  "excerpt": "A slow, descending sixteen-bit arpeggio—like the sound of a console losing power—echoed softly through the windowless stone holding cell high in the eastern tower. Ocea sat slumped on the freezing stone floor…",
-                  "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 7,
-                  "title": "Part 7: The Corrupted Ceremony",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-7-the-corrupted-ceremony",
-                  "date": "",
-                  "location": "The Grand Cathedral of the Obsidian Spire",
-                  "excerpt": "The bronze doors of the Grand Cathedral swung open, and a slow, stately sixteen-bit ceremonial march began to echo from the towering pipe-organ crystals lining the nave. With every step Ocea took down the…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 8,
-                  "title": "Part 8: The Wizard's Ruin",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-8-the-wizard-s-ruin",
-                  "date": "",
-                  "location": "The Grand Cathedral of the Obsidian Spire",
-                  "excerpt": "The moment Ocea's palm struck his chest, a tidal wave of warm, golden light surged straight into Tay's heart, and the freezing purple cage inside his skull shattered into a million pieces. Tay gasped, sucking in…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 9,
-                  "title": "Part 9: The Wizard's Lair",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-9-the-wizard-s-lair",
-                  "date": "",
-                  "location": "The Inner Core of the Obsidian Spire",
-                  "excerpt": "They landed side by side on a wide, hexagonal platform of translucent crystal suspended above the swirling purple vortex of the Spire's reactor core. Across the chasm, hovering inside a storm of shattered…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 10,
-                  "title": "Part 10: The True Form",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-10-the-true-form",
-                  "date": "",
-                  "location": "The Abyssal Core of the Obsidian Spire",
-                  "excerpt": "A terrifying, massive wall of sixteen-bit sound erupted from the abyss beneath the platform, shaking the entire Obsidian Spire to its foundations as gothic choir synths and a relentless, driving dark waltz…",
-                  "readingMinutes": 2,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
-                },
-                {
-                  "partNum": 11,
-                  "title": "Part 11: The Grand Decree (Reprise)",
-                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-11-the-grand-decree-reprise",
+                  "title": "Part 5: The Grand Decree (Reprise)",
+                  "url": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-5-the-grand-decree-reprise",
                   "date": "",
                   "location": "The Dissolving Spire",
-                  "excerpt": "The roaring stadium drums and distorted power chords were gone. In their place played only a slow, distorted, broken sixteen-bit music box, plucking out the melody of The Grand Decree in a mournful, halting…",
+                  "excerpt": "Gone were the thundering stadium drums, the shredding chiptune power chords, and the thirty-foot wall of obedient purple runes. In their place drifted only the fragile, halting notes of a broken sixteen-bit…",
                   "readingMinutes": 2,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
                   "eraTitle": "Era 1: The Era of the Crystal",
-                  "chapNum": 4,
-                  "chapTitle": "Chapter 4: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: The Ghost and the Gate – 31st Day of the Last Frost, Year 404 EC"
                 }
               ]
             }
@@ -44019,7 +43916,7 @@
           "eraNum": 2,
           "title": "Era 2: The Era of the Restored Realm",
           "url": "https://books.raggiesoft.com/runebreaker/era-2-the-era-of-the-restored-realm",
-          "wordCount": 849,
+          "wordCount": 1248,
           "illustrationCount": 0,
           "dateSpan": "1992-10-30",
           "locations": [
@@ -44039,8 +43936,8 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-2-the-era-of-the-restored-realm/chapter-1-save-state-1st-day-of-the-first-dawn-year-1-rr/part-1-dawn-of-the-new-era",
                   "date": "",
                   "location": "Sanctuary Village Plaza",
-                  "excerpt": "Where the black needle of the Obsidian Spire had stood for generations, a towering fountain of living turquoise crystal now rose into a cloudless azure sky, ringing with the triumphant sixteen-bit horns and…",
-                  "readingMinutes": 2,
+                  "excerpt": "Where the black needle of the Obsidian Spire had stabbed into storm clouds for generations, a sunlit spire of living turquoise quartz and cascading silver waterfalls now shimmered against a cloudless azure sky…",
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 2,
@@ -44054,8 +43951,8 @@
                   "url": "https://books.raggiesoft.com/runebreaker/era-2-the-era-of-the-restored-realm/chapter-1-save-state-1st-day-of-the-first-dawn-year-1-rr/part-2-save-state-until-next-time",
                   "date": "1992-10-30",
                   "location": "The Living Room",
-                  "excerpt": "With a soft pop of warm static that smelled faintly of roasted chestnuts and mountain pine rather than burning ozone, Ocea and Tay tumbled back onto the soft, worn carpet of their living room. Outside the bay…",
-                  "readingMinutes": 2,
+                  "excerpt": "With a soft, warm pop that smelled faintly of roasted chestnuts, rosemary bread, and mountain pine rather than ozone, Ocea and Tay tumbled gently onto the braided rug of their living room. Outside the front bay…",
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 2,
@@ -44101,7 +43998,7 @@
         "Virginia Beach, VA (Pediatric Trauma & Recovery Unit)",
         "Virginia Beach, VA (Pediatric Recovery Unit)",
         "Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House)",
-        "Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)"
+        "Virginia Beach, VA (Morrison Middle School & Heron Lakes High School)"
       ],
       "relatedBands": [],
       "backstageDossiers": [
@@ -44115,11 +44012,11 @@
           "title": "Number One of 76,400: Why Virginia Beach Central Office Was Desperate for Toby Mercer — And Why Only Samantha Mattered",
           "subtitle": "April 25 – May 11, 2000 — Statewide Rankings, Federal STEM Grants, the $14,000 Counteroffer, and Toby's Unmovable Rule",
           "date": "2000-05-11",
-          "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-ocean-lakes-panicked"
+          "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-heron-lakes-panicked"
         },
         {
           "title": "The $42,151 Rooftop Flagpole: How Real 1994 Microfilm History Armed Toby Mercer's Final Argument",
-          "subtitle": "July 1994 – May 11, 2000 — Pyramid Skylights, Photocell Winches, Dam Neck Winds, $3,000 Bucket Cranes, and Virginia Beach's $12.1 Million Fiscal Scandal",
+          "subtitle": "July 1994 – May 11, 2000 — Separating Our Fictional Heron Lakes High School Story from Verified Tidewater Microfilm, Dam Neck Wind Jams & Virginia Beach's $12.1 Million Grand Jury Scandal",
           "date": "2000-05-11",
           "url": "https://backstage.raggiesoft.com/books/samantha/the-forty-two-thousand-dollar-flagpole-truth-stranger-than-fiction"
         },
@@ -44272,7 +44169,7 @@
           "locations": [
             "Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House)",
             "Virginia Beach, VA (Grandmother Eleanor's House)",
-            "Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)"
+            "Virginia Beach, VA (Morrison Middle School & Heron Lakes High School)"
           ],
           "chapters": [
             {
@@ -44370,11 +44267,11 @@
                   "title": "The Morrison Stand-Off",
                   "url": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000/the-morrison-stand-off",
                   "date": "2000-05-11",
-                  "location": "Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)",
+                  "location": "Virginia Beach, VA (Morrison Middle School & Heron Lakes High School)",
                   "excerpt": "The final bell had rung twenty minutes ago. The chaotic tide of eighth graders had already washed out of the building, leaving the main lobby of Morrison Middle School echoing and mostly empty. I sat in my…",
                   "readingMinutes": 14,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
-                  "imageAlt": "Inside Morrison Middle School's windowless cinderblock conference room at 3:39 PM, flustered school-district director Dr. Richard Wallace leans earnestly across a scarred laminate table spread with Ocean Lakes recruitment folders toward fourteen-year-old Toby Mercer in his manual wheelchair while Toby calmly taps his speech board beside Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.",
+                  "imageAlt": "Inside Morrison Middle School's windowless cinderblock conference room at 3:39 PM, flustered school-district director Dr. Richard Wallace leans earnestly across a scarred laminate table spread with Heron Lakes recruitment folders toward fourteen-year-old Toby Mercer in his manual wheelchair while Toby calmly taps his speech board beside Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.",
                   "eraNum": 2,
                   "eraTitle": "Book 2: Toby’s 8th Grade Year",
                   "chapNum": 4,
@@ -47869,7 +47766,7 @@
           "year": "2000",
           "kind": "Later Storyline Era",
           "title": "Samantha — Book 2: Toby’s 8th Grade Year",
-          "summary": "4 chapters set across Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House), Virginia Beach, VA (Grandmother Eleanor's House), Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)",
+          "summary": "4 chapters set across Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House), Virginia Beach, VA (Grandmother Eleanor's House), Virginia Beach, VA (Morrison Middle School & Heron Lakes High School)",
           "internalHref": "/books/samantha",
           "externalUrl": "https://books.raggiesoft.com/samantha/book-2-toby-s-8th-grade-year",
           "externalLabel": "Open Era in Book Reader",
