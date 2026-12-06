@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "stats": {
     "totalEntries": 123,
     "characterCount": 32,
@@ -7078,11 +7078,11 @@
       "primaryBookSlug": "nichole",
       "primaryBookTitle": "Nichole",
       "primaryBookUrl": "https://books.raggiesoft.com/nichole",
-      "firstAppearanceUrl": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
-      "debutDate": "1994-07-15",
-      "debutLocation": "Washington Street Apartment, Newport, Rhode Island",
-      "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p001-the-cockpit.jpg",
-      "appearanceCount": 73,
+      "firstAppearanceUrl": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp",
+      "debutDate": "1990-06-16",
+      "debutLocation": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+      "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p001-childhood-farm-ramp.jpg",
+      "appearanceCount": 77,
       "bandSlugs": [],
       "placeSlugs": [
         "roosevelt-rehabilitation-center"
@@ -7091,35 +7091,59 @@
       "eraMilestones": [
         {
           "eraNum": 1,
-          "eraTitle": "Elementary School",
+          "eraTitle": "Early Childhood & Elementary School",
           "items": [
             {
+              "title": "Part 1: White Fences & The Ramp",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp",
+              "date": "1990-06-16",
+              "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia"
+            },
+            {
+              "title": "Part 2: Maggie, Otis & Cloud Ships",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-2-maggie-otis-cloud-ships",
+              "date": "1990-06-16",
+              "location": "The Clover Meadow, Hermitage Road Farmhouse, Annex, Virginia"
+            },
+            {
+              "title": "Part 1: Puppy School & Old Otis",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-1-puppy-school-old-otis",
+              "date": "1993-08-14",
+              "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia"
+            },
+            {
+              "title": "Part 2: Boxes for Highland Park & The Brass Key",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-2-boxes-for-highland-park-the-brass-key",
+              "date": "1993-08-14",
+              "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia"
+            },
+            {
               "title": "Part 1: The Bachelor Pad & The Pitch",
-              "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
               "date": "1994-07-15",
               "location": "Washington Street Apartment, Newport, Rhode Island"
             },
             {
               "title": "Part 2: The Circuit Barn & The Park Summit",
-              "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit",
               "date": "1994-07-16",
               "location": "Newport Mall & Equity Park, Newport, Rhode Island"
             },
             {
               "title": "Part 3: The Quiet Convoy",
-              "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-3-the-quiet-convoy",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation/part-3-the-quiet-convoy",
               "date": "1994-07-16",
               "location": "Island Cemetery, Middletown, Rhode Island"
             },
             {
               "title": "Part 4: BayFront Creamery & The Bennett Beacon",
-              "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon",
               "date": "1994-07-16",
               "location": "BayFront Creamery & Washington Street, Newport, Rhode Island"
             },
             {
               "title": "Origin Story: Project Alpha",
-              "url": "https://books.raggiesoft.com/nichole/elementary-school/project-alpha/origin-story-project-alpha",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/project-alpha/origin-story-project-alpha",
               "date": "1995-05-14",
               "location": "Delaney Street, Virginia Beach, Virginia"
             }
@@ -30616,64 +30640,140 @@
       "slug": "nichole",
       "title": "Nichole",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/nichole.jpg",
-      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p001-the-cockpit.jpg",
-      "heroImageAlt": "Nine-year-old Nichole Bennett seated in her matte-black manual wheelchair beside Uncle Mark’s electronics workbench in Newport while her twin brother Patrick points excitedly at the pulsing red LED on a vintage amateur radio next to a glowing green oscilloscope.",
-      "debutIntro": "The heat in Newport wasn't like the heat in Virginia. In Virginia, the heat was a wet blanket that smelled of asphalt and swamp. Here, on Washington Street, the heat was salty. It stuck to your skin, smelling of…",
-      "debutSettingNote": "Opens in Elementary School (1994-07-15) in Washington Street Apartment, Newport, Rhode Island",
-      "shortDescription": "The heat in Newport wasn't like the heat in Virginia. In Virginia, the heat was a wet blanket that smelled of asphalt and swamp. Here, on Washington…",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p001-childhood-farm-ramp.jpg",
+      "heroImageAlt": "On a sunlit June 1990 morning in the Shenandoah Valley, five-year-old Patrick Bennett leans into pushing his twin sister Nichole’s black manual wheelchair up the freshly built pine ramp onto Aunt Carol and Sherry’s wraparound farmhouse porch while Carol claps in denim overalls, Sherry holds the screen door open in her flour-dusted apron, and Ellen and Tom watch proudly from the gravel drive.",
+      "debutIntro": "The white rails flickered past the van window like a picket drumbeat—flash, green, flash, green—under a tunnel of oak branches so wide their leaves brushed the roof rack. Five-year-old Nichole pressed her cheek…",
+      "debutSettingNote": "Opens in Early Childhood & Elementary School (1990-06-16) in Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+      "shortDescription": "The white rails flickered past the van window like a picket drumbeat—flash, green, flash, green—under a tunnel of oak branches so wide their leaves…",
       "fullSeriesSynopsis": "Discover the extraordinary life and mind of Nichole Bennett in this sweeping narrative. From the salty air of Newport to the high-stakes world of technological innovation, Nichole chronicles the creation of the revolutionary Bennett Machine and the unbreakable, defining bond she shares with her brother Patrick. It is a story of genius, family, and leaving a lasting legacy.",
       "bookReaderUrl": "https://books.raggiesoft.com/nichole",
       "tocUrl": "https://books.raggiesoft.com/nichole/toc",
-      "firstChapterUrl": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
+      "firstChapterUrl": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp",
       "stats": {
         "scaleLabel": "Epic Novel",
-        "readingHours": 12.5,
-        "storyPages": 681,
+        "readingHours": 12.8,
+        "storyPages": 701,
         "eraCount": 14,
-        "chapterCount": 37,
-        "partCount": 73,
-        "illustrationCount": 27
+        "chapterCount": 39,
+        "partCount": 77,
+        "illustrationCount": 33
       },
-      "dateSpan": "1994–2058",
-      "debutDate": "1994-07-15",
+      "dateSpan": "1990–2058",
+      "debutDate": "1990-06-16",
       "primaryLocations": [
+        "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+        "The Clover Meadow, Hermitage Road Farmhouse, Annex, Virginia",
         "Washington Street Apartment, Newport, Rhode Island",
         "Newport Mall & Equity Park, Newport, Rhode Island",
         "Island Cemetery, Middletown, Rhode Island",
         "BayFront Creamery & Washington Street, Newport, Rhode Island",
         "Delaney Street, Virginia Beach, Virginia",
-        "Morrison Middle School, Virginia Beach, Virginia",
-        "Earnhardt Street & Morrison Middle School, Virginia Beach, Virginia",
-        "Morrison Middle School & Delaney Street, Virginia Beach, Virginia"
+        "Morrison Middle School, Virginia Beach, Virginia"
       ],
       "relatedBands": [],
       "backstageDossiers": [],
       "eras": [
         {
           "eraNum": 1,
-          "title": "Elementary School",
-          "url": "https://books.raggiesoft.com/nichole/elementary-school",
-          "wordCount": 12149,
-          "illustrationCount": 2,
-          "dateSpan": "1994-07-15 to 1995-05-14",
+          "title": "Early Childhood & Elementary School",
+          "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school",
+          "wordCount": 16944,
+          "illustrationCount": 6,
+          "dateSpan": "1990-06-16 to 1995-05-14",
           "locations": [
+            "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+            "The Clover Meadow, Hermitage Road Farmhouse, Annex, Virginia",
             "Washington Street Apartment, Newport, Rhode Island",
             "Newport Mall & Equity Park, Newport, Rhode Island",
-            "Island Cemetery, Middletown, Rhode Island",
-            "BayFront Creamery & Washington Street, Newport, Rhode Island",
-            "Delaney Street, Virginia Beach, Virginia"
+            "Island Cemetery, Middletown, Rhode Island"
           ],
           "chapters": [
             {
               "chapNum": 1,
+              "title": "The Farm in the Valley",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: White Fences & The Ramp",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp",
+                  "date": "1990-06-16",
+                  "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+                  "excerpt": "The white rails flickered past the van window like a picket drumbeat—flash, green, flash, green—under a tunnel of oak branches so wide their leaves brushed the roof rack. Five-year-old Nichole pressed her cheek…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p001-childhood-farm-ramp.jpg",
+                  "imageAlt": "On a sunlit June 1990 morning in the Shenandoah Valley, five-year-old Patrick Bennett leans into pushing his twin sister Nichole’s black manual wheelchair up the freshly built pine ramp onto Aunt Carol and Sherry’s wraparound farmhouse porch while Carol claps in denim overalls, Sherry holds the screen door open in her flour-dusted apron, and Ellen and Tom watch proudly from the gravel drive.",
+                  "eraNum": 1,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 1,
+                  "chapTitle": "The Farm in the Valley"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Maggie, Otis & Cloud Ships",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-2-maggie-otis-cloud-ships",
+                  "date": "1990-06-16",
+                  "location": "The Clover Meadow, Hermitage Road Farmhouse, Annex, Virginia",
+                  "excerpt": "By mid-afternoon, the June heat softened under a steady breeze rolling off the Blue Ridge, carrying the sweet, green smell of bruised white clover up from the creek hollow. Out beyond the shade of the wraparound…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p002-childhood-clover-meadow.jpg",
+                  "imageAlt": "Five-year-old Patrick and Nichole Bennett sitting side-by-side on a plaid wool blanket in the white-clover meadow at Aunt Carol and Sherry’s Shenandoah Valley farm with wise elder Border Collie Maggie beside Nichole’s parked black manual wheelchair, while friendly gray guard donkey Otis leans over the white pasture fence in front of the grazing sheep.",
+                  "eraNum": 1,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 1,
+                  "chapTitle": "The Farm in the Valley"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "The Apprentices & The Brass Key",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Puppy School & Old Otis",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-1-puppy-school-old-otis",
+                  "date": "1993-08-14",
+                  "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+                  "excerpt": "Otis heard the wheelchair wheels whisper through the grass before any of the sheep even lifted their heads. Three summers had passed since Patrick first pushed Nichole up the pine porch ramp, and at eight years…",
+                  "readingMinutes": 4,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c002-p001-maggie-puppies-otis-1993.jpg",
+                  "imageAlt": "On a sunny August 1993 afternoon by the white wooden pasture fence at Aunt Carol and Sherry’s Shenandoah Valley farm, eight-year-old Nichole sits in her black manual wheelchair cradling tiny eight-week-old orange kitten Barnaby in her lap beside eight-year-old Patrick as gray guard donkey Otis leans over the white rail and silver-muzzled elder Border Collie Maggie teaches clumsy puppies Buster and Scout to sit gently beside Nichole’s footrests.",
+                  "eraNum": 1,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 2,
+                  "chapTitle": "The Apprentices & The Brass Key"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Boxes for Highland Park & The Brass Key",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-2-boxes-for-highland-park-the-brass-key",
+                  "date": "1993-08-14",
+                  "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+                  "excerpt": "Stacked in neat, squared-off columns along the shaded front wall of the wraparound porch stood fourteen brown cardboard boxes sealed with tan packing tape, each one lettered in Carol's crisp black marker: CAROL…",
+                  "readingMinutes": 5,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c002-p002-carol-sherry-farewell-1993.jpg",
+                  "imageAlt": "In golden August 1993 late-afternoon light on the wraparound Shenandoah farmhouse porch beside neatly taped cardboard boxes marked HIGHLAND PARK NJ, Aunt Carol and Sherry embrace warmly as Sherry presses a brass farmhouse key on red kitchen twine into Carol’s hand while eight-year-old Nichole in her black manual wheelchair, Patrick, Ellen, and Tom smile beside elder Border Collie Maggie and puppies Buster and Scout.",
+                  "eraNum": 1,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 2,
+                  "chapTitle": "The Apprentices & The Brass Key"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
               "title": "The Newport Vacation",
-              "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation",
               "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Part 1: The Bachelor Pad & The Pitch",
-                  "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
                   "date": "1994-07-15",
                   "location": "Washington Street Apartment, Newport, Rhode Island",
                   "excerpt": "The heat in Newport wasn't like the heat in Virginia. In Virginia, the heat was a wet blanket that smelled of asphalt and swamp. Here, on Washington Street, the heat was salty. It stuck to your skin, smelling of…",
@@ -30681,14 +30781,14 @@
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p001-the-cockpit.jpg",
                   "imageAlt": "Nine-year-old Nichole Bennett seated in her matte-black manual wheelchair beside Uncle Mark’s electronics workbench in Newport while her twin brother Patrick points excitedly at the pulsing red LED on a vintage amateur radio next to a glowing green oscilloscope.",
                   "eraNum": 1,
-                  "eraTitle": "Elementary School",
-                  "chapNum": 1,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 3,
                   "chapTitle": "The Newport Vacation"
                 },
                 {
                   "partNum": 2,
                   "title": "Part 2: The Circuit Barn & The Park Summit",
-                  "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit",
                   "date": "1994-07-16",
                   "location": "Newport Mall & Equity Park, Newport, Rhode Island",
                   "excerpt": "The 1988 Holt Workmaster pickup truck rumbled into the parking lot of the Newport Mall. It was a beast of a vehicle—faded navy blue paint, a bed lined with scratched plywood, and a suspension that felt every…",
@@ -30696,14 +30796,14 @@
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
-                  "eraTitle": "Elementary School",
-                  "chapNum": 1,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 3,
                   "chapTitle": "The Newport Vacation"
                 },
                 {
                   "partNum": 3,
                   "title": "Part 3: The Quiet Convoy",
-                  "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-3-the-quiet-convoy",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation/part-3-the-quiet-convoy",
                   "date": "1994-07-16",
                   "location": "Island Cemetery, Middletown, Rhode Island",
                   "excerpt": "The picnic at Equity Park ended not with a sudden stop, but with a quiet shift in gravity. Tom checked his watch, then looked at his mother, Helen. \"It's time, Mom,\" Tom said gently. \"If you're ready.\" Helen…",
@@ -30711,14 +30811,14 @@
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
-                  "eraTitle": "Elementary School",
-                  "chapNum": 1,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 3,
                   "chapTitle": "The Newport Vacation"
                 },
                 {
                   "partNum": 4,
                   "title": "Part 4: BayFront Creamery & The Bennett Beacon",
-                  "url": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon",
                   "date": "1994-07-16",
                   "location": "BayFront Creamery & Washington Street, Newport, Rhode Island",
                   "excerpt": "The transition from the cemetery to BayFront Creamery was a shock to the system. One minute, they were under the silent oak trees. The next, they were walking into a wall of noise: clattering silverware…",
@@ -30726,22 +30826,22 @@
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
-                  "eraTitle": "Elementary School",
-                  "chapNum": 1,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 3,
                   "chapTitle": "The Newport Vacation"
                 }
               ]
             },
             {
-              "chapNum": 2,
+              "chapNum": 4,
               "title": "Project Alpha",
-              "url": "https://books.raggiesoft.com/nichole/elementary-school/project-alpha",
+              "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/project-alpha",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Origin Story: Project Alpha",
-                  "url": "https://books.raggiesoft.com/nichole/elementary-school/project-alpha/origin-story-project-alpha",
+                  "url": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/project-alpha/origin-story-project-alpha",
                   "date": "1995-05-14",
                   "location": "Delaney Street, Virginia Beach, Virginia",
                   "excerpt": "The crisis started, as most innovation does, with a failure of the existing technology. Ten-year-old Nichole was sitting in the bathtub. She was trying to tell her mom that the water was too hot. She reached for…",
@@ -30749,8 +30849,8 @@
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c002-p001-project-alpha-keyboard.jpg",
                   "imageAlt": "Ten-year-old Nichole Bennett in her matte-black manual wheelchair pointing one finger to a yellow QWERTY key on her handmade black cutting-board Travel Keyboard while her twin brother Patrick leans close beside her lap tray watching every letter she selects.",
                   "eraNum": 1,
-                  "eraTitle": "Elementary School",
-                  "chapNum": 2,
+                  "eraTitle": "Early Childhood & Elementary School",
+                  "chapNum": 4,
                   "chapTitle": "Project Alpha"
                 }
               ]
@@ -31104,8 +31204,8 @@
           "eraNum": 6,
           "title": "College Tours",
           "url": "https://books.raggiesoft.com/nichole/college-tours",
-          "wordCount": 68622,
-          "illustrationCount": 7,
+          "wordCount": 69149,
+          "illustrationCount": 9,
           "dateSpan": "2003-06-21 to 2003-11-18",
           "locations": [
             "TechStream Institute & Greenwich Road, Norfolk, Virginia",
@@ -31166,9 +31266,9 @@
                   "date": "2003-06-27",
                   "location": "Roosevelt Rehabilitation Center & Shenandoah Valley Farmhouse, Fishersville, Virginia",
                   "excerpt": "They left the grim barracks of Barton Hall and headed across the quad. Mr. Swayne seemed to sense the growing hostility in the group, so he fell back on policy. \"Now, Patrick,\" Swayne said, his keys jingling…",
-                  "readingMinutes": 14,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e006-c002-p002-sherry-farm-childhood-meadow.jpg",
-                  "imageAlt": "Childhood memory at Aunt Sherry’s Shenandoah Valley farm in Annex, Virginia: young Patrick sitting in the white clover with his arm around Nichole beside her parked black manual wheelchair and two gentle black-and-white Border Collies, with the white clapboard wraparound-porch farmhouse, wooden wheelchair ramp, white pasture fence, and grazing sheep behind them.",
+                  "readingMinutes": 15,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e006-c002-p002-sherry-farmhouse-porch-welcome.jpg",
+                  "imageAlt": "On the shaded wraparound wooden porch at the top of Aunt Sherry’s custom wooden wheelchair ramp in the Shenandoah Valley, flour-aproned Aunt Sherry welcomes eighteen-year-old Nichole in her purple manual wheelchair and kneeling Patrick as gentle Border Collies Buster and Scout greet them beside the white pasture fence and grazing sheep.",
                   "eraNum": 6,
                   "eraTitle": "College Tours",
                   "chapNum": 2,
@@ -31181,9 +31281,9 @@
                   "date": "2003-06-27",
                   "location": "Sherry’s Farmhouse, Shenandoah Valley, Virginia",
                   "excerpt": "The afternoon sun began to dip, casting long, golden shadows across the Shenandoah Valley. The heat broke, replaced by a gentle breeze coming off the Blue Ridge that smelled of clover and damp earth. Sherry had…",
-                  "readingMinutes": 14,
+                  "readingMinutes": 15,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e006-c002-p003-shenandoah-pasture.jpg",
-                  "imageAlt": "Eighteen-year-old Nichole Bennett in her purple Titan AeroMotion manual wheelchair with Patrick standing beside her under a sugar maple tree by a split-rail pasture fence watching sheep graze at sunset against the Blue Ridge Mountains.",
+                  "imageAlt": "In golden late-afternoon Shenandoah Valley light beneath the giant maple tree beside the pasture fence, eighteen-year-old silver-muzzled gray guard donkey Otis pitches his long ears forward in joyful recognition and presses his warm gray muzzle into Nichole’s hand while Patrick smiles behind her purple manual wheelchair, adult Border Collies Buster and Scout guard her chair, and notched-ear orange tomcat Barnaby curls on her lap.",
                   "eraNum": 6,
                   "eraTitle": "College Tours",
                   "chapNum": 2,
@@ -46796,6 +46896,18 @@
           "isSpoiler": false
         },
         {
+          "id": "book-nichole-e1",
+          "date": "1990-06-16",
+          "year": "1990",
+          "kind": "Series Debut Era",
+          "title": "Nichole — Early Childhood & Elementary School",
+          "summary": "The white rails flickered past the van window like a picket drumbeat—flash, green, flash, green—under a tunnel of oak branches so wide their leaves brushed the roof rack. Five-year-old Nichole pressed her cheek…",
+          "internalHref": "/books/nichole",
+          "externalUrl": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
+        },
+        {
           "id": "book-rachel-e1",
           "date": "1990-12-01",
           "year": "1990",
@@ -46864,18 +46976,6 @@
           "summary": "At nine years old in Virginia Beach, fraternal twins Nathaniel and Katie Prairie use their secret knock and password—'Cartoons are for life'—to seal their afternoon bedroom sanctuary.",
           "internalHref": "/books/katie",
           "externalUrl": "https://books.raggiesoft.com/katie/early-childhood",
-          "externalLabel": "Read Opening Era",
-          "isSpoiler": false
-        },
-        {
-          "id": "book-nichole-e1",
-          "date": "1994-07-15",
-          "year": "1994",
-          "kind": "Series Debut Era",
-          "title": "Nichole — Elementary School",
-          "summary": "The heat in Newport wasn't like the heat in Virginia. In Virginia, the heat was a wet blanket that smelled of asphalt and swamp. Here, on Washington Street, the heat was salty. It stuck to your skin, smelling of…",
-          "internalHref": "/books/nichole",
-          "externalUrl": "https://books.raggiesoft.com/nichole/elementary-school",
           "externalLabel": "Read Opening Era",
           "isSpoiler": false
         },
@@ -49185,7 +49285,7 @@
         "group": "character",
         "val": 8,
         "href": "/characters/nichole-bennett",
-        "externalUrl": "https://books.raggiesoft.com/nichole/elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
+        "externalUrl": "https://books.raggiesoft.com/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp",
         "externalLabel": "Read Debut Chapter",
         "summary": "Brilliant computing architect and protagonist of Nichole, chronically tracing resilience, family devotion, and assistive technology.",
         "subtitle": "Protagonist & Systems Pioneer — Nichole"
@@ -49679,7 +49779,7 @@
         "href": "/books/nichole",
         "externalUrl": "https://books.raggiesoft.com/nichole",
         "externalLabel": "Open in Book Reader",
-        "summary": "The heat in Newport wasn't like the heat in Virginia. In Virginia, the heat was a wet blanket that smelled of asphalt and swamp. Here, on Washington Street, the heat was salty. It stuck to your skin, smelling of…",
+        "summary": "The white rails flickered past the van window like a picket drumbeat—flash, green, flash, green—under a tunnel of oak branches so wide their leaves brushed the roof rack. Five-year-old Nichole pressed her cheek…",
         "subtitle": "Epic Novel • 14 Eras"
       },
       {
