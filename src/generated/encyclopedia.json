@@ -20876,7 +20876,7 @@
           "eraNum": 1,
           "title": "Book 1: The Illusion",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 20942,
+          "wordCount": 20971,
           "illustrationCount": 9,
           "dateSpan": "",
           "locations": [
@@ -24682,7 +24682,7 @@
           "eraNum": 4,
           "title": "Seventeen, Senior Year, Greenway Court, & The Ten-Campus Summer Tour",
           "url": "https://books.raggiesoft.com/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour",
-          "wordCount": 32610,
+          "wordCount": 32611,
           "illustrationCount": 16,
           "dateSpan": "2002-04-13 to 2004-10-09",
           "locations": [
@@ -30933,7 +30933,7 @@
           "eraNum": 3,
           "title": "Freshman Year",
           "url": "https://books.raggiesoft.com/nichole/freshman-year",
-          "wordCount": 8901,
+          "wordCount": 8931,
           "illustrationCount": 2,
           "dateSpan": "1999-09-14 to 2002-04-12",
           "locations": [
@@ -30969,7 +30969,7 @@
                   "url": "https://books.raggiesoft.com/nichole/freshman-year/welcome-to-northwood-high-school/part-2-the-return-the-hand-off",
                   "date": "1999-09-14",
                   "location": "Northwood High School, Virginia Beach, Virginia",
-                  "excerpt": "They reached Room 204. Mrs. Dalloway’s door was closed. Through the reinforced window, Patrick could see the class was already seated, heads bent over their textbooks. Harrison didn't knock. He turned the knob…",
+                  "excerpt": "They reached Room 204. Mrs. Dalloway’s door was closed. Through the reinforced window, Patrick could see the class was already seated, heads bent over their textbooks. Bernard didn't knock. He turned the knob…",
                   "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e003-c001-p002-northwood-cafeteria-reunion.jpg",
                   "imageAlt": "Fourteen-year-old twins Nichole and Patrick Bennett reunited at a sunlit corner table in the Northwood High School cafeteria, sharing pizza trays with Nichole seated comfortably in her purple Titan AeroMotion manual wheelchair.",
@@ -32474,7 +32474,7 @@
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
         "readingHours": 14.3,
-        "storyPages": 779,
+        "storyPages": 780,
         "eraCount": 5,
         "chapterCount": 36,
         "partCount": 77,
@@ -32817,7 +32817,7 @@
           "eraNum": 3,
           "title": "A New Beginning",
           "url": "https://books.raggiesoft.com/paige/a-new-beginning",
-          "wordCount": 55186,
+          "wordCount": 55200,
           "illustrationCount": 0,
           "dateSpan": "",
           "locations": [
@@ -43981,12 +43981,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle",
       "stats": {
         "scaleLabel": "Compact Novel",
-        "readingHours": 2.7,
-        "storyPages": 147,
+        "readingHours": 2.9,
+        "storyPages": 157,
         "eraCount": 4,
-        "chapterCount": 12,
-        "partCount": 19,
-        "illustrationCount": 25
+        "chapterCount": 13,
+        "partCount": 20,
+        "illustrationCount": 26
       },
       "dateSpan": "1998–2001",
       "debutDate": "1998-07-12",
@@ -44016,7 +44016,7 @@
         },
         {
           "title": "Number One of 76,400: Why Virginia Beach Central Office Was Desperate for Toby Mercer — And Why Only Samantha Mattered",
-          "subtitle": "April 25 – May 11, 2000 — Statewide Rankings, Federal STEM Grants, the $14,000 Counteroffer, and Toby's Unmovable Rule",
+          "subtitle": "April 25 – September 19, 2000 — Statewide Rankings, Federal STEM Grants, the $14,000 Counteroffer, and Principal Bernard Morgan's Stand",
           "date": "2000-05-11",
           "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-heron-lakes-panicked"
         },
@@ -44291,9 +44291,9 @@
           "eraNum": 3,
           "title": "Book 3: The Environmental Doctrine",
           "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
-          "wordCount": 10637,
-          "illustrationCount": 6,
-          "dateSpan": "2000-07-11 to 2000-08-03",
+          "wordCount": 13252,
+          "illustrationCount": 7,
+          "dateSpan": "2000-07-11 to 2000-09-19",
           "locations": [
             "Virginia Beach, VA (Galaxy Fitness)",
             "Virginia Beach, VA (Galaxy Fitness Parking Lot & Grandmother Eleanor's House)",
@@ -44423,6 +44423,29 @@
                   "chapTitle": "Chapter 4: Ten Feet of Quiet Air (July 18 – August 3, 2000)"
                 }
               ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 5: Bernard’s Building (Tuesday, September 19, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Just Call Me Bernard",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-5-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard",
+                  "date": "2000-09-19",
+                  "location": "Northwood High School, Virginia Beach, VA (Commons & Main Office)",
+                  "excerpt": "My front casters hit the metal threshold strip between the carpeted academic wing and the wide, square quarry tiles of the Commons, sending a familiar sixty-hertz chatter humming up through my footrests. Right…",
+                  "readingMinutes": 11,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-morgan-northwood-office.jpg",
+                  "imageAlt": "Inside Principal Bernard Morgan's warm walnut-paneled office at Northwood High School with the wooden hallway door propped open to sunlit blue lockers, veteran principal Bernard Morgan smiles warmly across his desk beside his coffee mug as fourteen-year-old Toby Mercer sits calmly in his manual wheelchair tapping his angled speech board, flanked by sixteen-year-old Samantha, silver-haired Grandmother Eleanor Whitmore, and six-foot-four twins Abbey and Sarah Callahan.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Environmental Doctrine",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Bernard’s Building (Tuesday, September 19, 2000)"
+                }
+              ]
             }
           ]
         },
@@ -44430,7 +44453,7 @@
           "eraNum": 4,
           "title": "Book 4: Silent Whispers",
           "url": "https://books.raggiesoft.com/samantha/book-4-silent-whispers",
-          "wordCount": 3817,
+          "wordCount": 3827,
           "illustrationCount": 2,
           "dateSpan": "2001-08-13",
           "locations": [
@@ -47823,7 +47846,7 @@
           "year": "2000",
           "kind": "Later Storyline Era",
           "title": "Samantha — Book 3: The Environmental Doctrine",
-          "summary": "4 chapters set across Virginia Beach, VA (Galaxy Fitness), Virginia Beach, VA (Galaxy Fitness Parking Lot & Grandmother Eleanor's House), Virginia Beach, VA (Grandmother Eleanor's House)",
+          "summary": "5 chapters set across Virginia Beach, VA (Galaxy Fitness), Virginia Beach, VA (Galaxy Fitness Parking Lot & Grandmother Eleanor's House), Virginia Beach, VA (Grandmother Eleanor's House)",
           "internalHref": "/books/samantha",
           "externalUrl": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
           "externalLabel": "Open Era in Book Reader",
