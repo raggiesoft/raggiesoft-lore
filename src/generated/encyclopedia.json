@@ -43981,12 +43981,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 2.4,
-        "storyPages": 133,
+        "readingHours": 2.7,
+        "storyPages": 145,
         "eraCount": 4,
-        "chapterCount": 11,
-        "partCount": 17,
-        "illustrationCount": 23
+        "chapterCount": 12,
+        "partCount": 19,
+        "illustrationCount": 25
       },
       "dateSpan": "1998–2001",
       "debutDate": "1998-07-12",
@@ -44002,6 +44002,12 @@
       ],
       "relatedBands": [],
       "backstageDossiers": [
+        {
+          "title": "Critic-Free Hypocrisy: Galaxy Fitness, the Corporate 'Brute Siren' Paradox, and Why the 1977 Fairlawn Pool Became Sanctuary",
+          "subtitle": "July 11–15, 2000 — Corporate 'Intimidation' Scripts, Eleven Canceled Keytags, ADA Title III Sensory Liability, and Zero Gravity Inside a 1977 Municipal Natatorium",
+          "date": "2000-07-15",
+          "url": "https://backstage.raggiesoft.com/books/samantha/critic-free-hypocrisy-the-brute-siren-and-fairlawn-sanctuary"
+        },
         {
           "title": "Nine Hours East: Driving Shifts, Deep-Pressure Grounding & Rebuilding Sanctuary from Kentucky to Northwood High",
           "subtitle": "July 13, 1998 – August 13, 2001 — Inside the Overnight Extraction Relay, the Living-Room Fortress, Fairlawn Pool & Band Camp",
@@ -44285,36 +44291,52 @@
           "eraNum": 3,
           "title": "Book 3: The Environmental Doctrine",
           "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
-          "wordCount": 6968,
-          "illustrationCount": 4,
+          "wordCount": 10231,
+          "illustrationCount": 6,
           "dateSpan": "2000-07-11 to 2000-08-03",
           "locations": [
             "Virginia Beach, VA (Galaxy Fitness)",
+            "Virginia Beach, VA (Galaxy Fitness Parking Lot & Grandmother Eleanor's House)",
             "Virginia Beach, VA (Grandmother Eleanor's House)",
-            "Northwood High School, Virginia Beach, VA (Fine Arts Loading Bay)",
-            "Northwood High School, Virginia Beach, VA (Band Room)"
+            "Virginia Beach, VA (1977 Fairlawn Recreation Center, Marlborough Drive)",
+            "Northwood High School, Virginia Beach, VA (Fine Arts Loading Bay)"
           ],
           "chapters": [
             {
               "chapNum": 1,
-              "title": "Chapter 1: The Cosmic Collapse (Tuesday, July 11, 2000)",
-              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000",
-              "partCount": 1,
+              "title": "Chapter 1: The Cosmic Collapse (July 11–12, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-july-11-12-2000",
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "The Cosmic Collapse",
-                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000/the-cosmic-collapse",
+                  "title": "Part 1: The Cosmic Collapse",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-july-11-12-2000/part-1-the-cosmic-collapse",
                   "date": "2000-07-11",
                   "location": "Virginia Beach, VA (Galaxy Fitness)",
                   "excerpt": "We arrived in the sprawling asphalt of the strip mall parking lot. Abbey cut the engine of her sedan. I could feel the vibrations of the car fade, replaced immediately by the tight, familiar hum of my own locked…",
-                  "readingMinutes": 10,
+                  "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c001-p001-galaxy-fitness-floor-tour.jpg",
                   "imageAlt": "Inside the purple-and-yellow Galaxy Fitness strip-mall gym, five-foot-five Samantha Mercer pushes Toby's manual wheelchair while six-foot-four identical twins Abbey and Sarah Callahan look calmly down at a small rack of purple rubberized dumbbells beside a lanky young attendant holding a tour brochure.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Environmental Doctrine",
                   "chapNum": 1,
-                  "chapTitle": "Chapter 1: The Cosmic Collapse (Tuesday, July 11, 2000)"
+                  "chapTitle": "Chapter 1: The Cosmic Collapse (July 11–12, 2000)"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Eleven Keytags on the Counter",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-july-11-12-2000/part-2-eleven-keytags-on-the-counter",
+                  "date": "2000-07-12",
+                  "location": "Virginia Beach, VA (Galaxy Fitness Parking Lot & Grandmother Eleanor's House)",
+                  "excerpt": "Abbey didn't back out of the blue-striped accessible parking stall right away. She turned the ignition key just far enough to bring the air-conditioning compressor up to full blast without shifting out of park…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c001-p002-galaxy-fitness-lobby-mutiny.jpg",
+                  "imageAlt": "Inside the purple-and-yellow Galaxy Fitness lobby beneath the silenced red Brute Siren and overhead security camera, six outraged everyday gym patrons stand across the front counter placing their purple plastic membership keytags down in a row to cancel on the spot while lanky nineteen-year-old clerk Jason holds his removed employee lanyard beside the pale, stammering Shift Manager in his too-tight purple polo.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Environmental Doctrine",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: The Cosmic Collapse (July 11–12, 2000)"
                 }
               ]
             },
@@ -44343,14 +44365,37 @@
             },
             {
               "chapNum": 3,
-              "title": "Chapter 3: Ten Feet of Quiet Air (July 18 – August 3, 2000)",
-              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000",
+              "title": "Chapter 3: Zero Gravity on Marlborough Drive (Saturday, July 15, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-zero-gravity-on-marlborough-drive-saturday-july-15-2000",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Zero Gravity on Marlborough Drive",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-zero-gravity-on-marlborough-drive-saturday-july-15-2000/zero-gravity-on-marlborough-drive",
+                  "date": "2000-07-15",
+                  "location": "Virginia Beach, VA (1977 Fairlawn Recreation Center, Marlborough Drive)",
+                  "excerpt": "The right front tire of Abbey's sedan dipped through an honest, weathered pothole at five miles an hour as we turned off Marlborough Drive into the parking lot of the Fairlawn Recreation Center, rocking me…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c003-p001-fairlawn-pool-zero-gravity.jpg",
+                  "imageAlt": "Inside the warm, sunlit 1977 Fairlawn Recreation Center indoor natatorium with its reddish-brown quarry-tile deck, elevated aluminum bleachers, and two-tier Marlborough Drive windows, fourteen-year-old Toby Mercer in a modest royal-blue swim shirt and navy trunks floats peacefully on his back in the shallow end supported by Samantha in a plum athletic one-piece while six-foot-four Abbey and Sarah stand guard on either side.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Environmental Doctrine",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Zero Gravity on Marlborough Drive (Saturday, July 15, 2000)"
+                }
+              ]
+            },
+            {
+              "chapNum": 4,
+              "title": "Chapter 4: Ten Feet of Quiet Air (July 18 – August 3, 2000)",
+              "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000",
               "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Part 1: The Open Loading Bay & Three Clicks on the Ratchet",
-                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000/part-1-the-open-loading-bay-three-clicks-on-the-ratchet",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000/part-1-the-open-loading-bay-three-clicks-on-the-ratchet",
                   "date": "2000-07-18",
                   "location": "Northwood High School, Virginia Beach, VA (Fine Arts Loading Bay)",
                   "excerpt": "Both steel loading-bay doors at the back of Northwood High School's Fine Arts wing stood propped wide open against rubber wedges, letting a rectangle of bright July sunlight spill six feet across the flat…",
@@ -44359,13 +44404,13 @@
                   "imageAlt": "Inside the sunlit Northwood High School band room with the wide rear loading-bay double doors propped open to green summer grass, fourteen-year-old Toby Mercer sits calmly in his manual wheelchair behind a lowered silver concert vibraphone holding yarn mallets beside sixteen-year-old Samantha at the copper timpani while Band Director Mr. Steven Panoff checks a conductor's score ten feet back and Assistant Director Mr. David Terray jots a quiet note by the equipment rack.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Environmental Doctrine",
-                  "chapNum": 3,
-                  "chapTitle": "Chapter 3: Ten Feet of Quiet Air (July 18 – August 3, 2000)"
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: Ten Feet of Quiet Air (July 18 – August 3, 2000)"
                 },
                 {
                   "partNum": 2,
                   "title": "Part 2: Measure Twelve & Nothing Special",
-                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000/part-2-measure-twelve-nothing-special",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000/part-2-measure-twelve-nothing-special",
                   "date": "2000-08-03",
                   "location": "Northwood High School, Virginia Beach, VA (Band Room)",
                   "excerpt": "By our third visit—ten days before Freshman Percussion Pre-Camp—Abbey and Sarah didn't even leave the engine idling at the curb. They parked beneath the willow oak with the windows down and a thick kinesiology…",
@@ -44374,8 +44419,8 @@
                   "imageAlt": "Inside the sunlit Northwood High School band room with the wide rear loading-bay double doors propped open to green summer grass, fourteen-year-old Toby Mercer sits calmly in his manual wheelchair behind a lowered silver concert vibraphone holding yarn mallets beside sixteen-year-old Samantha at the copper timpani while Band Director Mr. Steven Panoff checks a conductor's score ten feet back and Assistant Director Mr. David Terray jots a quiet note by the equipment rack.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Environmental Doctrine",
-                  "chapNum": 3,
-                  "chapTitle": "Chapter 3: Ten Feet of Quiet Air (July 18 – August 3, 2000)"
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: Ten Feet of Quiet Air (July 18 – August 3, 2000)"
                 }
               ]
             }
@@ -47778,7 +47823,7 @@
           "year": "2000",
           "kind": "Later Storyline Era",
           "title": "Samantha — Book 3: The Environmental Doctrine",
-          "summary": "3 chapters set across Virginia Beach, VA (Galaxy Fitness), Virginia Beach, VA (Grandmother Eleanor's House), Northwood High School, Virginia Beach, VA (Fine Arts Loading Bay)",
+          "summary": "4 chapters set across Virginia Beach, VA (Galaxy Fitness), Virginia Beach, VA (Galaxy Fitness Parking Lot & Grandmother Eleanor's House), Virginia Beach, VA (Grandmother Eleanor's House)",
           "internalHref": "/books/samantha",
           "externalUrl": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
           "externalLabel": "Open Era in Book Reader",
