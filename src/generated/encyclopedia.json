@@ -30689,7 +30689,20 @@
         "Morrison Middle School, Virginia Beach, Virginia"
       ],
       "relatedBands": [],
-      "backstageDossiers": [],
+      "backstageDossiers": [
+        {
+          "title": "Architectural Floor Plan (Before Move-In): Aunt Carol & Sherry's Shenandoah Farmhouse (1990, 1993 & June 2003 Visits)",
+          "subtitle": "The Single 1990 Pine Porch Ramp, Scarred Oak Kitchen Table, Living Room Queen Sleeper Sofa, Narrow 24-Inch 1920s Powder-Room Bottleneck, Upstairs Guest Rooms & Carol's Ground-Floor West Rooms Over the Open Crawlspace",
+          "date": "2003-06-27",
+          "url": "https://backstage.raggiesoft.com/books/nichole/shenandoah-farmhouse-floorplan-1990-2003-visits"
+        },
+        {
+          "title": "Architectural Floor Plan (After Move-In): The West Pasture Wing & Cedar Barn Studio (August 2003 – February 2058)",
+          "subtitle": "How Uncle Mark, Aunt Carol, Sherry & Patrick Transformed Carol's Empty Ground-Floor Rooms Into a Zero-Barrier Suite Overlooking Otis's Pasture—Plus the 2008 Cedar Barn Studio & 2040s Overhead Hydraulics",
+          "date": "2003-08-30",
+          "url": "https://backstage.raggiesoft.com/books/nichole/shenandoah-farmhouse-floorplan-west-pasture-wing"
+        }
+      ],
       "eras": [
         {
           "eraNum": 1,
