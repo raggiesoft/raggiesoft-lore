@@ -21635,7 +21635,7 @@
           "eraNum": 3,
           "title": "Book 3: The New Normal",
           "url": "https://books.raggiesoft.com/drew/book-3-the-new-normal",
-          "wordCount": 2189,
+          "wordCount": 2200,
           "illustrationCount": 0,
           "dateSpan": "2003-07-15",
           "locations": [
@@ -24377,7 +24377,7 @@
           "eraNum": 3,
           "title": "Sixteen & Summer Sanctuary",
           "url": "https://books.raggiesoft.com/katie/sixteen-summer-sanctuary",
-          "wordCount": 31566,
+          "wordCount": 31595,
           "illustrationCount": 18,
           "dateSpan": "2001-05-24 to 2002-02-14",
           "locations": [
@@ -43982,7 +43982,7 @@
       "stats": {
         "scaleLabel": "Compact Novel",
         "readingHours": 3.1,
-        "storyPages": 170,
+        "storyPages": 171,
         "eraCount": 4,
         "chapterCount": 14,
         "partCount": 22,
@@ -44291,7 +44291,7 @@
           "eraNum": 3,
           "title": "Book 3: The Environmental Doctrine",
           "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine",
-          "wordCount": 16984,
+          "wordCount": 17096,
           "illustrationCount": 8,
           "dateSpan": "2000-07-11 to 2000-09-19",
           "locations": [
@@ -44432,14 +44432,14 @@
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Blue Awning & The Brass Elevator Key",
-                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-1-the-blue-awning-the-brass-elevator-key",
+                  "title": "Part 1: The Blue Awning & The Elevator Pass",
+                  "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-1-the-blue-awning-the-elevator-pass",
                   "date": "2000-08-10",
                   "location": "Rueger Street & Northwood High School (Lions Way), Virginia Beach, VA",
                   "excerpt": "The porcelain rim of Grandmother Eleanor's teacup clicked softly against its saucer at the head of our dining room table, right beside a cream-colored freshman orientation sheet from Northwood High School. Seven…",
                   "readingMinutes": 8,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-lions-way-awning-key.jpg",
-                  "imageAlt": "In bright August morning sunlight beneath Northwood High School's royal-blue metal Lions Way walkway awning, Principal Bernard Morgan stands calmly fifteen feet back on the empty sidewalk holding a ceramic mug in both hands after setting a purple-lanyard brass elevator key on a low red-brick planter wall, while fourteen-year-old Toby Mercer watches cautiously from his manual wheelchair beside Samantha, Grandmother Eleanor, and six-foot-four twins Abbey and Sarah Callahan near their parked sedan.",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-lions-way-awning-pass.jpg",
+                  "imageAlt": "In bright August morning sunlight beneath Northwood High School's royal-blue metal Lions Way walkway awning, Principal Bernard Morgan stands calmly fifteen feet back on the empty sidewalk holding a ceramic mug in both hands after setting a purple-lanyard laminated elevator pass on a low red-brick planter wall, while fourteen-year-old Toby Mercer watches cautiously from his manual wheelchair beside Samantha, Grandmother Eleanor, and six-foot-four twins Abbey and Sarah Callahan near their parked sedan.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Environmental Doctrine",
                   "chapNum": 5,
@@ -44451,7 +44451,7 @@
                   "url": "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-2-twenty-feet-in-the-commons-the-brass-kickstop",
                   "date": "2000-08-24",
                   "location": "Northwood High School, Virginia Beach, VA (Commons, Stairway A, & Main Office Threshold)",
-                  "excerpt": "Two Thursdays later, my brass key slid into the brushed-steel call plate inside the Stairway A alcove and turned with a crisp, frictionless click. For twenty minutes after early-afternoon pit sectionals wrapped…",
+                  "excerpt": "Two Thursdays later, I rolled into the Stairway A alcove and pressed the round brushed-steel up button with my own right knuckle, watching the pale indicator ring light up at once. For twenty minutes after…",
                   "readingMinutes": 7,
                   "image": null,
                   "imageAlt": "",
