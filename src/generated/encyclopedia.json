@@ -20853,7 +20853,7 @@
         "eraCount": 1,
         "chapterCount": 8,
         "partCount": 11,
-        "illustrationCount": 15
+        "illustrationCount": 16
       },
       "dateSpan": "1999–1999",
       "debutDate": "1999-04-23",
@@ -20880,8 +20880,8 @@
           "eraNum": 1,
           "title": "Book 1: The Illusion",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 22750,
-          "illustrationCount": 15,
+          "wordCount": 22926,
+          "illustrationCount": 16,
           "dateSpan": "1999-04-23 to 1999-05-17",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
@@ -21087,9 +21087,9 @@
                   "date": "1999-05-16",
                   "location": "Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The morning sun streamed through the blinds, casting warm, golden slats of light across the living room. It was Sunday, the day after Prom, and the Miller household was quiet. David and Linda had already left…",
-                  "readingMinutes": 6,
-                  "image": null,
-                  "imageAlt": "",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c007-p001-sunday-popcorn-movie-sanctuary.jpg",
+                  "imageAlt": "On a sunny Sunday afternoon on May 16, 1999 inside the warm wood-paneled Miller living room in Virginia Beach, eighteen-year-old Matt Miller—out of formalwear in a soft heather-gray t-shirt, dark athletic pants, and sneakers—and kneeling Courtney Evans in a sky-blue sweater and jeans share a joyful, beaming two-arm hug beside a heaped bowl of buttered popcorn on the coffee table, watched in full view with proud, affectionate smiles from the sunlit dining room behind them by six-foot-four sister Sarah Miller, six-foot-eleven father David Miller, Linda Miller, and Valerie Evans.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: The Illusion",
                   "chapNum": 7,
