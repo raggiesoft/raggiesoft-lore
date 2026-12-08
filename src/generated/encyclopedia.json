@@ -20848,8 +20848,8 @@
       "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 2.7,
-        "storyPages": 145,
+        "readingHours": 2.6,
+        "storyPages": 143,
         "eraCount": 2,
         "chapterCount": 13,
         "partCount": 16,
@@ -20874,13 +20874,20 @@
           "listeningRoomUrl": "https://music.raggiesoft.com/crimson-node"
         }
       ],
-      "backstageDossiers": [],
+      "backstageDossiers": [
+        {
+          "title": "The Wire: How Eighty-Two T-Shirts Happened Overnight",
+          "subtitle": "Courtney Evans's 8:45 PM Omni-Q Confession, Marcus Reid's Kempsville-to-Princess-Anne Phone Tree, & Briefing the Twenty-Six Honorees Who Missed Senior Prom on Why the Class of 1999 Was Defying Central Office",
+          "date": "1999-06-02",
+          "url": "https://backstage.raggiesoft.com/books/crimson-node/the-wire-eighty-two-t-shirts"
+        }
+      ],
       "eras": [
         {
           "eraNum": 1,
           "title": "Book 1: The Illusion",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 34803,
+          "wordCount": 34071,
           "illustrationCount": 19,
           "dateSpan": "1999-04-23 to 1999-06-13",
           "locations": [
@@ -21128,12 +21135,12 @@
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "The Fitting, The Wire & Eighty-Two T-Shirts",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-the-wire-eighty-two-t-shirts",
+                  "title": "The Fitting & Eighty-Two T-Shirts",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts",
                   "date": "1999-06-02",
-                  "location": "Miller Residence, Evans Residence & Northwood High School Auditorium, Virginia Beach, Virginia",
+                  "location": "Miller Residence & Northwood High School Auditorium, Virginia Beach, Virginia",
                   "excerpt": "The metal teeth of the black hanging garment bag parted with a long, dry rasp as Sarah pulled the zipper down to the hem. Late Wednesday afternoon sunlight slanted warmly through the blinds of the shared…",
-                  "readingMinutes": 16,
+                  "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg",
                   "imageAlt": "Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller—wearing a heather-gray cotton t-shirt, dark athletic pants, and sneakers—pauses his manual wheelchair in wide-eyed astonishment with six-foot-four sister Sarah Miller beaming behind him as Courtney Evans and the entire senior honoree section greet him in everyday cotton t-shirts, jeans, khakis, and sneakers while Principal Bernard Morgan holds up a firm palm to shut down two fuming Central Office administrators in pinstripe suits.",
                   "eraNum": 1,
