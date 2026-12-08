@@ -6547,10 +6547,10 @@
       "primaryBookTitle": "Crimson Node",
       "primaryBookUrl": "https://books.raggiesoft.com/crimson-node",
       "firstAppearanceUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
-      "debutDate": "",
-      "debutLocation": "Unknown",
-      "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/log-02.jpg",
-      "appearanceCount": 11,
+      "debutDate": "1999-04-23",
+      "debutLocation": "Northwood High School, Virginia Beach, Virginia",
+      "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/crimson-node.jpg",
+      "appearanceCount": 0,
       "bandSlugs": [
         "crimson-node"
       ],
@@ -6558,80 +6558,7 @@
         "northwood-high-school"
       ],
       "relatedCharacterSlugs": [],
-      "eraMilestones": [
-        {
-          "eraNum": 1,
-          "eraTitle": "Book 1: The Illusion",
-          "items": [
-            {
-              "title": "Anomalies",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
-              "date": "",
-              "location": "Unknown"
-            },
-            {
-              "title": "The Commons & The Fallout",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout",
-              "date": "",
-              "location": "Unknown"
-            },
-            {
-              "title": "Part 1: The Morning Routine & Player Two",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-1-the-morning-routine-player-two",
-              "date": "",
-              "location": "Unknown"
-            },
-            {
-              "title": "Part 2: The Legal Baseline & The Triad",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-2-the-legal-baseline-the-triad",
-              "date": "",
-              "location": "Unknown"
-            },
-            {
-              "title": "Part 1: The Band Room Hallway & The Charlottesville Plan",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-1-the-band-room-hallway-the-charlottesville-plan",
-              "date": "",
-              "location": "Unknown"
-            },
-            {
-              "title": "Part 2: The Final Transfer",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-2-the-final-transfer",
-              "date": "",
-              "location": "Unknown"
-            },
-            {
-              "title": "The New Hierarchy & The Thunderstorm",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/interlude-the-reckoning/the-new-hierarchy-the-thunderstorm",
-              "date": "",
-              "location": "Unknown"
-            },
-            {
-              "title": "Part 1: The Request & The Assault",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-assault",
-              "date": "",
-              "location": "Unknown"
-            },
-            {
-              "title": "Part 2: The Aftermath",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath",
-              "date": "",
-              "location": "Crystal Affairs / Miller Household"
-            },
-            {
-              "title": "A New Day & The Plan",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan",
-              "date": "",
-              "location": "Miller Household"
-            },
-            {
-              "title": "The Drop-Off & The Victory",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-8-the-administration/the-drop-off-the-victory",
-              "date": "",
-              "location": "Unknown"
-            }
-          ]
-        }
-      ]
+      "eraMilestones": []
     },
     {
       "slug": "kaelan-and-kaela",
@@ -20913,27 +20840,32 @@
       "heroImage": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/log-02.jpg",
       "heroImageAlt": "Courtney hugging Matt in the hallway",
       "debutIntro": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
-      "debutSettingNote": "Opens in Book 1: The Illusion in Unknown",
+      "debutSettingNote": "Opens in Book 1: The Illusion (1999-04-23) in Northwood High School, Virginia Beach, Virginia",
       "shortDescription": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl…",
-      "fullSeriesSynopsis": "Dive into the dark, pulsating heart of the digital underground with Crimson Node. This gripping narrative explores the dangerous world of corporate espionage, high-stakes hacking, and the terrifying implications of a mysterious project known only as the Crimson Node. It's a thrilling ride through a world where data is the ultimate weapon.",
+      "fullSeriesSynopsis": "Named for the red pointing stick nestled at the center of eighteen-year-old Matt Miller's Vanguard LogicPad keyboard, Crimson Node follows a sharp, dryly funny, non-verbal senior navigating his final spring at Northwood High School in Virginia Beach alongside his fiercely protective older sister and nurse Sarah, his cousin Shiloh, and his daytime aide Arthur Vance. When a fragile romance with cheerleader Courtney Evans fractures over the realities of Matt's daily care and spirals into a rigid school district No Contact Order, two families must confront genuine remorse, forgiveness, and institutional red tape on the road to Senior Prom and a new life together in Charlottesville.",
       "bookReaderUrl": "https://books.raggiesoft.com/crimson-node",
       "tocUrl": "https://books.raggiesoft.com/crimson-node/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 1.4,
-        "storyPages": 76,
+        "readingHours": 1.5,
+        "storyPages": 79,
         "eraCount": 1,
         "chapterCount": 8,
         "partCount": 11,
         "illustrationCount": 9
       },
-      "dateSpan": "",
-      "debutDate": "",
+      "dateSpan": "1999–1999",
+      "debutDate": "1999-04-23",
       "primaryLocations": [
-        "Unknown",
-        "Crystal Affairs / Miller Household",
-        "Miller Household"
+        "Northwood High School, Virginia Beach, Virginia",
+        "Northwood High School & Miller Residence, Virginia Beach, Virginia",
+        "Miller Residence & Majesty Cinemas, Virginia Beach, Virginia",
+        "Miller Residence, Virginia Beach, Virginia",
+        "Evans Residence, Virginia Beach, Virginia",
+        "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
+        "Crystal Affairs Banquet Hall & Miller Residence, Virginia Beach, Virginia",
+        "Miller Residence, School Administration Building (Municipal Center) & Northwood High School, Virginia Beach, Virginia"
       ],
       "relatedBands": [
         {
@@ -20948,13 +20880,15 @@
           "eraNum": 1,
           "title": "Book 1: The Illusion",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 20971,
+          "wordCount": 21751,
           "illustrationCount": 9,
-          "dateSpan": "",
+          "dateSpan": "1999-04-23 to 1999-05-17",
           "locations": [
-            "Unknown",
-            "Crystal Affairs / Miller Household",
-            "Miller Household"
+            "Northwood High School, Virginia Beach, Virginia",
+            "Northwood High School & Miller Residence, Virginia Beach, Virginia",
+            "Miller Residence & Majesty Cinemas, Virginia Beach, Virginia",
+            "Miller Residence, Virginia Beach, Virginia",
+            "Evans Residence, Virginia Beach, Virginia"
           ],
           "chapters": [
             {
@@ -20967,8 +20901,8 @@
                   "partNum": 1,
                   "title": "Anomalies",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-04-23",
+                  "location": "Northwood High School, Virginia Beach, Virginia",
                   "excerpt": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
                   "readingMinutes": 2,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/log-02.jpg",
@@ -20990,8 +20924,8 @@
                   "partNum": 1,
                   "title": "The Commons & The Fallout",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-04-30",
+                  "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The wide, bumpy tiles of the Northwood High Commons created a continuous, bone-rattling vibration for anyone in a wheelchair, but in this exact moment, Matt didn't feel the drag. The heavy fire doors of the…",
                   "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/sarah-comfort-matt.jpg",
@@ -21013,8 +20947,8 @@
                   "partNum": 1,
                   "title": "Part 1: The Morning Routine & Player Two",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-1-the-morning-routine-player-two",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-05-02",
+                  "location": "Miller Residence & Majesty Cinemas, Virginia Beach, Virginia",
                   "excerpt": "The morning light filtered softly through the blinds of the shared bedroom, casting thin, dusty stripes across the mattress. It was Sunday, May 2nd. A massive milestone. It was Matt's eighteenth birthday, and…",
                   "readingMinutes": 14,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/matt-sarah-shiloh.jpg",
@@ -21028,8 +20962,8 @@
                   "partNum": 2,
                   "title": "Part 2: The Legal Baseline & The Triad",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-2-the-legal-baseline-the-triad",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-05-02",
+                  "location": "Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "By the time they arrived back at the house, the adrenaline from the movie had completely evaporated. The massive intake of sugar and the sheer sensory load of the afternoon left Matt profoundly, deeply…",
                   "readingMinutes": 4,
                   "image": null,
@@ -21051,8 +20985,8 @@
                   "partNum": 1,
                   "title": "Part 1: The Band Room Hallway & The Charlottesville Plan",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-1-the-band-room-hallway-the-charlottesville-plan",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-05-03",
+                  "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The loud, chaotic bell signaled the end of second period, flooding the massive Northwood High School commons with hundreds of teenagers. Matt sat quietly in his manual wheelchair near the entrance to the band…",
                   "readingMinutes": 14,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/courtney-principal-office.jpg",
@@ -21066,8 +21000,8 @@
                   "partNum": 2,
                   "title": "Part 2: The Final Transfer",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-2-the-final-transfer",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-05-03",
+                  "location": "Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "By the time nine o'clock rolled around, the adrenaline and sheer emotional exhaustion of the day had finally caught up with the Miller household. Rather than his usual quick evening shower, Matt had made it…",
                   "readingMinutes": 3,
                   "image": null,
@@ -21089,8 +21023,8 @@
                   "partNum": 1,
                   "title": "The New Hierarchy & The Thunderstorm",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/interlude-the-reckoning/the-new-hierarchy-the-thunderstorm",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-05-04",
+                  "location": "Evans Residence, Virginia Beach, Virginia",
                   "excerpt": "Courtney serves her suspension, completely stripped of her social standing. The transition from the undisputed queen of the Northwood High social ecosystem to a disgraced, indentured servant within the walls of…",
                   "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/courtney-doorless-room.jpg",
@@ -21112,10 +21046,10 @@
                   "partNum": 1,
                   "title": "Part 1: The Request & The Assault",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-assault",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-05-14",
+                  "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
                   "excerpt": "The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard’s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner…",
-                  "readingMinutes": 12,
+                  "readingMinutes": 14,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
@@ -21127,10 +21061,10 @@
                   "partNum": 2,
                   "title": "Part 2: The Aftermath",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath",
-                  "date": "",
-                  "location": "Crystal Affairs / Miller Household",
-                  "excerpt": "Matt’s screams tore through the Crystal Affairs ballroom, raw and utterly heartbroken. He thrashed in his wheelchair, his hands hitting the sides of the armrests as the sensory nightmare swallowed him whole…",
-                  "readingMinutes": 6,
+                  "date": "1999-05-15",
+                  "location": "Crystal Affairs Banquet Hall & Miller Residence, Virginia Beach, Virginia",
+                  "excerpt": "Matt’s cries tore through the Crystal Affairs ballroom—not angry, not defiant, just raw, ragged, utterly defenseless heartbreak echoing into every corner of the dead-silent room. Pinned under the glaring white…",
+                  "readingMinutes": 8,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
@@ -21150,8 +21084,8 @@
                   "partNum": 1,
                   "title": "A New Day & The Plan",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan",
-                  "date": "",
-                  "location": "Miller Household",
+                  "date": "1999-05-16",
+                  "location": "Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The morning sun streamed through the blinds, casting warm, golden slats of light across the living room. It was Sunday, the day after Prom, and the Miller household was quiet. David and Linda had already left…",
                   "readingMinutes": 6,
                   "image": null,
@@ -21173,8 +21107,8 @@
                   "partNum": 1,
                   "title": "The Drop-Off & The Victory",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-8-the-administration/the-drop-off-the-victory",
-                  "date": "",
-                  "location": "Unknown",
+                  "date": "1999-05-17",
+                  "location": "Miller Residence, School Administration Building (Municipal Center) & Northwood High School, Virginia Beach, Virginia",
                   "excerpt": "The sharp, rhythmic beeping of the alarm clock pierced the quiet bedroom at exactly 5:30 AM, but Matt had been awake for hours. As Sarah reached over to slap the snooze button, she immediately noticed his rapid…",
                   "readingMinutes": 8,
                   "image": null,
@@ -47676,6 +47610,18 @@
           "internalHref": "/bands/the-stardust-engine",
           "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/1999-hard-reset-live",
           "externalLabel": "Listen in The Listening Room",
+          "isSpoiler": false
+        },
+        {
+          "id": "book-crimson-node-e1",
+          "date": "1999-04-23",
+          "year": "1999",
+          "kind": "Series Debut Era",
+          "title": "Crimson Node — Book 1: The Illusion",
+          "summary": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
+          "internalHref": "/books/crimson-node",
+          "externalUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
+          "externalLabel": "Read Opening Era",
           "isSpoiler": false
         },
         {
