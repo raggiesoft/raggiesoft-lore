@@ -20849,11 +20849,11 @@
       "stats": {
         "scaleLabel": "Novella",
         "readingHours": 1.5,
-        "storyPages": 79,
+        "storyPages": 83,
         "eraCount": 1,
         "chapterCount": 8,
         "partCount": 11,
-        "illustrationCount": 9
+        "illustrationCount": 13
       },
       "dateSpan": "1999–1999",
       "debutDate": "1999-04-23",
@@ -20865,7 +20865,7 @@
         "Evans Residence, Virginia Beach, Virginia",
         "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
         "Crystal Affairs Banquet Hall & Miller Residence, Virginia Beach, Virginia",
-        "Miller Residence, School Administration Building (Municipal Center) & Northwood High School, Virginia Beach, Virginia"
+        "Miller Residence, School Administration Building, Virginia Beach Magistrate's Office & Northwood High School, Virginia Beach, Virginia"
       ],
       "relatedBands": [
         {
@@ -20880,8 +20880,8 @@
           "eraNum": 1,
           "title": "Book 1: The Illusion",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 21751,
-          "illustrationCount": 9,
+          "wordCount": 22750,
+          "illustrationCount": 13,
           "dateSpan": "1999-04-23 to 1999-05-17",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
@@ -21050,8 +21050,8 @@
                   "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
                   "excerpt": "The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard’s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner…",
                   "readingMinutes": 14,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
+                  "imageAlt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: The Illusion",
                   "chapNum": 6,
@@ -21065,8 +21065,8 @@
                   "location": "Crystal Affairs Banquet Hall & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "Matt’s cries tore through the Crystal Affairs ballroom—not angry, not defiant, just raw, ragged, utterly defenseless heartbreak echoing into every corner of the dead-silent room. Pinned under the glaring white…",
                   "readingMinutes": 8,
-                  "image": null,
-                  "imageAlt": "",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-grounding-perimeter.jpg",
+                  "imageAlt": "On the polished hardwood dance floor of Crystal Affairs Banquet Hall with zero crowns anywhere in sight, Courtney Evans kneels at eye level in her slate-blue satin prom gown gently cradling tear-streaked, exhausted Matt Miller's hands to steady his breathing while six-foot-four older sister Sarah Miller stands tall directly behind his manual wheelchair as an unbreakable protective perimeter and Principal Bernard Morgan calmly gestures a dark-suited administrator out the distant rear exit doors.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: The Illusion",
                   "chapNum": 6,
@@ -21108,9 +21108,9 @@
                   "title": "The Drop-Off & The Victory",
                   "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-8-the-administration/the-drop-off-the-victory",
                   "date": "1999-05-17",
-                  "location": "Miller Residence, School Administration Building (Municipal Center) & Northwood High School, Virginia Beach, Virginia",
+                  "location": "Miller Residence, School Administration Building, Virginia Beach Magistrate's Office & Northwood High School, Virginia Beach, Virginia",
                   "excerpt": "The sharp, rhythmic beeping of the alarm clock pierced the quiet bedroom at exactly 5:30 AM, but Matt had been awake for hours. As Sarah reached over to slap the snooze button, she immediately noticed his rapid…",
-                  "readingMinutes": 8,
+                  "readingMinutes": 11,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
