@@ -23,6 +23,7 @@ import Link from "next/link";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getPlaces,
 } from "@/lib/encyclopedia";
 import DirectoryFilter, {
@@ -35,22 +36,11 @@ const description = buildSeoDescription(
   "Explore the universities, accessible public transit agencies, sanctuaries, theatres, and deep-space moon Caelum-IV across the RaggieSoft universe."
 );
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildLorePageMetadata({
   title,
   description,
-  alternates: { canonical: "/places" },
-  openGraph: {
-    title,
-    description,
-    url: "https://lore.raggiesoft.com/places",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description,
-  },
-};
+  canonicalPath: "/places",
+});
 
 export default function PlacesIndexPage() {
   // Fetch all compiled `PlaceEntry` items synchronously at build time.

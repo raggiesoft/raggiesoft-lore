@@ -23,6 +23,7 @@ import Link from "next/link";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getBooks,
 } from "@/lib/encyclopedia";
 import DirectoryFilter, {
@@ -35,22 +36,11 @@ const description = buildSeoDescription(
   "Browse spoiler-safe reading guides, Era 1 premises, character links, and chapter outlines for all 30 Ocean View Archives novel series."
 );
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildLorePageMetadata({
   title,
   description,
-  alternates: { canonical: "/books" },
-  openGraph: {
-    title,
-    description,
-    url: "https://lore.raggiesoft.com/books",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description,
-  },
-};
+  canonicalPath: "/books",
+});
 
 export default function BooksIndexPage() {
   // Fetch all 30 public book series synchronously at build time.

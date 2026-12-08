@@ -22,6 +22,7 @@ import Link from "next/link";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getOrganizations,
 } from "@/lib/encyclopedia";
 import DirectoryFilter, {
@@ -34,22 +35,11 @@ const description = buildSeoDescription(
   "Explore the fictional record imprints, sanctuary trusts, accessible coachbuilders, and technology companies across the RaggieSoft story universe."
 );
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildLorePageMetadata({
   title,
   description,
-  alternates: { canonical: "/organizations" },
-  openGraph: {
-    title,
-    description,
-    url: "https://lore.raggiesoft.com/organizations",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description,
-  },
-};
+  canonicalPath: "/organizations",
+});
 
 export default function OrganizationsIndexPage() {
   // Load all compiled `OrganizationEntry` items synchronously at build time.

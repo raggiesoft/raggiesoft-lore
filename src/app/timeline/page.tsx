@@ -26,6 +26,7 @@ import Link from "next/link";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getTimelineBuckets,
 } from "@/lib/encyclopedia";
 
@@ -35,22 +36,11 @@ const description = buildSeoDescription(
   "Follow the RaggieSoft universe timeline from 1978 through Stardate 49601 across 40 Engine Room Records albums and 30 Ocean View Archives novel series."
 );
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildLorePageMetadata({
   title,
   description,
-  alternates: { canonical: "/timeline" },
-  openGraph: {
-    title,
-    description,
-    url: "https://lore.raggiesoft.com/timeline",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description,
-  },
-};
+  canonicalPath: "/timeline",
+});
 
 export default function TimelinePage() {
   // Fetch pre-sorted decade buckets synchronously at build time.

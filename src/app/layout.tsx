@@ -95,7 +95,12 @@ export const metadata: Metadata = {
     title: "RaggieSoft Lore | Universe Guide, Characters & Music",
     description:
       "Explore the official RaggieSoft universe encyclopedia and interactive constellation map connecting Ocean View Archives books and Engine Room Records bands.",
-    images: ["https://assets.raggiesoft.com/raggiesoft-lore/images/og/default-og.jpg"],
+    images: [
+      {
+        url: "https://assets.raggiesoft.com/raggiesoft-lore/images/og/default-og.jpg",
+        alt: "RaggieSoft Lore Universe Guide & Constellation Map",
+      },
+    ],
   },
 };
 
@@ -117,6 +122,10 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >
       <head>
+        <meta
+          property="og:logo"
+          content="https://assets.raggiesoft.com/common/images/favicons/web-app-manifest-512x512.png"
+        />
         {/* Note on `<html lang="en">` above: declaring the human language ("en" = English)
             tells screen readers which pronunciation dictionary to use! */}
         <meta name="color-scheme" content="light dark" />

@@ -22,6 +22,7 @@ import Link from "next/link";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getCharacters,
 } from "@/lib/encyclopedia";
 import DirectoryFilter, {
@@ -34,22 +35,11 @@ const description = buildSeoDescription(
   "Meet the protagonists, twins, musicians, and chosen families across Ocean View Archives novels and Engine Room Records bands."
 );
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildLorePageMetadata({
   title,
   description,
-  alternates: { canonical: "/characters" },
-  openGraph: {
-    title,
-    description,
-    url: "https://lore.raggiesoft.com/characters",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description,
-  },
-};
+  canonicalPath: "/characters",
+});
 
 export default function CharactersIndexPage() {
   // Read all compiled `CharacterEntry` profiles synchronously at build time.

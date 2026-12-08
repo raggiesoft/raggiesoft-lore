@@ -461,3 +461,69 @@ export function buildSeoDescription(desc: string): string {
   // Strip any trailing comma/semicolon/dash right before adding the single-character `…`.
   return `${(lastSpace > 80 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:—-]+$/, "")}…`;
 }
+
+/**
+ * Default 1200x630 OpenGraph banner used on Lore index and entity pages that do not
+ * specify their own custom portrait or book banner.
+ */
+export const DEFAULT_LORE_OG_IMAGE =
+  "https://assets.raggiesoft.com/raggiesoft-lore/images/og/default-og.jpg";
+
+/**
+ * Builds a complete Next.js `Metadata` object for any Lore page so child routes
+ * never lose `og:site_name`, `og:locale`, `og:image`, `og:image:alt`, or
+ * `twitter:image:alt` when overriding parent `layout.tsx` metadata.
+ */
+export function buildLorePageMetadata({
+  title,
+  description,
+  canonicalPath,
+  ogType = "website",
+  imageUrl = DEFAULT_LORE_OG_IMAGE,
+  imageAlt,
+}: {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  ogType?: "website" | "article" | "book" | "profile";
+  imageUrl?: string;
+  imageAlt?: string;
+}) {
+  const cleanPath = canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`;
+  const fullUrl = `https://lore.raggiesoft.com${cleanPath === "/" ? "" : cleanPath}`;
+  const resolvedImg = imageUrl || DEFAULT_LORE_OG_IMAGE;
+  const resolvedAlt = imageAlt || title;
+  const isDefaultOg = resolvedImg === DEFAULT_LORE_OG_IMAGE;
+
+  return {
+    title,
+    description,
+    alternates: { canonical: cleanPath },
+    openGraph: {
+      title,
+      description,
+      url: fullUrl,
+      siteName: "RaggieSoft Lore",
+      locale: "en_US",
+      type: ogType,
+      images: [
+        {
+          url: resolvedImg,
+          ...(isDefaultOg ? { width: 1200, height: 630 } : {}),
+          alt: resolvedAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image" as const,
+      title,
+      description,
+      images: [
+        {
+          url: resolvedImg,
+          alt: resolvedAlt,
+        },
+      ],
+    },
+  };
+}

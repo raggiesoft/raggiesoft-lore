@@ -24,6 +24,7 @@ import Link from "next/link";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getBands,
 } from "@/lib/encyclopedia";
 import DirectoryFilter, {
@@ -38,22 +39,11 @@ const description = buildSeoDescription(
 );
 
 // Next.js reads `export const metadata` to populate `<head>` tags and OpenGraph / Twitter cards.
-export const metadata: Metadata = {
+export const metadata: Metadata = buildLorePageMetadata({
   title,
   description,
-  alternates: { canonical: "/bands" },
-  openGraph: {
-    title,
-    description,
-    url: "https://lore.raggiesoft.com/bands",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description,
-  },
-};
+  canonicalPath: "/bands",
+});
 
 export default function BandsIndexPage() {
   // Load all 8 Engine Room Records artist entries synchronously at build time.

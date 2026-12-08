@@ -31,6 +31,7 @@ import { notFound } from "next/navigation";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getBandBySlug,
   getBands,
   getBookBySlug,
@@ -71,26 +72,15 @@ export async function generateMetadata({
 
   const title = buildSeoTitle(`${band.name} — Lore & Discography`);
   const description = buildSeoDescription(band.shortDescription);
-  const canonicalUrl = `https://lore.raggiesoft.com/bands/${band.slug}`;
 
-  return {
+  return buildLorePageMetadata({
     title,
     description,
-    alternates: { canonical: `/bands/${band.slug}` },
-    openGraph: {
-      title,
-      description,
-      url: canonicalUrl,
-      type: "website",
-      images: [{ url: band.image, alt: band.name }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [band.image],
-    },
-  };
+    canonicalPath: `/bands/${band.slug}`,
+    ogType: "website",
+    imageUrl: band.image,
+    imageAlt: band.name,
+  });
 }
 
 export default async function BandDetailPage({

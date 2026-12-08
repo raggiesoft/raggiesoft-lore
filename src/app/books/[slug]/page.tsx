@@ -30,6 +30,7 @@ import { notFound } from "next/navigation";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getBookBySlug,
   getBooks,
   getCharacters,
@@ -63,26 +64,15 @@ export async function generateMetadata({
 
   const title = buildSeoTitle(`${book.title} — Lore & Reading Guide`);
   const description = buildSeoDescription(book.shortDescription);
-  const canonicalUrl = `https://lore.raggiesoft.com/books/${book.slug}`;
 
-  return {
+  return buildLorePageMetadata({
     title,
     description,
-    alternates: { canonical: `/books/${book.slug}` },
-    openGraph: {
-      title,
-      description,
-      url: canonicalUrl,
-      type: "book",
-      images: [{ url: book.heroImage, alt: book.heroImageAlt }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [book.heroImage],
-    },
-  };
+    canonicalPath: `/books/${book.slug}`,
+    ogType: "book",
+    imageUrl: book.heroImage,
+    imageAlt: book.heroImageAlt,
+  });
 }
 
 export default async function BookDetailPage({

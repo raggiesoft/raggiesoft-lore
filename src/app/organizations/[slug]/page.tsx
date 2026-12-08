@@ -25,6 +25,7 @@ import { notFound } from "next/navigation";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getBandBySlug,
   getBookBySlug,
   getOrganizationBySlug,
@@ -57,24 +58,13 @@ export async function generateMetadata({
 
   const title = buildSeoTitle(org.name);
   const description = buildSeoDescription(org.shortDescription);
-  const canonicalUrl = `https://lore.raggiesoft.com/organizations/${org.slug}`;
 
-  return {
+  return buildLorePageMetadata({
     title,
     description,
-    alternates: { canonical: `/organizations/${org.slug}` },
-    openGraph: {
-      title,
-      description,
-      url: canonicalUrl,
-      type: "article",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-    },
-  };
+    canonicalPath: `/organizations/${org.slug}`,
+    ogType: "article",
+  });
 }
 
 export default async function OrganizationDetailPage({

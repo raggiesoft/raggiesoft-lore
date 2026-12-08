@@ -25,6 +25,7 @@ import { notFound } from "next/navigation";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getBandBySlug,
   getBookBySlug,
   getCharacters,
@@ -58,24 +59,13 @@ export async function generateMetadata({
 
   const title = buildSeoTitle(place.name);
   const description = buildSeoDescription(place.shortDescription);
-  const canonicalUrl = `https://lore.raggiesoft.com/places/${place.slug}`;
 
-  return {
+  return buildLorePageMetadata({
     title,
     description,
-    alternates: { canonical: `/places/${place.slug}` },
-    openGraph: {
-      title,
-      description,
-      url: canonicalUrl,
-      type: "article",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-    },
-  };
+    canonicalPath: `/places/${place.slug}`,
+    ogType: "article",
+  });
 }
 
 export default async function PlaceDetailPage({

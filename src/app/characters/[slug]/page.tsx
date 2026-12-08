@@ -29,6 +29,7 @@ import { notFound } from "next/navigation";
 import {
   buildSeoDescription,
   buildSeoTitle,
+  buildLorePageMetadata,
   getBandBySlug,
   getCharacterBySlug,
   getCharacters,
@@ -62,26 +63,15 @@ export async function generateMetadata({
 
   const title = buildSeoTitle(char.name);
   const description = buildSeoDescription(char.shortDescription);
-  const canonicalUrl = `https://lore.raggiesoft.com/characters/${char.slug}`;
 
-  return {
+  return buildLorePageMetadata({
     title,
     description,
-    alternates: { canonical: `/characters/${char.slug}` },
-    openGraph: {
-      title,
-      description,
-      url: canonicalUrl,
-      type: "profile",
-      images: [{ url: char.image, alt: char.name }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [char.image],
-    },
-  };
+    canonicalPath: `/characters/${char.slug}`,
+    ogType: "profile",
+    imageUrl: char.image,
+    imageAlt: char.name,
+  });
 }
 
 export default async function CharacterDetailPage({
