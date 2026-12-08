@@ -10552,8 +10552,8 @@
           "body": "Crimson Node was never built for commercial industry approval—it was engineered inside a sound-dampened garage at \"The Kids House\" in Albemarle County, Virginia. At the center of the room sits Matt Miller in his manual wheelchair. Functionally non-verbal, Matt designed a color-coded Tactile Command Rig that routes stems, click tracks, and dynamic bus compression in real time, proving that communication and leadership transcend spoken speech."
         },
         {
-          "title": "The Rotating Vocalist Architecture & Courtney's Blessing on \"Syntax Error\"",
-          "body": "Rather than placing the pressure of frontperson duties on one singer, Emily, Jessica, Courtney, Rachel, and Shiloh rotate through the vocal booth based on the emotional telemetry of each song—from the arena synth-prog of \"The Flight Path\" to the network-priority punk rush of \"Quality of Service.\" Having earned her redemption at Senior Prom and moved into the Kids House with Matt, Courtney explicitly blessed keeping \"The Illusion: Syntax Error\" on the debut album as an honest, unfiltered snapshot of the May 1999 storm she outgrew."
+          "title": "The Rotating Vocalist Architecture & Courtney Singing \"Syntax Error\"",
+          "body": "Rather than placing the pressure of frontperson duties on one singer, Emily, Jessica, Courtney, Rachel, and Shiloh rotate through the vocal booth based on the emotional telemetry of each song—from the arena synth-prog of \"The Flight Path\" to the network-priority punk rush of \"Quality of Service.\" When the band first formed in the Kids House garage in August 1999, it was Courtney herself who pitched \"The Illusion: Syntax Error\" and insisted on singing lead vocals—preserving a raw, unflinching snapshot of their high school crash at the start of a multi-year album journey that could only be completed after both the Bouchard and Pelletier twins passed through Matt's life."
         },
         {
           "title": "Northwood, Piedmont & The Family Phalanx",
@@ -20848,12 +20848,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 2.3,
-        "storyPages": 127,
-        "eraCount": 1,
-        "chapterCount": 11,
-        "partCount": 14,
-        "illustrationCount": 19
+        "readingHours": 2.6,
+        "storyPages": 144,
+        "eraCount": 2,
+        "chapterCount": 13,
+        "partCount": 16,
+        "illustrationCount": 21
       },
       "dateSpan": "1999–1999",
       "debutDate": "1999-04-23",
@@ -21186,6 +21186,66 @@
                   "eraTitle": "Book 1: The Illusion",
                   "chapNum": 11,
                   "chapTitle": "Chapter 11: The Virginia Beach Test Drive – June 13–14, 1999"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eraNum": 2,
+          "title": "Book 2: The Albemarle Sanctuary",
+          "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary",
+          "wordCount": 4661,
+          "illustrationCount": 2,
+          "dateSpan": "1999-07-17 to 1999-08-14",
+          "locations": [
+            "The Kids House & The Adults House, Northern Albemarle County, Virginia",
+            "The Garage Studio, The Kids House, Northern Albemarle County, Virginia"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Chapter 1: Two Houses Off Route 29 – Saturday, July 17, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Wall-to-Wall Nest, Three Huskies & The Garage Ramp",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999/the-wall-to-wall-nest-three-huskies-the-garage-ramp",
+                  "date": "1999-07-17",
+                  "location": "The Kids House & The Adults House, Northern Albemarle County, Virginia",
+                  "excerpt": "Two hundred miles northwest of the salt-flat Tidewater heat, the air rolling down off the Blue Ridge foothills into northern Albemarle County smelled like cut clover, warm pine resin, and dry Piedmont clay. When…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
+                  "imageAlt": "On a sunny Saturday afternoon on July 17, 1999 inside the sunlit living room of the Albemarle County Kids House—covered wall-to-wall with thick dark-navy gymnastic mats instead of traditional couches—eighteen-year-old Matt Miller beams from his manual wheelchair as Siberian Huskies Kodiak and Echo greet him while Courtney Evans kneels beside his left wheel with a box labeled COMMAND RIG CABLES, six-foot-four Sarah Miller carries a rolled foam bolster behind him, Shiloh Brooks smiles beside his right wheel, and Jessica Brooks strings blue network cable in the background hallway.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Albemarle Sanctuary",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Two Houses Off Route 29 – Saturday, July 17, 1999"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Chapter 2: The Red Pointing Stick – Saturday, August 14, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-saturday-august-14-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Moving Blankets, Courtney's Pitch & Syntax Error — Take One",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-saturday-august-14-1999/moving-blankets-courtney-s-pitch-syntax-error-take-one",
+                  "date": "1999-08-14",
+                  "location": "The Garage Studio, The Kids House, Northern Albemarle County, Virginia",
+                  "excerpt": "THWACK. THWACK. THWACK. Rachel Miller fired three final heavy-duty steel staples into the furring strip above the permanently bolted overhead garage tracks, tugged the dark-blue quilted moving blanket taut…",
+                  "readingMinutes": 12,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
+                  "imageAlt": "On a warm Saturday afternoon on August 14, 1999 inside the sound-dampened Kids House garage studio lined with dark quilted moving blankets and charcoal acoustic foam at the foot of the custom wooden kitchen-to-garage wheelchair ramp, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her analog keyboard rack and dark bass, Rachel Miller behind the dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Albemarle Sanctuary",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: The Red Pointing Stick – Saturday, August 14, 1999"
                 }
               ]
             }
@@ -47876,6 +47936,18 @@
           "isSpoiler": true
         },
         {
+          "id": "book-crimson-node-e2",
+          "date": "1999-07-17",
+          "year": "1999",
+          "kind": "Later Storyline Era",
+          "title": "Crimson Node — Book 2: The Albemarle Sanctuary",
+          "summary": "2 chapters set across The Kids House & The Adults House, Northern Albemarle County, Virginia, The Garage Studio, The Kids House, Northern Albemarle County, Virginia",
+          "internalHref": "/books/crimson-node",
+          "externalUrl": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-rachel-e5",
           "date": "1999-08-09",
           "year": "1999",
@@ -50230,7 +50302,7 @@
         "externalUrl": "https://books.raggiesoft.com/crimson-node",
         "externalLabel": "Open in Book Reader",
         "summary": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
-        "subtitle": "Novella • 1 Eras"
+        "subtitle": "Novella • 2 Eras"
       },
       {
         "id": "book:drew",
