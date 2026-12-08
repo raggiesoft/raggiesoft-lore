@@ -6538,9 +6538,9 @@
     },
     {
       "slug": "matt-miller",
-      "name": "Matt Miller & The Albemarle Ensemble",
-      "role": "Executive Producer & Tactile Command Rig Architect — Crimson Node",
-      "debutSummary": "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded Tactile Command Rig alongside vocalists Emily, Rachel, Sarah, Jessica, Chloe, and Shiloh.",
+      "name": "Matt Miller, Courtney Evans & The Albemarle Ensemble",
+      "role": "Executive Producer, Tactile Command Rig Architect & Rotating Vocal Phalanx — Crimson Node",
+      "debutSummary": "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded Tactile Command Rig alongside partner Courtney Evans and sisters/cousins Emily, Rachel, Sarah, Jessica, Chloe, and Shiloh, joined by trusted inner-circle friends Elise and Elodie Pelletier.",
       "shortDescription": "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded…",
       "extendedBioMarkdown": "",
       "primaryBookSlug": "crimson-node",
@@ -10522,9 +10522,9 @@
       "origin": "Albemarle County (Charlottesville), Virginia (\"The Kids House\")",
       "yearsActive": "2000–Present",
       "primaryGenre": "Stadium Synth-Prog / 80s Arena Rock / Power-Pop",
-      "summary": "Engineered inside a sound-dampened Albemarle County garage by the Miller, Brooks, and Pelletier family phalanx, Crimson Node is directed by non-verbal wheelchair-using producer Matt Miller from his custom Tactile Command Rig and fronted by a powerhouse rotating vocal lineup.",
-      "shortDescription": "Engineered inside a sound-dampened Albemarle County garage by the Miller, Brooks, and Pelletier family phalanx, Crimson Node is directed by…",
-      "musicalStyle": "High-octane stadium synth-prog, precision rhythm-section grooves (\"Quality of Service\", \"The Flight Path\"), and rotating four-part female lead vocals.",
+      "summary": "Engineered inside a sound-dampened Albemarle County garage by Courtney Evans and the Miller, Brooks, and Pelletier phalanx, Crimson Node is directed by non-verbal wheelchair-using producer Matt Miller from his custom Tactile Command Rig and fronted by a powerhouse rotating female vocal lineup.",
+      "shortDescription": "Engineered inside a sound-dampened Albemarle County garage by Courtney Evans and the Miller, Brooks, and Pelletier phalanx, Crimson Node is directed…",
+      "musicalStyle": "High-octane stadium synth-prog, precision rhythm-section grooves (\"Quality of Service\", \"The Flight Path\"), and rotating five-part female lead vocals.",
       "listeningRoomUrl": "https://music.raggiesoft.com/crimson-node",
       "imprintUrl": "https://engineroom.raggiesoft.com/artists/crimson-node",
       "bookReaderUrl": "https://books.raggiesoft.com/crimson-node",
@@ -10536,14 +10536,14 @@
           "notes": "Functionally non-verbal wheelchair user who directs every mix, arrangement, and cue from his custom Vanguard LogicPad rig without speaking a single word."
         },
         {
-          "name": "Emily Miller, Rachel Miller, Sarah Miller, Jessica Brooks, Chloe Brooks, & Shiloh Brooks",
+          "name": "Courtney Evans, Emily Miller, Rachel Miller, Sarah Miller, Jessica Brooks, Chloe Brooks, & Shiloh Brooks",
           "role": "The Rotating Vocal Phalanx & Multi-Instrumentalists",
-          "notes": "Rejecting a single frontperson, the women of the Albemarle compound trade stadium belts, punk grit, and soaring harmonies track by track."
+          "notes": "Rejecting a single frontperson, Courtney and the women of the Albemarle Kids House trade stadium belts, melodic 80s pop leads, punk grit, and soaring harmonies track by track."
         },
         {
-          "name": "Elise & Elodie Pelletier (\"The Pelletier Twins\") + Hailey & Heather Bouchard",
-          "role": "Dual Synthesizers, Harmonic Counterpoint & CCC Ensemble",
-          "notes": "Provide the locked stereo keyboard and rhythm foundation across the Albemarle sessions."
+          "name": "Elise & Elodie Pelletier (\"The Pelletier Twins\")",
+          "role": "Guest Vocal Duet, 16-Bit & Analog Synthesizers (\"The Clearance Protocol\")",
+          "notes": "Trusted inner-circle best friends—only the second and third non-family members after Courtney Evans to earn full solo clearance in the Kids House sanctuary."
         }
       ],
       "lorePillars": [
@@ -10552,12 +10552,12 @@
           "body": "Crimson Node was never built for commercial industry approval—it was engineered inside a sound-dampened garage at \"The Kids House\" in Albemarle County, Virginia. At the center of the room sits Matt Miller in his manual wheelchair. Functionally non-verbal, Matt designed a color-coded Tactile Command Rig that routes stems, click tracks, and dynamic bus compression in real time, proving that communication and leadership transcend spoken speech."
         },
         {
-          "title": "The Rotating Vocalist Architecture",
-          "body": "Rather than placing the pressure of frontperson duties on one singer, Emily, Jessica, Rachel, and Shiloh rotate through the vocal booth based on the emotional telemetry of each song—moving effortlessly from the arena-sized synth-prog of \"The Flight Path\" to the DevOps-inspired precision of \"Quality of Service.\""
+          "title": "The Rotating Vocalist Architecture & Courtney's Blessing on \"Syntax Error\"",
+          "body": "Rather than placing the pressure of frontperson duties on one singer, Emily, Jessica, Courtney, Rachel, and Shiloh rotate through the vocal booth based on the emotional telemetry of each song—from the arena synth-prog of \"The Flight Path\" to the network-priority punk rush of \"Quality of Service.\" Having earned her redemption at Senior Prom and moved into the Kids House with Matt, Courtney explicitly blessed keeping \"The Illusion: Syntax Error\" on the debut album as an honest, unfiltered snapshot of the May 1999 storm she outgrew."
         },
         {
           "title": "Northwood, Piedmont & The Family Phalanx",
-          "body": "Behind the music stands a fierce narrative of educational advocacy and neurodivergent protection across Northwood and Piedmont—chronicled in the companion narrative archive at books.raggiesoft.com/crimson-node."
+          "body": "Behind the music stands a fierce narrative of educational advocacy, redemption, and neurodivergent protection from Virginia Beach to Charlottesville—chronicled in the companion novel at books.raggiesoft.com/crimson-node."
         }
       ],
       "albums": [
@@ -20848,12 +20848,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 1.8,
-        "storyPages": 99,
+        "readingHours": 2.3,
+        "storyPages": 127,
         "eraCount": 1,
-        "chapterCount": 9,
-        "partCount": 12,
-        "illustrationCount": 17
+        "chapterCount": 11,
+        "partCount": 14,
+        "illustrationCount": 19
       },
       "dateSpan": "1999–1999",
       "debutDate": "1999-04-23",
@@ -20880,9 +20880,9 @@
           "eraNum": 1,
           "title": "Book 1: The Illusion",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 27121,
-          "illustrationCount": 17,
-          "dateSpan": "1999-04-23 to 1999-06-02",
+          "wordCount": 34803,
+          "illustrationCount": 19,
+          "dateSpan": "1999-04-23 to 1999-06-13",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
             "Northwood High School & Miller Residence, Virginia Beach, Virginia",
@@ -21140,6 +21140,52 @@
                   "eraTitle": "Book 1: The Illusion",
                   "chapNum": 9,
                   "chapTitle": "Chapter 9: Senior Honors Night – June 2–3, 1999"
+                }
+              ]
+            },
+            {
+              "chapNum": 10,
+              "title": "Chapter 10: Commencement – Saturday, June 12, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-10-commencement-saturday-june-12-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Caps, Cotton & The Albemarle Blueprint",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-10-commencement-saturday-june-12-1999/caps-cotton-the-albemarle-blueprint",
+                  "date": "1999-06-12",
+                  "location": "Tidewater Convention Center & Miller Residence, Virginia Beach, Virginia",
+                  "excerpt": "Cool air-conditioned draft swept down the concrete marshaling tunnel beneath the Tidewater Convention Center, fluttering three hundred royal-blue polyester commencement hems as the Northwood High School Class of…",
+                  "readingMinutes": 17,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg",
+                  "imageAlt": "Outside the sunlit brick-and-glass plaza of the Tidewater Convention Center on Saturday morning, June 12, 1999, eighteen-year-old Matt Miller in his manual wheelchair and kneeling eighteen-year-old Courtney Evans beam cheek-to-cheek in a joyful graduation hug wearing loose royal-blue Northwood High School commencement caps and gowns unzipped comfortably over soft cotton crew-neck t-shirts and sneakers while holding their navy leather diploma folders, bronze History medallion, and gold Academic Excellence cord, cheered proudly behind them by brothers Jason and Ryan, six-foot-four Sarah Miller, six-foot-eleven David Miller, Valerie Evans, Linda Miller, and Senior Class President Marcus Reid.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: The Illusion",
+                  "chapNum": 10,
+                  "chapTitle": "Chapter 10: Commencement – Saturday, June 12, 1999"
+                }
+              ]
+            },
+            {
+              "chapNum": 11,
+              "title": "Chapter 11: The Virginia Beach Test Drive – June 13–14, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-11-the-virginia-beach-test-drive-june-13-14-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Two Duffel Bags, Clinical Boot Camp & Two-Twenty-Five in the Dark",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-11-the-virginia-beach-test-drive-june-13-14-1999/two-duffel-bags-clinical-boot-camp-two-twenty-five-in-the-dark",
+                  "date": "1999-06-13",
+                  "location": "Miller Residence, Virginia Beach, Virginia",
+                  "excerpt": "The front screen door clicked against its brass pneumatic closer, and the heavy canvas bottom of an overstuffed navy duffel bag thumped gently onto the entryway parquet of the Miller house. \"One trunk load down…",
+                  "readingMinutes": 14,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c011-p001-virginia-beach-test-drive-move-in.jpg",
+                  "imageAlt": "On a sunny Sunday afternoon on June 13, 1999 inside the sunlit white-walled Miller bedroom in Virginia Beach—with Matt's abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the white-trimmed window, and The Paradigm movie posters above the dresser—eighteen-year-old Courtney Evans smiles warmly beside her packed navy duffel bags as seated eighteen-year-old Matt Miller in his manual wheelchair taps his two-finger double-tap green light onto her outstretched forearm while newly arrived cousin Shiloh Brooks and six-foot-four Charge Nurse sister Sarah Miller coach beside them.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: The Illusion",
+                  "chapNum": 11,
+                  "chapTitle": "Chapter 11: The Virginia Beach Test Drive – June 13–14, 1999"
                 }
               ]
             }
@@ -49805,14 +49851,14 @@
       {
         "id": "char:matt-miller",
         "slug": "matt-miller",
-        "name": "Matt Miller & The Albemarle Ensemble",
+        "name": "Matt Miller, Courtney Evans & The Albemarle Ensemble",
         "group": "character",
         "val": 8,
         "href": "/characters/matt-miller",
         "externalUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
         "externalLabel": "Read Debut Chapter",
-        "summary": "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded Tactile Command Rig alongside vocalists Emily, Rachel, Sarah, Jessica, Chloe, and Shiloh.",
-        "subtitle": "Executive Producer & Tactile Command Rig Architect — Crimson Node"
+        "summary": "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded Tactile Command Rig alongside partner Courtney Evans and sisters/cousins Emily, Rachel, Sarah, Jessica, Chloe, and Shiloh, joined by trusted inner-circle friends Elise and Elodie Pelletier.",
+        "subtitle": "Executive Producer, Tactile Command Rig Architect & Rotating Vocal Phalanx — Crimson Node"
       },
       {
         "id": "char:kaelan-and-kaela",
@@ -50039,7 +50085,7 @@
         "href": "/bands/crimson-node",
         "externalUrl": "https://music.raggiesoft.com/crimson-node",
         "externalLabel": "Listen in The Listening Room",
-        "summary": "Engineered inside a sound-dampened Albemarle County garage by the Miller, Brooks, and Pelletier family phalanx, Crimson Node is directed by non-verbal wheelchair-using producer Matt Miller from his custom Tactile Command Rig and fronted by a powerhouse rotating vocal lineup.",
+        "summary": "Engineered inside a sound-dampened Albemarle County garage by Courtney Evans and the Miller, Brooks, and Pelletier phalanx, Crimson Node is directed by non-verbal wheelchair-using producer Matt Miller from his custom Tactile Command Rig and fronted by a powerhouse rotating female vocal lineup.",
         "subtitle": "Stadium Synth-Prog / 80s Arena Rock / Power-Pop"
       },
       {
@@ -51632,19 +51678,19 @@
         "source": "char:matt-miller",
         "target": "book:crimson-node",
         "type": "protagonist",
-        "context": "Matt Miller & The Albemarle Ensemble anchors Crimson Node."
+        "context": "Matt Miller, Courtney Evans & The Albemarle Ensemble anchors Crimson Node."
       },
       {
         "source": "char:matt-miller",
         "target": "band:crimson-node",
         "type": "member",
-        "context": "Matt Miller & The Albemarle Ensemble performs with or anchors crimson-node."
+        "context": "Matt Miller, Courtney Evans & The Albemarle Ensemble performs with or anchors crimson-node."
       },
       {
         "source": "char:matt-miller",
         "target": "place:northwood-high-school",
         "type": "setting",
-        "context": "Matt Miller & The Albemarle Ensemble's journey connects through this setting."
+        "context": "Matt Miller, Courtney Evans & The Albemarle Ensemble's journey connects through this setting."
       },
       {
         "source": "char:kaelan-and-kaela",

@@ -1310,10 +1310,10 @@ const CHARACTER_SPECS = [
   },
   {
     slug: "matt-miller",
-    name: "Matt Miller & The Albemarle Ensemble",
-    role: "Executive Producer & Tactile Command Rig Architect — Crimson Node",
+    name: "Matt Miller, Courtney Evans & The Albemarle Ensemble",
+    role: "Executive Producer, Tactile Command Rig Architect & Rotating Vocal Phalanx — Crimson Node",
     debutSummary:
-      "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded Tactile Command Rig alongside vocalists Emily, Rachel, Sarah, Jessica, Chloe, and Shiloh.",
+      "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded Tactile Command Rig alongside partner Courtney Evans and sisters/cousins Emily, Rachel, Sarah, Jessica, Chloe, and Shiloh, joined by trusted inner-circle friends Elise and Elodie Pelletier.",
     bookKeys: ["crimson-node::crimson node"],
     primaryBookSlug: "crimson-node",
     bandSlugs: ["crimson-node"],
