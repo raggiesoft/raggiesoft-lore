@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "stats": {
     "totalEntries": 123,
     "characterCount": 32,
@@ -6546,8 +6546,8 @@
       "primaryBookSlug": "crimson-node",
       "primaryBookTitle": "Crimson Node",
       "primaryBookUrl": "https://books.raggiesoft.com/crimson-node",
-      "firstAppearanceUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
-      "debutDate": "1999-04-23",
+      "firstAppearanceUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
+      "debutDate": "1999-04-09",
       "debutLocation": "Northwood High School, Virginia Beach, Virginia",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/crimson-node.jpg",
       "appearanceCount": 0,
@@ -20840,23 +20840,23 @@
       "heroImage": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/log-02.jpg",
       "heroImageAlt": "Courtney hugging Matt in the hallway",
       "debutIntro": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
-      "debutSettingNote": "Opens in Book 1: The Illusion (1999-04-23) in Northwood High School, Virginia Beach, Virginia",
+      "debutSettingNote": "Opens in Book 1: The Illusion (1999-04-09) in Northwood High School, Virginia Beach, Virginia",
       "shortDescription": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl…",
       "fullSeriesSynopsis": "Named for the red pointing stick nestled at the center of eighteen-year-old Matt Miller's Vanguard LogicPad keyboard, Crimson Node follows a sharp, dryly funny, non-verbal senior navigating his final spring at Northwood High School in Virginia Beach alongside his fiercely protective older sister and nurse Sarah, his cousin Shiloh, and his daytime aide Arthur Vance. When a fragile romance with cheerleader Courtney Evans fractures over the realities of Matt's daily care and spirals into a rigid school district No Contact Order, two families must confront genuine remorse, forgiveness, and institutional red tape on the road to Senior Prom and a new life together in Charlottesville.",
       "bookReaderUrl": "https://books.raggiesoft.com/crimson-node",
       "tocUrl": "https://books.raggiesoft.com/crimson-node/toc",
-      "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
+      "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
       "stats": {
-        "scaleLabel": "Novella",
-        "readingHours": 2.6,
-        "storyPages": 143,
+        "scaleLabel": "Compact Novel",
+        "readingHours": 2.9,
+        "storyPages": 157,
         "eraCount": 2,
         "chapterCount": 13,
         "partCount": 16,
         "illustrationCount": 22
       },
       "dateSpan": "1999–1999",
-      "debutDate": "1999-04-23",
+      "debutDate": "1999-04-09",
       "primaryLocations": [
         "Northwood High School, Virginia Beach, Virginia",
         "Northwood High School & Miller Residence, Virginia Beach, Virginia",
@@ -20887,9 +20887,9 @@
           "eraNum": 1,
           "title": "Book 1: The Illusion",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 34062,
+          "wordCount": 38042,
           "illustrationCount": 20,
-          "dateSpan": "1999-04-23 to 1999-06-13",
+          "dateSpan": "1999-04-09 to 1999-06-13",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
             "Northwood High School & Miller Residence, Virginia Beach, Virginia",
@@ -20900,15 +20900,15 @@
           "chapters": [
             {
               "chapNum": 1,
-              "title": "Chapter 1: The Approach – Friday, April 23, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999",
+              "title": "Chapter 1: The Approach – Friday, April 9, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Anomalies",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
-                  "date": "1999-04-23",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
+                  "date": "1999-04-09",
                   "location": "Northwood High School, Virginia Beach, Virginia",
                   "excerpt": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
                   "readingMinutes": 2,
@@ -20917,7 +20917,7 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: The Illusion",
                   "chapNum": 1,
-                  "chapTitle": "Chapter 1: The Approach – Friday, April 23, 1999"
+                  "chapTitle": "Chapter 1: The Approach – Friday, April 9, 1999"
                 }
               ]
             },
@@ -20934,7 +20934,7 @@
                   "date": "1999-04-30",
                   "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The wide, bumpy tiles of the Northwood High Commons created a continuous, bone-rattling vibration for anyone in a wheelchair, but in this exact moment, Matt didn't feel the drag. The heavy fire doors of the…",
-                  "readingMinutes": 8,
+                  "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/sarah-comfort-matt.jpg",
                   "imageAlt": "Sarah comforting Matt in their bedroom",
                   "eraNum": 1,
@@ -21056,7 +21056,7 @@
                   "date": "1999-05-14",
                   "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
                   "excerpt": "The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard’s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner…",
-                  "readingMinutes": 14,
+                  "readingMinutes": 26,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
                   "imageAlt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway.",
                   "eraNum": 1,
@@ -47750,7 +47750,7 @@
         },
         {
           "id": "book-crimson-node-e1",
-          "date": "1999-04-23",
+          "date": "1999-04-09",
           "year": "1999",
           "kind": "Series Debut Era",
           "title": "Crimson Node — Book 1: The Illusion",
@@ -49934,7 +49934,7 @@
         "group": "character",
         "val": 8,
         "href": "/characters/matt-miller",
-        "externalUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
+        "externalUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
         "externalLabel": "Read Debut Chapter",
         "summary": "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded Tactile Command Rig alongside partner Courtney Evans and sisters/cousins Emily, Rachel, Sarah, Jessica, Chloe, and Shiloh, joined by trusted inner-circle friends Elise and Elodie Pelletier.",
         "subtitle": "Executive Producer, Tactile Command Rig Architect & Rotating Vocal Phalanx — Crimson Node"
@@ -50309,7 +50309,7 @@
         "externalUrl": "https://books.raggiesoft.com/crimson-node",
         "externalLabel": "Open in Book Reader",
         "summary": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
-        "subtitle": "Novella • 2 Eras"
+        "subtitle": "Compact Novel • 2 Eras"
       },
       {
         "id": "book:drew",
