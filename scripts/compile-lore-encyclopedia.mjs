@@ -222,7 +222,7 @@ function isOwnedHost(hostname) {
  * friendly for everyday readers:
  *   1. Expands `{{CDN}}` / `{{cms}}` template placeholders to `https://assets.raggiesoft.com`.
  *   2. Removes HTML comments (`<!-- ... -->`) and converts LaTeX arrows to clean Unicode (`→`, `↔`).
- *   3. Unwraps custom narrative XML tags (`<aac>`, `<sgn>`, `<asl>`, `<sms>`) into plain text
+ *   3. Unwraps custom narrative XML tags (`<aac>`, `<sgn>`, `<asl>`, `<sms>`, `<shout>`, `<caps>`) into plain text
  *      (`$1` inserts the text captured inside `(.*?)`).
  *   4. Applies every `[pattern, replacement]` pair in `CANONICAL_TEXT_REPLACEMENTS`.
  *   5. Strips any unowned external URLs while keeping official RaggieSoft URLs intact.
@@ -255,7 +255,11 @@ function sanitizeConsumerText(raw) {
     .replace(/<aac>(.*?)<\/aac>/gi, "$1")
     .replace(/<sgn>(.*?)<\/sgn>/gi, "$1")
     .replace(/<asl>(.*?)<\/asl>/gi, "$1")
-    .replace(/<sms>(.*?)<\/sms>/gi, "$1");
+    .replace(/<sms>(.*?)<\/sms>/gi, "$1")
+    // `<shout>` / `<caps>` mark text that the Book Reader draws in CAPITALS with CSS.
+    // The words inside are already normal sentence case, so here we simply unwrap them.
+    .replace(/<shout>(.*?)<\/shout>/gi, "$1")
+    .replace(/<caps>(.*?)<\/caps>/gi, "$1");
 
   for (const [pattern, replacement] of CANONICAL_TEXT_REPLACEMENTS) {
     text = text.replace(pattern, replacement);
