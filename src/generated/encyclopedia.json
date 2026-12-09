@@ -20848,12 +20848,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
       "stats": {
         "scaleLabel": "Compact Novel",
-        "readingHours": 2.9,
-        "storyPages": 158,
+        "readingHours": 3.2,
+        "storyPages": 173,
         "eraCount": 2,
-        "chapterCount": 13,
-        "partCount": 16,
-        "illustrationCount": 22
+        "chapterCount": 14,
+        "partCount": 17,
+        "illustrationCount": 28
       },
       "dateSpan": "1999–1999",
       "debutDate": "1999-04-09",
@@ -21202,12 +21202,13 @@
           "eraNum": 2,
           "title": "Book 2: The Albemarle Sanctuary",
           "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary",
-          "wordCount": 5180,
-          "illustrationCount": 2,
-          "dateSpan": "1999-07-17 to 1999-12-18",
+          "wordCount": 9387,
+          "illustrationCount": 8,
+          "dateSpan": "1999-07-17 to 1999-12-28",
           "locations": [
             "The Kids House & The Adults House, Northern Albemarle County, Virginia",
-            "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia"
+            "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
+            "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia"
           ],
           "chapters": [
             {
@@ -21241,18 +21242,41 @@
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "What We Want to Do With Our Lives, The Flight Path & Syntax Error",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-the-flight-path-syntax-error",
+                  "title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape",
                   "date": "1999-12-18",
                   "location": "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
                   "excerpt": "Cold Piedmont sleet ticked softly against the closed wooden blinds of the living room while eight steaming mugs of hot chocolate cooled on coasters around the perimeter of the navy gymnastic mat. For the first…",
-                  "readingMinutes": 14,
+                  "readingMinutes": 16,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
-                  "imageAlt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.",
+                  "imageAlt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her college-ruled spiral notebook of rough crossed-out notes as she pitches writing and singing a song about their April–May high school crash to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.",
                   "eraNum": 2,
                   "eraTitle": "Book 2: The Albemarle Sanctuary",
                   "chapNum": 2,
                   "chapTitle": "Chapter 2: The Red Pointing Stick – December 18–20, 1999"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 3: Scratch Pads & Candidate Takes – Winter Break 1999–2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Crossed-Out Bridges, Metronomes & Candidate Take Four",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four",
+                  "date": "1999-12-28",
+                  "location": "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia",
+                  "excerpt": "A steady electronic woodblock pulse—tick, tock, tick, tock at sixty-four beats per minute, exactly half of real song tempo—clicked softly out of Matt's desktop speakers while eraser shavings curled across three…",
+                  "readingMinutes": 16,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg",
+                  "imageAlt": "Inside the moving-blanket-lined Kids House garage at the base of the wooden wheelchair ramp, Courtney Evans grips the condenser microphone stand with both hands while practicing her diaphragm-backed chorus across Matt Miller's Vanguard LogicPad mixing desk as six-foot-four Sarah Miller watches warmly from the top of the ramp.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Albemarle Sanctuary",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Scratch Pads & Candidate Takes – Winter Break 1999–2000"
                 }
               ]
             }
@@ -47948,7 +47972,7 @@
           "year": "1999",
           "kind": "Later Storyline Era",
           "title": "Crimson Node — Book 2: The Albemarle Sanctuary",
-          "summary": "2 chapters set across The Kids House & The Adults House, Northern Albemarle County, Virginia, The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
+          "summary": "3 chapters set across The Kids House & The Adults House, Northern Albemarle County, Virginia, The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia, The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia",
           "internalHref": "/books/crimson-node",
           "externalUrl": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary",
           "externalLabel": "Open Era in Book Reader",
