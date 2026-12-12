@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-12",
   "stats": {
     "totalEntries": 123,
     "characterCount": 32,
@@ -20853,7 +20853,7 @@
         "eraCount": 2,
         "chapterCount": 14,
         "partCount": 17,
-        "illustrationCount": 28
+        "illustrationCount": 29
       },
       "dateSpan": "1999–1999",
       "debutDate": "1999-04-09",
@@ -20887,8 +20887,8 @@
           "eraNum": 1,
           "title": "Book 1: The Illusion",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 42687,
-          "illustrationCount": 20,
+          "wordCount": 42686,
+          "illustrationCount": 21,
           "dateSpan": "1999-04-09 to 1999-06-13",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
@@ -21057,8 +21057,8 @@
                   "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
                   "excerpt": "The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard’s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner…",
                   "readingMinutes": 38,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
-                  "imageAlt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway.",
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-bernard-office-second-chance.jpg",
+                  "imageAlt": "Inside Principal Bernard Morgan's wood-paneled Northwood High School office at 3:30 PM on Friday, May 14, 1999, eighteen-year-old Matt Miller in a heather-gray cotton t-shirt and jeans sits upright in his manual wheelchair behind his unbranded matte-black laptop looking earnestly across the walnut desk at sympathetic Principal Bernard Morgan while paraprofessional Arthur Vance stands quietly in the background.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: The Illusion",
                   "chapNum": 6,
