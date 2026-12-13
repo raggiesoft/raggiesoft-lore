@@ -36128,7 +36128,32 @@
         "Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura"
       ],
       "relatedBands": [],
-      "backstageDossiers": [],
+      "backstageDossiers": [
+        {
+          "title": "L'Anatomia de la Tirania & The Three Golden Stars of Casa de Valbrun",
+          "subtitle": "Why Valdaura Preserved One Solitary Ceremonial Countship, Enshrined Article Seven, and Requires Every Tenth Grader and University Student to Confront All Three Pillars of Tyranny",
+          "date": "2004-05-15",
+          "url": "https://backstage.raggiesoft.com/books/pieralta/anatomia-de-la-tirania-and-three-stars-of-valbrun"
+        },
+        {
+          "title": "Major Luc Thibault's Cold War Dossier: The Berliner, Marienborn, & Checkpoint Delta",
+          "subtitle": "From Key-Locked British Military Coaches Across East Germany to Six Months Below Castèld de Pieralta at Europe's Second-Largest Iron Curtain Crossing (1983–1989)",
+          "date": "2003-10-27",
+          "url": "https://backstage.raggiesoft.com/books/pieralta/major-luc-thibault-cold-war-corridors-and-checkpoint-delta"
+        },
+        {
+          "title": "From King Street West to the Sorbonne: Grand-maman Colette's Two-Column Lexicon",
+          "subtitle": "How Thirty Years of Sherbrooke Classroom Pedagogy Turned a Seventh-Grade French I Collision at Morrison Middle Into the Four Cousins' Secret European Superpower",
+          "date": "1997-10-16",
+          "url": "https://backstage.raggiesoft.com/books/pieralta/sherbrooke-to-paris-the-thibault-bilingual-lexicon"
+        },
+        {
+          "title": "Zero Turnstiles & Six Sound Laws: The TPV Mobility Guide & Valdauran Compiler",
+          "subtitle": "Engineering a 100% Fare-Free Dual-Wheelchair Alpine Republic, Five Eras of Sound Money, and the Deterministic Vulgar Latin Rules Behind x-valdauran",
+          "date": "2003-05-03",
+          "url": "https://backstage.raggiesoft.com/books/pieralta/valdaura-tpv-rail-and-language-compiler-guide"
+        }
+      ],
       "eras": [
         {
           "eraNum": 1,
