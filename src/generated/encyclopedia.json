@@ -20853,7 +20853,7 @@
         "eraCount": 4,
         "chapterCount": 28,
         "partCount": 31,
-        "illustrationCount": 46
+        "illustrationCount": 45
       },
       "dateSpan": "1991–2004",
       "debutDate": "1991-05-02",
@@ -21510,8 +21510,8 @@
           "eraNum": 4,
           "title": "Book 4: Safe Mode & Forever",
           "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever",
-          "wordCount": 8524,
-          "illustrationCount": 5,
+          "wordCount": 8521,
+          "illustrationCount": 4,
           "dateSpan": "2000-10-28 to 2004-09-25",
           "locations": [
             "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
@@ -21557,8 +21557,8 @@
                   "location": "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
                   "excerpt": "Inside Room 204 of the Gilmer Observational Astronomy wing at The University of the Piedmont, twenty-year-old Matt Miller immediately noticed two things about his and Shiloh's newly assigned lab partners at the…",
                   "readingMinutes": 6,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c002-p001-pelletier-twins-clearance-protocol-garage.jpg",
-                  "imageAlt": "On Saturday afternoon, March 23, 2002 inside the moving-blanket-lined Albemarle County Kids House garage studio, French-Canadian dicephalic parapagus twins Elise and Elodie Pelletier—two distinct heads sharing one female torso in a custom wide-scooped earth-tone knit cardigan and tailored denim, Elodie on the left at her natural outward tilt and Elise on the right smiling warmly—sing a joyful duet into a studio condenser microphone beside Courtney and Emily while grinning twenty-year-old producer Matt Miller conducts from his wheelchair laptop desk alongside Shiloh on crimson guitar, Jessica on synths, and Rachel on drums.",
+                  "image": null,
+                  "imageAlt": "",
                   "eraNum": 4,
                   "eraTitle": "Book 4: Safe Mode & Forever",
                   "chapNum": 2,
@@ -35979,27 +35979,32 @@
       "slug": "pieralta",
       "title": "The Keys to Pieralta",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/pieralta.jpg",
-      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/pieralta.jpg",
-      "heroImageAlt": "The Keys to Pieralta cover artwork",
-      "debutIntro": "An orphaned Virginia Beach senior and his three cousins claim his birthright to Europe's best-preserved castle.",
-      "debutSettingNote": "",
-      "shortDescription": "An orphaned Virginia Beach senior and his three cousins claim his birthright to Europe's best-preserved castle.",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e001-c001-p001-siegecraft-ii-rainy-saturday.jpg",
+      "heroImageAlt": "On a rainy November 1994 Saturday afternoon in a wood-paneled Virginia Beach den, Ben Brown in his matte-charcoal manual wheelchair and birthday-twin cousin Lucy Lawson in her burgundy rigid manual wheelchair sit wheel-to-wheel before a beige desktop CRT monitor angled away from the camera, while cousins Maggie and Grace lean in pointing excitedly at the screen.",
+      "debutIntro": "The quadruple-speed CD-ROM drive inside Uncle Paul's beige desktop tower spun up with a hollow turbine whirr, and grainy stone battlements unfolded across the fifteen-inch glass monitor. \"Hold on, don't click…",
+      "debutSettingNote": "Opens in Episode 1: Two Houses in Kempsville (1994-11-12) in Kempsville, Virginia Beach, Virginia",
+      "shortDescription": "The quadruple-speed CD-ROM drive inside Uncle Paul's beige desktop tower spun up with a hollow turbine whirr, and grainy stone battlements unfolded…",
       "fullSeriesSynopsis": "When a thick foreign probate dossier lands on Uncle Marty's shred pile in Spring 2003, non-verbal Northwood High senior Benedict 'Ben' Brown recognizes the split-tower crest from his favorite 1993 CD-ROM strategy game. Backed by his birthday-twin cousin Lucy, fiercely protective cousins Maggie and Grace, three devoted maternal uncles, and their French-Canadian neighbors from Sherbrooke, Ben has sixty days after turning eighteen to outmaneuver predatory European bureaucrats, claim Europe's best-preserved medieval sanctuary fortress in Republica de Valdaura, and turn seven hundred years of stone into an accessible home for two families.",
       "bookReaderUrl": "https://books.raggiesoft.com/pieralta",
       "tocUrl": "https://books.raggiesoft.com/pieralta/toc",
-      "firstChapterUrl": "https://books.raggiesoft.com/pieralta",
+      "firstChapterUrl": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven/sixty-feet-of-daylight",
       "stats": {
-        "scaleLabel": "Lore & Outline",
-        "readingHours": 1,
-        "storyPages": 0,
+        "scaleLabel": "Short Fiction",
+        "readingHours": 0.9,
+        "storyPages": 50,
         "eraCount": 5,
         "chapterCount": 20,
-        "partCount": 0,
-        "illustrationCount": 0
+        "partCount": 6,
+        "illustrationCount": 2
       },
-      "dateSpan": "",
-      "debutDate": "",
-      "primaryLocations": [],
+      "dateSpan": "1994–2003",
+      "debutDate": "1994-11-12",
+      "primaryLocations": [
+        "Kempsville, Virginia Beach, Virginia",
+        "Room 204, Morrison Middle School, Virginia Beach, Virginia",
+        "Morrison Middle School & The Thibault Kitchen, Virginia Beach, Virginia",
+        "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia"
+      ],
       "relatedBands": [],
       "backstageDossiers": [],
       "eras": [
@@ -36007,24 +36012,75 @@
           "eraNum": 1,
           "title": "Episode 1: Two Houses in Kempsville",
           "url": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville",
-          "wordCount": 0,
-          "illustrationCount": 0,
-          "dateSpan": "",
-          "locations": [],
+          "wordCount": 6874,
+          "illustrationCount": 1,
+          "dateSpan": "1994-11-12 to 1997-10-16",
+          "locations": [
+            "Kempsville, Virginia Beach, Virginia",
+            "Room 204, Morrison Middle School, Virginia Beach, Virginia",
+            "Morrison Middle School & The Thibault Kitchen, Virginia Beach, Virginia"
+          ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Clip Four and Clip Seven",
               "url": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Sixty Feet of Daylight",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven/sixty-feet-of-daylight",
+                  "date": "1994-11-12",
+                  "location": "Kempsville, Virginia Beach, Virginia",
+                  "excerpt": "The quadruple-speed CD-ROM drive inside Uncle Paul's beige desktop tower spun up with a hollow turbine whirr, and grainy stone battlements unfolded across the fifteen-inch glass monitor. \"Hold on, don't click…",
+                  "readingMinutes": 12,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e001-c001-p001-siegecraft-ii-rainy-saturday.jpg",
+                  "imageAlt": "On a rainy November 1994 Saturday afternoon in a wood-paneled Virginia Beach den, Ben Brown in his matte-charcoal manual wheelchair and birthday-twin cousin Lucy Lawson in her burgundy rigid manual wheelchair sit wheel-to-wheel before a beige desktop CRT monitor angled away from the camera, while cousins Maggie and Grace lean in pointing excitedly at the screen.",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: Two Houses in Kempsville",
+                  "chapNum": 1,
+                  "chapTitle": "Clip Four and Clip Seven"
+                }
+              ]
             },
             {
               "chapNum": 2,
               "title": "The Easy A",
               "url": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville/the-easy-a",
-              "partCount": 0,
-              "parts": []
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Fourth-Period French",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville/the-easy-a/part-1-fourth-period-french",
+                  "date": "1997-09-04",
+                  "location": "Room 204, Morrison Middle School, Virginia Beach, Virginia",
+                  "excerpt": "Room 204 at Morrison Middle School smelled of chalk dust, fresh floor wax, and humid September heat slipping past the courtyard aluminum blinds. Because Morrison offered only a single section of introductory…",
+                  "readingMinutes": 8,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: Two Houses in Kempsville",
+                  "chapNum": 2,
+                  "chapTitle": "The Easy A"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Educator to Educator",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville/the-easy-a/part-2-educator-to-educator",
+                  "date": "1997-10-16",
+                  "location": "Morrison Middle School & The Thibault Kitchen, Virginia Beach, Virginia",
+                  "excerpt": "The hallway outside Room 204 hummed softly under fluorescent evening tubes as parents in windbreakers and office suits traded fifteen-minute conference slots along the painted cinderblock corridor. Inside the…",
+                  "readingMinutes": 9,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: Two Houses in Kempsville",
+                  "chapNum": 2,
+                  "chapTitle": "The Easy A"
+                }
+              ]
             }
           ]
         },
@@ -36032,31 +36088,82 @@
           "eraNum": 2,
           "title": "Episode 2: The Ninety-Six-Euro Scam",
           "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam",
-          "wordCount": 0,
-          "illustrationCount": 0,
-          "dateSpan": "",
-          "locations": [],
+          "wordCount": 6763,
+          "illustrationCount": 1,
+          "dateSpan": "2003-03-16 to 2003-03-17",
+          "locations": [
+            "Kempsville, Virginia Beach, Virginia",
+            "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia"
+          ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "The Shred Sunday Stack",
               "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Ninety-Six Euros and Forty Cents",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack/ninety-six-euros-and-forty-cents",
+                  "date": "2003-03-16",
+                  "location": "Kempsville, Virginia Beach, Virginia",
+                  "excerpt": "The wire mesh basket beside Uncle Paul's hallway telephone stand only ever held three things: credit-card balance transfers, expired ValueMart vendor circulars, and whatever junk mail Uncle Marty had tossed…",
+                  "readingMinutes": 9,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: The Ninety-Six-Euro Scam",
+                  "chapNum": 1,
+                  "chapTitle": "The Shred Sunday Stack"
+                }
+              ]
             },
             {
               "chapNum": 2,
               "title": "Two Columns on WritePad",
               "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The 1912 Pocket Compass",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad/the-1912-pocket-compass",
+                  "date": "2003-03-16",
+                  "location": "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia",
+                  "excerpt": "By eight-ten, Ben's evening nutrition line was flushed, capped, and tucked cleanly away beneath his hoodie, and the oak coffee table looked like an archival crime lab. Grace had pulled the telephone cord across…",
+                  "readingMinutes": 10,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: The Ninety-Six-Euro Scam",
+                  "chapNum": 2,
+                  "chapTitle": "Two Columns on WritePad"
+                }
+              ]
             },
             {
               "chapNum": 3,
               "title": "Clip Seven",
               "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/clip-seven",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "What Belongs to You",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/clip-seven/what-belongs-to-you",
+                  "date": "2003-03-17",
+                  "location": "Kempsville, Virginia Beach, Virginia",
+                  "excerpt": "Uncle Vic never raised his voice when somebody tried to pull a dirty trick in probate court; he just took off his wristwatch, set it square beside his legal pad, and got very, very quiet. By nine forty-five on…",
+                  "readingMinutes": 10,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e002-c003-p001-maggie-bedside-clip-seven.jpg",
+                  "imageAlt": "Inside Ben's warm lamp-lit Virginia Beach bedroom in March 2003, Ben sits in his matte-charcoal manual wheelchair with his blank-backed matte-black laptop and open game booklet angled toward him on his lap tray while birthday-twin Lucy sits wheel-to-wheel beside him resting a steady hand on his forearm and older cousin Maggie sits on the plaid bedspread leaning in at his eye level.",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: The Ninety-Six-Euro Scam",
+                  "chapNum": 3,
+                  "chapTitle": "Clip Seven"
+                }
+              ]
             },
             {
               "chapNum": 4,
@@ -48233,6 +48340,18 @@
           "isSpoiler": false
         },
         {
+          "id": "book-pieralta-e1",
+          "date": "1994-11-12",
+          "year": "1994",
+          "kind": "Series Debut Era",
+          "title": "The Keys to Pieralta — Episode 1: Two Houses in Kempsville",
+          "summary": "The quadruple-speed CD-ROM drive inside Uncle Paul's beige desktop tower spun up with a hollow turbine whirr, and grainy stone battlements unfolded across the fifteen-inch glass monitor. \"Hold on, don't click…",
+          "internalHref": "/books/pieralta",
+          "externalUrl": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
+        },
+        {
           "id": "album-the-stardust-engine-1995-the-warehouse-tapes",
           "date": "1995-01-01",
           "year": "1995",
@@ -49163,6 +49282,18 @@
           "summary": "7 chapters set across Studio 205 at Harborview Towers in Norfolk to The Star-Moss Hollow, Vaeloria, The Whispering Quartz Causeway, Borderland of Vaeloria, The Sunken Three-Faced Milestone, Vaeloria Borderlands",
           "internalHref": "/books/waystation",
           "externalUrl": "https://books.raggiesoft.com/waystation/book-three-vaeloria-beyond-the-studio-rift",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
+          "id": "book-pieralta-e2",
+          "date": "2003-03-16",
+          "year": "2003",
+          "kind": "Later Storyline Era",
+          "title": "The Keys to Pieralta — Episode 2: The Ninety-Six-Euro Scam",
+          "summary": "5 chapters set across Kempsville, Virginia Beach, Virginia, The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia",
+          "internalHref": "/books/pieralta",
+          "externalUrl": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -51152,8 +51283,8 @@
         "href": "/books/pieralta",
         "externalUrl": "https://books.raggiesoft.com/pieralta",
         "externalLabel": "Open in Book Reader",
-        "summary": "An orphaned Virginia Beach senior and his three cousins claim his birthright to Europe's best-preserved castle.",
-        "subtitle": "Lore & Outline • 5 Eras"
+        "summary": "The quadruple-speed CD-ROM drive inside Uncle Paul's beige desktop tower spun up with a hollow turbine whirr, and grainy stone battlements unfolded across the fifteen-inch glass monitor. \"Hold on, don't click…",
+        "subtitle": "Short Fiction • 5 Eras"
       },
       {
         "id": "book:quantum-directive-1-jessica",
