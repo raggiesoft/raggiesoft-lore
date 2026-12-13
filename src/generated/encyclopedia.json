@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "stats": {
-    "totalEntries": 123,
+    "totalEntries": 124,
     "characterCount": 32,
     "bandCount": 8,
     "albumCount": 40,
-    "bookCount": 36,
+    "bookCount": 37,
     "placeCount": 22,
     "organizationCount": 25,
-    "graphNodeCount": 123,
+    "graphNodeCount": 124,
     "graphEdgeCount": 316
   },
   "characters": [
@@ -6546,9 +6546,9 @@
       "primaryBookSlug": "crimson-node",
       "primaryBookTitle": "Crimson Node",
       "primaryBookUrl": "https://books.raggiesoft.com/crimson-node",
-      "firstAppearanceUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
-      "debutDate": "1999-04-09",
-      "debutLocation": "Northwood High School, Virginia Beach, Virginia",
+      "firstAppearanceUrl": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-1-going-to-charlottesville-may-1991/the-plastic-grid-crayon-circuits-one-of-the-girls",
+      "debutDate": "1991-05-02",
+      "debutLocation": "Brooks Family Residence, Albemarle County & Miller Residence, Virginia Beach, Virginia",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/crimson-node.jpg",
       "appearanceCount": 0,
       "bandSlugs": [
@@ -20837,35 +20837,35 @@
       "slug": "crimson-node",
       "title": "Crimson Node",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/crimson-node.jpg",
-      "heroImage": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/log-02.jpg",
-      "heroImageAlt": "Courtney hugging Matt in the hallway",
-      "debutIntro": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
-      "debutSettingNote": "Opens in Book 1: The Illusion (1999-04-09) in Northwood High School, Virginia Beach, Virginia",
-      "shortDescription": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl…",
-      "fullSeriesSynopsis": "Named for the red pointing stick nestled at the center of eighteen-year-old Matt Miller's Vanguard LogicPad keyboard, Crimson Node follows a sharp, dryly funny, non-verbal senior navigating his final spring at Northwood High School in Virginia Beach alongside his fiercely protective older sister and nurse Sarah, his cousin Shiloh, and his daytime aide Arthur Vance. When a fragile romance with cheerleader Courtney Evans fractures over the realities of Matt's daily care and spirals into a rigid school district No Contact Order, two families must confront genuine remorse, forgiveness, and institutional red tape on the road to Senior Prom and a new life together in Charlottesville.",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c001-p001-charlottesville-laptop-breakthrough.jpg",
+      "heroImageAlt": "On Thursday afternoon, May 2, 1991 inside the sunlit Brooks family dining room in Albemarle County, ten-year-old Matt Miller beams from his child-sized manual wheelchair as he types giant bold black letters onto an early chunky charcoal-gray portable laptop angled toward his eyes—with a rejected beige plastic picture-symbol communication board pushed far aside near colorful wax-crayon circuit drawings—while twelve-year-old Sarah Miller, ten-year-old birthday-twin Shiloh Brooks, eleven-year-old Jessica Brooks, and older cousins Chloe, Rachel, and Emily gather warmly around him.",
+      "debutIntro": "The beige plastic communication box weighed four pounds, smelled faintly of clinic disinfectant, and contained exactly thirty-two laminated picture squares. Ten-year-old Matt Miller stared down at those…",
+      "debutSettingNote": "Opens in Book 1: One of the Girls (1991-05-02) in Brooks Family Residence, Albemarle County & Miller Residence, Virginia Beach, Virginia",
+      "shortDescription": "The beige plastic communication box weighed four pounds, smelled faintly of clinic disinfectant, and contained exactly thirty-two laminated picture…",
+      "fullSeriesSynopsis": "Named for the red pointing stick nestled at the center of Matt Miller's Vanguard LogicPad keyboard, Crimson Node chronicles a sharp, dryly funny, functionally non-verbal systems thinker across fourteen years from Virginia Beach to Northern Albemarle County. Anchored from childhood as 'One of the Girls' by his towering older sister and nurse Sarah, his birthday-twin cousin Shiloh, and a fiercely devoted matriarchal flock, Matt navigates four years on Northwood High's first floor, a painful senior-spring fracture and reconciliation with Courtney Evans against rigid school bureaucracy, and a new adult life together inside the communal Kids House—where eight roommates convert their attached two-car garage into an eighties progressive-rock studio, weather college heartbreaks and triumphs alongside two unforgettable sets of twins, sign with Blacksburg's Engine Room Records, and build a lifelong sensory-safe commitment on their own terms.",
       "bookReaderUrl": "https://books.raggiesoft.com/crimson-node",
       "tocUrl": "https://books.raggiesoft.com/crimson-node/toc",
-      "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
+      "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-1-going-to-charlottesville-may-1991/the-plastic-grid-crayon-circuits-one-of-the-girls",
       "stats": {
-        "scaleLabel": "Compact Novel",
-        "readingHours": 3.5,
-        "storyPages": 190,
-        "eraCount": 2,
-        "chapterCount": 14,
-        "partCount": 17,
-        "illustrationCount": 29
+        "scaleLabel": "Full-Length Novel",
+        "readingHours": 5.5,
+        "storyPages": 301,
+        "eraCount": 4,
+        "chapterCount": 28,
+        "partCount": 31,
+        "illustrationCount": 46
       },
-      "dateSpan": "1999–1999",
-      "debutDate": "1999-04-09",
+      "dateSpan": "1991–2004",
+      "debutDate": "1991-05-02",
       "primaryLocations": [
+        "Brooks Family Residence, Albemarle County & Miller Residence, Virginia Beach, Virginia",
         "Northwood High School, Virginia Beach, Virginia",
         "Northwood High School & Miller Residence, Virginia Beach, Virginia",
         "Miller Residence & Majesty Cinemas, Virginia Beach, Virginia",
         "Miller Residence, Virginia Beach, Virginia",
         "Evans Residence, Virginia Beach, Virginia",
-        "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
-        "Crystal Affairs Banquet Hall & Miller Residence, Virginia Beach, Virginia",
-        "Miller Residence, School Administration Building, Virginia Beach Magistrate's Office & Northwood High School, Virginia Beach, Virginia"
+        "Northwood High School, Kempsville & Miller Residence, Virginia Beach, Virginia",
+        "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia"
       ],
       "relatedBands": [
         {
@@ -20885,10 +20885,94 @@
       "eras": [
         {
           "eraNum": 1,
-          "title": "Book 1: The Illusion",
-          "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "wordCount": 42686,
-          "illustrationCount": 21,
+          "title": "Book 1: One of the Girls",
+          "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls",
+          "wordCount": 5941,
+          "illustrationCount": 3,
+          "dateSpan": "1991-05-02 to 1999-03-20",
+          "locations": [
+            "Brooks Family Residence, Albemarle County & Miller Residence, Virginia Beach, Virginia",
+            "Northwood High School, Virginia Beach, Virginia",
+            "Northwood High School & Miller Residence, Virginia Beach, Virginia"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Chapter 1: Going to Charlottesville – May 1991",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-1-going-to-charlottesville-may-1991",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Plastic Grid, Crayon Circuits & One of the Girls",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-1-going-to-charlottesville-may-1991/the-plastic-grid-crayon-circuits-one-of-the-girls",
+                  "date": "1991-05-02",
+                  "location": "Brooks Family Residence, Albemarle County & Miller Residence, Virginia Beach, Virginia",
+                  "excerpt": "The beige plastic communication box weighed four pounds, smelled faintly of clinic disinfectant, and contained exactly thirty-two laminated picture squares. Ten-year-old Matt Miller stared down at those…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c001-p001-charlottesville-laptop-breakthrough.jpg",
+                  "imageAlt": "On Thursday afternoon, May 2, 1991 inside the sunlit Brooks family dining room in Albemarle County, ten-year-old Matt Miller beams from his child-sized manual wheelchair as he types giant bold black letters onto an early chunky charcoal-gray portable laptop angled toward his eyes—with a rejected beige plastic picture-symbol communication board pushed far aside near colorful wax-crayon circuit drawings—while twelve-year-old Sarah Miller, ten-year-old birthday-twin Shiloh Brooks, eleven-year-old Jessica Brooks, and older cousins Chloe, Rachel, and Emily gather warmly around him.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: One of the Girls",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Going to Charlottesville – May 1991"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Chapter 2: The First-Floor Anchor – 1995 to 1997",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-2-the-first-floor-anchor-1995-to-1997",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Room 108, The Wide Table & Parallel Vectors",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-2-the-first-floor-anchor-1995-to-1997/room-108-the-wide-table-parallel-vectors",
+                  "date": "1995-10-12",
+                  "location": "Northwood High School, Virginia Beach, Virginia",
+                  "excerpt": "The waxed terrazzo hallway outside Room 108 smelled of brass valve oil, damp autumn raincoats, and fresh cafeteria cinnamon rolls drifting down the first-floor corridor from the Commons. Six weeks into ninth…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c002-p001-northwood-freshman-history-atlas.jpg",
+                  "imageAlt": "On a sunny October afternoon in 1995 inside Mr. Harrison's first-floor ninth-grade World History classroom at Northwood High School—with a green chalkboard behind rows of blue combo desks—fourteen-year-old Matt Miller smiles from his manual wheelchair at his wide accessible front-window table behind an angled black laptop displaying giant bold seventy-two-point Quantum WritePad text while freshman Lauren Mitchell pulls up a chair sharing an oversized open historical atlas across the tabletop, Marcus Reid grins from the adjacent desk, and paraprofessional Arthur Vance stands quietly five paces back.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: One of the Girls",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: The First-Floor Anchor – 1995 to 1997"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 3: Let Him Cook & The Flock – 1998 to March 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-3-let-him-cook-the-flock-1998-to-march-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Fourth-Period Physics, Passing-Bell Chess & The Guardian ad Litem",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-3-let-him-cook-the-flock-1998-to-march-1999/fourth-period-physics-passing-bell-chess-the-guardian-ad-litem",
+                  "date": "1999-03-20",
+                  "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
+                  "excerpt": "Five minutes before the noon bell ended fourth-period Guided Study Hall in the quiet first-floor annex, seventeen-year-old Matt Miller pressed F5 inside Quantum Basic 6.0 Professional on his Vanguard LogicPad…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c003-p001-march-1999-gal-family-flock.jpg",
+                  "imageAlt": "On Saturday afternoon, March 20, 1999 inside the sunlit wood-paneled Miller family living room in Virginia Beach during Matt's pre-eighteenth-birthday court evaluation, seventeen-year-old Matt Miller smiles calmly from his manual wheelchair behind his angled black Vanguard LogicPad while twenty-year-old sister Sarah Miller and seventeen-year-old cousin Shiloh Brooks flank his chair reviewing his care binder across the coffee table with a warmly impressed older female court-appointed Guardian ad Litem, surrounded by visiting aunts, uncles, parents, and cousins Rachel, Emily, Chloe, and Jessica.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: One of the Girls",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Let Him Cook & The Flock – 1998 to March 1999"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eraNum": 2,
+          "title": "Book 2: The Illusion",
+          "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion",
+          "wordCount": 49439,
+          "illustrationCount": 24,
           "dateSpan": "1999-04-09 to 1999-06-13",
           "locations": [
             "Northwood High School, Virginia Beach, Virginia",
@@ -20901,21 +20985,21 @@
             {
               "chapNum": 1,
               "title": "Chapter 1: The Approach – Friday, April 9, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-1-the-approach-friday-april-9-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Anomalies",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
                   "date": "1999-04-09",
                   "location": "Northwood High School, Virginia Beach, Virginia",
                   "excerpt": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
                   "readingMinutes": 2,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/log-02.jpg",
                   "imageAlt": "Courtney hugging Matt in the hallway",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
                   "chapNum": 1,
                   "chapTitle": "Chapter 1: The Approach – Friday, April 9, 1999"
                 }
@@ -20924,21 +21008,21 @@
             {
               "chapNum": 2,
               "title": "Chapter 2: The Core Ecosystem – Friday, April 30, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Commons & The Fallout",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout",
                   "date": "1999-04-30",
                   "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The wide, bumpy tiles of the Northwood High Commons created a continuous, bone-rattling vibration for anyone in a wheelchair, but in this exact moment, Matt didn't feel the drag. The heavy fire doors of the…",
                   "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/sarah-comfort-matt.jpg",
                   "imageAlt": "Sarah comforting Matt in their bedroom",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
                   "chapNum": 2,
                   "chapTitle": "Chapter 2: The Core Ecosystem – Friday, April 30, 1999"
                 }
@@ -20947,36 +21031,36 @@
             {
               "chapNum": 3,
               "title": "Chapter 3: The Triple Birthday – Sunday, May 2, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999",
               "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Part 1: The Morning Routine & Player Two",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-1-the-morning-routine-player-two",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-1-the-morning-routine-player-two",
                   "date": "1999-05-02",
                   "location": "Miller Residence & Majesty Cinemas, Virginia Beach, Virginia",
                   "excerpt": "The morning light filtered softly through the blinds of the shared bedroom, casting thin, dusty stripes across the mattress. It was Sunday, May 2nd. A massive milestone. It was Matt's eighteenth birthday, and…",
                   "readingMinutes": 14,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/matt-sarah-shiloh.jpg",
                   "imageAlt": "Matt getting hugged by Sarah and Shiloh at breakfast",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
                   "chapNum": 3,
                   "chapTitle": "Chapter 3: The Triple Birthday – Sunday, May 2, 1999"
                 },
                 {
                   "partNum": 2,
                   "title": "Part 2: The Legal Baseline & The Triad",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-2-the-legal-baseline-the-triad",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-2-the-legal-baseline-the-triad",
                   "date": "1999-05-02",
                   "location": "Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "By the time they arrived back at the house, the adrenaline from the movie had completely evaporated. The massive intake of sugar and the sheer sensory load of the afternoon left Matt profoundly, deeply…",
                   "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
                   "chapNum": 3,
                   "chapTitle": "Chapter 3: The Triple Birthday – Sunday, May 2, 1999"
                 }
@@ -20985,36 +21069,36 @@
             {
               "chapNum": 4,
               "title": "Chapter 4: The Failed Apology – Monday, May 3, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999",
               "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Part 1: The Band Room Hallway & The Charlottesville Plan",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-1-the-band-room-hallway-the-charlottesville-plan",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-1-the-band-room-hallway-the-charlottesville-plan",
                   "date": "1999-05-03",
                   "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The loud, chaotic bell signaled the end of second period, flooding the massive Northwood High School commons with hundreds of teenagers. Matt sat quietly in his manual wheelchair near the entrance to the band…",
-                  "readingMinutes": 14,
+                  "readingMinutes": 15,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/courtney-principal-office.jpg",
                   "imageAlt": "Courtney facing Principal Morgan in his office",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
                   "chapNum": 4,
                   "chapTitle": "Chapter 4: The Failed Apology – Monday, May 3, 1999"
                 },
                 {
                   "partNum": 2,
                   "title": "Part 2: The Final Transfer",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-2-the-final-transfer",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-2-the-final-transfer",
                   "date": "1999-05-03",
                   "location": "Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "By the time nine o'clock rolled around, the adrenaline and sheer emotional exhaustion of the day had finally caught up with the Miller household. Rather than his usual quick evening shower, Matt had made it…",
                   "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
                   "chapNum": 4,
                   "chapTitle": "Chapter 4: The Failed Apology – Monday, May 3, 1999"
                 }
@@ -21023,21 +21107,21 @@
             {
               "chapNum": 5,
               "title": "Interlude: The Reckoning",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/interlude-the-reckoning",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/interlude-the-reckoning",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The New Hierarchy & The Thunderstorm",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/interlude-the-reckoning/the-new-hierarchy-the-thunderstorm",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/interlude-the-reckoning/the-new-hierarchy-the-thunderstorm",
                   "date": "1999-05-04",
                   "location": "Evans Residence, Virginia Beach, Virginia",
                   "excerpt": "Courtney serves her suspension, completely stripped of her social standing. The transition from the undisputed queen of the Northwood High social ecosystem to a disgraced, indentured servant within the walls of…",
                   "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/courtney-doorless-room.jpg",
                   "imageAlt": "Courtney sitting alone in her doorless bedroom",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
                   "chapNum": 5,
                   "chapTitle": "Interlude: The Reckoning"
                 }
@@ -21045,190 +21129,238 @@
             },
             {
               "chapNum": 6,
+              "title": "Chapter 5: Fifty Feet of Integrity – May 7–13, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-5-fifty-feet-of-integrity-may-7-13-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Commons Line, The Diner Booth & The Caregiving Notebook",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-5-fifty-feet-of-integrity-may-7-13-1999/the-commons-line-the-diner-booth-the-caregiving-notebook",
+                  "date": "1999-05-07",
+                  "location": "Northwood High School, Kempsville & Miller Residence, Virginia Beach, Virginia",
+                  "excerpt": "When Courtney Evans walked back through the double doors of the Northwood High School Commons on Friday afternoon after three days of Out-of-School Suspension, her varsity cheerleading jacket was hanging on a…",
+                  "readingMinutes": 13,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c006-p001-kempsville-diner-accountability.jpg",
+                  "imageAlt": "On Tuesday evening, May 11, 1999 inside a quiet lamp-lit Virginia Beach diner booth, humbled eighteen-year-old Courtney Evans in a plain faded cotton sweater sits beside her mother Valerie Evans across the table from six-foot-four Sarah Miller and Linda Miller, resting checked-out public-library caregiving textbooks and an open spiral notebook of handwritten study notes on the tabletop as Sarah reads her margin questions intently.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 6,
+                  "chapTitle": "Chapter 5: Fifty Feet of Integrity – May 7–13, 1999"
+                }
+              ]
+            },
+            {
+              "chapNum": 7,
               "title": "Chapter 6: The Senior Prom – May 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999",
               "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Part 1: The Request & The Sealed Envelope",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope",
                   "date": "1999-05-14",
                   "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
                   "excerpt": "The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard’s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner…",
                   "readingMinutes": 38,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-bernard-office-second-chance.jpg",
                   "imageAlt": "Inside Principal Bernard Morgan's wood-paneled Northwood High School office at 3:30 PM on Friday, May 14, 1999, eighteen-year-old Matt Miller in a heather-gray cotton t-shirt and jeans sits upright in his manual wheelchair behind his unbranded matte-black laptop looking earnestly across the walnut desk at sympathetic Principal Bernard Morgan while paraprofessional Arthur Vance stands quietly in the background.",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
-                  "chapNum": 6,
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 7,
                   "chapTitle": "Chapter 6: The Senior Prom – May 1999"
                 },
                 {
                   "partNum": 2,
                   "title": "Part 2: The Aftermath",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath",
                   "date": "1999-05-15",
                   "location": "Crystal Affairs Banquet Hall & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "Matt’s cries tore through the Crystal Affairs ballroom—not angry, not defiant, just raw, ragged, utterly defenseless heartbreak echoing into every corner of the dead-silent room. Pinned under the glaring white…",
                   "readingMinutes": 16,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-sensory-meltdown-charge.jpg",
                   "imageAlt": "Under the harsh white spotlight cone on the Crystal Affairs Banquet Hall dance floor, eighteen-year-old Matt Miller sobs in heartbreaking sensory overwhelm while gripping the padded armrests of his manual wheelchair as a rattled Richard Sterling steps back behind him, towering six-foot-four sister Sarah Miller charges across the parquet from the left, tearful Courtney Evans hikes up her slate-blue prom gown to sprint toward him from the right, and stricken classmates watch in heartbreak from the tables.",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
-                  "chapNum": 6,
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 7,
                   "chapTitle": "Chapter 6: The Senior Prom – May 1999"
                 }
               ]
             },
             {
-              "chapNum": 7,
+              "chapNum": 8,
               "title": "Chapter 7: The Blueprint",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-7-the-blueprint",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-7-the-blueprint",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "A New Day & The Plan",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan",
                   "date": "1999-05-16",
                   "location": "Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The morning sun streamed through the blinds, casting warm, golden slats of light across the living room. It was Sunday, the day after Prom, and the Miller household was quiet. David and Linda had already left…",
                   "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c007-p001-sunday-popcorn-movie-sanctuary.jpg",
                   "imageAlt": "On a sunny Sunday afternoon on May 16, 1999 inside the warm wood-paneled Miller living room in Virginia Beach, eighteen-year-old Matt Miller—out of formalwear in a soft heather-gray t-shirt, dark athletic pants, and sneakers—and kneeling Courtney Evans in a sky-blue sweater and jeans share a joyful, beaming two-arm hug beside a heaped bowl of buttered popcorn on the coffee table, watched in full view with proud, affectionate smiles from the sunlit dining room behind them by six-foot-four sister Sarah Miller, six-foot-eleven father David Miller, Linda Miller, and Valerie Evans.",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
-                  "chapNum": 7,
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 8,
                   "chapTitle": "Chapter 7: The Blueprint"
                 }
               ]
             },
             {
-              "chapNum": 8,
+              "chapNum": 9,
               "title": "Chapter 8: The Administration",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-8-the-administration",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-8-the-administration",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Drop-Off & The Victory",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-8-the-administration/the-drop-off-the-victory",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-8-the-administration/the-drop-off-the-victory",
                   "date": "1999-05-17",
                   "location": "Miller Residence, School Administration Building, Virginia Beach Magistrate's Office & Northwood High School, Virginia Beach, Virginia",
                   "excerpt": "The sharp, rhythmic beeping of the alarm clock pierced the quiet bedroom at exactly 5:30 AM, but Matt had been awake for hours. As Sarah reached over to slap the snooze button, she immediately noticed his rapid…",
                   "readingMinutes": 11,
                   "image": null,
                   "imageAlt": "",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
-                  "chapNum": 8,
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 9,
                   "chapTitle": "Chapter 8: The Administration"
                 }
               ]
             },
             {
-              "chapNum": 9,
-              "title": "Chapter 9: Senior Honors Night – June 2–3, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999",
+              "chapNum": 10,
+              "title": "Chapter 9: Shelter One Off Providence Road – May 19–22, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-9-shelter-one-off-providence-road-may-19-22-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Twin Barrows Veto & Shelter One",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-9-shelter-one-off-providence-road-may-19-22-1999/the-twin-barrows-veto-shelter-one",
+                  "date": "1999-05-19",
+                  "location": "Northwood High School Student Parking Lot & Woodhaven Park Off Providence Road, Virginia Beach, Virginia",
+                  "excerpt": "The trunk latch of Marcus Reid's faded maroon hatchback popped open in the afternoon heat of Northwood High School's front student parking lot, revealing two empty red plastic ice coolers, a folded green City of…",
+                  "readingMinutes": 13,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-woodhaven-park-shelter-one-cookout.jpg",
+                  "imageAlt": "On a sunny Saturday afternoon on May 22, 1999 beneath the open-sided cedar timber roof of Picnic Shelter One at tree-shaded Woodhaven Park off Providence Road in Virginia Beach, eighteen-year-old Matt Miller in a soft heather-gray cotton t-shirt, jeans, and sneakers beams from his manual wheelchair beside his angled Vanguard LogicPad while holding hands with Courtney Evans in a sky-blue cotton tee and jeans as classmates share glossy 4x6 snapshots across the accessible picnic table, six-foot-four Sarah Miller smiles nearby with a lemonade, and Marcus Reid and Derek Monroe flip burgers at the smoking park charcoal grill.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 10,
+                  "chapTitle": "Chapter 9: Shelter One Off Providence Road – May 19–22, 1999"
+                }
+              ]
+            },
+            {
+              "chapNum": 11,
+              "title": "Chapter 10: Senior Honors Night – June 2–3, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-10-senior-honors-night-june-2-3-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Fitting & Eighty-Two T-Shirts",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-10-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts",
                   "date": "1999-06-02",
                   "location": "Miller Residence & Northwood High School Auditorium, Virginia Beach, Virginia",
                   "excerpt": "The metal teeth of the black hanging garment bag parted with a long, dry rasp as Sarah pulled the zipper down to the hem. Late Wednesday afternoon sunlight slanted warmly through the blinds of the shared…",
                   "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-wednesday-tuxedo-fitting-grounding.jpg",
                   "imageAlt": "On a sunny late Wednesday afternoon on June 2, 1999 inside Matt Miller's sunlit white-walled bedroom in Virginia Beach—with his abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the window, The Paradigm posters above the dresser, his manual wheelchair and yellow ceremony notice beside the bed, and the zipped tuxedo garment bag hooked over the open closet door behind them—eighteen-year-old Matt sits safely in a soft heather-gray cotton t-shirt and dark athletic pants on the edge of his mattress as six-foot-four sister Sarah wraps a protective arm around his shoulders and Courtney Evans kneels on the carpet in jeans and a cotton t-shirt holding both of his hands.",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
-                  "chapNum": 9,
-                  "chapTitle": "Chapter 9: Senior Honors Night – June 2–3, 1999"
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 11,
+                  "chapTitle": "Chapter 10: Senior Honors Night – June 2–3, 1999"
                 }
               ]
             },
             {
-              "chapNum": 10,
-              "title": "Chapter 10: Commencement – Saturday, June 12, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-10-commencement-saturday-june-12-1999",
+              "chapNum": 12,
+              "title": "Chapter 11: Commencement – Saturday, June 12, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-11-commencement-saturday-june-12-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Caps, Cotton & The Albemarle Blueprint",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-10-commencement-saturday-june-12-1999/caps-cotton-the-albemarle-blueprint",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-11-commencement-saturday-june-12-1999/caps-cotton-the-albemarle-blueprint",
                   "date": "1999-06-12",
                   "location": "Tidewater Convention Center & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "Cool air-conditioned draft swept down the concrete marshaling tunnel beneath the Tidewater Convention Center, fluttering three hundred royal-blue polyester commencement hems as the Northwood High School Class of…",
                   "readingMinutes": 17,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg",
                   "imageAlt": "Outside the sunlit brick-and-glass plaza of the Tidewater Convention Center on Saturday morning, June 12, 1999, eighteen-year-old Matt Miller in his manual wheelchair and kneeling eighteen-year-old Courtney Evans beam cheek-to-cheek in a joyful graduation hug wearing loose royal-blue Northwood High School commencement caps and gowns unzipped comfortably over soft cotton crew-neck t-shirts and sneakers while holding their navy leather diploma folders, bronze History medallion, and gold Academic Excellence cord, cheered proudly behind them by brothers Jason and Ryan, six-foot-four Sarah Miller, six-foot-eleven David Miller, Valerie Evans, Linda Miller, and Senior Class President Marcus Reid.",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
-                  "chapNum": 10,
-                  "chapTitle": "Chapter 10: Commencement – Saturday, June 12, 1999"
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 12,
+                  "chapTitle": "Chapter 11: Commencement – Saturday, June 12, 1999"
                 }
               ]
             },
             {
-              "chapNum": 11,
-              "title": "Chapter 11: The Virginia Beach Test Drive – June 13–14, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-11-the-virginia-beach-test-drive-june-13-14-1999",
+              "chapNum": 13,
+              "title": "Chapter 12: The Virginia Beach Test Drive – June 13–14, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-12-the-virginia-beach-test-drive-june-13-14-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Two Duffel Bags, Clinical Boot Camp & Two-Twenty-Five in the Dark",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-11-the-virginia-beach-test-drive-june-13-14-1999/two-duffel-bags-clinical-boot-camp-two-twenty-five-in-the-dark",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-12-the-virginia-beach-test-drive-june-13-14-1999/two-duffel-bags-clinical-boot-camp-two-twenty-five-in-the-dark",
                   "date": "1999-06-13",
                   "location": "Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "The front screen door clicked against its brass pneumatic closer, and the heavy canvas bottom of an overstuffed navy duffel bag thumped gently onto the entryway parquet of the Miller house. \"One trunk load down…",
-                  "readingMinutes": 14,
+                  "readingMinutes": 15,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c011-p001-virginia-beach-test-drive-move-in.jpg",
                   "imageAlt": "On a sunny Sunday afternoon on June 13, 1999 inside the sunlit white-walled Miller bedroom in Virginia Beach—with Matt's abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the white-trimmed window, and The Paradigm movie posters above the dresser—eighteen-year-old Courtney Evans smiles warmly beside her packed navy duffel bags as seated eighteen-year-old Matt Miller in his manual wheelchair taps his two-finger double-tap green light onto her outstretched forearm while newly arrived cousin Shiloh Brooks and six-foot-four Charge Nurse sister Sarah Miller coach beside them.",
-                  "eraNum": 1,
-                  "eraTitle": "Book 1: The Illusion",
-                  "chapNum": 11,
-                  "chapTitle": "Chapter 11: The Virginia Beach Test Drive – June 13–14, 1999"
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: The Illusion",
+                  "chapNum": 13,
+                  "chapTitle": "Chapter 12: The Virginia Beach Test Drive – June 13–14, 1999"
                 }
               ]
             }
           ]
         },
         {
-          "eraNum": 2,
-          "title": "Book 2: The Albemarle Sanctuary",
-          "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary",
-          "wordCount": 9565,
-          "illustrationCount": 8,
-          "dateSpan": "1999-07-17 to 1999-12-28",
+          "eraNum": 3,
+          "title": "Book 3: The Albemarle Sanctuary",
+          "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary",
+          "wordCount": 18907,
+          "illustrationCount": 14,
+          "dateSpan": "1999-07-17 to 2000-08-19",
           "locations": [
             "The Kids House & The Adults House, Northern Albemarle County, Virginia",
+            "The Kids House Living Room, Northern Albemarle County, Virginia",
             "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
-            "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia"
+            "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia",
+            "Downtown Transit Station, Charlottesville Community College & The Kids House, Charlottesville / Albemarle County, Virginia"
           ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Chapter 1: Two Houses Off Route 29 – Saturday, July 17, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The Wall-to-Wall Nest, Three Huskies & The Garage Ramp",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999/the-wall-to-wall-nest-three-huskies-the-garage-ramp",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999/the-wall-to-wall-nest-three-huskies-the-garage-ramp",
                   "date": "1999-07-17",
                   "location": "The Kids House & The Adults House, Northern Albemarle County, Virginia",
                   "excerpt": "Two hundred miles northwest of the salt-flat Tidewater heat, the air rolling down off the Blue Ridge foothills into northern Albemarle County smelled like cut clover, warm pine resin, and dry Piedmont clay. When…",
                   "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
                   "imageAlt": "On a sunny Saturday afternoon on July 17, 1999 inside the sunlit living room of the Albemarle County Kids House—covered wall-to-wall with thick dark-navy gymnastic mats instead of traditional couches—eighteen-year-old Matt Miller beams from his manual wheelchair as Siberian Huskies Kodiak and Echo greet him while Courtney Evans kneels beside his left wheel with a box labeled COMMAND RIG CABLES, six-foot-four Sarah Miller carries a rolled foam bolster behind him, Shiloh Brooks smiles beside his right wheel, and Jessica Brooks strings blue network cable in the background hallway.",
-                  "eraNum": 2,
-                  "eraTitle": "Book 2: The Albemarle Sanctuary",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Albemarle Sanctuary",
                   "chapNum": 1,
                   "chapTitle": "Chapter 1: Two Houses Off Route 29 – Saturday, July 17, 1999"
                 }
@@ -21236,47 +21368,270 @@
             },
             {
               "chapNum": 2,
-              "title": "Chapter 2: The Red Pointing Stick – December 18–20, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999",
+              "title": "Chapter 2: Automated Security – Friday, October 22, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-2-automated-security-friday-october-22-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Tactical Briefing, Honey Chicken & The See-Saw Fulcrum",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-2-automated-security-friday-october-22-1999/the-tactical-briefing-honey-chicken-the-see-saw-fulcrum",
+                  "date": "1999-10-22",
+                  "location": "The Kids House Living Room, Northern Albemarle County, Virginia",
+                  "excerpt": "Chloe Brooks set her stack of University of the Piedmont seminar binders squarely on the dining-room credenza, stepped out of her loafers onto the springy edge of the dark-navy living-room gymnastic mat, and…",
+                  "readingMinutes": 14,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-honey-chicken-friday-takeout-setup.jpg",
+                  "imageAlt": "On Friday night, October 22, 1999 inside the warm lamp-lit Kids House living room in Northern Albemarle County—covered wall-to-wall with dark-navy gymnastic mats, patchwork quilts, and foam bolsters instead of couches—preppy college lacrosse player Trent Montgomery in a popped-collar pastel-yellow polo sits stiffly on a lone wooden dining chair at the edge of the mat eating Chinese takeout messily while eighteen-year-old Matt Miller sits propped comfortably against navy wedge bolsters beside his Vanguard LogicPad eating white rice and broccoli with spotless precision surrounded by Courtney Evans, Chloe Brooks, Sarah Miller, Shiloh Brooks, Emily Miller, Rachel Miller, Jessica Brooks, and their Siberian Huskies.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Albemarle Sanctuary",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: Automated Security – Friday, October 22, 1999"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 3: The Red Pointing Stick – December 18–20, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape",
                   "date": "1999-12-18",
                   "location": "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
                   "excerpt": "Cold Piedmont sleet ticked softly against the closed wooden blinds of the living room while eight steaming mugs of hot chocolate cooled on coasters around the perimeter of the navy gymnastic mat. For the first…",
                   "readingMinutes": 16,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
                   "imageAlt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her college-ruled spiral notebook of rough crossed-out notes as she pitches writing and singing a song about their April–May high school crash to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.",
-                  "eraNum": 2,
-                  "eraTitle": "Book 2: The Albemarle Sanctuary",
-                  "chapNum": 2,
-                  "chapTitle": "Chapter 2: The Red Pointing Stick – December 18–20, 1999"
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Albemarle Sanctuary",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: The Red Pointing Stick – December 18–20, 1999"
                 }
               ]
             },
             {
-              "chapNum": 3,
-              "title": "Chapter 3: Scratch Pads & Candidate Takes – Winter Break 1999–2000",
-              "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000",
+              "chapNum": 4,
+              "title": "Chapter 4: Scratch Pads & Candidate Takes – Winter Break 1999–2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Crossed-Out Bridges, Metronomes & Candidate Take Four",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four",
                   "date": "1999-12-28",
                   "location": "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia",
                   "excerpt": "A steady electronic woodblock pulse—tick, tock, tick, tock at sixty-four beats per minute, exactly half of real song tempo—clicked softly out of Matt's desktop speakers while eraser shavings curled across three…",
                   "readingMinutes": 16,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg",
                   "imageAlt": "Inside the moving-blanket-lined Kids House garage at the base of the wooden wheelchair ramp, Courtney Evans grips the condenser microphone stand with both hands while practicing her diaphragm-backed chorus across Matt Miller's Vanguard LogicPad mixing desk as six-foot-four Sarah Miller watches warmly from the top of the ramp.",
-                  "eraNum": 2,
-                  "eraTitle": "Book 2: The Albemarle Sanctuary",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Albemarle Sanctuary",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: Scratch Pads & Candidate Takes – Winter Break 1999–2000"
+                }
+              ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 5: The Synchronized Transfer – Spring 2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-the-synchronized-transfer-spring-2000",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The CCC Quad, Five Garage Candidates & Terminal State",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-the-synchronized-transfer-spring-2000/the-ccc-quad-five-garage-candidates-terminal-state",
+                  "date": "2000-04-22",
+                  "location": "Downtown Transit Station, Charlottesville Community College & The Kids House, Charlottesville / Albemarle County, Virginia",
+                  "excerpt": "The hydraulic front doors of Charlottesville Transit Service Route 7 folded open with a crisp pneumatic hiss against the brick curb of the Downtown Transit Station, and eighteen-year-old Matt Miller checked the…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e003-c005-p001-ccc-quad-cafeteria-spring-2000.jpg",
+                  "imageAlt": "On a bright April morning in 2000 inside the sunlit concrete commuter cafeteria of Charlottesville Community College, eighteen-year-old Matt Miller smiles warmly from his manual wheelchair behind his angled black Vanguard LogicPad beside his co-enrolled cousin Shiloh Brooks while identical twin sisters Heather and Hailey Bouchard laugh across their corner laminate lunch table.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Albemarle Sanctuary",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: The Synchronized Transfer – Spring 2000"
+                }
+              ]
+            },
+            {
+              "chapNum": 6,
+              "title": "Chapter 6: Err 6: Overflow – May 2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-err-6-overflow-may-2000",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Route 9, Seventy-Two Hours on the Mat & The Girl Who Stayed",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-err-6-overflow-may-2000/route-9-seventy-two-hours-on-the-mat-the-girl-who-stayed",
+                  "date": "2000-05-12",
+                  "location": "Downtown Transit Station, CTS Route 7 & The Kids House, Charlottesville / Albemarle County, Virginia",
+                  "excerpt": "Up until three-forty-eight on the final Friday afternoon of Spring 2000 exams, not a single warning light had flickered anywhere on the dashboard. At eight-fifty-two that morning, CTS Route 7 and Route 9 had…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e003-c006-p001-seventy-two-hours-mat-vigil.jpg",
+                  "imageAlt": "Late at night in mid-May 2000 inside the dimly lamp-lit Albemarle County Kids House living room on the dark-navy gymnastic mat, nineteen-year-old Matt Miller rests under a patchwork quilt with seventy-five-pound silver-and-white Siberian Husky Kodiak draped calmly across his legs while Courtney Evans lies curled awake at eye level gently holding Matt's fingers opposite Shiloh Brooks as six-foot-four Sarah Miller kneels beside them with a folded cool cloth.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Albemarle Sanctuary",
+                  "chapNum": 6,
+                  "chapTitle": "Chapter 6: Err 6: Overflow – May 2000"
+                }
+              ]
+            },
+            {
+              "chapNum": 7,
+              "title": "Chapter 7: Six Tracks in Blacksburg – August 2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-six-tracks-in-blacksburg-august-2000",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Commonwealth Green, Two Wheelchairs & Engine Room Records",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-six-tracks-in-blacksburg-august-2000/commonwealth-green-two-wheelchairs-engine-room-records",
+                  "date": "2000-08-19",
+                  "location": "Commonwealth Green & Alumni Soundstage Canopy, Commonwealth Polytechnic Institute, Blacksburg, Virginia",
+                  "excerpt": "Down in Montgomery County two thousand feet up in the New River Valley, the late-August mountain breeze blowing across Commonwealth Green carried ten degrees less humidity than Charlottesville and twice as much…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e003-c007-p001-blacksburg-cpi-open-house-signing.jpg",
+                  "imageAlt": "At midday on Saturday, August 19, 2000 beneath a shaded alumni canopy overlooking Commonwealth Green and gray Ironstone buildings at Commonwealth Polytechnic Institute in Blacksburg, thirty-six-year-old Ryan O'Connell sits in his manual wheelchair wearing closed-back studio headphones connected to a portable CD player holding Matt's silver six-track garage CD-R while Cassidy O'Connell rests a hand lightly on Ryan's rear wheelchair push-handles alongside identical twins Evan and Tyler Wright and attorney Holly O'Connell presenting an Engine Room Records card to smiling Matt Miller, Courtney Evans, Sarah Miller, and Shiloh Brooks.",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Albemarle Sanctuary",
+                  "chapNum": 7,
+                  "chapTitle": "Chapter 7: Six Tracks in Blacksburg – August 2000"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eraNum": 4,
+          "title": "Book 4: Safe Mode & Forever",
+          "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever",
+          "wordCount": 8524,
+          "illustrationCount": 5,
+          "dateSpan": "2000-10-28 to 2004-09-25",
+          "locations": [
+            "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
+            "The Chancellery & The Kids House, Charlottesville / Albemarle County, Virginia",
+            "The University of the Piedmont, The Kids House & Albemarle County Circuit Court, Charlottesville, Virginia",
+            "The Clover Lawn Between The Kids House & The Adults House, Northern Albemarle County, Virginia"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Chapter 1: Enemy Territory & Paired Devices – 2000 to 2001",
+              "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-1-enemy-territory-paired-devices-2000-to-2001",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Transferring to The UP, Stop-Time & One of the Girls",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-1-enemy-territory-paired-devices-2000-to-2001/transferring-to-the-up-stop-time-one-of-the-girls",
+                  "date": "2000-10-28",
+                  "location": "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
+                  "excerpt": "Autumn oak leaves skittered across the centuries-old herringbone red brick outside Thornton Engineering Hall as the twelve-fifteen lecture bell echoed across the sweeping white-columned lawns of The University…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c001-p001-up-brick-colonnade-reunion.jpg",
+                  "imageAlt": "On a crisp sunny October midday in 2000 along a historic red-brick colonnade walkway framed by white columns and autumn oak leaves at The University of the Piedmont in Charlottesville, nineteen-year-old Matt Miller rolls in his manual wheelchair with his angled black Vanguard LogicPad beside co-enrolled cousin Shiloh Brooks as sophomore Courtney Evans hurries warmly down the brick steps with her books to hug Matt for weekday lunch.",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Safe Mode & Forever",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Enemy Territory & Paired Devices – 2000 to 2001"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Chapter 2: Clearances Two and Three – 2001 to Spring 2002",
+              "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-2-clearances-two-and-three-2001-to-spring-2002",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Astronomy Lab, Dual Profiles & The Clearance Protocol",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-2-clearances-two-and-three-2001-to-spring-2002/astronomy-lab-dual-profiles-the-clearance-protocol",
+                  "date": "2002-03-23",
+                  "location": "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
+                  "excerpt": "Inside Room 204 of the Gilmer Observational Astronomy wing at The University of the Piedmont, twenty-year-old Matt Miller immediately noticed two things about his and Shiloh's newly assigned lab partners at the…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c002-p001-pelletier-twins-clearance-protocol-garage.jpg",
+                  "imageAlt": "On Saturday afternoon, March 23, 2002 inside the moving-blanket-lined Albemarle County Kids House garage studio, French-Canadian dicephalic parapagus twins Elise and Elodie Pelletier—two distinct heads sharing one female torso in a custom wide-scooped earth-tone knit cardigan and tailored denim, Elodie on the left at her natural outward tilt and Elise on the right smiling warmly—sing a joyful duet into a studio condenser microphone beside Courtney and Emily while grinning twenty-year-old producer Matt Miller conducts from his wheelchair laptop desk alongside Shiloh on crimson guitar, Jessica on synths, and Rachel on drums.",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Safe Mode & Forever",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: Clearances Two and Three – 2001 to Spring 2002"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 3: Live at The Chancellery & Release Day – May to September 2002",
+              "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-3-live-at-the-chancellery-release-day-may-to-september-2002",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Two Drum Kits, Midnight FM & Rachel's Birthday",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-3-live-at-the-chancellery-release-day-may-to-september-2002/two-drum-kits-midnight-fm-rachel-s-birthday",
+                  "date": "2002-05-18",
+                  "location": "The Chancellery & The Kids House, Charlottesville / Albemarle County, Virginia",
+                  "excerpt": "Fifteen thousand voices inside The Chancellery—the flagship indoor arena of The University of the Piedmont—were screaming themselves hoarse in the dark, and not a single stranger in the upper or lower bowls had…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c003-p001-chancellery-encore-two-drum-kits.jpg",
+                  "imageAlt": "At 10:40 PM on Saturday, May 18, 2002 inside the packed 15,000-seat indoor arena of The Chancellery in Charlottesville during The Stardust Engine's surprise encore, Rachel Miller and Evan Wright play twin drum kits side-by-side beneath an overhead Jumbotron flashing a glowing 1980s neon wireframe CTS Route 7 map reading CRIMSON NODE — CHARLOTTESVILLE, VIRGINIA while Emily Miller belts into the center mic alongside Courtney Evans, Shiloh Brooks seated on her stool playing crimson guitar, Jessica Brooks on synths, and Ryan and Cassidy O'Connell in navy-and-gold UP shirts, as Matt Miller conducts from his acoustic-baffled side-stage monitor desk beside Sarah Miller.",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Safe Mode & Forever",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 3: Scratch Pads & Candidate Takes – Winter Break 1999–2000"
+                  "chapTitle": "Chapter 3: Live at The Chancellery & Release Day – May to September 2002"
+                }
+              ]
+            },
+            {
+              "chapNum": 4,
+              "title": "Chapter 4: With Distinction – May 2003 to September 2004",
+              "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-4-with-distinction-may-2003-to-september-2004",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Open Doors, Five Years Earned & The Circuit Court Petition",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-4-with-distinction-may-2003-to-september-2004/open-doors-five-years-earned-the-circuit-court-petition",
+                  "date": "2004-09-24",
+                  "location": "The University of the Piedmont, The Kids House & Albemarle County Circuit Court, Charlottesville, Virginia",
+                  "excerpt": "Four years to the month after three hundred seniors in royal-blue robes had cheered Matthew David Miller across the Tidewater Convention Center ramp in Virginia Beach, twenty-two-year-old Courtney Marie Evans…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c004-p001-albemarle-circuit-court-name-change.jpg",
+                  "imageAlt": "On Friday morning, September 24, 2004 inside the sunlit historic wood-paneled courtroom of the Albemarle County Circuit Court in downtown Charlottesville, twenty-three-year-old Courtney Evans in a soft sage cotton cardigan and slacks stands smiling with quiet resolve at the oak petitioner's table as a kind female judge stamps her legal name-change order to Courtney Evans Miller, while twenty-three-year-old Matt Miller in a comfortable collarless crew-neck cotton shirt beams from his manual wheelchair in the front accessible aisle beside Sarah Miller, Shiloh Brooks, Linda Miller, and Valerie Evans.",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Safe Mode & Forever",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: With Distinction – May 2003 to September 2004"
+                }
+              ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 5: Cotton, Clover & Forever – Saturday, September 25, 2004",
+              "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-5-cotton-clover-forever-saturday-september-25-2004",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Zero Collars, Two Rings & The Commitment Ceremony",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-5-cotton-clover-forever-saturday-september-25-2004/zero-collars-two-rings-the-commitment-ceremony",
+                  "date": "2004-09-25",
+                  "location": "The Clover Lawn Between The Kids House & The Adults House, Northern Albemarle County, Virginia",
+                  "excerpt": "Rule Number One of Saturday, September twenty-fifth, 2004 had been written in stone five years, three months, and twenty-three days earlier inside a white-walled Virginia Beach bedroom—the afternoon…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c005-p001-backyard-cotton-commitment-ceremony.jpg",
+                  "imageAlt": "On a golden late-September afternoon on Saturday, September 25, 2004 on a wide flush cedar plank deck spanning the clover lawn between the twin colonial houses in Northern Albemarle County beneath autumn maples—with every single person dressed in relaxed, sensory-safe cotton and linen with zero tuxedos, zero ties, and zero spotlights—twenty-three-year-old Matt Miller in a soft collarless slate-blue cotton crew-neck shirt, dark cotton pants, and sneakers beams from his manual wheelchair as Courtney Evans Miller in a soft cream cotton-linen sundress and white canvas sneakers slides a brushed titanium commitment band onto his finger while six-foot-eleven David Miller officiates, Best Women Sarah Miller and Shiloh Brooks stand beaming beside Chloe holding her silver flute, Rachel, Emily, Jessica, Elise and Elodie Pelletier, Ryan and Cassidy O'Connell, retired Principal Bernard Morgan, and Siberian Husky Kodiak gather warmly around them.",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Safe Mode & Forever",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Cotton, Clover & Forever – Saturday, September 25, 2004"
                 }
               ]
             }
@@ -35621,6 +35976,86 @@
       ]
     },
     {
+      "slug": "pieralta",
+      "title": "The Keys to Pieralta",
+      "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/pieralta.jpg",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/pieralta.jpg",
+      "heroImageAlt": "The Keys to Pieralta cover artwork",
+      "debutIntro": "An orphaned Virginia Beach senior and his three cousins claim his birthright to Europe's best-preserved castle.",
+      "debutSettingNote": "",
+      "shortDescription": "An orphaned Virginia Beach senior and his three cousins claim his birthright to Europe's best-preserved castle.",
+      "fullSeriesSynopsis": "When a thick foreign probate dossier lands on Uncle Marty's shred pile in Spring 2003, non-verbal Northwood High senior Benedict 'Ben' Brown recognizes the split-tower crest from his favorite 1993 CD-ROM strategy game. Backed by his birthday-twin cousin Lucy, fiercely protective cousins Maggie and Grace, three devoted maternal uncles, and their French-Canadian neighbors from Sherbrooke, Ben has sixty days after turning eighteen to outmaneuver predatory European bureaucrats, claim Europe's best-preserved medieval sanctuary fortress in Republica de Valdaura, and turn seven hundred years of stone into an accessible home for two families.",
+      "bookReaderUrl": "https://books.raggiesoft.com/pieralta",
+      "tocUrl": "https://books.raggiesoft.com/pieralta/toc",
+      "firstChapterUrl": "https://books.raggiesoft.com/pieralta",
+      "stats": {
+        "scaleLabel": "Lore & Outline",
+        "readingHours": 1,
+        "storyPages": 0,
+        "eraCount": 5,
+        "chapterCount": 0,
+        "partCount": 0,
+        "illustrationCount": 0
+      },
+      "dateSpan": "",
+      "debutDate": "",
+      "primaryLocations": [],
+      "relatedBands": [],
+      "backstageDossiers": [],
+      "eras": [
+        {
+          "eraNum": 1,
+          "title": "Episode 1: Two Houses in Kempsville",
+          "url": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville",
+          "wordCount": 0,
+          "illustrationCount": 0,
+          "dateSpan": "",
+          "locations": [],
+          "chapters": []
+        },
+        {
+          "eraNum": 2,
+          "title": "Episode 2: The Ninety-Six-Euro Scam",
+          "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam",
+          "wordCount": 0,
+          "illustrationCount": 0,
+          "dateSpan": "",
+          "locations": [],
+          "chapters": []
+        },
+        {
+          "eraNum": 3,
+          "title": "Episode 3: Sixty Days to Pieralta",
+          "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta",
+          "wordCount": 0,
+          "illustrationCount": 0,
+          "dateSpan": "",
+          "locations": [],
+          "chapters": []
+        },
+        {
+          "eraNum": 4,
+          "title": "Episode 4: The Living Fortress",
+          "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress",
+          "wordCount": 0,
+          "illustrationCount": 0,
+          "dateSpan": "",
+          "locations": [],
+          "chapters": []
+        },
+        {
+          "eraNum": 5,
+          "title": "Episode 5: The Sanctuary Count",
+          "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count",
+          "wordCount": 0,
+          "illustrationCount": 0,
+          "dateSpan": "",
+          "locations": [],
+          "chapters": []
+        }
+      ]
+    },
+    {
       "slug": "quantum-directive-1-jessica",
       "title": "The Quantum Directive: Jessica's Cut",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/quantum-directive-1-jessica.jpg",
@@ -47581,6 +48016,18 @@
           "isSpoiler": false
         },
         {
+          "id": "book-crimson-node-e1",
+          "date": "1991-05-02",
+          "year": "1991",
+          "kind": "Series Debut Era",
+          "title": "Crimson Node — Book 1: One of the Girls",
+          "summary": "The beige plastic communication box weighed four pounds, smelled faintly of clinic disinfectant, and contained exactly thirty-two laminated picture squares. Ten-year-old Matt Miller stared down at those…",
+          "internalHref": "/books/crimson-node",
+          "externalUrl": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
+        },
+        {
           "id": "album-mana-canvas-1992-runebreaker-ost",
           "date": "1992-01-01",
           "year": "1992",
@@ -47773,18 +48220,6 @@
           "isSpoiler": false
         },
         {
-          "id": "book-crimson-node-e1",
-          "date": "1999-04-09",
-          "year": "1999",
-          "kind": "Series Debut Era",
-          "title": "Crimson Node — Book 1: The Illusion",
-          "summary": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
-          "internalHref": "/books/crimson-node",
-          "externalUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion",
-          "externalLabel": "Read Opening Era",
-          "isSpoiler": false
-        },
-        {
           "id": "book-ruby-mountain-e1",
           "date": "1999-05-04",
           "year": "1999",
@@ -47943,6 +48378,18 @@
           "isSpoiler": true
         },
         {
+          "id": "book-crimson-node-e2",
+          "date": "1999-04-09",
+          "year": "1999",
+          "kind": "Later Storyline Era",
+          "title": "Crimson Node — Book 2: The Illusion",
+          "summary": "13 chapters set across Northwood High School, Virginia Beach, Virginia, Northwood High School & Miller Residence, Virginia Beach, Virginia, Miller Residence & Majesty Cinemas, Virginia Beach, Virginia",
+          "internalHref": "/books/crimson-node",
+          "externalUrl": "https://books.raggiesoft.com/crimson-node/book-2-the-illusion",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-rachel-e4",
           "date": "1999-05-14",
           "year": "1999",
@@ -47967,14 +48414,14 @@
           "isSpoiler": true
         },
         {
-          "id": "book-crimson-node-e2",
+          "id": "book-crimson-node-e3",
           "date": "1999-07-17",
           "year": "1999",
           "kind": "Later Storyline Era",
-          "title": "Crimson Node — Book 2: The Albemarle Sanctuary",
-          "summary": "3 chapters set across The Kids House & The Adults House, Northern Albemarle County, Virginia, The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia, The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia",
+          "title": "Crimson Node — Book 3: The Albemarle Sanctuary",
+          "summary": "7 chapters set across The Kids House & The Adults House, Northern Albemarle County, Virginia, The Kids House Living Room, Northern Albemarle County, Virginia, The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
           "internalHref": "/books/crimson-node",
-          "externalUrl": "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary",
+          "externalUrl": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -48379,6 +48826,18 @@
           "summary": "6 chapters set across Stella's House, Virginia Beach, VA, New Jersey Turnpike, NJ, Unknown",
           "internalHref": "/books/luna-leo",
           "externalUrl": "https://books.raggiesoft.com/luna-leo/sophomore-year",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
+          "id": "book-crimson-node-e4",
+          "date": "2000-10-28",
+          "year": "2000",
+          "kind": "Later Storyline Era",
+          "title": "Crimson Node — Book 4: Safe Mode & Forever",
+          "summary": "5 chapters set across The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia, The Chancellery & The Kids House, Charlottesville / Albemarle County, Virginia, The University of the Piedmont, The Kids House & Albemarle County Circuit Court, Charlottesville, Virginia",
+          "internalHref": "/books/crimson-node",
+          "externalUrl": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -49958,7 +50417,7 @@
         "group": "character",
         "val": 8,
         "href": "/characters/matt-miller",
-        "externalUrl": "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies",
+        "externalUrl": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-1-going-to-charlottesville-may-1991/the-plastic-grid-crayon-circuits-one-of-the-girls",
         "externalLabel": "Read Debut Chapter",
         "summary": "Functionally non-verbal wheelchair-using producer in Albemarle County, Virginia who directs every Crimson Node session from his custom color-coded Tactile Command Rig alongside partner Courtney Evans and sisters/cousins Emily, Rachel, Sarah, Jessica, Chloe, and Shiloh, joined by trusted inner-circle friends Elise and Elodie Pelletier.",
         "subtitle": "Executive Producer, Tactile Command Rig Architect & Rotating Vocal Phalanx — Crimson Node"
@@ -50332,8 +50791,8 @@
         "href": "/books/crimson-node",
         "externalUrl": "https://books.raggiesoft.com/crimson-node",
         "externalLabel": "Open in Book Reader",
-        "summary": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans—a girl who effortlessly belonged to the upper-middle tier of the high…",
-        "subtitle": "Compact Novel • 2 Eras"
+        "summary": "The beige plastic communication box weighed four pounds, smelled faintly of clinic disinfectant, and contained exactly thirty-two laminated picture squares. Ten-year-old Matt Miller stared down at those…",
+        "subtitle": "Full-Length Novel • 4 Eras"
       },
       {
         "id": "book:drew",
@@ -50538,6 +50997,18 @@
         "externalLabel": "Open in Book Reader",
         "summary": "US Highway 11 was not built for pedestrians. There was no shoulder, no sidewalk—just a harsh ribbon of asphalt consisting of a northbound lane, a center turn lane, and a southbound lane where cars whipped past…",
         "subtitle": "Compact Novel • 24 Eras"
+      },
+      {
+        "id": "book:pieralta",
+        "slug": "pieralta",
+        "name": "The Keys to Pieralta",
+        "group": "book",
+        "val": 9,
+        "href": "/books/pieralta",
+        "externalUrl": "https://books.raggiesoft.com/pieralta",
+        "externalLabel": "Open in Book Reader",
+        "summary": "An orphaned Virginia Beach senior and his three cousins claim his birthright to Europe's best-preserved castle.",
+        "subtitle": "Lore & Outline • 5 Eras"
       },
       {
         "id": "book:quantum-directive-1-jessica",
