@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"jack-bennett","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"characters","h":131136,"c":"$Q2"}]]
-0:{"b":"K5JTiHePEenYYe0LBb-pB","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"bFDCVe0d8ymkfuhXh-ix7","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

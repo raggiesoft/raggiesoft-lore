@@ -20842,30 +20842,30 @@
       "debutIntro": "The beige plastic communication box weighed four pounds, smelled faintly of clinic disinfectant, and contained exactly thirty-two laminated picture squares. Ten-year-old Matt Miller stared down at those…",
       "debutSettingNote": "Opens in Book 1: One of the Girls (1991-05-02) in Brooks Family Residence, Albemarle County & Miller Residence, Virginia Beach, Virginia",
       "shortDescription": "The beige plastic communication box weighed four pounds, smelled faintly of clinic disinfectant, and contained exactly thirty-two laminated picture…",
-      "fullSeriesSynopsis": "Named for the red pointing stick nestled at the center of Matt Miller's Vanguard LogicPad keyboard, Crimson Node chronicles a sharp, dryly funny, functionally non-verbal systems thinker across fourteen years from Virginia Beach to Northern Albemarle County. Anchored from childhood as 'One of the Girls' by his towering older sister and nurse Sarah, his birthday-twin cousin Shiloh, and a fiercely devoted matriarchal flock, Matt navigates four years on Northwood High's first floor, a painful senior-spring fracture and reconciliation with Courtney Evans against rigid school bureaucracy, and a new adult life together inside the communal Kids House—where eight roommates convert their attached two-car garage into an eighties progressive-rock studio, weather college heartbreaks and triumphs alongside two unforgettable sets of twins, sign with Blacksburg's Engine Room Records, and build a lifelong sensory-safe commitment on their own terms.",
+      "fullSeriesSynopsis": "Named for the red pointing stick nestled at the center of Matt Miller's Vanguard LogicPad keyboard, Crimson Node chronicles a sharp, dryly funny, functionally non-verbal systems thinker across twenty years from Virginia Beach to Northern Albemarle County. Anchored from childhood as 'One of the Girls' by his towering older sister and nurse Sarah, his birthday-twin cousin Shiloh, and a fiercely devoted matriarchal flock, Matt navigates sixteen-bit CRT co-op marathons, four years on Northwood High's first floor, a painful senior-spring fracture and reconciliation with Courtney Evans against rigid school bureaucracy, and an adult life together inside the communal Kids House—where eight roommates convert their attached two-car garage into an eighties progressive-rock studio, weather college and hospital crucibles alongside two unforgettable sets of twins, sign with Blacksburg's Engine Room Records, celebrate a sensory-safe Commitment Ceremony without a stiff collar in sight, and carry the Crimson Node name forward into a new decade.",
       "bookReaderUrl": "https://books.raggiesoft.com/crimson-node",
       "tocUrl": "https://books.raggiesoft.com/crimson-node/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-1-going-to-charlottesville-may-1991/the-plastic-grid-crayon-circuits-one-of-the-girls",
       "stats": {
         "scaleLabel": "Full-Length Novel",
-        "readingHours": 5.5,
-        "storyPages": 301,
+        "readingHours": 6.3,
+        "storyPages": 346,
         "eraCount": 4,
-        "chapterCount": 28,
-        "partCount": 31,
+        "chapterCount": 33,
+        "partCount": 36,
         "illustrationCount": 45
       },
-      "dateSpan": "1991–2004",
+      "dateSpan": "1991–2011",
       "debutDate": "1991-05-02",
       "primaryLocations": [
         "Brooks Family Residence, Albemarle County & Miller Residence, Virginia Beach, Virginia",
+        "Brooks Family Residence, Albemarle County, Virginia",
         "Northwood High School, Virginia Beach, Virginia",
+        "Miller Residence, Voltage City & Archway Country, Virginia Beach, Virginia",
         "Northwood High School & Miller Residence, Virginia Beach, Virginia",
         "Miller Residence & Majesty Cinemas, Virginia Beach, Virginia",
         "Miller Residence, Virginia Beach, Virginia",
-        "Evans Residence, Virginia Beach, Virginia",
-        "Northwood High School, Kempsville & Miller Residence, Virginia Beach, Virginia",
-        "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia"
+        "Evans Residence, Virginia Beach, Virginia"
       ],
       "relatedBands": [
         {
@@ -20887,12 +20887,14 @@
           "eraNum": 1,
           "title": "Book 1: One of the Girls",
           "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls",
-          "wordCount": 5941,
+          "wordCount": 10089,
           "illustrationCount": 3,
           "dateSpan": "1991-05-02 to 1999-03-20",
           "locations": [
             "Brooks Family Residence, Albemarle County & Miller Residence, Virginia Beach, Virginia",
+            "Brooks Family Residence, Albemarle County, Virginia",
             "Northwood High School, Virginia Beach, Virginia",
+            "Miller Residence, Voltage City & Archway Country, Virginia Beach, Virginia",
             "Northwood High School & Miller Residence, Virginia Beach, Virginia"
           ],
           "chapters": [
@@ -20921,14 +20923,37 @@
             },
             {
               "chapNum": 2,
-              "title": "Chapter 2: The First-Floor Anchor – 1995 to 1997",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-2-the-first-floor-anchor-1995-to-1997",
+              "title": "Chapter 2: Super Nova Sixteen & The Matt Test – November 1994",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-2-super-nova-sixteen-the-matt-test-november-1994",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Mode-Seven Vectors, Two-Player Co-Op & The Living-Room Firewall",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-2-super-nova-sixteen-the-matt-test-november-1994/mode-seven-vectors-two-player-co-op-the-living-room-firewall",
+                  "date": "1994-11-26",
+                  "location": "Brooks Family Residence, Albemarle County, Virginia",
+                  "excerpt": "The heavy gray plastic game cartridge seated itself inside the top slot of the Super Nova 16 with a deep, authoritative mechanical thunk, and thirteen-year-old Matt Miller pushed the rigid purple power switch…",
+                  "readingMinutes": 8,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: One of the Girls",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: Super Nova Sixteen & The Matt Test – November 1994"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 3: The First-Floor Anchor – 1995 to 1997",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-3-the-first-floor-anchor-1995-to-1997",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Room 108, The Wide Table & Parallel Vectors",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-2-the-first-floor-anchor-1995-to-1997/room-108-the-wide-table-parallel-vectors",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-3-the-first-floor-anchor-1995-to-1997/room-108-the-wide-table-parallel-vectors",
                   "date": "1995-10-12",
                   "location": "Northwood High School, Virginia Beach, Virginia",
                   "excerpt": "The waxed terrazzo hallway outside Room 108 smelled of brass valve oil, damp autumn raincoats, and fresh cafeteria cinnamon rolls drifting down the first-floor corridor from the Commons. Six weeks into ninth…",
@@ -20937,21 +20962,44 @@
                   "imageAlt": "On a sunny October afternoon in 1995 inside Mr. Harrison's first-floor ninth-grade World History classroom at Northwood High School—with a green chalkboard behind rows of blue combo desks—fourteen-year-old Matt Miller smiles from his manual wheelchair at his wide accessible front-window table behind an angled black laptop displaying giant bold seventy-two-point Quantum WritePad text while freshman Lauren Mitchell pulls up a chair sharing an oversized open historical atlas across the tabletop, Marcus Reid grins from the adjacent desk, and paraprofessional Arthur Vance stands quietly five paces back.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: One of the Girls",
-                  "chapNum": 2,
-                  "chapTitle": "Chapter 2: The First-Floor Anchor – 1995 to 1997"
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: The First-Floor Anchor – 1995 to 1997"
                 }
               ]
             },
             {
-              "chapNum": 3,
-              "title": "Chapter 3: Let Him Cook & The Flock – 1998 to March 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-3-let-him-cook-the-flock-1998-to-march-1999",
+              "chapNum": 4,
+              "title": "Chapter 4: Voltage City & The Cow-Spotted Box – August 1998",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-4-voltage-city-the-cow-spotted-box-august-1998",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Corporate Surplus, The Virginia Store Anthem & Deleting the Paperclip",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-4-voltage-city-the-cow-spotted-box-august-1998/corporate-surplus-the-virginia-store-anthem-deleting-the-paperclip",
+                  "date": "1998-08-08",
+                  "location": "Miller Residence, Voltage City & Archway Country, Virginia Beach, Virginia",
+                  "excerpt": "Three turns of David Miller's socket wrench locked the quarter-inch steel clamping collar Uncle Casper had precision-milled up in Albemarle County flush onto the right tubular upright of Matt's manual…",
+                  "readingMinutes": 9,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: One of the Girls",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: Voltage City & The Cow-Spotted Box – August 1998"
+                }
+              ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 5: Let Him Cook & The Flock – March 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-5-let-him-cook-the-flock-march-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Fourth-Period Physics, Passing-Bell Chess & The Guardian ad Litem",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-3-let-him-cook-the-flock-1998-to-march-1999/fourth-period-physics-passing-bell-chess-the-guardian-ad-litem",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-5-let-him-cook-the-flock-march-1999/fourth-period-physics-passing-bell-chess-the-guardian-ad-litem",
                   "date": "1999-03-20",
                   "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
                   "excerpt": "Five minutes before the noon bell ended fourth-period Guided Study Hall in the quiet first-floor annex, seventeen-year-old Matt Miller pressed F5 inside Quantum Basic 6.0 Professional on his Vanguard LogicPad…",
@@ -20960,8 +21008,8 @@
                   "imageAlt": "On Saturday afternoon, March 20, 1999 inside the sunlit wood-paneled Miller family living room in Virginia Beach during Matt's pre-eighteenth-birthday court evaluation, seventeen-year-old Matt Miller smiles calmly from his manual wheelchair behind his angled black Vanguard LogicPad while twenty-year-old sister Sarah Miller and seventeen-year-old cousin Shiloh Brooks flank his chair reviewing his care binder across the coffee table with a warmly impressed older female court-appointed Guardian ad Litem, surrounded by visiting aunts, uncles, parents, and cousins Rachel, Emily, Chloe, and Jessica.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: One of the Girls",
-                  "chapNum": 3,
-                  "chapTitle": "Chapter 3: Let Him Cook & The Flock – 1998 to March 1999"
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Let Him Cook & The Flock – March 1999"
                 }
               ]
             }
@@ -21332,15 +21380,15 @@
           "eraNum": 3,
           "title": "Book 3: The Albemarle Sanctuary",
           "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary",
-          "wordCount": 18907,
+          "wordCount": 21670,
           "illustrationCount": 14,
           "dateSpan": "1999-07-17 to 2000-08-19",
           "locations": [
             "The Kids House & The Adults House, Northern Albemarle County, Virginia",
             "The Kids House Living Room, Northern Albemarle County, Virginia",
+            "Charlottesville Community College & The Kids House, Charlottesville / Albemarle County, Virginia",
             "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
-            "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia",
-            "Downtown Transit Station, Charlottesville Community College & The Kids House, Charlottesville / Albemarle County, Virginia"
+            "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia"
           ],
           "chapters": [
             {
@@ -21391,14 +21439,37 @@
             },
             {
               "chapNum": 3,
-              "title": "Chapter 3: The Red Pointing Stick – December 18–20, 1999",
-              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999",
+              "title": "Chapter 3: Two Directories on Drive A – November 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-two-directories-on-drive-a-november-1999",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Shared Floppies, Eleven-by-Seventeen Ledgers & Defeating the Three-File Wizard",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-two-directories-on-drive-a-november-1999/shared-floppies-eleven-by-seventeen-ledgers-defeating-the-three-file-wizard",
+                  "date": "1999-11-10",
+                  "location": "Charlottesville Community College & The Kids House, Charlottesville / Albemarle County, Virginia",
+                  "excerpt": "The mechanical read head inside the beige podium tower gave two crisp, rhythmic chatters—clunk-whir, clunk-whir—as Professor Arthur Callahan double-clicked the three-and-a-half-inch floppy drive icon on his…",
+                  "readingMinutes": 12,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Book 3: The Albemarle Sanctuary",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Two Directories on Drive A – November 1999"
+                }
+              ]
+            },
+            {
+              "chapNum": 4,
+              "title": "Chapter 4: The Red Pointing Stick – December 18–20, 1999",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-the-red-pointing-stick-december-18-20-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape",
                   "date": "1999-12-18",
                   "location": "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
                   "excerpt": "Cold Piedmont sleet ticked softly against the closed wooden blinds of the living room while eight steaming mugs of hot chocolate cooled on coasters around the perimeter of the navy gymnastic mat. For the first…",
@@ -21407,21 +21478,21 @@
                   "imageAlt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her college-ruled spiral notebook of rough crossed-out notes as she pitches writing and singing a song about their April–May high school crash to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Albemarle Sanctuary",
-                  "chapNum": 3,
-                  "chapTitle": "Chapter 3: The Red Pointing Stick – December 18–20, 1999"
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: The Red Pointing Stick – December 18–20, 1999"
                 }
               ]
             },
             {
-              "chapNum": 4,
-              "title": "Chapter 4: Scratch Pads & Candidate Takes – Winter Break 1999–2000",
-              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000",
+              "chapNum": 5,
+              "title": "Chapter 5: Scratch Pads & Candidate Takes – Winter Break 1999–2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-scratch-pads-candidate-takes-winter-break-1999-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Crossed-Out Bridges, Metronomes & Candidate Take Four",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four",
                   "date": "1999-12-28",
                   "location": "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia",
                   "excerpt": "A steady electronic woodblock pulse—tick, tock, tick, tock at sixty-four beats per minute, exactly half of real song tempo—clicked softly out of Matt's desktop speakers while eraser shavings curled across three…",
@@ -21430,21 +21501,21 @@
                   "imageAlt": "Inside the moving-blanket-lined Kids House garage at the base of the wooden wheelchair ramp, Courtney Evans grips the condenser microphone stand with both hands while practicing her diaphragm-backed chorus across Matt Miller's Vanguard LogicPad mixing desk as six-foot-four Sarah Miller watches warmly from the top of the ramp.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Albemarle Sanctuary",
-                  "chapNum": 4,
-                  "chapTitle": "Chapter 4: Scratch Pads & Candidate Takes – Winter Break 1999–2000"
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Scratch Pads & Candidate Takes – Winter Break 1999–2000"
                 }
               ]
             },
             {
-              "chapNum": 5,
-              "title": "Chapter 5: The Synchronized Transfer – Spring 2000",
-              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-the-synchronized-transfer-spring-2000",
+              "chapNum": 6,
+              "title": "Chapter 6: The Synchronized Transfer – Spring 2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-the-synchronized-transfer-spring-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "The CCC Quad, Five Garage Candidates & Terminal State",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-the-synchronized-transfer-spring-2000/the-ccc-quad-five-garage-candidates-terminal-state",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-the-synchronized-transfer-spring-2000/the-ccc-quad-five-garage-candidates-terminal-state",
                   "date": "2000-04-22",
                   "location": "Downtown Transit Station, Charlottesville Community College & The Kids House, Charlottesville / Albemarle County, Virginia",
                   "excerpt": "The hydraulic front doors of Charlottesville Transit Service Route 7 folded open with a crisp pneumatic hiss against the brick curb of the Downtown Transit Station, and eighteen-year-old Matt Miller checked the…",
@@ -21453,21 +21524,21 @@
                   "imageAlt": "On a bright April morning in 2000 inside the sunlit concrete commuter cafeteria of Charlottesville Community College, eighteen-year-old Matt Miller smiles warmly from his manual wheelchair behind his angled black Vanguard LogicPad beside his co-enrolled cousin Shiloh Brooks while identical twin sisters Heather and Hailey Bouchard laugh across their corner laminate lunch table.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Albemarle Sanctuary",
-                  "chapNum": 5,
-                  "chapTitle": "Chapter 5: The Synchronized Transfer – Spring 2000"
+                  "chapNum": 6,
+                  "chapTitle": "Chapter 6: The Synchronized Transfer – Spring 2000"
                 }
               ]
             },
             {
-              "chapNum": 6,
-              "title": "Chapter 6: Err 6: Overflow – May 2000",
-              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-err-6-overflow-may-2000",
+              "chapNum": 7,
+              "title": "Chapter 7: Err 6: Overflow – May 2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-err-6-overflow-may-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Route 9, Seventy-Two Hours on the Mat & The Girl Who Stayed",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-err-6-overflow-may-2000/route-9-seventy-two-hours-on-the-mat-the-girl-who-stayed",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-err-6-overflow-may-2000/route-9-seventy-two-hours-on-the-mat-the-girl-who-stayed",
                   "date": "2000-05-12",
                   "location": "Downtown Transit Station, CTS Route 7 & The Kids House, Charlottesville / Albemarle County, Virginia",
                   "excerpt": "Up until three-forty-eight on the final Friday afternoon of Spring 2000 exams, not a single warning light had flickered anywhere on the dashboard. At eight-fifty-two that morning, CTS Route 7 and Route 9 had…",
@@ -21476,21 +21547,21 @@
                   "imageAlt": "Late at night in mid-May 2000 inside the dimly lamp-lit Albemarle County Kids House living room on the dark-navy gymnastic mat, nineteen-year-old Matt Miller rests under a patchwork quilt with seventy-five-pound silver-and-white Siberian Husky Kodiak draped calmly across his legs while Courtney Evans lies curled awake at eye level gently holding Matt's fingers opposite Shiloh Brooks as six-foot-four Sarah Miller kneels beside them with a folded cool cloth.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Albemarle Sanctuary",
-                  "chapNum": 6,
-                  "chapTitle": "Chapter 6: Err 6: Overflow – May 2000"
+                  "chapNum": 7,
+                  "chapTitle": "Chapter 7: Err 6: Overflow – May 2000"
                 }
               ]
             },
             {
-              "chapNum": 7,
-              "title": "Chapter 7: Six Tracks in Blacksburg – August 2000",
-              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-six-tracks-in-blacksburg-august-2000",
+              "chapNum": 8,
+              "title": "Chapter 8: Six Tracks in Blacksburg – August 2000",
+              "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-8-six-tracks-in-blacksburg-august-2000",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Commonwealth Green, Two Wheelchairs & Engine Room Records",
-                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-7-six-tracks-in-blacksburg-august-2000/commonwealth-green-two-wheelchairs-engine-room-records",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-8-six-tracks-in-blacksburg-august-2000/commonwealth-green-two-wheelchairs-engine-room-records",
                   "date": "2000-08-19",
                   "location": "Commonwealth Green & Alumni Soundstage Canopy, Commonwealth Polytechnic Institute, Blacksburg, Virginia",
                   "excerpt": "Down in Montgomery County two thousand feet up in the New River Valley, the late-August mountain breeze blowing across Commonwealth Green carried ten degrees less humidity than Charlottesville and twice as much…",
@@ -21499,8 +21570,8 @@
                   "imageAlt": "At midday on Saturday, August 19, 2000 beneath a shaded alumni canopy overlooking Commonwealth Green and gray Ironstone buildings at Commonwealth Polytechnic Institute in Blacksburg, thirty-six-year-old Ryan O'Connell sits in his manual wheelchair wearing closed-back studio headphones connected to a portable CD player holding Matt's silver six-track garage CD-R while Cassidy O'Connell rests a hand lightly on Ryan's rear wheelchair push-handles alongside identical twins Evan and Tyler Wright and attorney Holly O'Connell presenting an Engine Room Records card to smiling Matt Miller, Courtney Evans, Sarah Miller, and Shiloh Brooks.",
                   "eraNum": 3,
                   "eraTitle": "Book 3: The Albemarle Sanctuary",
-                  "chapNum": 7,
-                  "chapTitle": "Chapter 7: Six Tracks in Blacksburg – August 2000"
+                  "chapNum": 8,
+                  "chapTitle": "Chapter 8: Six Tracks in Blacksburg – August 2000"
                 }
               ]
             }
@@ -21510,14 +21581,15 @@
           "eraNum": 4,
           "title": "Book 4: Safe Mode & Forever",
           "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever",
-          "wordCount": 8521,
+          "wordCount": 13915,
           "illustrationCount": 4,
-          "dateSpan": "2000-10-28 to 2004-09-25",
+          "dateSpan": "2000-10-28 to 2011-06-18",
           "locations": [
             "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
             "The Chancellery & The Kids House, Charlottesville / Albemarle County, Virginia",
             "The University of the Piedmont, The Kids House & Albemarle County Circuit Court, Charlottesville, Virginia",
-            "The Clover Lawn Between The Kids House & The Adults House, Northern Albemarle County, Virginia"
+            "The Clover Lawn Between The Kids House & The Adults House, Northern Albemarle County, Virginia",
+            "UP Medical Center, The Kids House & Central Virginia University Medical Center (MCV), Charlottesville & Richmond, Virginia"
           ],
           "chapters": [
             {
@@ -21556,7 +21628,7 @@
                   "date": "2002-03-23",
                   "location": "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
                   "excerpt": "Inside Room 204 of the Gilmer Observational Astronomy wing at The University of the Piedmont, twenty-year-old Matt Miller immediately noticed two things about his and Shiloh's newly assigned lab partners at the…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 7,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 4,
@@ -21632,6 +21704,52 @@
                   "eraTitle": "Book 4: Safe Mode & Forever",
                   "chapNum": 5,
                   "chapTitle": "Chapter 5: Cotton, Clover & Forever – Saturday, September 25, 2004"
+                }
+              ]
+            },
+            {
+              "chapNum": 6,
+              "title": "Chapter 6: The Ghost Hugs – October 2009 to April 2010",
+              "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-6-the-ghost-hugs-october-2009-to-april-2010",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Lead Doors, Four Hours of Stillness & Richmond Honey Chicken",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-6-the-ghost-hugs-october-2009-to-april-2010/lead-doors-four-hours-of-stillness-richmond-honey-chicken",
+                  "date": "2009-10-14",
+                  "location": "UP Medical Center, The Kids House & Central Virginia University Medical Center (MCV), Charlottesville & Richmond, Virginia",
+                  "excerpt": "The heavy steel-core door of Outpatient Nuclear Medicine Suite B swung shut with a muted pneumatic seal, shutting out the distant elevator chimes of The University of the Piedmont Medical Center and leaving…",
+                  "readingMinutes": 12,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Safe Mode & Forever",
+                  "chapNum": 6,
+                  "chapTitle": "Chapter 6: The Ghost Hugs – October 2009 to April 2010"
+                }
+              ]
+            },
+            {
+              "chapNum": 7,
+              "title": "Chapter 7: Man of Honor & The Crimson Node Profile – 2011",
+              "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-7-man-of-honor-the-crimson-node-profile-2011",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Bridal Suite Anchor, The Swivel mPad & The One-Minute Synth Loop",
+                  "url": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-7-man-of-honor-the-crimson-node-profile-2011/the-bridal-suite-anchor-the-swivel-mpad-the-one-minute-synth-loop",
+                  "date": "2011-06-18",
+                  "location": "The Adults House Garden Terrace & The Kids House, Northern Albemarle County, Virginia",
+                  "excerpt": "Hairpins clicked like tiny structural rivets inside a porcelain saucer on Aunt Katrina's upstairs dressing table while warm June sunlight spilled through the lace curtains of the Adults House master suite onto…",
+                  "readingMinutes": 9,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Safe Mode & Forever",
+                  "chapNum": 7,
+                  "chapTitle": "Chapter 7: Man of Honor & The Crimson Node Profile – 2011"
                 }
               ]
             }
@@ -35989,21 +36107,25 @@
       "tocUrl": "https://books.raggiesoft.com/pieralta/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven/sixty-feet-of-daylight",
       "stats": {
-        "scaleLabel": "Short Fiction",
-        "readingHours": 0.9,
-        "storyPages": 50,
+        "scaleLabel": "Compact Novel",
+        "readingHours": 3.3,
+        "storyPages": 182,
         "eraCount": 5,
         "chapterCount": 20,
-        "partCount": 6,
-        "illustrationCount": 2
+        "partCount": 25,
+        "illustrationCount": 17
       },
-      "dateSpan": "1994–2003",
+      "dateSpan": "1994–2004",
       "debutDate": "1994-11-12",
       "primaryLocations": [
         "Kempsville, Virginia Beach, Virginia",
         "Room 204, Morrison Middle School, Virginia Beach, Virginia",
         "Morrison Middle School & The Thibault Kitchen, Virginia Beach, Virginia",
-        "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia"
+        "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia",
+        "Northwood High School Commons & Library, Virginia Beach, Virginia",
+        "Principal Bernard Morgan's Office, Northwood High School, Virginia Beach, Virginia",
+        "Frankfurt Flughafen Fernbahnhof to Castèld de Pieralta, Republica de Valdaura",
+        "Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura"
       ],
       "relatedBands": [],
       "backstageDossiers": [],
@@ -36012,7 +36134,7 @@
           "eraNum": 1,
           "title": "Episode 1: Two Houses in Kempsville",
           "url": "https://books.raggiesoft.com/pieralta/episode-1-two-houses-in-kempsville",
-          "wordCount": 6874,
+          "wordCount": 7020,
           "illustrationCount": 1,
           "dateSpan": "1994-11-12 to 1997-10-16",
           "locations": [
@@ -36088,12 +36210,14 @@
           "eraNum": 2,
           "title": "Episode 2: The Ninety-Six-Euro Scam",
           "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam",
-          "wordCount": 6763,
+          "wordCount": 12377,
           "illustrationCount": 1,
-          "dateSpan": "2003-03-16 to 2003-03-17",
+          "dateSpan": "2003-03-16 to 2003-04-16",
           "locations": [
             "Kempsville, Virginia Beach, Virginia",
-            "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia"
+            "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia",
+            "Northwood High School Commons & Library, Virginia Beach, Virginia",
+            "Principal Bernard Morgan's Office, Northwood High School, Virginia Beach, Virginia"
           ],
           "chapters": [
             {
@@ -36169,15 +36293,62 @@
               "chapNum": 4,
               "title": "Jointly and Severally",
               "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/jointly-and-severally",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "One Unaccompanied Economy Ticket",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/jointly-and-severally/one-unaccompanied-economy-ticket",
+                  "date": "2003-04-03",
+                  "location": "Kempsville, Virginia Beach, Virginia",
+                  "excerpt": "\"Four hours and twelve minutes, baby cousin,\" Lucy announced from behind her party hat as Uncle Paul wheeled two separate sheet cakes—one rich chocolate fudge for the table, one small decorative candle stand…",
+                  "readingMinutes": 9,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: The Ninety-Six-Euro Scam",
+                  "chapNum": 4,
+                  "chapTitle": "Jointly and Severally"
+                }
+              ]
             },
             {
               "chapNum": 5,
               "title": "The Two Queens of Last-Chance Mercy",
               "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/the-two-queens-of-last-chance-mercy",
-              "partCount": 0,
-              "parts": []
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: The Commons and the Silent Stacks",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/the-two-queens-of-last-chance-mercy/part-1-the-commons-and-the-silent-stacks",
+                  "date": "2003-04-15",
+                  "location": "Northwood High School Commons & Library, Virginia Beach, Virginia",
+                  "excerpt": "Rolling thirty yards across the Northwood High School Commons during B-Lunch felt like piloting two manual wheelchairs over a brick washboard inside a jet hangar. High overhead, exposed royal-blue steel roof…",
+                  "readingMinutes": 8,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: The Ninety-Six-Euro Scam",
+                  "chapNum": 5,
+                  "chapTitle": "The Two Queens of Last-Chance Mercy"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Bernard's Walnut Blotter",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam/the-two-queens-of-last-chance-mercy/part-2-bernard-s-walnut-blotter",
+                  "date": "2003-04-16",
+                  "location": "Principal Bernard Morgan's Office, Northwood High School, Virginia Beach, Virginia",
+                  "excerpt": "Victor Lawson had argued fiduciary petitions in front of stone-faced circuit court judges from Norfolk to Richmond for eighteen years, yet walking past the counter of the Northwood High School Main Office…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: The Ninety-Six-Euro Scam",
+                  "chapNum": 5,
+                  "chapTitle": "The Two Queens of Last-Chance Mercy"
+                }
+              ]
             }
           ]
         },
@@ -36185,45 +36356,146 @@
           "eraNum": 3,
           "title": "Episode 3: Sixty Days to Pieralta",
           "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta",
-          "wordCount": 0,
-          "illustrationCount": 0,
-          "dateSpan": "",
-          "locations": [],
+          "wordCount": 13526,
+          "illustrationCount": 8,
+          "dateSpan": "2003-05-03 to 2003-06-14",
+          "locations": [
+            "Frankfurt Flughafen Fernbahnhof to Castèld de Pieralta, Republica de Valdaura",
+            "Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura",
+            "La Cort Mezana & El Memoriàld de las Lanternas Scuras, Castèld de Pieralta, Republica de Valdaura",
+            "El Memoriàld de las Lanternas Scuras & Valdaura Joint NATO Air Base, Republica de Valdaura",
+            "Tor Granda Charter Hall & Era 1 Roman Cellar Vault, Castèld de Pieralta, Republica de Valdaura"
+          ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Zero Turnstiles",
               "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/zero-turnstiles",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Zero Turnstiles",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/zero-turnstiles/zero-turnstiles",
+                  "date": "2003-05-03",
+                  "location": "Frankfurt Flughafen Fernbahnhof to Castèld de Pieralta, Republica de Valdaura",
+                  "excerpt": "The wide glass Vanguard Elevator cab descended straight out of Frankfurt Airport's arrivals concourse into a soaring cathedral of curved steel ribs and morning daylight, and the smell of jet fuel vanished behind…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e003-c001-p001-puont-aurel-central.jpg",
+                  "imageAlt": "Inside the sunlit glass-and-iron train hall of Puont-Aurel Central station in May 2003, sleek modern European electric passenger trains sit level with wide granite platforms free of fare turnstiles beneath quadrilingual station signage and Valdaura's blue-gold-crimson republican flags.",
+                  "eraNum": 3,
+                  "eraTitle": "Episode 3: Sixty Days to Pieralta",
+                  "chapNum": 1,
+                  "chapTitle": "Zero Turnstiles"
+                }
+              ]
             },
             {
               "chapNum": 2,
               "title": "The Shaft Behind the Buttery",
               "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/the-shaft-behind-the-buttery",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Shaft Behind the Buttery",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/the-shaft-behind-the-buttery/the-shaft-behind-the-buttery",
+                  "date": "2003-05-03",
+                  "location": "Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura",
+                  "excerpt": "Waiting ten paces inside the arched L-bend of Puorta Principàld—right beneath the square ceiling murder-holes Ben had paused Siegecraft II to count when he was nine years old—stood three people who looked…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e003-c002-p001a-castle-stepped-baileys.jpg",
+                  "imageAlt": "Inside the stepped medieval courtyards of Castèld de Pieralta in May 2003, intact thirteenth-century limestone curtain towers crowned with slated timber hoardings rise toward the square Romanesque keep of Tor Granda under clear Alpine skies.",
+                  "eraNum": 3,
+                  "eraTitle": "Episode 3: Sixty Days to Pieralta",
+                  "chapNum": 2,
+                  "chapTitle": "The Shaft Behind the Buttery"
+                }
+              ]
             },
             {
               "chapNum": 3,
               "title": "Hail Off a Tin Porch Roof in Sherbrooke",
               "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/hail-off-a-tin-porch-roof-in-sherbrooke",
-              "partCount": 0,
-              "parts": []
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Hail Off a Tin Porch Roof in Sherbrooke",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/hail-off-a-tin-porch-roof-in-sherbrooke/part-1-hail-off-a-tin-porch-roof-in-sherbrooke",
+                  "date": "2003-05-05",
+                  "location": "La Cort Mezana & El Memoriàld de las Lanternas Scuras, Castèld de Pieralta, Republica de Valdaura",
+                  "excerpt": "The eastern side of La Cort Mezana smelled of damp Jurassic limestone and fresh lime mortar, the May morning chill held crisp at eleven degrees Celsius beneath the shadow of the thirteenth-century inner curtain…",
+                  "readingMinutes": 18,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e003-c003-p001a-inspectors-belanger-and-lavoie.jpg",
+                  "imageAlt": "In the thirteenth-century stone courtyard of Castèld de Pieralta on a crisp May 2003 morning, impeccably tailored heritage inspectors Marc-Antoine Bélanger and Geneviève Lavoie hold clipboards and wear practiced bureaucratic smiles before the arched oak door of the medieval wine-hoist tower.",
+                  "eraNum": 3,
+                  "eraTitle": "Episode 3: Sixty Days to Pieralta",
+                  "chapNum": 3,
+                  "chapTitle": "Hail Off a Tin Porch Roof in Sherbrooke"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Crimson Note Verbale and the Rifle-Green Wreath",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/hail-off-a-tin-porch-roof-in-sherbrooke/part-2-the-crimson-note-verbale-and-the-rifle-green-wreath",
+                  "date": "2003-05-06",
+                  "location": "El Memoriàld de las Lanternas Scuras & Valdaura Joint NATO Air Base, Republica de Valdaura",
+                  "excerpt": "Elena Vilar had not exaggerated by five minutes about the six o'clock evening news. By eighteen hundred hours Monday evening, the Prime Minister of Republica de Valdaura had addressed the entire nation live from…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e003-c003-p002-memoriald-lanternas-scuras.jpg",
+                  "imageAlt": "Inside the hushed thirteenth-century vaulted stone cloister of El Memoriàld de las Lanternas Scuras at Castèld de Pieralta, forty-six shuttered darkened-bronze relief lanterns sit set into polished Alpine slate at seventy-five-centimeter seated wheelchair eye level beside a single low golden eternal flame.",
+                  "eraNum": 3,
+                  "eraTitle": "Episode 3: Sixty Days to Pieralta",
+                  "chapNum": 3,
+                  "chapTitle": "Hail Off a Tin Porch Roof in Sherbrooke"
+                }
+              ]
             },
             {
               "chapNum": 4,
               "title": "The Roll of Succession and the Forty-Two Chests",
               "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/the-roll-of-succession-and-the-forty-two-chests",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Roll of Succession and the Forty-Two Chests",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/the-roll-of-succession-and-the-forty-two-chests/the-roll-of-succession-and-the-forty-two-chests",
+                  "date": "2003-05-09",
+                  "location": "Tor Granda Charter Hall & Era 1 Roman Cellar Vault, Castèld de Pieralta, Republica de Valdaura",
+                  "excerpt": "Sunlight slanted down through deep, splayed eleventh-century Romanesque lancet windows into the Ground-Floor Feudal Charter Hall of Tor Granda, catching motes of limestone dust above an oak trestle table older…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e003-c004-p001-renaissance-archive-library.jpg",
+                  "imageAlt": "Inside the soaring two-story oak-paneled Renaissance Archive Library and Charter wing of Castèld de Pieralta, warm mountain daylight illuminates floor-to-ceiling vellum manuscript shelves, heraldic vault ribs, and flat stone and parquet floors.",
+                  "eraNum": 3,
+                  "eraTitle": "Episode 3: Sixty Days to Pieralta",
+                  "chapNum": 4,
+                  "chapTitle": "The Roll of Succession and the Forty-Two Chests"
+                }
+              ]
             },
             {
               "chapNum": 5,
               "title": "Bernard's Final Stage",
               "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/bernard-s-final-stage",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Bernard's Final Stage",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta/bernard-s-final-stage/bernard-s-final-stage",
+                  "date": "2003-06-14",
+                  "location": "Virginia Beach Pavilion & Kempsville, Virginia Beach, Virginia",
+                  "excerpt": "The brass section of Mr. Steven Panoff's Northwood High Symphonic Band sent Pomp and Circumstance rolling high into the white steel trusses of the Virginia Beach Pavilion hall, vibrating cleanly up through the…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Episode 3: Sixty Days to Pieralta",
+                  "chapNum": 5,
+                  "chapTitle": "Bernard's Final Stage"
+                }
+              ]
             }
           ]
         },
@@ -36231,38 +36503,123 @@
           "eraNum": 4,
           "title": "Episode 4: The Living Fortress",
           "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress",
-          "wordCount": 0,
-          "illustrationCount": 0,
-          "dateSpan": "",
-          "locations": [],
+          "wordCount": 8855,
+          "illustrationCount": 5,
+          "dateSpan": "2003-09-06 to 2003-12-08",
+          "locations": [
+            "The Postern Residence & Wine-Hoist Lift, Castèld de Pieralta, Republica de Valdaura",
+            "Castèld Postèrna to Universitàld Nacionàld de Valdaura, Puont-Aurel, Republica de Valdaura",
+            "Eastern Watchtower Parapet, Valdaura Joint NATO Air Base & Basement B2, Republica de Valdaura",
+            "La Galaria del Tesòr, Era 1 Roman Cellars, Castèld de Pieralta, Republica de Valdaura",
+            "La Cort Bassa & La Cort Mezana, Castèld de Pieralta, Republica de Valdaura"
+          ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Limestone, Slate, and Two Queen Beds",
               "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Limestone, Slate, and Two Queen Beds",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds/limestone-slate-and-two-queen-beds",
+                  "date": "2003-09-06",
+                  "location": "The Postern Residence & Wine-Hoist Lift, Castèld de Pieralta, Republica de Valdaura",
+                  "excerpt": "Not one chipped gray cinderblock of the nineteen fifty-four caretaker shed remained on the orchard terrace. Standing twenty meters behind the fourteenth-century rear postern curtain wall, where rusty buckets had…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c001-p001a-rebuilt-limestone-residence.jpg",
+                  "imageAlt": "Tucked behind the fourteenth-century rear orchard wall of Castèld de Pieralta in September 2003, the newly built two-story family residence clad in matching local Alpine limestone and hand-split dark slate blends seamlessly into the historic fortress masonry with a zero-threshold postern entrance.",
+                  "eraNum": 4,
+                  "eraTitle": "Episode 4: The Living Fortress",
+                  "chapNum": 1,
+                  "chapTitle": "Limestone, Slate, and Two Queen Beds"
+                }
+              ]
             },
             {
               "chapNum": 2,
               "title": "Thirty-Nine Minutes Door to Door",
               "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/thirty-nine-minutes-door-to-door",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Thirty-Nine Minutes Door to Door",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/thirty-nine-minutes-door-to-door/thirty-nine-minutes-door-to-door",
+                  "date": "2003-10-07",
+                  "location": "Castèld Postèrna to Universitàld Nacionàld de Valdaura, Puont-Aurel, Republica de Valdaura",
+                  "excerpt": "Crisp seven-degree October mist clung to the apple boughs behind the rear postern courtyard at seven-twenty on Tuesday morning as an azure low-floor TPV coach hissed around the mossy service bend, displaying its…",
+                  "readingMinutes": 8,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Episode 4: The Living Fortress",
+                  "chapNum": 2,
+                  "chapTitle": "Thirty-Nine Minutes Door to Door"
+                }
+              ]
             },
             {
               "chapNum": 3,
               "title": "Maintenance Monday Above Checkpoint Delta",
               "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/maintenance-monday-above-checkpoint-delta",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Maintenance Monday Above Checkpoint Delta",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/maintenance-monday-above-checkpoint-delta/maintenance-monday-above-checkpoint-delta",
+                  "date": "2003-10-27",
+                  "location": "Eastern Watchtower Parapet, Valdaura Joint NATO Air Base & Basement B2, Republica de Valdaura",
+                  "excerpt": "Fourth Monday of October meant the massive oak leaves of Puorta Principàld stayed bolted shut from dawn to midnight, every salaried Valdauran tour guide, ticket clerk, and pastry baker enjoyed their guaranteed…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c003-p001-pieralta-ridge-aerial.jpg",
+                  "imageAlt": "High atop a sheer seventy-meter pine-forested limestone spur in Republica de Valdaura, the intact concentric medieval baileys, slated curtain towers, and square Romanesque keep of Castèld de Pieralta overlook untouched evergreen slopes with the preserved canopies of Checkpoint Delta visible one point five kilometers east down the distant valley.",
+                  "eraNum": 4,
+                  "eraTitle": "Episode 4: The Living Fortress",
+                  "chapNum": 3,
+                  "chapTitle": "Maintenance Monday Above Checkpoint Delta"
+                }
+              ]
             },
             {
               "chapNum": 4,
               "title": "La Galaria del Tesòr and Torchlight in the Bailey",
               "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey",
-              "partCount": 0,
-              "parts": []
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Seventy-Five Centimeters",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey/part-1-seventy-five-centimeters",
+                  "date": "2003-11-29",
+                  "location": "La Galaria del Tesòr, Era 1 Roman Cellars, Castèld de Pieralta, Republica de Valdaura",
+                  "excerpt": "When three Munich art-history professors and a curator from Vienna first telephoned Laurenz Sèra in October asking whether VIP museum press could purchase \"express treasury-only tickets\" to view the newly…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
+                  "imageAlt": "On the sunlit stone ramparts of Castèld de Pieralta overlooking the Alpine gorge and a distant banking NATO cargo aircraft, Ben and Lucy sit wheel-to-wheel in their manual wheelchairs flanked by cousins Maggie and Grace beneath soaring concentric thirteenth-century towers.",
+                  "eraNum": 4,
+                  "eraTitle": "Episode 4: The Living Fortress",
+                  "chapNum": 4,
+                  "chapTitle": "La Galaria del Tesòr and Torchlight in the Bailey"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: El Diluns Sensa Barreras",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey/part-2-el-diluns-sensa-barreras",
+                  "date": "2003-12-08",
+                  "location": "La Cort Bassa & La Cort Mezana, Castèld de Pieralta, Republica de Valdaura",
+                  "excerpt": "On Friday, Saturday, and Sunday evenings in December—while Tor Granda and the unheated Renaissance State Rooms stayed sealed behind wool conservation curtains—La Cort Bassa and La Cort Mezana roaringly welcomed…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Episode 4: The Living Fortress",
+                  "chapNum": 4,
+                  "chapTitle": "La Galaria del Tesòr and Torchlight in the Bailey"
+                }
+              ]
             }
           ]
         },
@@ -36270,38 +36627,122 @@
           "eraNum": 5,
           "title": "Episode 5: The Sanctuary Count",
           "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count",
-          "wordCount": 0,
-          "illustrationCount": 0,
-          "dateSpan": "",
-          "locations": [],
+          "wordCount": 8356,
+          "illustrationCount": 2,
+          "dateSpan": "2004-01-22 to 2004-05-15",
+          "locations": [
+            "Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura",
+            "Platform 1 Preclearance, Puont-Aurel Central to Plzeň, Czech Republic",
+            "Universitàld Nacionàld de Valdaura & Preserved Checkpoint Delta Museum, Republica de Valdaura",
+            "Auschwitz-Birkenau Memorial, Oświęcim, Poland to Castèld de Pieralta, Republica de Valdaura"
+          ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "The Golden Star Protocol",
               "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Golden Star Protocol",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol/the-golden-star-protocol",
+                  "date": "2004-01-22",
+                  "location": "Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura",
+                  "excerpt": "From December twenty-fourth through March thirty-first, Castèld de Pieralta stayed locked tight to the public behind two-meter snowbanks and heavy winter conservation shutters. Only one telephone number in…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 5,
+                  "eraTitle": "Episode 5: The Sanctuary Count",
+                  "chapNum": 1,
+                  "chapTitle": "The Golden Star Protocol"
+                }
+              ]
             },
             {
               "chapNum": 2,
               "title": "Platform One Preclearance Into Bohemia",
               "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/platform-one-preclearance-into-bohemia",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "One Hundred and Twenty Through the Wire",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/platform-one-preclearance-into-bohemia/one-hundred-and-twenty-through-the-wire",
+                  "date": "2004-04-03",
+                  "location": "Platform 1 Preclearance, Puont-Aurel Central to Plzeň, Czech Republic",
+                  "excerpt": "\"Nineteen years and three hours old, baby cousin,\" Lucy announced brightly on Saturday morning, April third, tapping her burgundy push-rim against Ben's footplate inside the glass modular pavilion enclosing…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e005-c002-p001-checkpoint-delta-1988-cold-war.jpg",
+                  "imageAlt": "Historical late-1980s Cold War view of Checkpoint Delta (Puorta d'Orient facing Brod nad Lesy) in the Alpine river pass one point five kilometers east of Castèld de Pieralta's distant cliff silhouette, showing long queues of TIR freight trucks, watchtowers, and the fenced razor-wire rail-inspection cage that once locked international trains for ninety minutes.",
+                  "eraNum": 5,
+                  "eraTitle": "Episode 5: The Sanctuary Count",
+                  "chapNum": 2,
+                  "chapTitle": "Platform One Preclearance Into Bohemia"
+                }
+              ]
             },
             {
               "chapNum": 3,
               "title": "The Bug List for Pendragon Interactive",
               "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/the-bug-list-for-pendragon-interactive",
-              "partCount": 0,
-              "parts": []
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Fourteen Historical Bugs in Q-Core",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/the-bug-list-for-pendragon-interactive/fourteen-historical-bugs-in-q-core",
+                  "date": "2004-04-19",
+                  "location": "Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura",
+                  "excerpt": "When three jet-lagged forty-something Californians in faded denim jackets and lanyard passes stepped off the 13:20 fare-free Route C1 shuttle outside Puorta Principàld on a closed third Monday in April, Màster…",
+                  "readingMinutes": 6,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 5,
+                  "eraTitle": "Episode 5: The Sanctuary Count",
+                  "chapNum": 3,
+                  "chapTitle": "The Bug List for Pendragon Interactive"
+                }
+              ]
             },
             {
               "chapNum": 4,
               "title": "L'Anatomia de la Tirania",
               "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/l-anatomia-de-la-tirania",
-              "partCount": 0,
-              "parts": []
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: The Two-Page Rule and the False Border",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/l-anatomia-de-la-tirania/part-1-the-two-page-rule-and-the-false-border",
+                  "date": "2004-05-07",
+                  "location": "Universitàld Nacionàld de Valdaura & Preserved Checkpoint Delta Museum, Republica de Valdaura",
+                  "excerpt": "Inside Seminar Hall Four at Universitàld Nacionàld de Valdaura, nobody ever studied a dictatorship from a sanitized summary paragraph. Because Ben, Lucy, Maggie, Grace, Josée, Karine, Valérie, and Uncle Marty…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e005-c004-p001-checkpoint-delta-2003-museum.jpg",
+                  "imageAlt": "At the authentically preserved Checkpoint Delta (Puorta d'Orient) Cold War Border Memorial Museum one point five kilometers east of Castèld de Pieralta in May 2004, preserved 1980s inspection canopies, the white 1968 boundary stripe, NATO liaison booth, and radiation portals stand beside a step-free glass archival pavilion beneath reforested European Green Belt hills.",
+                  "eraNum": 5,
+                  "eraTitle": "Episode 5: The Sanctuary Count",
+                  "chapNum": 4,
+                  "chapTitle": "L'Anatomia de la Tirania"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Three Stars Above the Gate",
+                  "url": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count/l-anatomia-de-la-tirania/part-2-three-stars-above-the-gate",
+                  "date": "2004-05-15",
+                  "location": "Auschwitz-Birkenau Memorial, Oświęcim, Poland to Castèld de Pieralta, Republica de Valdaura",
+                  "excerpt": "Pale May mist hung low over flat green Polish birch meadows five hundred and twenty kilometers east of Valdaura as the overnight UNV academic charter sleeper train braked silently at Oświęcim, and the…",
+                  "readingMinutes": 6,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 5,
+                  "eraTitle": "Episode 5: The Sanctuary Count",
+                  "chapNum": 4,
+                  "chapTitle": "L'Anatomia de la Tirania"
+                }
+              ]
             }
           ]
         }
@@ -48683,7 +49124,7 @@
           "year": "1999",
           "kind": "Later Storyline Era",
           "title": "Crimson Node — Book 3: The Albemarle Sanctuary",
-          "summary": "7 chapters set across The Kids House & The Adults House, Northern Albemarle County, Virginia, The Kids House Living Room, Northern Albemarle County, Virginia, The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
+          "summary": "8 chapters set across The Kids House & The Adults House, Northern Albemarle County, Virginia, The Kids House Living Room, Northern Albemarle County, Virginia, Charlottesville Community College & The Kids House, Charlottesville / Albemarle County, Virginia",
           "internalHref": "/books/crimson-node",
           "externalUrl": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary",
           "externalLabel": "Open Era in Book Reader",
@@ -49099,7 +49540,7 @@
           "year": "2000",
           "kind": "Later Storyline Era",
           "title": "Crimson Node — Book 4: Safe Mode & Forever",
-          "summary": "5 chapters set across The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia, The Chancellery & The Kids House, Charlottesville / Albemarle County, Virginia, The University of the Piedmont, The Kids House & Albemarle County Circuit Court, Charlottesville, Virginia",
+          "summary": "7 chapters set across The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia, The Chancellery & The Kids House, Charlottesville / Albemarle County, Virginia, The University of the Piedmont, The Kids House & Albemarle County Circuit Court, Charlottesville, Virginia",
           "internalHref": "/books/crimson-node",
           "externalUrl": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever",
           "externalLabel": "Open Era in Book Reader",
@@ -49291,9 +49732,21 @@
           "year": "2003",
           "kind": "Later Storyline Era",
           "title": "The Keys to Pieralta — Episode 2: The Ninety-Six-Euro Scam",
-          "summary": "5 chapters set across Kempsville, Virginia Beach, Virginia, The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia",
+          "summary": "5 chapters set across Kempsville, Virginia Beach, Virginia, The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia, Northwood High School Commons & Library, Virginia Beach, Virginia",
           "internalHref": "/books/pieralta",
           "externalUrl": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
+          "id": "book-pieralta-e3",
+          "date": "2003-05-03",
+          "year": "2003",
+          "kind": "Later Storyline Era",
+          "title": "The Keys to Pieralta — Episode 3: Sixty Days to Pieralta",
+          "summary": "5 chapters set across Frankfurt Flughafen Fernbahnhof to Castèld de Pieralta, Republica de Valdaura, Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura, La Cort Mezana & El Memoriàld de las Lanternas Scuras, Castèld de Pieralta, Republica de Valdaura",
+          "internalHref": "/books/pieralta",
+          "externalUrl": "https://books.raggiesoft.com/pieralta/episode-3-sixty-days-to-pieralta",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -49418,6 +49871,18 @@
           "isSpoiler": true
         },
         {
+          "id": "book-pieralta-e4",
+          "date": "2003-09-06",
+          "year": "2003",
+          "kind": "Later Storyline Era",
+          "title": "The Keys to Pieralta — Episode 4: The Living Fortress",
+          "summary": "4 chapters set across The Postern Residence & Wine-Hoist Lift, Castèld de Pieralta, Republica de Valdaura, Castèld Postèrna to Universitàld Nacionàld de Valdaura, Puont-Aurel, Republica de Valdaura, Eastern Watchtower Parapet, Valdaura Joint NATO Air Base & Basement B2, Republica de Valdaura",
+          "internalHref": "/books/pieralta",
+          "externalUrl": "https://books.raggiesoft.com/pieralta/episode-4-the-living-fortress",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-ruby-mountain-e3",
           "date": "2003-09-09",
           "year": "2003",
@@ -49498,6 +49963,18 @@
           "summary": "2 chapters set across Unknown",
           "internalHref": "/books/ruby-mountain",
           "externalUrl": "https://books.raggiesoft.com/ruby-mountain/book-a-rogue-inspector",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
+          "id": "book-pieralta-e5",
+          "date": "2004-01-22",
+          "year": "2004",
+          "kind": "Later Storyline Era",
+          "title": "The Keys to Pieralta — Episode 5: The Sanctuary Count",
+          "summary": "4 chapters set across Castèld de Pieralta, Pieralta-Vald, Republica de Valdaura, Platform 1 Preclearance, Puont-Aurel Central to Plzeň, Czech Republic, Universitàld Nacionàld de Valdaura & Preserved Checkpoint Delta Museum, Republica de Valdaura",
+          "internalHref": "/books/pieralta",
+          "externalUrl": "https://books.raggiesoft.com/pieralta/episode-5-the-sanctuary-count",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -51284,7 +51761,7 @@
         "externalUrl": "https://books.raggiesoft.com/pieralta",
         "externalLabel": "Open in Book Reader",
         "summary": "The quadruple-speed CD-ROM drive inside Uncle Paul's beige desktop tower spun up with a hollow turbine whirr, and grainy stone battlements unfolded across the fifteen-inch glass monitor. \"Hold on, don't click…",
-        "subtitle": "Short Fiction • 5 Eras"
+        "subtitle": "Compact Novel • 5 Eras"
       },
       {
         "id": "book:quantum-directive-1-jessica",
