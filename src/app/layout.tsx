@@ -82,6 +82,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://assets.raggiesoft.com/raggiesoft-lore/images/og/default-og.jpg",
+        secureUrl: "https://assets.raggiesoft.com/raggiesoft-lore/images/og/default-og.jpg",
+        type: "image/jpeg",
         width: 1200,
         height: 630,
         alt: "RaggieSoft Lore Universe Guide & Constellation Map",

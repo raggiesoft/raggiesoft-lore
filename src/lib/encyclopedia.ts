@@ -493,7 +493,18 @@ export function buildLorePageMetadata({
   const fullUrl = `https://lore.raggiesoft.com${cleanPath === "/" ? "" : cleanPath}`;
   const resolvedImg = imageUrl || DEFAULT_LORE_OG_IMAGE;
   const resolvedAlt = imageAlt || title;
-  const isDefaultOg = resolvedImg === DEFAULT_LORE_OG_IMAGE;
+  // Infer OpenGraph MIME type from the image filename extension (pure string helper so
+  // `encyclopedia.ts` remains 100% browser-safe for client components that import it).
+  const cleanImgPath = resolvedImg.split(/[?#]/)[0].toLowerCase();
+  const resolvedImgType = cleanImgPath.endsWith(".png")
+    ? "image/png"
+    : cleanImgPath.endsWith(".webp")
+      ? "image/webp"
+      : "image/jpeg";
+  // Book OG covers under `/raggiesoft-books/images/covers/og/` and `/scenes/` use 16:9 (1200x675) or 1.91:1 (1200x630);
+  // declaring explicit positive `width` and `height` guarantees Facebook's `facebookexternalhit` crawler renders
+  // the full-bleed preview card on the very first share without waiting for an asynchronous second scrape.
+  const resolvedHeight = cleanImgPath.includes("/raggiesoft-books/images/scenes/") ? 675 : 630;
 
   return {
     title,
@@ -509,7 +520,10 @@ export function buildLorePageMetadata({
       images: [
         {
           url: resolvedImg,
-          ...(isDefaultOg ? { width: 1200, height: 630 } : {}),
+          secureUrl: resolvedImg,
+          type: resolvedImgType,
+          width: 1200,
+          height: resolvedHeight,
           alt: resolvedAlt,
         },
       ],
