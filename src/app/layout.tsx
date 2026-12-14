@@ -236,10 +236,14 @@ export default function RootLayout({
         {/* Shared cross-subdomain RaggieSoft Network Bar styles & interactive dropdown script (`defer` runs after HTML parses) */}
         <link
           rel="stylesheet"
-          href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261125g"
+          href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214b"
         />
         <script
-          src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261125g"
+          src="https://assets.raggiesoft.com/common/js/raggiesoft-portal-i18n.js?v=20261214b"
+          defer
+        ></script>
+        <script
+          src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261214b"
           defer
         ></script>
       </head>
