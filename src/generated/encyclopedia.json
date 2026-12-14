@@ -20737,20 +20737,21 @@
       "tocUrl": "https://books.raggiesoft.com/cedar-run/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-1-first-night-without-shouting/part-1-five-miles-past-the-wire",
       "stats": {
-        "scaleLabel": "Short Fiction",
-        "readingHours": 0.5,
-        "storyPages": 26,
+        "scaleLabel": "Novella",
+        "readingHours": 1.4,
+        "storyPages": 78,
         "eraCount": 1,
-        "chapterCount": 5,
-        "partCount": 6,
-        "illustrationCount": 6
+        "chapterCount": 14,
+        "partCount": 16,
+        "illustrationCount": 19
       },
       "dateSpan": "2000–2000",
       "debutDate": "2000-06-20",
       "primaryLocations": [
         "Colville National Forest, Kettle River Range, Ferry County, Washington",
         "Cedar Run Creek, Colville National Forest, Washington",
-        "Cedar Run Valley, Colville National Forest, Washington"
+        "Cedar Run Valley, Colville National Forest, Washington",
+        "Upper Granite Rim of Cedar Run Gorge, Colville National Forest, Washington"
       ],
       "relatedBands": [],
       "backstageDossiers": [],
@@ -20759,13 +20760,14 @@
           "eraNum": 1,
           "title": "Episode 1: Past the Back Fence",
           "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence",
-          "wordCount": 4650,
-          "illustrationCount": 3,
-          "dateSpan": "2000-06-20 to 2000-06-22",
+          "wordCount": 10856,
+          "illustrationCount": 10,
+          "dateSpan": "2000-06-20 to 2000-09-03",
           "locations": [
             "Colville National Forest, Kettle River Range, Ferry County, Washington",
             "Cedar Run Creek, Colville National Forest, Washington",
-            "Cedar Run Valley, Colville National Forest, Washington"
+            "Cedar Run Valley, Colville National Forest, Washington",
+            "Upper Granite Rim of Cedar Run Gorge, Colville National Forest, Washington"
           ],
           "chapters": [
             {
@@ -20781,7 +20783,7 @@
                   "date": "2000-06-20",
                   "location": "Colville National Forest, Kettle River Range, Ferry County, Washington",
                   "excerpt": "The bottom strand of rusted barbed wire groaned under my boot heel as I held the middle wire up by a weathered tamarack post so Tessa and Sadie could duck through with Grandpa Owen's guitar case. Down through…",
-                  "readingMinutes": 8,
+                  "readingMinutes": 9,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jun_2000_cedar_run_night_one_campfire_tent.jpg",
                   "imageAlt": "Eighteen-year-old triplets Luke, Tessa, and Sadie Bridger sitting close together by a warm stone keyhole campfire in front of their blue-and-white dome tent beside a clear mountain stream under twilight Colville National Forest pines, as Sadie fingerpicks Grandpa Owen's vintage spruce-top acoustic guitar.",
                   "eraNum": 1,
@@ -20819,13 +20821,97 @@
                   "date": "2000-06-22",
                   "location": "Cedar Run Valley, Colville National Forest, Washington",
                   "excerpt": "On our second full morning in the woods, Tessa spread a clean cotton bandana flat on the granite hearth-slab and poured out every dry ration left in our three packs so nobody could kid themselves about the math…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jun_2000_cedar_run_scouting_three_footholds.jpg",
                   "imageAlt": "Luke, Tessa, and Sadie Bridger standing together on a sunlit granite pine overlook in Colville National Forest scouting the wild Cedar Run valley below—surveying the creek-bend red-cedar bench, the sunlit granite cliff overhang above a berry meadow, and the high tamarack saddle.",
                   "eraNum": 1,
                   "eraTitle": "Episode 1: Past the Back Fence",
                   "chapNum": 2,
                   "chapTitle": "Chapter 2: Three Footholds in the Valley"
+                }
+              ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 5: Forty Hours of Floodwater",
+              "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: When the Sky Opened Over the Kettle Range",
+                  "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-1-when-the-sky-opened-over-the-kettle-range",
+                  "date": "2000-07-06",
+                  "location": "Cedar Run Valley, Colville National Forest, Washington",
+                  "excerpt": "For the first ten minutes after the clouds broke, it felt like a warm summer gift. Fat, heavy drops came pattering down through the hundred-foot ponderosa crowns, tapping dark spots across the dry pine duff and…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_storm_deluge_route1_cedar_cabin.jpg",
+                  "imageAlt": "While a massive gray summer rainstorm hammers the pines of Colville National Forest in sheets of driving water, Luke, Tessa, and Sadie Bridger sit warm and dry in flannels and wool blankets beneath the four-foot split-cedar porch eaves of their high-terrace timber cabin as Sadie plays acoustic guitar by the glowing river-stone hearth.",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: Past the Back Fence",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Forty Hours of Floodwater"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Where the Sandbar Used to Be",
+                  "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-5-forty-hours-of-floodwater/part-2-where-the-sandbar-used-to-be",
+                  "date": "2000-07-08",
+                  "location": "Upper Granite Rim of Cedar Run Gorge, Colville National Forest, Washington",
+                  "excerpt": "Forty-one hours after the first drops hit the pines, the hammering overhead finally stopped. Silence didn't follow it. In place of the rain came a deep, chest-rattling roar rising out of the canyon floor…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_cedar_run_raging_flood_burying_sandbar.jpg",
+                  "imageAlt": "Standing safe and fully clothed on the high thirty-five-foot granite bedrock rim in morning mist after a forty-hour summer storm, Luke, Tessa, and Sadie Bridger grip each other's hands in stunned silence looking down at a violent twelve-foot brown flood torrent rolling huge boulders and shattered fir trunks straight over the submerged lower creek cove.",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: Past the Back Fence",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Forty Hours of Floodwater"
+                }
+              ]
+            },
+            {
+              "chapNum": 6,
+              "title": "Chapter 6: Scoured Pools and High-Summer Plenty",
+              "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Thirty-Five Days Without a Road",
+                  "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-6-scoured-pools-and-high-summer-plenty/thirty-five-days-without-a-road",
+                  "date": "2000-07-24",
+                  "location": "Cedar Run Valley, Colville National Forest, Washington",
+                  "excerpt": "The curved blade of Grandpa Owen's drawknife peeled a paper-thin ribbon of pale seasoned spruce off the front soundboard plank, and when Tessa rapped her knuckles near the top corner—then struck the dead center…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_cedar_run_high_summer_percussion_box_songbook.jpg",
+                  "imageAlt": "In warm late-July mountain sunlight outside their wilderness camp in Colville National Forest, Luke carves wooden pegs onto a thin split-cedar percussion rhythm box for Tessa while Sadie writes lyrics in her pocket notebook with Grandpa Owen's 1974 acoustic guitar across her knees.",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: Past the Back Fence",
+                  "chapNum": 6,
+                  "chapTitle": "Chapter 6: Scoured Pools and High-Summer Plenty"
+                }
+              ]
+            },
+            {
+              "chapNum": 8,
+              "title": "Chapter 8: First Gold on the High Larches",
+              "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-8-first-gold-on-the-high-larches",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Seventy-Five Days Past the Wire",
+                  "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-8-first-gold-on-the-high-larches/seventy-five-days-past-the-wire",
+                  "date": "2000-09-03",
+                  "location": "Cedar Run Valley, Colville National Forest, Washington",
+                  "excerpt": "When I ducked outside at ten past seven to strike the ferrocerium rod over our morning cedar-bark tinder nest, my first long exhale hung visible in the air for two full seconds—a thin, clean plume of white mist…",
+                  "readingMinutes": 5,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/sep_2000_cedar_run_end_of_summer_golden_crest_harmony.jpg",
+                  "imageAlt": "On a crisp early-September morning in Colville National Forest with the very first faint gold tinting distant high-ridge western larches miles up the Kettle Crest while their sheltered lower valley stays lush green, Luke, Tessa, and Sadie Bridger sit together in flannels by their morning hearth with Grandpa Owen's 1974 acoustic guitar and Sadie's lyric notebook.",
+                  "eraNum": 1,
+                  "eraTitle": "Episode 1: Past the Back Fence",
+                  "chapNum": 8,
+                  "chapTitle": "Chapter 8: First Gold on the High Larches"
                 }
               ]
             }
@@ -36124,7 +36210,7 @@
       "stats": {
         "scaleLabel": "Compact Novel",
         "readingHours": 3.2,
-        "storyPages": 174,
+        "storyPages": 175,
         "eraCount": 5,
         "chapterCount": 20,
         "partCount": 25,
@@ -36250,7 +36336,7 @@
           "eraNum": 2,
           "title": "Episode 2: The Ninety-Six-Euro Scam",
           "url": "https://books.raggiesoft.com/pieralta/episode-2-the-ninety-six-euro-scam",
-          "wordCount": 11880,
+          "wordCount": 12137,
           "illustrationCount": 7,
           "dateSpan": "2003-03-16 to 2003-04-16",
           "locations": [
@@ -36296,7 +36382,7 @@
                   "date": "2003-03-16",
                   "location": "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia",
                   "excerpt": "By eight-ten, Ben's evening nutrition line was flushed, capped, and tucked cleanly away beneath his hoodie, and the oak coffee table looked like an archival crime lab. Grace had pulled the telephone cord across…",
-                  "readingMinutes": 10,
+                  "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e002-c002-p001-thibault-kitchen-verification.jpg",
                   "imageAlt": "Around the worn pine table in the Thibaults' butter-yellow Virginia Beach kitchen in March 2003, Major Luc Thibault in reading glasses sketches the Alpine pass on a paper napkin beside Great-Grandpa Thomas's open 1912 brass pocket compass and the crimson-sealed Valdauran dossier while Grand-maman Colette examines Page Four and Ben, Lucy, Maggie, and Grace lean in together.",
                   "eraNum": 2,
@@ -51573,7 +51659,7 @@
         "externalUrl": "https://books.raggiesoft.com/cedar-run",
         "externalLabel": "Open in Book Reader",
         "summary": "The bottom strand of rusted barbed wire groaned under my boot heel as I held the middle wire up by a weathered tamarack post so Tessa and Sadie could duck through with Grandpa Owen's guitar case. Down through…",
-        "subtitle": "Short Fiction • 1 Eras"
+        "subtitle": "Novella • 1 Eras"
       },
       {
         "id": "book:crimson-node",
