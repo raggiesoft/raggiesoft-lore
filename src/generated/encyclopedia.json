@@ -20738,12 +20738,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence/chapter-1-first-night-without-shouting/part-1-five-miles-past-the-wire",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 1.4,
-        "storyPages": 78,
-        "eraCount": 1,
-        "chapterCount": 14,
-        "partCount": 16,
-        "illustrationCount": 22
+        "readingHours": 2.1,
+        "storyPages": 112,
+        "eraCount": 2,
+        "chapterCount": 21,
+        "partCount": 23,
+        "illustrationCount": 31
       },
       "dateSpan": "2000–2000",
       "debutDate": "2000-06-20",
@@ -20760,8 +20760,8 @@
           "eraNum": 1,
           "title": "Episode 1: Past the Back Fence",
           "url": "https://books.raggiesoft.com/cedar-run/episode-1-past-the-back-fence",
-          "wordCount": 10846,
-          "illustrationCount": 12,
+          "wordCount": 11696,
+          "illustrationCount": 13,
           "dateSpan": "2000-06-20 to 2000-09-03",
           "locations": [
             "Colville National Forest, Kettle River Range, Ferry County, Washington",
@@ -20844,7 +20844,7 @@
                   "date": "2000-07-06",
                   "location": "Cedar Run Valley, Colville National Forest, Washington",
                   "excerpt": "For the first ten minutes after the clouds broke, it felt like a warm summer gift. Fat, heavy drops came pattering down through the hundred-foot ponderosa crowns, tapping dark spots across the dry pine duff and…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_storm_deluge_route1_cedar_cabin.jpg",
                   "imageAlt": "While a massive gray summer rainstorm hammers the pines of Colville National Forest in sheets of driving water, Luke, Tessa, and Sadie Bridger sit warm and dry in flannels and wool blankets beneath the four-foot split-cedar porch eaves of their high-terrace timber cabin as Sadie plays acoustic guitar by the glowing river-stone hearth.",
                   "eraNum": 1,
@@ -20882,7 +20882,7 @@
                   "date": "2000-07-24",
                   "location": "Cedar Run Valley, Colville National Forest, Washington",
                   "excerpt": "The curved blade of Grandpa Owen's drawknife peeled a paper-thin ribbon of pale seasoned spruce off the front soundboard plank, and when Tessa rapped her knuckles near the top corner—then struck the dead center…",
-                  "readingMinutes": 7,
+                  "readingMinutes": 9,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_cedar_run_high_summer_percussion_box_songbook.jpg",
                   "imageAlt": "In warm late-July mountain sunlight outside their wilderness camp in Colville National Forest, Luke carves wooden pegs onto a thin split-cedar percussion rhythm box for Tessa while Sadie writes lyrics in her pocket notebook with Grandpa Owen's 1974 acoustic guitar across her knees.",
                   "eraNum": 1,
@@ -20912,6 +20912,111 @@
                   "eraTitle": "Episode 1: Past the Back Fence",
                   "chapNum": 8,
                   "chapTitle": "Chapter 8: First Gold on the High Larches"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eraNum": 2,
+          "title": "Episode 2: Before First Snow",
+          "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow",
+          "wordCount": 5379,
+          "illustrationCount": 4,
+          "dateSpan": "2000-09-19 to 2000-11-12",
+          "locations": [
+            "Cedar Run Valley, Colville National Forest, Washington"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Chapter 1: Pebble's Hazelnut Map and the First White Frost",
+              "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow/chapter-1-pebble-s-hazelnut-map-and-the-first-white-frost",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Twenty-Seven Degrees on the Trading Saucer",
+                  "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow/chapter-1-pebble-s-hazelnut-map-and-the-first-white-frost/twenty-seven-degrees-on-the-trading-saucer",
+                  "date": "2000-09-19",
+                  "location": "Cedar Run Valley, Colville National Forest, Washington",
+                  "excerpt": "White ice needles crunched loud as broken sugar under my leather boot soles the second I stepped off the porch plank into the dawn grass. Every bracken fern frond, every fallen pine cone, and every mossy granite…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e002/sep_2000_pebble_hazelnut_trading_saucer_first_frost.jpg",
+                  "imageAlt": "On a crisp frost-rimmed September sunrise at Cedar Run in Colville National Forest, Pebble—their fluffy-tailed wild bushy-tailed woodrat with velvety round chinchilla ears and white paws—sits perched comfortably on Luke Bridger's olive flannel wrist nibbling a hazelnut kernel while Tessa and Sadie smile beside three wild hazelnuts left on Pebble's stone trading saucer.",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: Before First Snow",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Pebble's Hazelnut Map and the First White Frost"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Chapter 2: Honey-Gold Needles and Four Tight Walls",
+              "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow/chapter-2-honey-gold-needles-and-four-tight-walls",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Closing the Shelter Front",
+                  "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow/chapter-2-honey-gold-needles-and-four-tight-walls/closing-the-shelter-front",
+                  "date": "2000-10-08",
+                  "location": "Cedar Run Valley, Colville National Forest, Washington",
+                  "excerpt": "By the second week of October, the pale yellow tint we had spotted miles north up on the five-thousand-foot divide back in early September had poured all the way down into our nineteen-hundred-foot valley and…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e002/oct_2000_golden_tamarack_needles_double_wall_enclosure.jpg",
+                  "imageAlt": "Beneath glowing honey-gold western larch trees shedding ankle-deep golden needles across their Colville National Forest clearing in bright October sun, Luke, Tessa, and Sadie Bridger pack dry golden tamarack needles into an insulated double-plank cedar wall beside a pegged wooden latch door while Pebble watches from the porch beam.",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: Before First Snow",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: Honey-Gold Needles and Four Tight Walls"
+                }
+              ]
+            },
+            {
+              "chapNum": 4,
+              "title": "Chapter 4: Watching the White Line Walk Down the Ridge",
+              "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow/chapter-4-watching-the-white-line-walk-down-the-ridge",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Thirty-Seven Degrees and Dry Inside",
+                  "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow/chapter-4-watching-the-white-line-walk-down-the-ridge/thirty-seven-degrees-and-dry-inside",
+                  "date": "2000-10-29",
+                  "location": "Cedar Run Valley, Colville National Forest, Washington",
+                  "excerpt": "Every time the drifting silver mist parted across the opposite canyon wall on that cold Sunday afternoon at the end of October, the white line had crept another two hundred feet lower down the mountain. Down…",
+                  "readingMinutes": 5,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e002/oct_2000_white_snowline_walking_down_ridge_hearth_pebble.jpg",
+                  "imageAlt": "Through the open doorway of their warm firelit insulated cabin on a cold rainy late-October afternoon in Colville National Forest, a crisp white snowline is visible halfway down the distant granite ridges while Tessa, Luke, and Sadie sit cozy by their glowing stone hearth with Grandpa Owen's guitar and Pebble curled peacefully on Sadie's lap.",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: Before First Snow",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: Watching the White Line Walk Down the Ridge"
+                }
+              ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 5: Eight Inches of Hushed White",
+              "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow/chapter-5-eight-inches-of-hushed-white",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "First Snow on Cedar Run",
+                  "url": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow/chapter-5-eight-inches-of-hushed-white/first-snow-on-cedar-run",
+                  "date": "2000-11-12",
+                  "location": "Cedar Run Valley, Colville National Forest, Washington",
+                  "excerpt": "What woke me ten minutes before seven on the twelfth of November wasn't cold. Inside our six-inch tamarack-needle walls, the thick bed of glowing coals we had banked deep inside our river-stone hearth at…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e002/nov_2000_first_snow_porch_harmony_pebble_flannel_collar.jpg",
+                  "imageAlt": "On a hushed blue-and-gold November morning with eight inches of fresh powder snow blanketing the western red cedars and steaming unfrozen Cedar Run in Colville National Forest, Tessa, Luke, and Sadie Bridger sit warm on their dry covered wooden porch with steaming mugs and Grandpa Owen's guitar while Pebble peeks her velvety chinchilla ears and whiskers affectionately out of Luke's warm olive flannel collar.",
+                  "eraNum": 2,
+                  "eraTitle": "Episode 2: Before First Snow",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Eight Inches of Hushed White"
                 }
               ]
             }
@@ -49661,6 +49766,18 @@
           "isSpoiler": true
         },
         {
+          "id": "book-cedar-run-e2",
+          "date": "2000-09-19",
+          "year": "2000",
+          "kind": "Later Storyline Era",
+          "title": "Cedar Run — Episode 2: Before First Snow",
+          "summary": "4 chapters set across Cedar Run Valley, Colville National Forest, Washington",
+          "internalHref": "/books/cedar-run",
+          "externalUrl": "https://books.raggiesoft.com/cedar-run/episode-2-before-first-snow",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-crimson-node-e4",
           "date": "2000-10-28",
           "year": "2000",
@@ -51659,7 +51776,7 @@
         "externalUrl": "https://books.raggiesoft.com/cedar-run",
         "externalLabel": "Open in Book Reader",
         "summary": "The bottom strand of rusted barbed wire groaned under my boot heel as I held the middle wire up by a weathered tamarack post so Tessa and Sadie could duck through with Grandpa Owen's guitar case. Down through…",
-        "subtitle": "Novella • 1 Eras"
+        "subtitle": "Novella • 2 Eras"
       },
       {
         "id": "book:crimson-node",
