@@ -9238,8 +9238,8 @@
               "location": "Lisa Court, Virginia Beach & Portsmouth, Virginia"
             },
             {
-              "title": "The Video Call Interruption & A Secret Rebellion",
-              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-video-call-interruption-a-secret-rebellion",
+              "title": "The Interrupted Call & A Secret Rebellion",
+              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-interrupted-call-a-secret-rebellion",
               "date": "2003-10-03",
               "location": "Miller Residence, Lisa Court & Portsmouth, Virginia"
             },
@@ -9256,8 +9256,8 @@
               "location": "Dominion Village & Monarch Commons (VDU), Norfolk, Virginia"
             },
             {
-              "title": "Part 3: The Residential Tour & The Second Video Call",
-              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-video-call",
+              "title": "Part 3: The Residential Tour & The Second Call to Lynnwood",
+              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
               "date": "2003-10-25",
               "location": "Virginia Dominion University & Admiral Square, Norfolk, Virginia"
             },
@@ -11917,12 +11917,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
-        "readingHours": 20.9,
-        "storyPages": 1138,
+        "readingHours": 21,
+        "storyPages": 1144,
         "eraCount": 19,
         "chapterCount": 92,
-        "partCount": 147,
-        "illustrationCount": 62
+        "partCount": 153,
+        "illustrationCount": 65
       },
       "dateSpan": "1987–2057",
       "debutDate": "1987-07-13",
@@ -11943,6 +11943,12 @@
           "subtitle": "Tracing the Evolution From an Early Alternate Concept Into a Sixty-Year Standalone Epic—and Why Both Pairs Share the Hallways of Northwood High School",
           "date": "1999-09-07",
           "url": "https://backstage.raggiesoft.com/books/alex-chloe/origin-from-luna-and-leo-to-beyond-words"
+        },
+        {
+          "title": "Thanksgiving in Lynnwood & Operation Duplicate Schedule: How Six Co-Conspirators Brought Chloé Home With Straight A's Intact",
+          "subtitle": "What Alex's East Coast Perspective Never Saw on the Sarah & Megan Routes—Rainy Thanksgiving Alone Before NPU Finals, Protecting Her 4.0 Transcript, and Smuggling Five-Digit CCHR Course Codes Across Three Time Zones",
+          "date": "2003-11-27",
+          "url": "https://backstage.raggiesoft.com/books/alex-chloe/thanksgiving-in-lynnwood-and-operation-duplicate-schedule"
         },
         {
           "title": "Engineering a Voice Without Compromise: From the Monochrome CommuniMate to Echo Bridge Axon",
@@ -12678,7 +12684,7 @@
           "eraNum": 6,
           "title": "Seniors Rule the School",
           "url": "https://books.raggiesoft.com/alex-chloe/seniors-rule-the-school",
-          "wordCount": 10982,
+          "wordCount": 10986,
           "illustrationCount": 2,
           "dateSpan": "2002-09-03 to 2003-05-10",
           "locations": [
@@ -12785,8 +12791,8 @@
                   "url": "https://books.raggiesoft.com/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
                   "date": "2002-12-10",
                   "location": "Northwood High School Computer Lab, Virginia Beach, Virginia",
-                  "excerpt": "Ever since that October Sunday evening in the Millers' living room—when Chloé had swallowed hard, left her backup brochures zipped inside her bag, and promised Alex daily video calls and every holiday flight…",
-                  "readingMinutes": 4,
+                  "excerpt": "Ever since that October Sunday evening in the Millers' living room—when Chloé had swallowed hard, left her backup brochures zipped inside her bag, and promised Alex daily Omni-Q chats, speakerphone calls, webcam…",
+                  "readingMinutes": 5,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 6,
@@ -12908,7 +12914,7 @@
           "eraNum": 8,
           "title": "Separate Coast, Separate Lives",
           "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives",
-          "wordCount": 60625,
+          "wordCount": 61189,
           "illustrationCount": 5,
           "dateSpan": "2003-08-25 to 2004-01-05",
           "locations": [
@@ -13018,8 +13024,8 @@
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "The Video Call Interruption & A Secret Rebellion",
-                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-video-call-interruption-a-secret-rebellion",
+                  "title": "The Interrupted Call & A Secret Rebellion",
+                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/lingering-connections-looming-threats/the-interrupted-call-a-secret-rebellion",
                   "date": "2003-10-03",
                   "location": "Miller Residence, Lisa Court & Portsmouth, Virginia",
                   "excerpt": "The late afternoon sun of Fall 2003 cast long shadows across Lisa Court as Vera’s Holt Automotive sedan pulled up in front of the Miller house. This was it – her first visit to Alex’s home. Emily Miller opened…",
@@ -13061,7 +13067,7 @@
                   "date": "2003-10-24",
                   "location": "Dominion Village & Monarch Commons (VDU), Norfolk, Virginia",
                   "excerpt": "After the plates from their home-cooked dinner were cleared and loaded into the dishwasher, Megan’s mission of healing continued. She scrolled through a small collection of DVDs she kept by her television…",
-                  "readingMinutes": 15,
+                  "readingMinutes": 16,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
                   "imageAlt": "Beneath golden October foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his manual wheelchair.",
                   "eraNum": 8,
@@ -13071,8 +13077,8 @@
                 },
                 {
                   "partNum": 3,
-                  "title": "Part 3: The Residential Tour & The Second Video Call",
-                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-video-call",
+                  "title": "Part 3: The Residential Tour & The Second Call to Lynnwood",
+                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
                   "date": "2003-10-25",
                   "location": "Virginia Dominion University & Admiral Square, Norfolk, Virginia",
                   "excerpt": "After lunch, the open house attendees split into even smaller groups for the residential life tour. Megan and Alex joined a group led by a cheerful RA, heading into one of the older, traditional dormitory…",
@@ -13090,7 +13096,7 @@
                   "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-4-starship-sentinels-the-aftermath",
                   "date": "2003-10-25",
                   "location": "Dominion Village, Norfolk & Lisa Court, Virginia Beach, Virginia",
-                  "excerpt": "After the long, emotionally vital video call with Chloé, a comfortable, peaceful quiet settled over Megan’s apartment. Alex felt more centered than he had in months, the connection with his best friend a…",
+                  "excerpt": "After the long, emotionally vital speakerphone call and Omni-Q session with Chloé, a comfortable, peaceful quiet settled over Megan’s apartment. Alex felt more centered than he had in months, the connection with…",
                   "readingMinutes": 10,
                   "image": null,
                   "imageAlt": "",
@@ -13220,7 +13226,7 @@
                   "date": "2003-11-26",
                   "location": "Chloé's Apartment, Lynnwood, Washington",
                   "excerpt": "Her apartment, though simple, felt like a sanctuary. The moment they were inside, with the door securely locked, Chloé’s priority was clear. Alex was visibly trembling, the residue of Vera’s control clinging to…",
-                  "readingMinutes": 11,
+                  "readingMinutes": 12,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_lynnwood_thanksgiving_eve_videocall.jpg",
                   "imageAlt": "In a cozy lamp-lit Lynnwood apartment with raindrops on the window on Thanksgiving Eve 2003, eighteen-year-old Alex Miller sits wrapped in a warm plaid blanket in his wheelchair smiling with relief as eighteen-year-old Chloé Mason points out her Virginia transfer acceptance on her desktop monitor.",
                   "eraNum": 8,
@@ -13234,7 +13240,7 @@
                   "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/a-new-plan/part-2-a-quiet-thanksgiving",
                   "date": "2003-11-27",
                   "location": "Chloé's Apartment, Lynnwood, Washington",
-                  "excerpt": "The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chloé Mason’s small one-bedroom Lynnwood apartment. Last evening's video call had ended in unanimous, tearful agreement: Chloé…",
+                  "excerpt": "The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chloé Mason’s small one-bedroom Lynnwood apartment. Last evening's speakerphone call had ended in unanimous, tearful agreement…",
                   "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
@@ -13380,7 +13386,7 @@
           "eraNum": 9,
           "title": "A Fresh Start",
           "url": "https://books.raggiesoft.com/alex-chloe/a-fresh-start",
-          "wordCount": 29141,
+          "wordCount": 29206,
           "illustrationCount": 1,
           "dateSpan": "2004-01-08 to 2004-10-12",
           "locations": [
@@ -13641,7 +13647,7 @@
           "eraNum": 10,
           "title": "Young Adults, New Worlds",
           "url": "https://books.raggiesoft.com/alex-chloe/young-adults-new-worlds",
-          "wordCount": 20930,
+          "wordCount": 20964,
           "illustrationCount": 3,
           "dateSpan": "2005-10-28 to 2006-08-20",
           "locations": [
@@ -13810,7 +13816,7 @@
           "eraNum": 11,
           "title": "Forging a Future",
           "url": "https://books.raggiesoft.com/alex-chloe/forging-a-future",
-          "wordCount": 8780,
+          "wordCount": 8790,
           "illustrationCount": 1,
           "dateSpan": "2006-08-21 to 2007-04-14",
           "locations": [
