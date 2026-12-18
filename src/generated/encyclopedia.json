@@ -1710,7 +1710,7 @@
       "debutDate": "1978-09-05",
       "debutLocation": "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e002-c002-p001-acoustic-forest-shore.jpg",
-      "appearanceCount": 32,
+      "appearanceCount": 38,
       "bandSlugs": [
         "the-stardust-engine"
       ],
@@ -1757,6 +1757,18 @@
           ]
         },
         {
+          "eraNum": 3,
+          "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+          "items": [
+            {
+              "title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+              "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma/moon-2-star-city-orbital-ward-reentry-plasma",
+              "date": "",
+              "location": "Moon 2 Roche Limit, Star City: Orbital Ward & Atmospheric Reentry"
+            }
+          ]
+        },
+        {
           "eraNum": 1,
           "eraTitle": "Book 1: Analog Heart & Teenager in the Valley (1978–1989)",
           "items": [
@@ -1777,6 +1789,24 @@
               "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989",
               "date": "1986-11-14",
               "location": "Progress Street NE & Kincaid Hall (CPI), Blacksburg, VA"
+            },
+            {
+              "title": "Neon Hearts, The Glasses Concession & The Soundstage Doorway",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway",
+              "date": "1989-07-18",
+              "location": "Majestic Lot Soundstage 4, Burbank, CA"
+            }
+          ]
+        },
+        {
+          "eraNum": 0,
+          "eraTitle": "Origins: The Progress Street Barn Prototypes (1987–1988)",
+          "items": [
+            {
+              "title": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust",
+              "url": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust/102-4-kilometers-the-rigid-barn-the-x-1-stardust",
+              "date": "1987-04-18",
+              "location": "Aunt Martha Wright's Timber Barn, Progress Street NE, Blacksburg, VA"
             }
           ]
         },
@@ -1785,16 +1815,28 @@
           "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "items": [
             {
-              "title": "The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
+              "title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
               "date": "1989-10-14",
               "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL"
             },
             {
-              "title": "Mile Marker 98 & Protocol T-10 (1990)",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/mile-marker-98-protocol-t-10-1990",
+              "title": "Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk",
+              "date": "1989-10-14",
+              "location": "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA"
+            },
+            {
+              "title": "Part 1: Mile Marker 98 & Protocol T-10 (1990)",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-1-mile-marker-98-protocol-t-10-1990",
               "date": "1990-12-10",
               "location": "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA"
+            },
+            {
+              "title": "Part 2: Brother's Keeper: Up Through the Kitchen Stairs, The Upright Piano & The Wall Bed",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-2-brother-s-keeper-up-through-the-kitchen-stairs-the-upright-piano-the-wall-bed",
+              "date": "1991-03-02",
+              "location": "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA"
             }
           ]
         },
@@ -1818,23 +1860,29 @@
         },
         {
           "eraNum": 4,
-          "eraTitle": "Book 4: Ad Astra, Hard Reset & The Stadium Years (1995–2004)",
+          "eraTitle": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
           "items": [
             {
-              "title": "Main Engine Cutoff & The Magnum Opus",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/main-engine-cutoff-the-magnum-opus",
+              "title": "Part 1: Main Engine Cutoff & The Magnum Opus",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-1-main-engine-cutoff-the-magnum-opus",
               "date": "1995-11-14",
               "location": "Engine Room Warehouse Studio, Blacksburg, VA"
             },
             {
+              "title": "Part 2: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium",
+              "date": "1996-05-18",
+              "location": "Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA"
+            },
+            {
               "title": "Job Shadowing the Manager — A Day in the Life of Holly O'Connell",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell",
               "date": "1999-10-15",
               "location": "Progress Street NE & The Fortress (Industrial Park Road), Blacksburg, VA"
             },
             {
               "title": "Two Blocks from Commonwealth Mall",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004/two-blocks-from-commonwealth-mall",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004/two-blocks-from-commonwealth-mall",
               "date": "2004-06-14",
               "location": "Progress Street NE, Blacksburg, VA"
             }
@@ -1988,7 +2036,7 @@
       "debutDate": "1978-09-05",
       "debutLocation": "Aft Locker Bay, Cargo Bay & Landing Ramp, U.S.S. Ad Astra — Caelum-IV Shoreline (Kepler-442c)",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-caelum-iv-landing.jpg",
-      "appearanceCount": 5,
+      "appearanceCount": 8,
       "bandSlugs": [
         "the-stardust-engine"
       ],
@@ -2035,6 +2083,30 @@
           ]
         },
         {
+          "eraNum": 3,
+          "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+          "items": [
+            {
+              "title": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit",
+              "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit",
+              "date": "",
+              "location": "U.S.S. Ad Astra (ERR-1996) Zero-G Observation Lounge, Caelum-IV Synchronous Orbit"
+            }
+          ]
+        },
+        {
+          "eraNum": 0,
+          "eraTitle": "Origins: The Progress Street Barn Prototypes (1987–1988)",
+          "items": [
+            {
+              "title": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring",
+              "url": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/340-kilometers-the-x-2-stardust-the-cyan-bow-ring/340-kilometers-the-x-2-stardust-the-cyan-bow-ring",
+              "date": "1988-10-22",
+              "location": "Progress Street NE Timber Barn & Low Earth Orbit (340.0 KM)"
+            }
+          ]
+        },
+        {
           "eraNum": 1,
           "eraTitle": "Prologue: Escape Velocity (Movements I–III — Earth to the Stars)",
           "items": [
@@ -2043,6 +2115,18 @@
               "url": "https://books.raggiesoft.com/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-i-the-cage-industrial-park-road-subterranean-silo-alpha/industrial-park-road-subterranean-silo-alpha",
               "date": "1996-07-16",
               "location": "The Fortress (Industrial Park Road) & Subterranean Launch Silo Alpha, Blacksburg, VA"
+            }
+          ]
+        },
+        {
+          "eraNum": 4,
+          "eraTitle": "Book 3: Flagship USCSS Ad Astra — 65,000 Voices Over Caelum-IV",
+          "items": [
+            {
+              "title": "Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve",
+              "url": "https://books.raggiesoft.com/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve",
+              "date": "2016-05-21",
+              "location": "Subterranean Quarry Hangar (Industrial Park Road) & Flagship USCSS Ad Astra (ERR-2016)"
             }
           ]
         }
@@ -10792,35 +10876,35 @@
       "slug": "ad-astra",
       "title": "Escape Velocity: Ad Astra",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/ad-astra.jpg",
-      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-subterranean-silo-alpha.jpg",
-      "heroImageAlt": "Photorealistic widescreen view inside Subterranean Launch Silo Alpha 200 feet beneath Industrial Park Road in Blacksburg. The star-cruiser U.S.S. Ad Astra rests on hydraulic launch cradles over a misting flame trench as camouflaged quarry blast doors part overhead toward the starry Virginia night sky. In the foreground, mid-20s Ryan O'Connell propels his manual wheelchair toward the open aft boarding ramp with his hands on the wheel push-rims while his sister Cassidy O'Connell—who has cerebral palsy—holds onto the ergonomic rear push-handles of Ryan's wheelchair like a walker to steady her gait, followed by Holly O'Connell with her MagnaPad and twin cousins Tyler and Evan Wright in maroon CPI shirts.",
-      "debutIntro": "The fluorescent ballast above the mixing desk in Studio A hummed at sixty cycles per second—a cold, relentless B-natural flat that had been drilling into the back of Cassidy O'Connell's skull for four years. The…",
-      "debutSettingNote": "Opens in Prologue: Escape Velocity (Movements I–III — Earth to the Stars) (1996-07-16) in The Fortress (Industrial Park Road) & Subterranean Launch Silo Alpha, Blacksburg, VA",
-      "shortDescription": "The fluorescent ballast above the mixing desk in Studio A hummed at sixty cycles per second—a cold, relentless B-natural flat that had been drilling…",
-      "fullSeriesSynopsis": "The cosmic visual storybook and planetary expedition chronicles of The Stardust Engine aboard the U.S.S. Ad Astra. Beginning inside the subterranean launch cavern beneath 'The Fortress' on Industrial Park Road in Blacksburg, Virginia (Movements I–III), Ryan, Cassidy, and Holly O'Connell—alongside twin pilots Tyler and Evan Wright—leave the fluorescent Cage of Earth behind, cross 1,200 light-years at FTL Harmonic Continuum speed, and step onto Caelum-IV (Movement IV, Stardate 49601): a 48-hour tidally locked, 0.88G purple-ocean moon orbiting the ringed super-Jovian Vespera (Kepler-442c) whose living biosphere pulses at 120.0 BPM.",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/ad-astra.jpg",
+      "heroImageAlt": "Escape Velocity: Ad Astra cover artwork",
+      "debutIntro": "White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE. Twenty-three-year-old Ryan O'Connell…",
+      "debutSettingNote": "Opens in Origins: The Progress Street Barn Prototypes (1987–1988) (1987-04-18) in Aunt Martha Wright's Timber Barn, Progress Street NE, Blacksburg, VA",
+      "shortDescription": "White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the…",
+      "fullSeriesSynopsis": "The complete cosmic chronicle of The Stardust Engine inside their literal deep-space universe—bringing all four vessels to life in chronological order. From rolling the hand-riveted X-1 Stardust (102.4 km) and cyan-ringed X-2 Stardust (340.0 km) out of Aunt Martha's rigid Progress Street NE barn, to launching the barrier-free survey cruiser U.S.S. Ad Astra (ERR-1996) from the subterranean quarry hangar beneath The Fortress on Industrial Park Road to 0.88G purple-ocean Caelum-IV, weathering the Twin Moons Roche-limit rescue at Star City: Orbital Ward, and returning with 65,000 fans aboard the geodesic stadium flagship USCSS Ad Astra (ERR-2016).",
       "bookReaderUrl": "https://books.raggiesoft.com/ad-astra",
       "tocUrl": "https://books.raggiesoft.com/ad-astra/toc",
-      "firstChapterUrl": "https://books.raggiesoft.com/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-i-the-cage-industrial-park-road-subterranean-silo-alpha/industrial-park-road-subterranean-silo-alpha",
+      "firstChapterUrl": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust/102-4-kilometers-the-rigid-barn-the-x-1-stardust",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 1.9,
-        "storyPages": 105,
-        "eraCount": 2,
-        "chapterCount": 13,
-        "partCount": 14,
+        "readingHours": 2.3,
+        "storyPages": 127,
+        "eraCount": 5,
+        "chapterCount": 18,
+        "partCount": 19,
         "illustrationCount": 13
       },
-      "dateSpan": "1996–1996",
-      "debutDate": "1996-07-16",
+      "dateSpan": "1987–2016",
+      "debutDate": "1987-04-18",
       "primaryLocations": [
+        "Aunt Martha Wright's Timber Barn, Progress Street NE, Blacksburg, VA",
+        "Progress Street NE Timber Barn & Low Earth Orbit (340.0 KM)",
         "The Fortress (Industrial Park Road) & Subterranean Launch Silo Alpha, Blacksburg, VA",
         "Forward Cockpit, U.S.S. Ad Astra — Ascent from Blacksburg Silo Alpha to Low Earth Orbit",
         "Forward Cockpit & Panoramic Observation Lounge, U.S.S. Ad Astra — Deep-Space Continuum Transit (Day 1)",
         "Forward Cockpit & Onboard Recording Studio Lounge, U.S.S. Ad Astra — Deep-Space Continuum Transit (Days 2–3)",
         "Aft Locker Bay, Cargo Bay & Landing Ramp, U.S.S. Ad Astra — Caelum-IV Shoreline (Kepler-442c)",
-        "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)",
-        "Sanctuary Bay & Open Cargo Hatch of the U.S.S. Ad Astra, Caelum-IV (Kepler-442c)",
-        "Sanctuary Bay & Observation Deck of the U.S.S. Ad Astra, Caelum-IV (Kepler-442c)"
+        "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)"
       ],
       "relatedBands": [
         {
@@ -10832,10 +10916,70 @@
       "backstageDossiers": [],
       "eras": [
         {
+          "eraNum": 0,
+          "title": "Origins: The Progress Street Barn Prototypes (1987–1988)",
+          "url": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988",
+          "wordCount": 2836,
+          "illustrationCount": 0,
+          "dateSpan": "1987-04-18 to 1988-10-22",
+          "locations": [
+            "Aunt Martha Wright's Timber Barn, Progress Street NE, Blacksburg, VA",
+            "Progress Street NE Timber Barn & Low Earth Orbit (340.0 KM)"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust",
+              "url": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust",
+                  "url": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust/102-4-kilometers-the-rigid-barn-the-x-1-stardust",
+                  "date": "1987-04-18",
+                  "location": "Aunt Martha Wright's Timber Barn, Progress Street NE, Blacksburg, VA",
+                  "excerpt": "White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE. Twenty-three-year-old Ryan O'Connell…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 0,
+                  "eraTitle": "Origins: The Progress Street Barn Prototypes (1987–1988)",
+                  "chapNum": 1,
+                  "chapTitle": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring",
+              "url": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/340-kilometers-the-x-2-stardust-the-cyan-bow-ring",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring",
+                  "url": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/340-kilometers-the-x-2-stardust-the-cyan-bow-ring/340-kilometers-the-x-2-stardust-the-cyan-bow-ring",
+                  "date": "1988-10-22",
+                  "location": "Progress Street NE Timber Barn & Low Earth Orbit (340.0 KM)",
+                  "excerpt": "\"Hold the left dolly caster, Ev—watch the timber post!\" Tyler called softly under the warm amber work lantern hanging from the front beam of Aunt Martha's barn. Standing beside the heavy sliding wooden barn door…",
+                  "readingMinutes": 6,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 0,
+                  "eraTitle": "Origins: The Progress Street Barn Prototypes (1987–1988)",
+                  "chapNum": 2,
+                  "chapTitle": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "eraNum": 1,
           "title": "Prologue: Escape Velocity (Movements I–III — Earth to the Stars)",
           "url": "https://books.raggiesoft.com/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars",
-          "wordCount": 6684,
+          "wordCount": 6731,
           "illustrationCount": 4,
           "dateSpan": "1996-07-16 to 1996-07-18",
           "locations": [
@@ -11173,6 +11317,102 @@
                   "eraTitle": "Book 1: Sanctuary on Caelum-IV (Movement IV — Stardate 49601)",
                   "chapNum": 10,
                   "chapTitle": "Chapter 10: Job Shadowing the Mission Commander — A Day in the Life of Holly on Caelum-IV (Stardate 49604.2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eraNum": 3,
+          "title": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+          "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward",
+          "wordCount": 1814,
+          "illustrationCount": 0,
+          "dateSpan": "",
+          "locations": [
+            "U.S.S. Ad Astra (ERR-1996) Zero-G Observation Lounge, Caelum-IV Synchronous Orbit",
+            "Moon 2 Roche Limit, Star City: Orbital Ward & Atmospheric Reentry"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit",
+              "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit",
+                  "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit",
+                  "date": "",
+                  "location": "U.S.S. Ad Astra (ERR-1996) Zero-G Observation Lounge, Caelum-IV Synchronous Orbit",
+                  "excerpt": "Golden ring-shine slid off the ten beveled overhead skylights of the U.S.S. Ad Astra's midship observation lounge like tidewater retreating down wet glass. Floating unstrapped two feet above the warm Burmese…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+                  "chapNum": 1,
+                  "chapTitle": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+              "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+                  "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma/moon-2-star-city-orbital-ward-reentry-plasma",
+                  "date": "",
+                  "location": "Moon 2 Roche Limit, Star City: Orbital Ward & Atmospheric Reentry",
+                  "excerpt": "Outside the frosted forward viewport of Survey Pod Two, silent shards of black water-ice and shattered basalt tumbled across Vespera's inner Roche-limit boundary like a midnight highway whiteout frozen in…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 3,
+                  "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+                  "chapNum": 2,
+                  "chapTitle": "Moon 2, Star City Orbital Ward & Reentry Plasma"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "eraNum": 4,
+          "title": "Book 3: Flagship USCSS Ad Astra — 65,000 Voices Over Caelum-IV",
+          "url": "https://books.raggiesoft.com/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv",
+          "wordCount": 1299,
+          "illustrationCount": 0,
+          "dateSpan": "2016-05-21",
+          "locations": [
+            "Subterranean Quarry Hangar (Industrial Park Road) & Flagship USCSS Ad Astra (ERR-2016)"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve",
+              "url": "https://books.raggiesoft.com/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve",
+                  "url": "https://books.raggiesoft.com/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve",
+                  "date": "2016-05-21",
+                  "location": "Subterranean Quarry Hangar (Industrial Park Road) & Flagship USCSS Ad Astra (ERR-2016)",
+                  "excerpt": "Two hundred feet beneath the brick-and-steel warehouse of The Fortress on Industrial Park Road, the hollowed karst dolomite cavern had grown into a subterranean starport big enough to swallow an entire college…",
+                  "readingMinutes": 6,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Book 3: Flagship USCSS Ad Astra — 65,000 Voices Over Caelum-IV",
+                  "chapNum": 1,
+                  "chapTitle": "Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve"
                 }
               ]
             }
@@ -11917,12 +12157,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
-        "readingHours": 21.4,
-        "storyPages": 1165,
+        "readingHours": 22.2,
+        "storyPages": 1213,
         "eraCount": 19,
-        "chapterCount": 92,
-        "partCount": 155,
-        "illustrationCount": 72
+        "chapterCount": 100,
+        "partCount": 167,
+        "illustrationCount": 84
       },
       "dateSpan": "1987–2057",
       "debutDate": "1987-07-13",
@@ -12914,7 +13154,7 @@
           "eraNum": 8,
           "title": "Separate Coast, Separate Lives",
           "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives",
-          "wordCount": 61340,
+          "wordCount": 61717,
           "illustrationCount": 6,
           "dateSpan": "2003-08-25 to 2004-01-05",
           "locations": [
@@ -13082,7 +13322,7 @@
                   "date": "2003-10-25",
                   "location": "Virginia Dominion University & Admiral Square, Norfolk, Virginia",
                   "excerpt": "After lunch, the open house attendees split into even smaller groups for the residential life tour. Megan and Alex joined a group led by a cheerful RA, heading into one of the older, traditional dormitory…",
-                  "readingMinutes": 15,
+                  "readingMinutes": 17,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 8,
@@ -13647,7 +13887,7 @@
           "eraNum": 10,
           "title": "Young Adults, New Worlds",
           "url": "https://books.raggiesoft.com/alex-chloe/young-adults-new-worlds",
-          "wordCount": 20964,
+          "wordCount": 21110,
           "illustrationCount": 3,
           "dateSpan": "2005-10-28 to 2006-08-20",
           "locations": [
@@ -13694,7 +13934,7 @@
                   "date": "2006-03-15",
                   "location": "CCHR Campus & Tidewater Convention Center, Virginia",
                   "excerpt": "The CCHR Virginia Beach campus in the spring of 2006 was Alex and Chloé's kingdom. Alex, now twenty, was a master of his \"Quantum Glide\" power chair, navigating the busy hallways of the Advanced Technology…",
-                  "readingMinutes": 12,
+                  "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2006_cchr_commencement_caps_and_gowns.jpg",
                   "imageAlt": "Outside a sunlit convention plaza in spring 2006, Alex Miller and Chloé Mason wear matching navy commencement caps and gowns holding ribbon-tied diplomas—Alex seated proudly in his matte-black motorized power wheelchair—while older cousin Megan Carter applauds in a tailored navy blazer.",
                   "eraNum": 10,
@@ -46260,13 +46500,13 @@
       "tocUrl": "https://books.raggiesoft.com/stardust-engine/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-1-the-noise-floor-september-1978/high-fidelity-safe-harbor-the-circuit",
       "stats": {
-        "scaleLabel": "Compact Novel",
-        "readingHours": 4.3,
-        "storyPages": 237,
+        "scaleLabel": "Full-Length Novel",
+        "readingHours": 5,
+        "storyPages": 270,
         "eraCount": 7,
-        "chapterCount": 16,
-        "partCount": 25,
-        "illustrationCount": 25
+        "chapterCount": 17,
+        "partCount": 29,
+        "illustrationCount": 27
       },
       "dateSpan": "1978–2019",
       "debutDate": "1978-09-05",
@@ -46274,11 +46514,11 @@
         "Blacksburg High School & The O'Connell Home, Blacksburg, VA",
         "Draper Road, South Main Street & Progress Street NE, Blacksburg, VA",
         "Progress Street NE & Kincaid Hall (CPI), Blacksburg, VA",
+        "Majestic Lot Soundstage 4, Burbank, CA",
         "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
+        "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
         "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
-        "Rented Gated Mansion (Beverly Hills, CA) & Los Angeles Warehouse Studio",
-        "Century City & Criminal Courts Building (Los Angeles, CA) / Progress Street NE (Blacksburg, VA)",
-        "Engine Room Warehouse Studio, Blacksburg, VA"
+        "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA"
       ],
       "relatedBands": [
         {
@@ -46298,13 +46538,14 @@
           "eraNum": 1,
           "title": "Book 1: Analog Heart & Teenager in the Valley (1978–1989)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989",
-          "wordCount": 6489,
+          "wordCount": 8839,
           "illustrationCount": 0,
-          "dateSpan": "1978-09-05 to 1986-11-14",
+          "dateSpan": "1978-09-05 to 1989-07-18",
           "locations": [
             "Blacksburg High School & The O'Connell Home, Blacksburg, VA",
             "Draper Road, South Main Street & Progress Street NE, Blacksburg, VA",
-            "Progress Street NE & Kincaid Hall (CPI), Blacksburg, VA"
+            "Progress Street NE & Kincaid Hall (CPI), Blacksburg, VA",
+            "Majestic Lot Soundstage 4, Burbank, CA"
           ],
           "chapters": [
             {
@@ -46375,6 +46616,29 @@
                   "chapTitle": "Chapter 3: 'Ignition,' The $1.00 Cross-License & The Apex Years (1986–1989)"
                 }
               ]
+            },
+            {
+              "chapNum": 4,
+              "title": "Neon Hearts, The Glasses Concession & The Soundstage Doorway (1989)",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway-1989",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Neon Hearts, The Glasses Concession & The Soundstage Doorway",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway",
+                  "date": "1989-07-18",
+                  "location": "Majestic Lot Soundstage 4, Burbank, CA",
+                  "excerpt": "Cold garden-hose water dripped off the galvanized sprinkler pipe bolted twenty feet above Soundstage 4, splattering onto painted black plywood that had been shellacked to look like a midnight city sidewalk. Ryan…",
+                  "readingMinutes": 10,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Analog Heart & Teenager in the Valley (1978–1989)",
+                  "chapNum": 4,
+                  "chapTitle": "Neon Hearts, The Glasses Concession & The Soundstage Doorway (1989)"
+                }
+              ]
             }
           ]
         },
@@ -46382,28 +46646,45 @@
           "eraNum": 2,
           "title": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-          "wordCount": 7980,
-          "illustrationCount": 3,
-          "dateSpan": "1989-10-14 to 1990-12-10",
+          "wordCount": 12649,
+          "illustrationCount": 5,
+          "dateSpan": "1989-10-14 to 1991-03-02",
           "locations": [
             "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
-            "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA"
+            "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
+            "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
+            "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA"
           ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
               "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989",
-              "partCount": 1,
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
+                  "title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
                   "date": "1989-10-14",
                   "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
                   "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old…",
                   "readingMinutes": 17,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk",
+                  "date": "1989-10-14",
+                  "location": "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
+                  "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the…",
+                  "readingMinutes": 11,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 2,
@@ -46417,18 +46698,33 @@
               "chapNum": 2,
               "title": "Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990)",
               "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990",
-              "partCount": 1,
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Mile Marker 98 & Protocol T-10 (1990)",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/mile-marker-98-protocol-t-10-1990",
+                  "title": "Part 1: Mile Marker 98 & Protocol T-10 (1990)",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-1-mile-marker-98-protocol-t-10-1990",
                   "date": "1990-12-10",
                   "location": "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
                   "excerpt": "Fourteen months after that night backstage at The Midwest Horizon Arena in Chicago—having kept his vow to Cassidy through every remaining tour stop of 1989 and 1990 by flatly refusing to put \"If You Walked Away\"…",
-                  "readingMinutes": 16,
+                  "readingMinutes": 15,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p001/dec-14-90-cassidy-overnight-anchor.jpg",
                   "imageAlt": "December 14, 1990 (DEC 14 '90) at Star City General Hospital in Roanoke: on the first night Ryan is cleared for an overnight visitor, twenty-three-year-old Cassidy O'Connell (right, in her Burnt Orange CPI sweatshirt beside the brown vinyl overnight sleeper-recliner and folded patchwork quilt from home) leans in to kiss and hold her twenty-six-year-old brother Ryan O'Connell (left) as snow falls outside the night window.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990)"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Brother's Keeper: Up Through the Kitchen Stairs, The Upright Piano & The Wall Bed",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-2-brother-s-keeper-up-through-the-kitchen-stairs-the-upright-piano-the-wall-bed",
+                  "date": "1991-03-02",
+                  "location": "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA",
+                  "excerpt": "\"Watch the upper manual against the doorjamb, Ev—two inches left,\" Tyler grunted from four steps down inside the narrow stairwell, his knuckles white around the anodized aluminum end-cheeks of Cassidy's heavy…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/kitchen-stairs-studio-move-1991.jpg",
+                  "imageAlt": "Inside Aunt Martha Wright's sunlit honey-oak kitchen on Progress Street NE in March 1991: identical twin cousins Evan and Tyler Wright carry Cassidy's heavy eight-voice analog synthesizer up out of the thirty-six-inch stone-walled wooden basement staircase doorway across the linoleum kitchen floor while Ryan O'Connell watches from his brushed-titanium manual wheelchair beside the oak table.",
                   "eraNum": 2,
                   "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
                   "chapNum": 2,
@@ -46500,13 +46796,14 @@
         },
         {
           "eraNum": 4,
-          "title": "Book 4: Ad Astra, Hard Reset & The Stadium Years (1995–2004)",
-          "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004",
-          "wordCount": 7822,
+          "title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
+          "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004",
+          "wordCount": 9941,
           "illustrationCount": 1,
           "dateSpan": "1995-11-14 to 2004-06-14",
           "locations": [
             "Engine Room Warehouse Studio, Blacksburg, VA",
+            "Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA",
             "Progress Street NE & The Fortress (Industrial Park Road), Blacksburg, VA",
             "Progress Street NE, Blacksburg, VA"
           ],
@@ -46514,13 +46811,13 @@
             {
               "chapNum": 1,
               "title": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995–1997)",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997",
-              "partCount": 1,
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997",
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Main Engine Cutoff & The Magnum Opus",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/main-engine-cutoff-the-magnum-opus",
+                  "title": "Part 1: Main Engine Cutoff & The Magnum Opus",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-1-main-engine-cutoff-the-magnum-opus",
                   "date": "1995-11-14",
                   "location": "Engine Room Warehouse Studio, Blacksburg, VA",
                   "excerpt": "The kerosene space heater in the corner of the rented Blacksburg warehouse clicked and rattled against the November chill, barely keeping the concrete floor above fifty degrees, yet Ryan O'Connell had sweat…",
@@ -46528,7 +46825,22 @@
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 4,
-                  "eraTitle": "Book 4: Ad Astra, Hard Reset & The Stadium Years (1995–2004)",
+                  "eraTitle": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995–1997)"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium",
+                  "date": "1996-05-18",
+                  "location": "Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA",
+                  "excerpt": "\"Read line fourteen on the Richmond wire confirmation one more time, Hols,\" Evan said, leaning both elbows against the tailgate of the family station wagon parked on the gravel shoulder of Industrial Park Road…",
+                  "readingMinutes": 9,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
                   "chapNum": 1,
                   "chapTitle": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995–1997)"
                 }
@@ -46537,13 +46849,13 @@
             {
               "chapNum": 2,
               "title": "Chapter 2: Job Shadowing the Manager — A Day in the Life of Holly O'Connell (October 15, 1999)",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Job Shadowing the Manager — A Day in the Life of Holly O'Connell",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell",
                   "date": "1999-10-15",
                   "location": "Progress Street NE & The Fortress (Industrial Park Road), Blacksburg, VA",
                   "excerpt": "There was an ironclad rule inside Aunt Martha Wright's farmhouse on Progress Street NE—and across every branch of Engine Room Records, LLC—that had stood unbroken since the day Ryan O'Connell was discharged from…",
@@ -46551,7 +46863,7 @@
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e004/c002/p001/holly-band-manager-job-shadow.jpg",
                   "imageAlt": "Photorealistic widescreen view inside Holly O'Connell's sunlit glass-walled corner office at The Fortress on Industrial Park Road in Blacksburg, Virginia in October 1999. Holly O'Connell (in her early thirties, wearing a tailored charcoal blazer over a maroon CPI shirt and glasses) sits at her oak desk surrounded by legal binders, tour-advancing blueprints, and a speakerphone, while Ryan O'Connell (in his manual wheelchair with rear push-handles), Cassidy O'Connell (resting her hand on Ryan's push-handle), and twin cousins Evan and Tyler Wright lean in with coffee mugs and notepads as they job-shadow her for the day.",
                   "eraNum": 4,
-                  "eraTitle": "Book 4: Ad Astra, Hard Reset & The Stadium Years (1995–2004)",
+                  "eraTitle": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
                   "chapNum": 2,
                   "chapTitle": "Chapter 2: Job Shadowing the Manager — A Day in the Life of Holly O'Connell (October 15, 1999)"
                 }
@@ -46560,13 +46872,13 @@
             {
               "chapNum": 3,
               "title": "Chapter 3: Writing Before the Distance on Progress Street (2004)",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Two Blocks from Commonwealth Mall",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004/two-blocks-from-commonwealth-mall",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004/two-blocks-from-commonwealth-mall",
                   "date": "2004-06-14",
                   "location": "Progress Street NE, Blacksburg, VA",
                   "excerpt": "Summer rain drummed steadily against the porch roof on Progress Street NE, washing the yellow oak pollen down the gutter toward Commonwealth Mall two blocks away. At the kitchen table, Ryan O'Connell sat in his…",
@@ -46574,7 +46886,7 @@
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 4,
-                  "eraTitle": "Book 4: Ad Astra, Hard Reset & The Stadium Years (1995–2004)",
+                  "eraTitle": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
                   "chapNum": 3,
                   "chapTitle": "Chapter 3: Writing Before the Distance on Progress Street (2004)"
                 }
@@ -48800,12 +49112,24 @@
       ],
       "spoilerEvents": [
         {
+          "id": "book-ad-astra-e0",
+          "date": "1987-04-18",
+          "year": "1987",
+          "kind": "Later Storyline Era",
+          "title": "Escape Velocity: Ad Astra — Origins: The Progress Street Barn Prototypes (1987–1988)",
+          "summary": "2 chapters set across Aunt Martha Wright's Timber Barn, Progress Street NE, Blacksburg, VA, Progress Street NE Timber Barn & Low Earth Orbit (340.0 KM)",
+          "internalHref": "/books/ad-astra",
+          "externalUrl": "https://books.raggiesoft.com/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-stardust-engine-e2",
           "date": "1989-10-14",
           "year": "1989",
           "kind": "Later Storyline Era",
           "title": "The Stardust Engine — Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
-          "summary": "2 chapters set across The Midwest Horizon Arena (Midwest Horizon), Chicago, IL, Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
+          "summary": "2 chapters set across The Midwest Horizon Arena (Midwest Horizon), Chicago, IL, The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA, Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
           "internalHref": "/books/stardust-engine",
           "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
           "externalLabel": "Open Era in Book Reader",
@@ -49015,7 +49339,7 @@
           "year": "1996",
           "kind": "Series Debut Era",
           "title": "Escape Velocity: Ad Astra — Prologue: Escape Velocity (Movements I–III — Earth to the Stars)",
-          "summary": "The fluorescent ballast above the mixing desk in Studio A hummed at sixty cycles per second—a cold, relentless B-natural flat that had been drilling into the back of Cassidy O'Connell's skull for four years. The…",
+          "summary": "White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE. Twenty-three-year-old Ryan O'Connell…",
           "internalHref": "/books/ad-astra",
           "externalUrl": "https://books.raggiesoft.com/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars",
           "externalLabel": "Read Opening Era",
@@ -49148,10 +49472,10 @@
           "date": "1995-11-14",
           "year": "1995",
           "kind": "Later Storyline Era",
-          "title": "The Stardust Engine — Book 4: Ad Astra, Hard Reset & The Stadium Years (1995–2004)",
-          "summary": "3 chapters set across Engine Room Warehouse Studio, Blacksburg, VA, Progress Street NE & The Fortress (Industrial Park Road), Blacksburg, VA, Progress Street NE, Blacksburg, VA",
+          "title": "The Stardust Engine — Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
+          "summary": "3 chapters set across Engine Room Warehouse Studio, Blacksburg, VA, Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA, Progress Street NE & The Fortress (Industrial Park Road), Blacksburg, VA",
           "internalHref": "/books/stardust-engine",
-          "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004",
+          "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -50840,6 +51164,18 @@
           "isSpoiler": true
         },
         {
+          "id": "book-ad-astra-e4",
+          "date": "2016-05-21",
+          "year": "2016",
+          "kind": "Later Storyline Era",
+          "title": "Escape Velocity: Ad Astra — Book 3: Flagship USCSS Ad Astra — 65,000 Voices Over Caelum-IV",
+          "summary": "1 chapters set across Subterranean Quarry Hangar (Industrial Park Road) & Flagship USCSS Ad Astra (ERR-2016)",
+          "internalHref": "/books/ad-astra",
+          "externalUrl": "https://books.raggiesoft.com/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-stardust-engine-e6",
           "date": "2016-05-21",
           "year": "2016",
@@ -51605,8 +51941,8 @@
         "href": "/books/ad-astra",
         "externalUrl": "https://books.raggiesoft.com/ad-astra",
         "externalLabel": "Open in Book Reader",
-        "summary": "The fluorescent ballast above the mixing desk in Studio A hummed at sixty cycles per second—a cold, relentless B-natural flat that had been drilling into the back of Cassidy O'Connell's skull for four years. The…",
-        "subtitle": "Novella • 2 Eras"
+        "summary": "White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE. Twenty-three-year-old Ryan O'Connell…",
+        "subtitle": "Novella • 5 Eras"
       },
       {
         "id": "book:aethel",
@@ -52014,7 +52350,7 @@
         "externalUrl": "https://books.raggiesoft.com/stardust-engine",
         "externalLabel": "Open in Book Reader",
         "summary": "The world did not sound like people said it did. To Ryan O’Connell, the world was not made of words or conversations. It was made of frequencies. Standing at the edge of the bus loop, clutching the strap of a…",
-        "subtitle": "Compact Novel • 7 Eras"
+        "subtitle": "Full-Length Novel • 7 Eras"
       },
       {
         "id": "book:water-planet",
