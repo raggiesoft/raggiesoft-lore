@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "stats": {
     "totalEntries": 124,
     "characterCount": 32,
@@ -3448,8 +3448,8 @@
           "eraTitle": "The End of Hell",
           "items": [
             {
-              "title": "Part 3: The Software Payload & Welcome Home",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home",
+              "title": "Part 5: The Software Payload & The Physical Evidence",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence",
               "date": "2006-11-16",
               "location": ""
             }
@@ -3471,7 +3471,7 @@
       "debutDate": "1990-12-01",
       "debutLocation": "Virginia Dominion University (VDU), Norfolk, VA",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b001/stone_age_sports_1990.jpg",
-      "appearanceCount": 224,
+      "appearanceCount": 222,
       "bandSlugs": [],
       "placeSlugs": [
         "coastal-virginia-transit-cvta",
@@ -4282,26 +4282,14 @@
               "location": "Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia"
             },
             {
-              "title": "Part 2: The Tactical Hotel Night & The Christmas Flight That Never Happened",
-              "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
+              "title": "Part 2: The Tactical Hotel Night & The Christmas Flight Ultimatum",
+              "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-ultimatum",
               "date": "2004-11-25",
               "location": "Portsmouth & Hampton Roads, Virginia"
             },
             {
-              "title": "Part 3: The Canceled Flight & The Sixteen-Word Lifeline",
-              "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline",
-              "date": "2004-12-20",
-              "location": "Portsmouth, Virginia"
-            },
-            {
-              "title": "Part 1: The Middletown Motel & The Five-Foot-Seven Tripwire",
-              "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/part-1-the-middletown-motel-the-five-foot-seven-tripwire",
-              "date": "2005-12-22",
-              "location": "West Main Road, Middletown, & Newport, Rhode Island"
-            },
-            {
-              "title": "Part 2: The Cleared Screen & Route 60 North",
-              "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/part-2-the-cleared-screen-route-60-north",
+              "title": "The Middletown Motel & Route 60 North",
+              "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/the-middletown-motel-route-60-north",
               "date": "2005-12-22",
               "location": "Middletown, Newport, & Providence, Rhode Island"
             }
@@ -4348,22 +4336,16 @@
               "location": ""
             },
             {
-              "title": "Part 3: The Ascent, The Air Mattress Barricade, & The Locked Bathroom",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom",
+              "title": "Part 3: The Ascent & Stille Nacht",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht",
               "date": "2006-11-14",
-              "location": "Kent, Washington"
-            },
-            {
-              "title": "Part 4: Afraid of Her Anger & Stille Nacht",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-4-afraid-of-her-anger-stille-nacht",
-              "date": "2006-11-14",
-              "location": "Kent, Washington"
+              "location": ""
             },
             {
               "title": "Part 1: The Kent Station Transfer",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
               "date": "2006-11-15",
-              "location": "Kent, Washington"
+              "location": ""
             },
             {
               "title": "Part 3: Off to Pierce County & Quantum Reunion",
@@ -4390,26 +4372,26 @@
               "location": ""
             },
             {
-              "title": "Part 1: The Broil's Run & The Corporate Perimeter",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-1-the-broil-s-run-the-corporate-perimeter",
+              "title": "Part 3: The Broil's Run & The Corporate Perimeter",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-3-the-broil-s-run-the-corporate-perimeter",
               "date": "2006-11-16",
               "location": ""
             },
             {
-              "title": "Part 2: The Clarity Upgrade",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade",
+              "title": "Part 4: The Clarity Upgrade",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade",
               "date": "2006-11-16",
               "location": ""
             },
             {
-              "title": "Part 3: The Software Payload & Welcome Home",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home",
+              "title": "Part 5: The Software Payload & The Physical Evidence",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence",
               "date": "2006-11-16",
               "location": ""
             },
             {
-              "title": "Part 4: The Pack Secures the Perimeter",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-4-the-pack-secures-the-perimeter",
+              "title": "Part 6: The Pack Secures the Perimeter",
+              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-6-the-pack-secures-the-perimeter",
               "date": "2006-11-16",
               "location": ""
             },
@@ -4753,6 +4735,12 @@
               "title": "The Twenty-Third Milestone & The Evasive Route",
               "url": "https://books.raggiesoft.com/rachel/the-director-s-perimeter/the-moosewood-anomaly/the-twenty-third-milestone-the-evasive-route",
               "date": "2009-05-25",
+              "location": ""
+            },
+            {
+              "title": "The Route 36 Commute & The Corporate Guillotine",
+              "url": "https://books.raggiesoft.com/rachel/the-director-s-perimeter/the-tactical-acquisition/the-route-36-commute-the-corporate-guillotine",
+              "date": "2009-05-26",
               "location": ""
             },
             {
@@ -5105,7 +5093,7 @@
       "debutDate": "1987-06-13",
       "debutLocation": "Unknown",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/luna-leo.jpg",
-      "appearanceCount": 157,
+      "appearanceCount": 156,
       "bandSlugs": [
         "the-paper-wall"
       ],
@@ -5364,8 +5352,8 @@
               "location": "Stella's House, Virginia Beach, VA"
             },
             {
-              "title": "Principal Bernard's Final Class, The Four-Ticket Map, & The NPU Envelope",
-              "url": "https://books.raggiesoft.com/luna-leo/senior-year-and-the-new-beginning/the-four-ticket-map/principal-bernard-s-final-class-the-four-ticket-map-the-npu-envelope",
+              "title": "Principal Bernard's Final Class & The Four-Ticket Map",
+              "url": "https://books.raggiesoft.com/luna-leo/senior-year-and-the-new-beginning/the-four-ticket-map/principal-bernard-s-final-class-the-four-ticket-map",
               "date": "2003-06-14",
               "location": "Stella's House, Virginia Beach, VA"
             }
@@ -5568,20 +5556,14 @@
           "eraTitle": "Emerald Endings",
           "items": [
             {
-              "title": "Part 1: The Shattering at King Street Station",
-              "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-1-the-shattering-at-king-street-station",
+              "title": "Part 1: The Shattering & A Sanctuary in the Storm",
+              "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-1-the-shattering-a-sanctuary-in-the-storm",
               "date": "2003-08-21",
               "location": "King Street Station, Seattle, WA"
             },
             {
-              "title": "Part 2: The Great Northern Tunnel & A Paper Shield",
-              "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-2-the-great-northern-tunnel-a-paper-shield",
-              "date": "2003-08-21",
-              "location": "ARTS Empire Builder, Puget Sound, WA"
-            },
-            {
-              "title": "Part 3: The Long Night Begins & A Sanity of a Sponge Bath",
-              "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-3-the-long-night-begins-a-sanity-of-a-sponge-bath",
+              "title": "Part 2: The Long Night Begins & A Sanity of a Sponge Bath",
+              "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-2-the-long-night-begins-a-sanity-of-a-sponge-bath",
               "date": "2003-08-21",
               "location": "ARTS Train"
             },
@@ -5622,20 +5604,20 @@
               "location": "Portsmouth, VA"
             },
             {
-              "title": "Part 4: Saturday Under Siege, Olivia's Call, & MagnaByte Conflict",
-              "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-saturday-under-siege-olivia-s-call-magnabyte-conflict",
+              "title": "Part 1: The Hijacked Plan & MagnaByte Conflict",
+              "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict",
+              "date": "2003-10-10",
+              "location": "Stella's House, Virginia Beach, VA"
+            },
+            {
+              "title": "Part 2: Printer Rage, Guardianship Questions, and the Flute Signal",
+              "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal",
               "date": "2003-10-11",
               "location": "Stella's House, Virginia Beach, VA"
             },
             {
-              "title": "Part 5: Printer Rage, Guardianship Questions, and the Flute Signal",
-              "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal",
-              "date": "2003-10-11",
-              "location": "Stella's House, Virginia Beach, VA"
-            },
-            {
-              "title": "Part 6: A Forceful Kiss, Locked Doors, & Tuesday Morning Departure",
-              "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-6-a-forceful-kiss-locked-doors-tuesday-morning-departure",
+              "title": "Part 3: A Forceful Kiss, Locked Doors, & Tuesday Morning Departure",
+              "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-a-forceful-kiss-locked-doors-tuesday-morning-departure",
               "date": "2003-10-11",
               "location": "Stella's House, Virginia Beach, VA"
             },
@@ -27441,18 +27423,18 @@
       "debutIntro": "The salty tang of the Rhode Island air on Ludlow Road was a familiar comfort to Stella, but this particular Saturday morning in June 1987 shimmered with a unique blend of excitement. Today was her ninth…",
       "debutSettingNote": "Opens in Early Years (1987-06-13) in Ludlow Road, Middletown, RI",
       "shortDescription": "The salty tang of the Rhode Island air on Ludlow Road was a familiar comfort to Stella, but this particular Saturday morning in June 1987 shimmered…",
-      "fullSeriesSynopsis": "Raised from Middletown, Rhode Island to Virginia Beach, fraternal twins Luna and Leo Porter navigate cerebral palsy, autism, and synthesized AAC voice under the fierce court-appointed guardianship of their older sister Stella. Joined in senior year at Northwood High by six-foot-four ally Olivia Walker, the Fortress Four embark on a two-month Great North American Rail Excursion, confront manipulative predator Clarissa Pritchard across six interactive Story Crossroads turning points, and build a lifelong coastal stronghold together in Iron Point, Rhode Island.",
+      "fullSeriesSynopsis": "Raised from Middletown, Rhode Island to Virginia Beach, fraternal twins Luna and Leo Porter navigate cerebral palsy, autism, and synthesized AAC voice under the fierce court-appointed guardianship of their older sister Stella. Joined in senior year at Northwood High by six-foot-four ally Olivia Walker, the Fortress Four embark on a two-month Great North American Rail Excursion, confront manipulative predator Clarissa Pritchard through a harrowing cross-country ordeal, and build a lifelong coastal stronghold together in Iron Point, Rhode Island.",
       "bookReaderUrl": "https://books.raggiesoft.com/luna-leo",
       "tocUrl": "https://books.raggiesoft.com/luna-leo/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/luna-leo/early-years/birthday-morning-and-the-grandparents-arrival/birthday-morning-and-the-grandparents-arrival-birthday-cake-and-sweet-memories-on-ludlow-road",
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
-        "readingHours": 27.6,
-        "storyPages": 1507,
+        "readingHours": 22.3,
+        "storyPages": 1218,
         "eraCount": 18,
-        "chapterCount": 134,
-        "partCount": 243,
-        "illustrationCount": 30
+        "chapterCount": 91,
+        "partCount": 176,
+        "illustrationCount": 27
       },
       "dateSpan": "1987–2024",
       "debutDate": "1987-06-13",
@@ -28406,7 +28388,7 @@
           "eraNum": 7,
           "title": "Senior Year and The New Beginning",
           "url": "https://books.raggiesoft.com/luna-leo/senior-year-and-the-new-beginning",
-          "wordCount": 26761,
+          "wordCount": 26606,
           "illustrationCount": 4,
           "dateSpan": "2002-09-15 to 2003-06-14",
           "locations": [
@@ -28659,12 +28641,12 @@
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Principal Bernard's Final Class, The Four-Ticket Map, & The NPU Envelope",
-                  "url": "https://books.raggiesoft.com/luna-leo/senior-year-and-the-new-beginning/the-four-ticket-map/principal-bernard-s-final-class-the-four-ticket-map-the-npu-envelope",
+                  "title": "Principal Bernard's Final Class & The Four-Ticket Map",
+                  "url": "https://books.raggiesoft.com/luna-leo/senior-year-and-the-new-beginning/the-four-ticket-map/principal-bernard-s-final-class-the-four-ticket-map",
                   "date": "2003-06-14",
                   "location": "Stella's House, Virginia Beach, VA",
                   "excerpt": "Purple mortarboard tassels brushed across the polished oak edge of Stella's dining room table as Grandpa Arthur set down a chilled pitcher of sparkling apple cider beside four gold-embossed Northwood High School…",
-                  "readingMinutes": 4,
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 7,
@@ -29347,12 +29329,11 @@
           "eraNum": 11,
           "title": "Emerald Endings",
           "url": "https://books.raggiesoft.com/luna-leo/emerald-endings",
-          "wordCount": 7067,
+          "wordCount": 7028,
           "illustrationCount": 1,
           "dateSpan": "2003-08-21 to 2003-08-22",
           "locations": [
             "King Street Station, Seattle, WA",
-            "ARTS Empire Builder, Puget Sound, WA",
             "ARTS Train",
             "Newport News, VA"
           ],
@@ -29361,16 +29342,16 @@
               "chapNum": 98,
               "title": "King Street Station",
               "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station",
-              "partCount": 3,
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Shattering at King Street Station",
-                  "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-1-the-shattering-at-king-street-station",
+                  "title": "Part 1: The Shattering & A Sanctuary in the Storm",
+                  "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-1-the-shattering-a-sanctuary-in-the-storm",
                   "date": "2003-08-21",
                   "location": "King Street Station, Seattle, WA",
                   "excerpt": "The clock tower of Seattle's King Street Station stood as a stoic, indifferent sentinel, counting down the final minutes of their last summer together. Inside the station's grand, echoing waiting hall, the…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 16,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e011-c098-p001-king-street-station-farewell-2003.jpg",
                   "imageAlt": "Beneath the amber globe chandeliers and ornate plaster arches of Seattle's King Street Station waiting hall on August 21, 2003, six-foot-four Olivia Walker bends far forward from her long frame beside her canvas backpack to wrap Leo Porter in a heartbreaking farewell embrace as twin sister Luna and older sister Stella stand close behind his wheelchair.",
                   "eraNum": 11,
@@ -29380,23 +29361,8 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Great Northern Tunnel & A Paper Shield",
-                  "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-2-the-great-northern-tunnel-a-paper-shield",
-                  "date": "2003-08-21",
-                  "location": "ARTS Empire Builder, Puget Sound, WA",
-                  "excerpt": "The ARTS Empire Builder pulled out of King Street Station, gathering speed as it began its long journey north towards Everett then east towards Chicago. Inside the small, private family sleeping quarters, the…",
-                  "readingMinutes": 10,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 11,
-                  "eraTitle": "Emerald Endings",
-                  "chapNum": 98,
-                  "chapTitle": "King Street Station"
-                },
-                {
-                  "partNum": 3,
-                  "title": "Part 3: The Long Night Begins & A Sanity of a Sponge Bath",
-                  "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-3-the-long-night-begins-a-sanity-of-a-sponge-bath",
+                  "title": "Part 2: The Long Night Begins & A Sanity of a Sponge Bath",
+                  "url": "https://books.raggiesoft.com/luna-leo/emerald-endings/king-street-station/part-2-the-long-night-begins-a-sanity-of-a-sponge-bath",
                   "date": "2003-08-21",
                   "location": "ARTS Train",
                   "excerpt": "The quiet, efficient work of the sleeping car attendant had transformed their small room into a dark, cozy sanctuary, but it could not silence the grief within it. The simple sandwiches and cartons of milk he…",
@@ -29439,15 +29405,15 @@
           "eraNum": 12,
           "title": "The Clarissa Nightmare",
           "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare",
-          "wordCount": 44740,
+          "wordCount": 44342,
           "illustrationCount": 3,
           "dateSpan": "2003-08-25 to 2003-11-27",
           "locations": [
             "Norfolk, VA",
             "Portsmouth, VA",
             "Stella's House, Virginia Beach, VA",
-            "CCHR Norfolk Campus & Charlestowne Lakes South, Virginia Beach, VA",
-            "Stella's House, Charlestowne Lakes South, Virginia Beach, VA"
+            "Norfolk, VA to Bristol, TN",
+            "Nashville, TN"
           ],
           "chapters": [
             {
@@ -29530,16 +29496,16 @@
               "chapNum": 3,
               "title": "The Hijacked Plan",
               "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan",
-              "partCount": 6,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Hijacked Invite & Luna's Guardianship Fury",
-                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-invite-luna-s-guardianship-fury",
-                  "date": "2003-10-08",
+                  "title": "Part 1: The Hijacked Plan & MagnaByte Conflict",
+                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-1-the-hijacked-plan-magnabyte-conflict",
+                  "date": "2003-10-10",
                   "location": "Stella's House, Virginia Beach, VA",
-                  "excerpt": "Pacing the length of the living-room rug as mid-October rain tapped against the front storm glass, Stella stopped beside the dual MagnaByte desk with her arms folded tightly across her sweater. Since Leo had…",
-                  "readingMinutes": 4,
+                  "excerpt": "Fall 2003 arrived, and with it, the approach of the mid-October long weekend many colleges observed as Fall Break around Columbus Day. The silences from Leo were becoming longer, the phone calls shorter and more…",
+                  "readingMinutes": 15,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 12,
@@ -29549,53 +29515,8 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Stolen Front Seat, Friday Dinner, & The Pull-Out Sofa Line",
-                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-the-stolen-front-seat-friday-dinner-the-pull-out-sofa-line",
-                  "date": "2003-10-10",
-                  "location": "CCHR Norfolk Campus & Charlestowne Lakes South, Virginia Beach, VA",
-                  "excerpt": "\"Not tonight while he's still behind Darlene's door across the river, Lu,\" Stella had insisted Wednesday evening, overruling Luna's fury in a tight, exhausted voice. \"If I pull the court order over the phone…",
-                  "readingMinutes": 4,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 12,
-                  "eraTitle": "The Clarissa Nightmare",
-                  "chapNum": 3,
-                  "chapTitle": "The Hijacked Plan"
-                },
-                {
-                  "partNum": 3,
-                  "title": "Part 3: Saturday Kitchen Fury & The Second Guardianship Warning",
-                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-saturday-kitchen-fury-the-second-guardianship-warning",
-                  "date": "2003-10-11",
-                  "location": "Stella's House, Charlestowne Lakes South, Virginia Beach, VA",
-                  "excerpt": "\"Lu, please—just take your pillow back into your own room across the hall for the weekend for appearances' sake so we don't have an ugly scene tonight,\" Stella had pleaded quietly by the linen closet Friday at…",
-                  "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 12,
-                  "eraTitle": "The Clarissa Nightmare",
-                  "chapNum": 3,
-                  "chapTitle": "The Hijacked Plan"
-                },
-                {
-                  "partNum": 4,
-                  "title": "Part 4: Saturday Under Siege, Olivia's Call, & MagnaByte Conflict",
-                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-4-saturday-under-siege-olivia-s-call-magnabyte-conflict",
-                  "date": "2003-10-11",
-                  "location": "Stella's House, Virginia Beach, VA",
-                  "excerpt": "\"Lower your voice before she hears you through the drywall, Lu,\" Stella whispered back tightly across the kitchen counter, raising both palms in tense, exhausted caution. \"All of Leo's textbooks, clothes, and…",
-                  "readingMinutes": 5,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 12,
-                  "eraTitle": "The Clarissa Nightmare",
-                  "chapNum": 3,
-                  "chapTitle": "The Hijacked Plan"
-                },
-                {
-                  "partNum": 5,
-                  "title": "Part 5: Printer Rage, Guardianship Questions, and the Flute Signal",
-                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-5-printer-rage-guardianship-questions-and-the-flute-signal",
+                  "title": "Part 2: Printer Rage, Guardianship Questions, and the Flute Signal",
+                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-2-printer-rage-guardianship-questions-and-the-flute-signal",
                   "date": "2003-10-11",
                   "location": "Stella's House, Virginia Beach, VA",
                   "excerpt": "Despite the earlier interruption, Luna and Leo Porter resolutely turned back to their MagnaBytes, determined to finish their English assignment. They worked steadily for another hour. Finally, Luna stretched…",
@@ -29608,13 +29529,13 @@
                   "chapTitle": "The Hijacked Plan"
                 },
                 {
-                  "partNum": 6,
-                  "title": "Part 6: A Forceful Kiss, Locked Doors, & Tuesday Morning Departure",
-                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-6-a-forceful-kiss-locked-doors-tuesday-morning-departure",
+                  "partNum": 3,
+                  "title": "Part 3: A Forceful Kiss, Locked Doors, & Tuesday Morning Departure",
+                  "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-hijacked-plan/part-3-a-forceful-kiss-locked-doors-tuesday-morning-departure",
                   "date": "2003-10-11",
                   "location": "Stella's House, Virginia Beach, VA",
                   "excerpt": "Despite Leo's internal alarm and a subtle tensing, Clarissa's grip on his arms was unyielding. With surprising force that brooked no argument, she maneuvered him out of his wheelchair, pulling him onto the sofa…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 5,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 12,
@@ -29667,7 +29588,7 @@
                   "date": "2003-11-21",
                   "location": "Nashville, TN",
                   "excerpt": "After changing buses again in Knoxville, the journey continued west into the heart of Tennessee. The initial adrenaline of departure had completely worn off, leaving Leo hollow and exhausted. His body ached from…",
-                  "readingMinutes": 3,
+                  "readingMinutes": 2,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 12,
@@ -29696,7 +29617,7 @@
                   "url": "https://books.raggiesoft.com/luna-leo/the-clarissa-nightmare/the-trip-proposal/part-5-mile-high",
                   "date": "2003-11-22",
                   "location": "Denver, CO",
-                  "excerpt": "Before Leo could force his trembling fingers onto the keys in Colby, Clarissa had yanked open the screen door of the plaza vestibule and marched straight back up the coach steps, freezing the words in his throat…",
+                  "excerpt": "The landscape outside the wide windows of the Pathfinder coach shifted dramatically as they began the long, grinding ascent into the Rocky Mountains. The flat, endless expanse of the Midwest gave way to towering…",
                   "readingMinutes": 2,
                   "image": null,
                   "imageAlt": "",
@@ -30096,7 +30017,7 @@
           "eraNum": 13,
           "title": "Safe Harbor, Stark Reality",
           "url": "https://books.raggiesoft.com/luna-leo/safe-harbor-stark-reality",
-          "wordCount": 36377,
+          "wordCount": 37453,
           "illustrationCount": 1,
           "dateSpan": "2003-11-27 to 2004-04-16",
           "locations": [
@@ -30254,8 +30175,8 @@
                   "url": "https://books.raggiesoft.com/luna-leo/safe-harbor-stark-reality/a-new-language-of-home/part-1-a-new-language-of-home-poutine-logistics-and-a-fortress-in-french-class",
                   "date": "2003-12-06",
                   "location": "Stella's House, Virginia Beach, VA",
-                  "excerpt": "The first week of December settled into a peaceful, golden rhythm inside Stella's Virginia Beach house, with all four members of the household finally living and studying under one roof. One evening, Olivia was…",
-                  "readingMinutes": 14,
+                  "excerpt": "The first week of December settled into a peaceful rhythm, a welcome balm after the storms of November. The legal machinery was in motion, and inside Stella's Virginia Beach house, the focus was wholly on…",
+                  "readingMinutes": 15,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 13,
@@ -30270,7 +30191,7 @@
                   "date": "2003-12-13",
                   "location": "Virginia Beach, VA",
                   "excerpt": "Their quest for French language resources led them to a large bookstore in a local shopping center. The four of them made their way to the small language and reference section, a sense of shared purpose making…",
-                  "readingMinutes": 12,
+                  "readingMinutes": 15,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 13,
@@ -30368,8 +30289,8 @@
                   "url": "https://books.raggiesoft.com/luna-leo/safe-harbor-stark-reality/the-day-in-court/the-day-in-court",
                   "date": "2004-04-16",
                   "location": "Virginia Beach Circuit Court, Virginia Beach, VA",
-                  "excerpt": "The Virginia Beach Circuit Courtroom was a place of quiet mahogany paneling and measured procedure—worlds removed from the noisy college hallways outside. At the petitioner's table sat Sarah Jenkins alongside…",
-                  "readingMinutes": 2,
+                  "excerpt": "The Virginia Beach Circuit Courtroom was a place of quiet, formal procedure, a world away from the chaotic emotions of the past few months. Stella sat with Sarah Jenkins at the plaintiff's table, a thick…",
+                  "readingMinutes": 3,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 13,
@@ -30385,7 +30306,7 @@
           "eraNum": 14,
           "title": "The Trial and The Toast",
           "url": "https://books.raggiesoft.com/luna-leo/the-trial-and-the-toast",
-          "wordCount": 8791,
+          "wordCount": 8766,
           "illustrationCount": 1,
           "dateSpan": "2004-09-17",
           "locations": [
@@ -30421,7 +30342,7 @@
                   "date": "2004-09-17",
                   "location": "Virginia Beach, VA",
                   "excerpt": "While Stella and Olivia were at the Municipal Center, the house on Stella's house was a bubble of carefully managed calm. Arthur and Eleanor had arrived early, their presence a steadying force. They knew this…",
-                  "readingMinutes": 3,
+                  "readingMinutes": 2,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 14,
@@ -30505,7 +30426,7 @@
           "eraNum": 15,
           "title": "The Iron Point Transfer",
           "url": "https://books.raggiesoft.com/luna-leo/the-iron-point-transfer",
-          "wordCount": 48250,
+          "wordCount": 48329,
           "illustrationCount": 1,
           "dateSpan": "2005-10-18 to 2006-09-04",
           "locations": [
@@ -30524,8 +30445,8 @@
                   "url": "https://books.raggiesoft.com/luna-leo/the-iron-point-transfer/the-weapon/part-1-the-weapon-the-tape",
                   "date": "2005-10-18",
                   "location": "Ocean View Lane, Iron Point, RI",
-                  "excerpt": "By the autumn of 2005, Stella, Luna, Leo, and Olivia had settled into a joyful two-year rhythm of CCHR classes, French vocabulary drills, and quiet evenings inside Stella's small Virginia Beach house. Yet as…",
-                  "readingMinutes": 15,
+                  "excerpt": "By the autumn of 2005, Stella, Luna, Leo, and Olivia had settled into a steady rhythm of CCHR classes, French vocabulary drills, and deep, hard-won peace after putting the autumn of 2003 and Clarissa Pritchard…",
+                  "readingMinutes": 16,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 15,
@@ -30668,7 +30589,7 @@
                   "url": "https://books.raggiesoft.com/luna-leo/the-iron-point-transfer/the-transfer-of-power/part-1-the-transfer-of-power-the-final-crossing",
                   "date": "2006-07-14",
                   "location": "Ocean View Lane, Iron Point, RI",
-                  "excerpt": "The conference room was familiar—the same mahogany table where Sarah Jenkins had drafted Olivia's co-guardianship petition and their permanent protective safeguards. Today, the mood around the polished wood was…",
+                  "excerpt": "The conference room was familiar—the same mahogany table where they had assembled the civil case against Clarissa and formalized Olivia's co-guardianship. Today, however, the mood wasn't urgent; it was…",
                   "readingMinutes": 15,
                   "image": null,
                   "imageAlt": "",
@@ -30851,7 +30772,7 @@
                   "date": "2006-09-02",
                   "location": "Ocean View Lane, Iron Point, RI",
                   "excerpt": "The morning was perfect—bright, clear, and smelling of the sea. All five of them stood assembled on the Iron Point platform for their first cross-border expedition since moving in: Stella handling the cash and…",
-                  "readingMinutes": 14,
+                  "readingMinutes": 15,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 15,
@@ -30882,7 +30803,7 @@
           "eraNum": 16,
           "title": "Finding a New House",
           "url": "https://books.raggiesoft.com/luna-leo/finding-a-new-house",
-          "wordCount": 19311,
+          "wordCount": 19343,
           "illustrationCount": 1,
           "dateSpan": "2006-09-06 to 2006-09-20",
           "locations": [
@@ -31032,7 +30953,7 @@
           "eraNum": 17,
           "title": "The Iron Point Firewall",
           "url": "https://books.raggiesoft.com/luna-leo/the-iron-point-firewall",
-          "wordCount": 2145,
+          "wordCount": 2136,
           "illustrationCount": 4,
           "dateSpan": "2006-10-14 to 2006-10-15",
           "locations": [
@@ -39450,12 +39371,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/rachel/the-delaney-street-years/the-sabertooth-kitty/the-sensory-avalanche",
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
-        "readingHours": 35.4,
-        "storyPages": 1932,
+        "readingHours": 33.4,
+        "storyPages": 1823,
         "eraCount": 26,
-        "chapterCount": 129,
-        "partCount": 250,
-        "illustrationCount": 142
+        "chapterCount": 118,
+        "partCount": 227,
+        "illustrationCount": 138
       },
       "dateSpan": "1990–2026",
       "debutDate": "1990-12-01",
@@ -39479,7 +39400,7 @@
         },
         {
           "title": "Building 35 Perimeter Alert: Guardian Rank, The Five-Foot-Seven Hoodie Tripwire, & The Kent Extraction",
-          "subtitle": "November 2004 – December 2006 — Behind Jessica Ragsdale's Three Holiday Crossroads Protocols Across Portsmouth, Rhode Island, & Kent",
+          "subtitle": "November 2004 – December 2006 — Alternate \"What If?\" Extraction Scenarios Across Portsmouth, Rhode Island, & Kent",
           "date": "2006-11-15",
           "url": "https://backstage.raggiesoft.com/books/rachel/building-35-perimeter-alert-and-the-kent-extraction"
         },
@@ -42020,14 +41941,12 @@
           "eraNum": 14,
           "title": "Delores",
           "url": "https://books.raggiesoft.com/rachel/delores",
-          "wordCount": 8931,
+          "wordCount": 8373,
           "illustrationCount": 3,
           "dateSpan": "2004-09-02 to 2005-12-22",
           "locations": [
             "Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia",
             "Portsmouth & Hampton Roads, Virginia",
-            "Portsmouth, Virginia",
-            "West Main Road, Middletown, & Newport, Rhode Island",
             "Middletown, Newport, & Providence, Rhode Island"
           ],
           "chapters": [
@@ -42096,7 +42015,7 @@
               "chapNum": 3,
               "title": "The First Fracture",
               "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture",
-              "partCount": 3,
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
@@ -42115,27 +42034,12 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Tactical Hotel Night & The Christmas Flight That Never Happened",
-                  "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-that-never-happened",
+                  "title": "Part 2: The Tactical Hotel Night & The Christmas Flight Ultimatum",
+                  "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-2-the-tactical-hotel-night-the-christmas-flight-ultimatum",
                   "date": "2004-11-25",
                   "location": "Portsmouth & Hampton Roads, Virginia",
                   "excerpt": "Jessica didn't raise her voice or give Delores the emotional outburst she had staged the scene to provoke. Instead, she addressed the stove like a senior program manager auditing a failed safety check. \"Delores…",
                   "readingMinutes": 5,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 14,
-                  "eraTitle": "Delores",
-                  "chapNum": 3,
-                  "chapTitle": "The First Fracture"
-                },
-                {
-                  "partNum": 3,
-                  "title": "Part 3: The Canceled Flight & The Sixteen-Word Lifeline",
-                  "url": "https://books.raggiesoft.com/rachel/delores/the-first-fracture/part-3-the-canceled-flight-the-sixteen-word-lifeline",
-                  "date": "2004-12-20",
-                  "location": "Portsmouth, Virginia",
-                  "excerpt": "Worn down to raw nerves after seventy-two hours of slammed doors and terrified of detonating my entire living situation five days before December twenty-fifth, I swallowed past a lump like gravel in my throat…",
-                  "readingMinutes": 2,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 14,
@@ -42149,31 +42053,16 @@
               "chapNum": 4,
               "title": "West Main Road",
               "url": "https://books.raggiesoft.com/rachel/delores/west-main-road",
-              "partCount": 2,
+              "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Middletown Motel & The Five-Foot-Seven Tripwire",
-                  "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/part-1-the-middletown-motel-the-five-foot-seven-tripwire",
-                  "date": "2005-12-22",
-                  "location": "West Main Road, Middletown, & Newport, Rhode Island",
-                  "excerpt": "Cold Atlantic wind rattled the aluminum frame of our ground-floor window at the budget roadside motel off West Main Road in Middletown, carrying the faint hum of evening traffic heading south toward Newport…",
-                  "readingMinutes": 3,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 14,
-                  "eraTitle": "Delores",
-                  "chapNum": 4,
-                  "chapTitle": "West Main Road"
-                },
-                {
-                  "partNum": 2,
-                  "title": "Part 2: The Cleared Screen & Route 60 North",
-                  "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/part-2-the-cleared-screen-route-60-north",
+                  "title": "The Middletown Motel & Route 60 North",
+                  "url": "https://books.raggiesoft.com/rachel/delores/west-main-road/the-middletown-motel-route-60-north",
                   "date": "2005-12-22",
                   "location": "Middletown, Newport, & Providence, Rhode Island",
-                  "excerpt": "Five paces outside the frosted glass window, the shadow of Delores's coat crossed the exterior security lamp. A cold wave of learned dread clamped around my sternum, whispering that even if Jessica read the code…",
-                  "readingMinutes": 2,
+                  "excerpt": "Cold Atlantic wind rattled the aluminum frame of our ground-floor window at the budget roadside motel off West Main Road in Middletown, carrying the faint hum of evening traffic heading south toward Newport…",
+                  "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 14,
@@ -42189,12 +42078,10 @@
           "eraNum": 15,
           "title": "The End of Hell",
           "url": "https://books.raggiesoft.com/rachel/the-end-of-hell",
-          "wordCount": 61805,
+          "wordCount": 61977,
           "illustrationCount": 11,
           "dateSpan": "2006-11-08 to 2006-11-18",
-          "locations": [
-            "Kent, Washington"
-          ],
+          "locations": [],
           "chapters": [
             {
               "chapNum": 1,
@@ -42292,7 +42179,7 @@
               "chapNum": 5,
               "title": "The Pasco Lock",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock",
-              "partCount": 4,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -42326,27 +42213,12 @@
                 },
                 {
                   "partNum": 3,
-                  "title": "Part 3: The Ascent, The Air Mattress Barricade, & The Locked Bathroom",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-the-air-mattress-barricade-the-locked-bathroom",
+                  "title": "Part 3: The Ascent & Stille Nacht",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-3-the-ascent-stille-nacht",
                   "date": "2006-11-14",
-                  "location": "Kent, Washington",
+                  "location": "",
                   "excerpt": "The empty pizza boxes sat on the coffee table, and the tense, radioactive atmosphere of the living room had finally drained the last of Jessica's battery. She checked her watch, her tactical mask slipping just…",
-                  "readingMinutes": 12,
-                  "image": null,
-                  "imageAlt": "",
-                  "eraNum": 15,
-                  "eraTitle": "The End of Hell",
-                  "chapNum": 5,
-                  "chapTitle": "The Pasco Lock"
-                },
-                {
-                  "partNum": 4,
-                  "title": "Part 4: Afraid of Her Anger & Stille Nacht",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-4-afraid-of-her-anger-stille-nacht",
-                  "date": "2006-11-14",
-                  "location": "Kent, Washington",
-                  "excerpt": "Hearing that I could hear Rachel's voice tomorrow morning—and ride down to Lakewood with rolls of quarters in my pocket just to hug my baby sister—made my throat ache so badly I could barely swallow. Yet the…",
-                  "readingMinutes": 4,
+                  "readingMinutes": 13,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 15,
@@ -42367,9 +42239,9 @@
                   "title": "Part 1: The Kent Station Transfer",
                   "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-escape-route/part-1-the-kent-station-transfer",
                   "date": "2006-11-15",
-                  "location": "Kent, Washington",
-                  "excerpt": "Morning arrived with dull, gray Pacific Northwest light bleeding through the small upstairs bedroom window. Opening my eyes under the thick comforter on our Queen air mattress, the raw ammonia stench seeping…",
-                  "readingMinutes": 5,
+                  "location": "",
+                  "excerpt": "Morning arrived with the dull, gray light of the Pacific Northwest bleeding through the small bedroom window. I opened my eyes, the heavy comforter still wrapped tightly around me and my sister on the air…",
+                  "readingMinutes": 9,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
                   "imageAlt": "Delores reacts in terror to Jessica's embroidered Senior Technical Program Manager title",
                   "eraNum": 15,
@@ -42428,7 +42300,7 @@
               "chapNum": 7,
               "title": "Morning Hell",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell",
-              "partCount": 2,
+              "partCount": 6,
               "parts": [
                 {
                   "partNum": 1,
@@ -42459,19 +42331,11 @@
                   "eraTitle": "The End of Hell",
                   "chapNum": 7,
                   "chapTitle": "Morning Hell"
-                }
-              ]
-            },
-            {
-              "chapNum": 8,
-              "title": "The Clarity Command Center",
-              "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center",
-              "partCount": 4,
-              "parts": [
+                },
                 {
-                  "partNum": 1,
-                  "title": "Part 1: The Broil's Run & The Corporate Perimeter",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-1-the-broil-s-run-the-corporate-perimeter",
+                  "partNum": 3,
+                  "title": "Part 3: The Broil's Run & The Corporate Perimeter",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-3-the-broil-s-run-the-corporate-perimeter",
                   "date": "2006-11-16",
                   "location": "",
                   "excerpt": "12:15 PM rolled around and Jessica gently prodded me awake. \"Ready for lunch, sleepyhead?\" Jessica asked, a soft, encouraging smile on her face. \"Yeah, I think so,\" I mumbled, rubbing the exhaustion from my…",
@@ -42480,13 +42344,13 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 8,
-                  "chapTitle": "The Clarity Command Center"
+                  "chapNum": 7,
+                  "chapTitle": "Morning Hell"
                 },
                 {
-                  "partNum": 2,
-                  "title": "Part 2: The Clarity Upgrade",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-2-the-clarity-upgrade",
+                  "partNum": 4,
+                  "title": "Part 4: The Clarity Upgrade",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-4-the-clarity-upgrade",
                   "date": "2006-11-16",
                   "location": "",
                   "excerpt": "We unlocked the door to the Edmonds Avenue apartment, stepping out of the damp Renton chill and back into the quiet, perfectly organized sanctuary of my sister's living room. The heavy deadbolt clicked into…",
@@ -42495,13 +42359,13 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 8,
-                  "chapTitle": "The Clarity Command Center"
+                  "chapNum": 7,
+                  "chapTitle": "Morning Hell"
                 },
                 {
-                  "partNum": 3,
-                  "title": "Part 3: The Software Payload & Welcome Home",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-3-the-software-payload-welcome-home",
+                  "partNum": 5,
+                  "title": "Part 5: The Software Payload & The Physical Evidence",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-5-the-software-payload-the-physical-evidence",
                   "date": "2006-11-16",
                   "location": "",
                   "excerpt": "The pristine, ethereal desktop of Quantum OS Clarity glowed flawlessly on the 17-inch widescreen, completely connected and activated. I sat back in the chair, my hands resting on my knees, just soaking in the…",
@@ -42510,13 +42374,13 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 8,
-                  "chapTitle": "The Clarity Command Center"
+                  "chapNum": 7,
+                  "chapTitle": "Morning Hell"
                 },
                 {
-                  "partNum": 4,
-                  "title": "Part 4: The Pack Secures the Perimeter",
-                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-clarity-command-center/part-4-the-pack-secures-the-perimeter",
+                  "partNum": 6,
+                  "title": "Part 6: The Pack Secures the Perimeter",
+                  "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/morning-hell/part-6-the-pack-secures-the-perimeter",
                   "date": "2006-11-16",
                   "location": "",
                   "excerpt": "Jessica stacked the empty plates on her lap tray and wheeled out to the kitchen, leaving Rachel, Kristin, and me in the bedroom. The exhaustion was finally catching up to all of us. The adrenaline of the escape…",
@@ -42525,13 +42389,13 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 8,
-                  "chapTitle": "The Clarity Command Center"
+                  "chapNum": 7,
+                  "chapTitle": "Morning Hell"
                 }
               ]
             },
             {
-              "chapNum": 9,
+              "chapNum": 8,
               "title": "Decompression Day",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/decompression-day",
               "partCount": 3,
@@ -42548,7 +42412,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 9,
+                  "chapNum": 8,
                   "chapTitle": "Decompression Day"
                 },
                 {
@@ -42563,7 +42427,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 9,
+                  "chapNum": 8,
                   "chapTitle": "Decompression Day"
                 },
                 {
@@ -42578,13 +42442,13 @@
                   "imageAlt": "Kristin, Rachel, Michael, and Jessica relaxing barefoot in thin cotton undershirts and soft cotton jersey drawstring lounge pants in Jessica's warm Renton living room after their Franklin's Market run",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 9,
+                  "chapNum": 8,
                   "chapTitle": "Decompression Day"
                 }
               ]
             },
             {
-              "chapNum": 10,
+              "chapNum": 9,
               "title": "The Southern Route",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-southern-route",
               "partCount": 3,
@@ -42601,7 +42465,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 10,
+                  "chapNum": 9,
                   "chapTitle": "The Southern Route"
                 },
                 {
@@ -42616,7 +42480,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 10,
+                  "chapNum": 9,
                   "chapTitle": "The Southern Route"
                 },
                 {
@@ -42631,7 +42495,7 @@
                   "imageAlt": "",
                   "eraNum": 15,
                   "eraTitle": "The End of Hell",
-                  "chapNum": 10,
+                  "chapNum": 9,
                   "chapTitle": "The Southern Route"
                 }
               ]
@@ -42812,7 +42676,7 @@
           "eraNum": 17,
           "title": "A Few Small Repairs",
           "url": "https://books.raggiesoft.com/rachel/a-few-small-repairs",
-          "wordCount": 43282,
+          "wordCount": 42765,
           "illustrationCount": 5,
           "dateSpan": "2006-11-21 to 2006-12-24",
           "locations": [
@@ -43097,7 +42961,7 @@
                   "date": "2006-12-24",
                   "location": "Sound Bargain Market on Sunset Boulevard NE & Brighton Ridge Apartments, Renton, Washington",
                   "excerpt": "Fluorescent tubes buzzed softly above the high-stacked cardboard pallets of Sound Bargain Market up on Sunset Boulevard NE in the Renton Highlands, just a five-minute hop up the hill along the Route 105 corridor…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 4,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 17,
@@ -43113,7 +42977,7 @@
           "eraNum": 18,
           "title": "The Shallow End",
           "url": "https://books.raggiesoft.com/rachel/the-shallow-end",
-          "wordCount": 28342,
+          "wordCount": 26414,
           "illustrationCount": 19,
           "dateSpan": "2007-03-30 to 2009-05-08",
           "locations": [],
@@ -43131,7 +42995,7 @@
                   "date": "2007-03-30",
                   "location": "",
                   "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
-                  "readingMinutes": 9,
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/norfolk_tarmac_homecoming_hug.jpg",
                   "imageAlt": "Rachel leaning across the aircraft armrest to hold Michael as they land at Norfolk International Airport",
                   "eraNum": 18,
@@ -43245,7 +43109,7 @@
                   "date": "2007-04-06",
                   "location": "",
                   "excerpt": "Settling into their townhouse on Canadian Arch under the Open-Door Policy, Michael and Rachel reclaim their Second-Geup Brown Belts at Lynnhaven Academy.",
-                  "readingMinutes": 8,
+                  "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/adult_michael_and_rachel_lynnhaven_dojang.jpg",
                   "imageAlt": "Michael and Rachel in crisp white Lynnhaven Academy of Seondu doboks and Second-Geup Brown Belts",
                   "eraNum": 18,
@@ -43283,7 +43147,7 @@
                   "date": "2007-08-24",
                   "location": "",
                   "excerpt": "Heather Bouchard meets Michael in the CCHR cafeteria on the first day of Fall 2007 classes, launching their daily Route 25 bus commute.",
-                  "readingMinutes": 13,
+                  "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/cchr_first_day_cafeteria_hug.jpg",
                   "imageAlt": "Michael pulls Heather Bouchard into a tight, hopeful first embrace in the CCHR cafeteria",
                   "eraNum": 18,
@@ -43298,7 +43162,7 @@
                   "date": "2007-08-27",
                   "location": "",
                   "excerpt": "That Monday over lunch at CCHR, Rachel meets Heather Bouchard and extends the first invitation to visit Canadian Arch.",
-                  "readingMinutes": 10,
+                  "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b018/cchr_rachel_meets_heather_lounge.jpg",
                   "imageAlt": "Rachel meets Heather Bouchard over Monday lunch in the CCHR student lounge and extends the first invitation to Canadian Arch",
                   "eraNum": 18,
@@ -43390,7 +43254,7 @@
           "eraNum": 19,
           "title": "The Eastern Anchor",
           "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor",
-          "wordCount": 14233,
+          "wordCount": 12049,
           "illustrationCount": 6,
           "dateSpan": "2009-05-11 to 2009-05-13",
           "locations": [],
@@ -43407,10 +43271,10 @@
                   "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-1-the-passcode-the-blackwater-extraction",
                   "date": "2009-05-11",
                   "location": "",
-                  "excerpt": "Three days after the Route 25 cutoff, Ashley reaches out with their childhood passcode to reunite the Virginia Beach perimeter.",
+                  "excerpt": "Three days after the Route 25 cutoff, Ashley reaches out with an emergency passcode and the pack executes the Blackwater Extraction.",
                   "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b019/blackwater_reunion_pack_hug.jpg",
-                  "imageAlt": "Michael, Rachel, and Ashley reuniting inside the foyer three days after the Route 25 cutoff.",
+                  "imageAlt": "Three days after the Route 25 cutoff, Ashley reaches out with an emergency passcode and the pack executes the Blackwater Extraction.",
                   "eraNum": 19,
                   "eraTitle": "The Eastern Anchor",
                   "chapNum": 1,
@@ -43422,10 +43286,10 @@
                   "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-2-the-evasive-route-the-rich-court-perimeter",
                   "date": "2009-05-11",
                   "location": "",
-                  "excerpt": "Master April drives Michael and Rachel to reunite with Ashley Raybourn before all three settle into the fortified Rich Court perimeter.",
-                  "readingMinutes": 17,
+                  "excerpt": "Master April drives Michael, Rachel, and Ashley along an evasive backroad route from Blackwater to the fortified Rich Court perimeter.",
+                  "readingMinutes": 14,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b019/blackwater_reunion_pack_hug.jpg",
-                  "imageAlt": "Michael and Rachel wrapping Ashley Raybourn in a fierce, grounding three-way pack hug inside the foyer",
+                  "imageAlt": "Michael and Rachel wrapping Ashley Raybourn in a fierce, grounding three-way pack hug inside the foyer after the Blackwater Extraction",
                   "eraNum": 19,
                   "eraTitle": "The Eastern Anchor",
                   "chapNum": 1,
@@ -43437,10 +43301,10 @@
                   "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
                   "date": "2009-05-11",
                   "location": "",
-                  "excerpt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a silent midnight wave of trauma using deep-pressure grounding.",
-                  "readingMinutes": 13,
+                  "excerpt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a terrifying flashback of Kent using deep-pressure grounding.",
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b019/rich_court_trio_anchor.jpg",
-                  "imageAlt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a midnight wave of panic using deep-pressure grounding.",
+                  "imageAlt": "In the dark on Rich Court, Rachel and Ashley anchor Michael through a terrifying flashback of Kent using deep-pressure grounding.",
                   "eraNum": 19,
                   "eraTitle": "The Eastern Anchor",
                   "chapNum": 1,
@@ -43460,8 +43324,8 @@
                   "url": "https://books.raggiesoft.com/rachel/the-eastern-anchor/the-fortress/part-1-the-lifelong-partner-shedding-the-name",
                   "date": "2009-05-12",
                   "location": "",
-                  "excerpt": "Waking to The Stardust Engine on Rich Court, Michael, Rachel, and Ashley reaffirm their lifelong pack bond and prepare to merge their household.",
-                  "readingMinutes": 14,
+                  "excerpt": "Waking to The Stardust Engine on Rich Court, the reunited trio prepares to file Ashley's fault-based divorce and reclaim her name.",
+                  "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b019/rich_court_trio_anchor.jpg",
                   "imageAlt": "Rachel lying stomach-to-stomach on top of Michael as a grounding anchor while Ashley rests beside them on Rich Court",
                   "eraNum": 19,
@@ -43515,7 +43379,7 @@
           "eraNum": 20,
           "title": "The Director's Perimeter",
           "url": "https://books.raggiesoft.com/rachel/the-director-s-perimeter",
-          "wordCount": 13176,
+          "wordCount": 12639,
           "illustrationCount": 7,
           "dateSpan": "2009-05-18 to 2014-02-14",
           "locations": [
@@ -43557,7 +43421,7 @@
                   "url": "https://books.raggiesoft.com/rachel/the-director-s-perimeter/the-moosewood-anomaly/the-twenty-third-milestone-the-evasive-route",
                   "date": "2009-05-25",
                   "location": "",
-                  "excerpt": "Celebrating Rachel's twenty-third birthday in Virginia Beach, a detour off Independence Boulevard reveals the foreclosed Moosewood Drive lot.",
+                  "excerpt": "Celebrating Rachel's twenty-third birthday on Canadian Arch, the pack intercepts and outmaneuvers David Lawson's surveillance.",
                   "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b020/kemp_woods_bench_press_hug.jpg",
                   "imageAlt": "Michael, Rachel, Kristin, Ashley, and Jessica sharing the Human Bench Press pack hug in the sunshine",
@@ -43580,10 +43444,10 @@
                   "url": "https://books.raggiesoft.com/rachel/the-director-s-perimeter/the-tactical-acquisition/the-route-36-commute-the-corporate-guillotine",
                   "date": "2009-05-26",
                   "location": "",
-                  "excerpt": "Jessica rides CVTA Route 36 to Town Center and drops an all-cash purchase offer on the foreclosed Moosewood Drive lot.",
+                  "excerpt": "Michael and Kristin ride CVTA Route 36 together while Jessica's Quantum directive brings the corporate guillotine down on David Lawson.",
                   "readingMinutes": 4,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b020/june_upgrade_official_pack_3701.jpg",
-                  "imageAlt": "Jessica Ragsdale commanding her Town Center corner office as she secures the Moosewood Drive lot for the pack",
+                  "imageAlt": "Michael and Kristin ride CVTA Route 36 together while Jessica's Quantum directive brings the corporate guillotine down on David Lawson.",
                   "eraNum": 20,
                   "eraTitle": "The Director's Perimeter",
                   "chapNum": 3,
@@ -43657,7 +43521,7 @@
                   "date": "2014-02-14",
                   "location": "Redmond, WA",
                   "excerpt": "At the Zero-Proof Pavilion during the Quantum Food Truck Festival, Jessica sits beside CEO Cassandra Vance while Michael, Rachel, Kristin, and Ashley witness Cassandra protect Kelly and Ryan Madsen's sovereign workstation.",
-                  "readingMinutes": 10,
+                  "readingMinutes": 9,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b020/feb_2014_zero_proof_pavilion_cassandra_jessica_pack.jpg",
                   "imageAlt": "Cassandra Vance and Jessica Ragsdale in their manual wheelchairs at the Zero-Proof Pavilion wooden table with Jessica Taylor, Kelly and Ryan Madsen, and Michael, Rachel, Kristin, and Ashley nearby",
                   "eraNum": 20,
@@ -43673,7 +43537,7 @@
           "eraNum": 21,
           "title": "The GIH Pilot & The Heel Cord Surgery (2015–2016)",
           "url": "https://books.raggiesoft.com/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016",
-          "wordCount": 8048,
+          "wordCount": 6782,
           "illustrationCount": 10,
           "dateSpan": "2015-05-01 to 2016-02-10",
           "locations": [
@@ -43741,8 +43605,8 @@
                   "url": "https://books.raggiesoft.com/rachel/the-gih-pilot-the-heel-cord-surgery-2015-2016/from-cchr-to-vdu-the-upperclass-gih-pilot-apartment/part-4-our-shared-academic-track-information-systems-technology-haunted-by-the-past-sitting-side-by-side",
                   "date": "2015-08-26",
                   "location": "Department of Information Systems & Technology, Virginia Dominion University, Norfolk, VA",
-                  "excerpt": "Haunted by past campus scars, Michael wants Rachel at his side as much as possible—so they pursue the exact same Bachelor of Science in Information Systems & Technology at VDU and sit side-by-side in every single class.",
-                  "readingMinutes": 11,
+                  "excerpt": "Still haunted by the ghosts of Delores and Heather Bouchard, Michael wants Rachel at his side as much as possible—so they pursue the exact same Bachelor of Science in Information Systems & Technology at VDU and sit side-by-side in every single class.",
+                  "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b021_vdu_gih_achilles_2015_2016/aug_2015_vdu_ist_shared_academic_track_classroom.jpg",
                   "imageAlt": "Inside a modern computer lab and lecture classroom at Virginia Dominion University in Fall 2015, Michael and Rachel sit side-by-side at adjacent computer workstations in matching royal-blue VDU t-shirts and jeans, holding hands with their fingers laced together between their keyboards while looking warmly at each other",
                   "eraNum": 21,
@@ -43781,7 +43645,7 @@
           "eraNum": 22,
           "title": "The Mountain Conference (SAACURC 2016)",
           "url": "https://books.raggiesoft.com/rachel/the-mountain-conference-saacurc-2016",
-          "wordCount": 5953,
+          "wordCount": 5628,
           "illustrationCount": 4,
           "dateSpan": "2016-02-12 to 2016-02-14",
           "locations": [
@@ -43803,7 +43667,7 @@
                   "date": "2016-02-12",
                   "location": "The Hotel at Poly, Commonwealth Mall, & Kincaid Student Center, Commonwealth Polytechnic Institute, Blacksburg, VA",
                   "excerpt": "Arriving at CPI in Blacksburg for SAACURC 2016, Rachel struggles to push Michael's post-op wheelchair up the steep mountain hills before they settle into their school-sanctioned two-queen GIH hotel room at The Hotel at Poly—and share one bed in private.",
-                  "readingMinutes": 11,
+                  "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b021/feb_2016_saacurc_cpi_steep_hill_rachel_struggling_push.jpg",
                   "imageAlt": "Rachel leaning her body weight forward and straining against the rear push-handles as she struggles to push Michael in his manual wheelchair up a steep limestone hill on the CPI campus in Blacksburg during SAACURC 2016, surrounded by visiting students in their school colors",
                   "eraNum": 22,
@@ -44132,7 +43996,7 @@
           "eraNum": 26,
           "title": "Code Susquehanna",
           "url": "https://books.raggiesoft.com/rachel/code-susquehanna",
-          "wordCount": 8895,
+          "wordCount": 8667,
           "illustrationCount": 8,
           "dateSpan": "2024-03-13 to 2026-10-02",
           "locations": [
@@ -44171,7 +44035,7 @@
                   "date": "2024-03-13",
                   "location": "Moosewood Drive, Virginia Beach, VA",
                   "excerpt": "Back inside the single-family home on Moosewood Drive on March 13, 2024, Michael cries in Rachel's arms as she promises she is his sister and she is right here, agreeing to keep the pain of Heather's memory strictly between the two of them.",
-                  "readingMinutes": 6,
+                  "readingMinutes": 5,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b023/march_2024_crying_in_rachels_arms_secret_pact.jpg",
                   "imageAlt": "Inside the living room of their Moosewood Drive home, Michael in his royal blue Fairlawn Rec Center polo shirt cries in Rachel's arms on the sofa as she holds him tightly against her shoulder, promising she is his sister and agreeing to keep the secret strictly between the two of them",
                   "eraNum": 26,
@@ -44186,7 +44050,7 @@
                   "date": "2024-04-19",
                   "location": "Front Desk & Back Office, Fairlawn Recreation Center, Virginia Beach, VA",
                   "excerpt": "Five weeks after the March 13 shock, Heather walks into Fairlawn Rec Center on Friday, April 19, 2024 at 5:31 PM—locking eyes with Michael in a startled mutual double-take as Ms. Susan reaches for the radio.",
-                  "readingMinutes": 6,
+                  "readingMinutes": 5,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b023/april_2024_mutual_double_take_scan_station.jpg",
                   "imageAlt": "At the Fairlawn Recreation Center Scan Station, Michael seated in his royal blue polo shirt and Heather Bouchard lock eyes in a startled mutual double-take across the front counter while coworker Ms. Susan sits beside him at her register",
                   "eraNum": 26,
@@ -47923,7 +47787,7 @@
       "region": "Blacksburg, Virginia",
       "debutNote": "Central Virginia polytechnic university in Blacksburg clad in signature gray-and-buff Ironstone around Commonwealth Green.",
       "shortDescription": "Central Virginia polytechnic university in Blacksburg clad in signature gray-and-buff Ironstone around Commonwealth Green.",
-      "bodyMarkdown": "# Commonwealth Polytechnic Institute (CPI) — Master Campus Landmarks & Lore Gazetteer\n\n>\n> **Fictitious Disclaimer Reminder:** All university names, buildings, transit agencies, and corporate entities below are fictional constructs within the RaggieSoft creative universe.\n\n---\n\n## 1. Institutional Identity & Campus Terminology\n\n| :--- | :--- | :--- |\n| **Chicago Maroon & Burnt Orange** | **Foundry Maroon & Molten Orange** | Official university colors (#630031 / #cf4420). |\n| **\"Enter Sandman\" Entrance & 4th-Quarter Anthem** | ***\"Ignition (The Forger's Call)\"*** *(DSP Title: ***\"Ignition: The Forger's Call\"***, 1986)* & ***\"Saturday Night Lights: The Crucible\"*** *(2004)* | Licensed to CPI Athletics in perpetuity for $1.00 via Holly O'Connell's October 1986 **Perpetual Mutual Cross-License** (\"The Progress Street Redline\"). Pre-game features **\"The Stomp\"** (65,000 fans stomping their boots on the metal bleachers of **The Anvil** in time with Tyler's brake drum and roaring \"IGNITION!\", registering on the Copernicus Hall seismograph); 4th quarter features 65,000 fans singing the chorus of *\"Saturday Night Lights: The Crucible\"* (\"INSIDE THE CRUCIBLE!\" / \"GO FORGERS!\"). |\n\n---\n\n## 2. Central Campus Grounds, Administration & Student Life\n\n| :--- | :--- | :--- | :--- |\n| **The Commonwealth Green** | **Commonwealth Green** *(or **The Green**)* | Vast, sunken oval grass lawn at the center of campus, ringed by a one-way paved roadway, concrete sidewalks, and Neo-Gothic Ironstone buildings. | Central pedestrian crossroads of CPI; site of student rallies, chalk murals, and the steep paved paths climbed by John & Erin's power wheelchairs and Jordan's manual chair. |\n| **Preston Hall** | **Preston Hall** | Towering Neo-Gothic Ironstone administrative fortress dominating the northern rim of **Commonwealth Green**, flanked by neo-Gothic turrets. | Houses **Administrative Command**: the **Office of the President** (President Harrison / President Vance), the **Office of the Bursar** (where Jessica, Paige, and Freddie pay summer tuition), and the 3,000-seat **Preston Auditorium**. |\n| **Commonwealth Mall** | **Commonwealth Mall** | Broad, tree-lined dual-carriageway boulevard connecting Downtown Blacksburg (Main Street / Business 460) to **Commonwealth Green**, passing beneath **The Keystone Bridge**. | **Pre-Transit-Center Era (2003–2015 — NO Bus Bays):** Before the off-street **CPI Transit Center** opened in 2016, there were **no bus bays** at Commonwealth Mall. Buses from all agencies lined up one behind the other across the street from **Kincaid Hall** beneath **The Keystone Bridge** in a disorganized free-for-all (site of Erin's November 2004 bus-ramp rescue of John, and where students in **Fall 2014** in *Aubrie* constantly grumble because nobody ever knows which bus will be next to turn off of **Business 460** onto Commonwealth Mall). |\n| **Keystone Hall & Bridge** | **Keystone Hall & The Keystone Bridge** | Monumental arched Ironstone skybridge spanning **Commonwealth Mall**, linking **Keystone Hall** (advanced computing & media study spaces) directly to **Pendleton Library**. | Architectural gateway to campus; the covered skybridge under which pre-Transit-Center **Blue Ridge Transit** buses queued in the rain. |\n| **Carol M. Pendleton Library** | **Pendleton Library** *(Pendleton Memorial Library)* | Multi-story brutalist-and-Ironstone main university research library at the east end of **Commonwealth Green** and **Commonwealth Mall**, connected to **Keystone Hall** via **The Keystone Bridge**. | Quiet research sanctuary; features the 4th-floor quiet study carrels (where Erin retreats in *Before the Distance*) and 1st-floor \"Quiet Zone\" study carrels (where Jessica serves Vanessa in *Paige*). |\n| **Kincaid Hall** *(formerly Newman Hall in early drafts)* | **Kincaid Hall** *(Kincaid Student Center / Kincaid Commons)* | Massive 3-story student union built directly into a campus hillside at the eastern edge of **Commonwealth Green** along **Commonwealth Mall** (290 College Ave.). Clad in rough-cut **Ironstone** masonry across its exterior wings and structural piers, opened up along the front by a **soaring three-story floor-to-ceiling mullioned glass curtain-wall atrium lobby** with automatic sliding glass doors, illuminated overhead EXIT signs, and blue ADA handicap push-button door openers. At the back of the atrium lobby, a **plainly visible 3-floor glass-and-steel Passenger Elevator** and a **continuous 3-floor open architectural staircase (1st -> 2nd -> 3rd)** connect all three levels.<br>• **1st-Floor Lobby Baseline:** ai-staging/raw-images/kincaid-student-center-lobby-baseline.jpg<br>• **2nd-Floor Balcony Dining Baseline:** ai-staging/raw-images/kincaid-student-center-balcony-dining-baseline.jpg | The \"living room of the university,\" built into a hillside so both the **1st Floor** (College Ave. & rear delivery patio) and **2nd Floor** (upper quad) have ground-level access:<br>• **1st Floor (Lower Ground Level — Main Atrium Lobby, Events, Services, & Rear Kitchens/Service Entrance):** Front half houses the **Main Terrazzo Atrium Lobby** (with hanging CPI banners, automatic sliding glass doors with EXIT signs & ADA push-buttons, and the 3-floor glass passenger elevator + 3-floor staircase), the **Commonwealth Ballroom / Kincaid Grand Ballroom**, **Kincaid Auditorium**, the **Poly Pass ID Office** window, the **Welcome / Information Desk**, and the **Kincaid Game Room & Pool Tables** (where Lauren & Sarah confront Tom in *Aubrie*). Rear lower ground level houses the **service/delivery entrance and main ground-floor industrial kitchens** (equipped with a back-of-house **freight elevator** up to the 2nd-floor dining level).<br>• **2nd Floor (Hillside Upper-Quad Ground Level — Quick-Service Balcony Food Court & Adjacent Full Student Cafeteria [Kincaid Commons]):** Open cantilevered second-floor mezzanine with glass-and-brushed-steel railings overlooking the 1st-floor atrium lobby. Houses the **Quick-Service Food Court** (Ironstone Grill, Blue Ridge Bakery & Espresso, Commonwealth Deli, Hearthstone Pizza & Pasta), while **just off-camera to the right** (deeper into the 2nd floor) is the entrance to the full **Student Cafeteria (Kincaid Commons Dining Hall)** for those who want a full cafeteria meal rather than quick-service college food. Visiting conference delegations (like SAACURC 2016) receive a conference-encoded **Poly Pass** pre-loaded with meal credits (**Forge Dollars**) valid for breakfast, lunch, and dinner at any CPI dining facility. *(**Character Continuity:** In books/rachel, Michael is terrified of heights—he is fine riding the glass atrium elevator while gripping its interior handrail, but Rachel knows never to seat him near the 2nd-floor balcony railing, steering him instead to the interior tables set well back from the railing. In books/aubrie [e002/c003/p010.md], when Sarah drops Jordan off at the 1st-floor rear service entrance by the kitchens, the main passenger elevator is broken with **elevator technicians actively on site repairing it**, so a dining manager guides Jordan through the 1st-floor kitchen to the **freight elevator** to ride up one floor to the 2nd-floor dining facility where Aubrie Kelly is waiting.)*<br>• **3rd Floor (Top Balcony Mezzanine — Stacked Flush Above the 2nd-Floor Balcony for Breakout Rooms, Student Governance, & Lounges):** Stacked directly flush in the same vertical plane above the 2nd-floor dining mezzanine along the outer structural column line overlooking the two-story-wide glass atrium; houses numbered conference/breakout rooms (Kincaid Rooms 301–330, where SAACURC holds policy roundtables like the GIH Pilot Roundtable), **SGA & RHA Executive Offices**, **Student Media Suites**, and the **3rd-Floor Student Lounge** (where John meets Valerie at the Oct 2004 speed-dating night in *Before the Distance*). |\n| **Henderson Hall** *(formerly Miller Hall in early drafts)* | **Callahan Hall** | Quiet, historic building near the eastern edge of **Commonwealth Green** and **Commonwealth Mall** with carpeted, lavender-scented corridors. | Informally known across campus as ***\"the disability office.\"***<br>• **Pre-Fall 2014 (2004 *Before the Distance* & 2012 *Paige*):** Officially named **Services for Students with Disabilities (SSD)**, housing the **SSD Quiet Room Testing Center** (where Freddie takes his HLTH 201 midterm in Carrel 4 in *Paige*). During Freddie's 2012 freshman intake, early committee rumblings are already underway to modernize the office's name.<br>• **Fall 2014 Rebranding (*The Aubrie Chronicles*):** Officially renamed the **Office of Educational Accessibility (OEA)** (directed by **Patricia Higgins**) effective **Fall 2014**, with transitional signage reading **Office of Educational Accessibility (Formerly Services for Students with Disabilities)** and housing the **OEA Testing Center**, though older faculty syllabi, upperclassmen, and legacy IT database fields (ssd_wheelchair_access = TRUE) still frequently use the old **SSD / Services for Students with Disabilities** name or call it *\"the disability office.\"* |\n| **Student Health Center (Schiffert)** | **CPI Student Health Center** *( & **Psychological Services Center**)* | Campus medical, optometry, audiology, and counseling clinic. | Where Ms. Higgins refers Jordan for independent optometry and audiology hardware evaluations in *Aubrie*. |\n| **University Bookstore (Volume Two / Campus Bookstore)** | **CPI Campus Bookstore** | Rotunda-shaped building at the edge of the academic district with escalators leading down to the basement textbook labyrinth. | Where Jessica, Paige, and Freddie purchase their HLTH 201 textbooks using the \"Avery Grant.\" |\n\n---\n\n## 3. Academic Buildings & The Engineering Quad\n\n> **CPI Course Code Standard:** All CPI courses across every narrative strictly use a **4-letter department prefix + 3-digit course number** (e.g., ASTR 101, PHYS 102, HIST 101, HIST 115, ENGL 102, MATH 112, HLTH 201, PSYC 101, JAPN 101).\n\n| :--- | :--- | :--- | :--- |\n| **Engineering Quad (Whittemore / Hancock / Randolph / Goodwin)** | **The Engineering Quad** | Northwest of **Commonwealth Green**, reached via steep Ironstone steps and high-grade ADA switchback ramps. | Core territory for CPI's engineering and computer science programs. |\n| **Whittemore / Durham Hall** | **Faraday Hall** | **Electrical & Systems Engineering** | Houses the **3rd-Floor Systems & Control Lab** where John works on his senior capstone telemetry arrays in *Before the Distance*. |\n| **Randolph / Goodwin Hall** | **Joule Hall** | **Mechanical, Aerospace & Materials Engineering** | Houses the wind tunnels, materials foundries, and structural truss labs on the Engineering Quad. |\n| **McBryde / Keystone CS Wing** | **Kelvin Hall** | **Computer Science & Symbolic Logic** | Houses the Unix/mainframe terminal labs and discrete math lecture halls. |\n| **McBryde Hall (General Lecture Amphitheater)** | **Archer Hall** | **General Undergraduate Lecture Hall** | Across **Commonwealth Green** from **Callahan Hall**; houses the large fluorescent-lit lecture halls where HLTH 201 (\"Dimensions of Human Sexuality\") is taught in *Paige* and HIST 115 (\"History of Ancient Rome\") is taught by Dr. Gable in *Aubrie*. |\n| **Robeson / Hahn Hall (Science Complex)** | **Copernicus Hall** *( & **The Science Complex**)* | **Physics, Astronomy & Earth Sciences** | Older brutalist concrete/Ironstone science building with a steep, tiered 200-seat amphitheater lecture hall (where wheelchair seating is restricted to the top rear row before SSD intervention). Houses **ASTR 101 (Introduction to Astronomy & Astrophysics)** and **PHYS 102 (University Physics II)** in both *Paige* and *Aubrie*, plus the CPI Geological Sciences seismograph. |\n| **Major Williams / Lane Hall** | **Carter Hall** | **History & Humanities** | Older brick building on the upper quad reached via a grueling, steep winding concrete incline; houses Dr. Gable's **HIST 101: Western Civilization I** class where Jordan meets Sarah Braithwaite in *Aubrie*. |\n| **Satellite Professional & Continuing Education Campus (Simmons Rd NE, Christiansburg)** | **Commonwealth Polytechnic Institute, Christiansburg Campus** *(**CPI Christiansburg Campus**, colloquially **\"the Law School\"**)* | **CPI School of Law, CPI School of Nursing, Undergraduate Overflow Sections, & Evening / Working-Adult / Graduate Education** | Located off **Simmons Road NE** in Christiansburg (served permanently by **Blue Ridge Transit Route 4**). Originated as the **CPI School of Law** and was later joined by the **CPI School of Nursing** (prompting the formal name **CPI Christiansburg Campus**), though students, Nursing majors, BRT riders, and Christiansburg locals universally call the entire site **\"the Law School\"** (*\"Where's your class tonight?\" \"At the Law School.\"*). Also houses general academic classrooms for overflow sections of main-campus courses not requiring specialized Blacksburg labs (business, accounting, finance, economics, math, English/composition, political science, psychology, general education, information systems) and heavy late-afternoon/evening working-adult, continuing-education, and classroom-oriented master's programs (100% CPI classes—never an inferior branch or community college). From **2010 through Summer 2012** (while Falling Branch was closed for VDOT redevelopment), part of the Christiansburg Campus parking lot served as the **Temporary VDOT Park & Ride** and temporary western terminus of **Route 4** (signed **4 CPI CBURG**—never CPI LAW SCHOOL). |\n\n---\n\n## 4. Residence Halls & Campus Dining\n\n| :--- | :--- | :--- | :--- |\n| **100% Fictional Residence Hall** *(inspired by West AJ / Ambler Johnston / Pritchard / ODU Rogers Hall)* | **Eleanor Bennett Commonwealth Hall** | **Bennett Hall**, ***\"The Old Lady\"***, ***\"The Old Lady on the Hill\"*** | Historic 1960s 6-story Ironstone-and-cinderblock residence hall built into the hillside on",
+      "bodyMarkdown": "# Commonwealth Polytechnic Institute (CPI) — Master Campus Landmarks & Lore Gazetteer\n\n>\n> **Fictitious Disclaimer Reminder:** All university names, buildings, transit agencies, and corporate entities below are fictional constructs within the RaggieSoft creative universe.\n\n---\n\n## 1. Institutional Identity & Campus Terminology\n\n| :--- | :--- | :--- |\n| **Chicago Maroon & Burnt Orange** | **Foundry Maroon & Molten Orange** | Official university colors (#630031 / #cf4420). |\n| **\"Enter Sandman\" Entrance & 4th-Quarter Anthem** | ***\"Ignition (The Forger's Call)\"*** *(DSP Title: ***\"Ignition: The Forger's Call\"***, 1986)* & ***\"Saturday Night Lights: The Crucible\"*** *(2004)* | Licensed to CPI Athletics in perpetuity for $1.00 via Holly O'Connell's October 1986 **Perpetual Mutual Cross-License** (\"The Progress Street Redline\"). Pre-game features **\"The Stomp\"** (65,000 fans stomping their boots on the metal bleachers of **The Anvil** in time with Tyler's brake drum and roaring \"IGNITION!\", registering on the Copernicus Hall seismograph); 4th quarter features 65,000 fans singing the chorus of *\"Saturday Night Lights: The Crucible\"* (\"INSIDE THE CRUCIBLE!\" / \"GO FORGERS!\"). |\n\n---\n\n## 2. Central Campus Grounds, Administration & Student Life\n\n| :--- | :--- | :--- | :--- |\n| **The Commonwealth Green** | **Commonwealth Green** *(or **The Green**)* | Vast, sunken oval grass lawn at the center of campus, ringed by a one-way paved roadway, concrete sidewalks, and Neo-Gothic Ironstone buildings. | Central pedestrian crossroads of CPI; site of student rallies, chalk murals, and the steep paved paths climbed by John & Erin's power wheelchairs and Jordan's manual chair. |\n| **Preston Hall** | **Preston Hall** | Towering Neo-Gothic Ironstone administrative fortress dominating the northern rim of **Commonwealth Green**, flanked by neo-Gothic turrets. | Houses **Administrative Command**: the **Office of the President** (President Harrison / President Vance), the **Office of the Bursar** (where Jessica, Paige, and Freddie pay summer tuition), and the 3,000-seat **Preston Auditorium**. |\n| **Commonwealth Mall** | **Commonwealth Mall** | Broad, tree-lined dual-carriageway boulevard connecting Downtown Blacksburg (Main Street / Business 460) to **Commonwealth Green**, passing beneath **The Keystone Bridge**. | **Pre-Transit-Center Era (2003–2015 — NO Bus Bays):** Before the off-street **CPI Transit Center** opened in 2016, there were **no bus bays** at Commonwealth Mall. Buses from all agencies lined up one behind the other across the street from **Kincaid Hall** beneath **The Keystone Bridge** in a disorganized free-for-all (site of Erin's November 2004 bus-ramp rescue of John, and where students in **Fall 2014** in *Aubrie* constantly grumble because nobody ever knows which bus will be next to turn off of **Business 460** onto Commonwealth Mall). |\n| **Keystone Hall & Bridge** | **Keystone Hall & The Keystone Bridge** | Monumental arched Ironstone skybridge spanning **Commonwealth Mall**, linking **Keystone Hall** (advanced computing & media study spaces) directly to **Pendleton Library**. | Architectural gateway to campus; the covered skybridge under which pre-Transit-Center **Blue Ridge Transit** buses queued in the rain. |\n| **Carol M. Pendleton Library** | **Pendleton Library** *(Pendleton Memorial Library)* | Multi-story brutalist-and-Ironstone main university research library at the east end of **Commonwealth Green** and **Commonwealth Mall**, connected to **Keystone Hall** via **The Keystone Bridge**. | Quiet research sanctuary; features the 4th-floor quiet study carrels (where Erin retreats in *Before the Distance*) and 1st-floor \"Quiet Zone\" study carrels (where Jessica serves Vanessa in *Paige*). |\n| **Kincaid Hall** *(formerly Newman Hall in early drafts)* | **Kincaid Hall** *(Kincaid Student Center / Kincaid Commons)* | Massive 3-story student union built directly into a campus hillside at the eastern edge of **Commonwealth Green** along **Commonwealth Mall** (290 College Ave.). Clad in rough-cut **Ironstone** masonry across its exterior wings and structural piers, opened up along the front by a **soaring three-story floor-to-ceiling mullioned glass curtain-wall atrium lobby** with automatic sliding glass doors, illuminated overhead EXIT signs, and blue ADA handicap push-button door openers. At the back of the atrium lobby, a **plainly visible 3-floor glass-and-steel Passenger Elevator** and a **continuous 3-floor open architectural staircase (1st -> 2nd -> 3rd)** connect all three levels.<br>• **1st-Floor Lobby Baseline:** ai-staging/raw-images/kincaid-student-center-lobby-baseline.jpg<br>• **2nd-Floor Balcony Dining Baseline:** ai-staging/raw-images/kincaid-student-center-balcony-dining-baseline.jpg | The \"living room of the university,\" built into a hillside so both the **1st Floor** (College Ave. & rear delivery patio) and **2nd Floor** (upper quad) have ground-level access:<br>• **1st Floor (Lower Ground Level — Main Atrium Lobby, Events, Services, & Rear Kitchens/Service Entrance):** Front half houses the **Main Terrazzo Atrium Lobby** (with hanging CPI banners, automatic sliding glass doors with EXIT signs & ADA push-buttons, and the 3-floor glass passenger elevator + 3-floor staircase), the **Commonwealth Ballroom / Kincaid Grand Ballroom**, **Kincaid Auditorium**, the **Poly Pass ID Office** window, the **Welcome / Information Desk**, and the **Kincaid Game Room & Pool Tables** (where Lauren & Sarah confront Tom in *Aubrie*). Rear lower ground level houses the **service/delivery entrance and main ground-floor industrial kitchens** (equipped with a back-of-house **freight elevator** up to the 2nd-floor dining level).<br>• **2nd Floor (Hillside Upper-Quad Ground Level — Quick-Service Balcony Food Court & Adjacent Full Student Cafeteria [Kincaid Commons]):** Open cantilevered second-floor mezzanine with glass-and-brushed-steel railings overlooking the 1st-floor atrium lobby. Houses the **Quick-Service Food Court** (Ironstone Grill, Blue Ridge Bakery & Espresso, Commonwealth Deli, Hearthstone Pizza & Pasta), while **just off-camera to the right** (deeper into the 2nd floor) is the entrance to the full **Student Cafeteria (Kincaid Commons Dining Hall)** for those who want a full cafeteria meal rather than quick-service college food. Visiting conference delegations (like SAACURC 2016) receive a conference-encoded **Poly Pass** pre-loaded with meal credits (**Forge Dollars**) valid for breakfast, lunch, and dinner at any CPI dining facility. *(**Character Continuity:** In books/rachel, Michael is terrified of heights—he is fine riding the glass atrium elevator while gripping its interior handrail, but Rachel knows never to seat him near the 2nd-floor balcony railing, steering him instead to the interior tables set well back from the railing. In books/aubrie [e002/c003/p010.md], when Sarah drops Jordan off at the 1st-floor rear service entrance by the kitchens, the main passenger elevator is broken with **elevator technicians actively on site repairing it**, so a dining manager guides Jordan through the 1st-floor kitchen to the **freight elevator** to ride up one floor to the 2nd-floor dining facility where Aubrie Kelly is waiting.)*<br>• **3rd Floor (Top Balcony Mezzanine — Stacked Flush Above the 2nd-Floor Balcony for Breakout Rooms, Student Governance, & Lounges):** Stacked directly flush in the same vertical plane above the 2nd-floor dining mezzanine along the outer structural column line overlooking the two-story-wide glass atrium; houses numbered conference/breakout rooms (Kincaid Rooms 301–330, where SAACURC holds policy roundtables like the GIH Pilot Roundtable), **SGA & RHA Executive Offices**, **Student Media Suites**, and the **3rd-Floor Student Lounge** (where John meets Valerie at the Oct 2004 speed-dating night in *Before the Distance*). |\n| **Henderson Hall** *(formerly Miller Hall in early drafts)* | **Callahan Hall** | Quiet, historic building near the eastern edge of **Commonwealth Green** and **Commonwealth Mall** with carpeted, lavender-scented corridors. | Informally known across campus as ***\"the disability office.\"***<br>• **Pre-Fall 2014 (2004 *Before the Distance* & 2012 *Paige*):** Officially named **Services for Students with Disabilities (SSD)**, housing the **SSD Quiet Room Testing Center** (where Freddie takes his HLTH 201 midterm in Carrel 4 in *Paige*). During Freddie's 2012 freshman intake, early committee rumblings are already underway to modernize the office's name.<br>• **Fall 2014 Rebranding (*The Aubrie Chronicles*):** Officially renamed the **Office of Educational Accessibility (OEA)** (directed by **Patricia Higgins**) effective **Fall 2014**, with transitional signage reading **Office of Educational Accessibility (Formerly Services for Students with Disabilities)** and housing the **OEA Testing Center**, though older faculty syllabi, upperclassmen, and legacy IT database fields (ssd_wheelchair_access = TRUE) still frequently use the old **SSD / Services for Students with Disabilities** name or call it *\"the disability office.\"* |\n| **Student Health Center (Schiffert)** | **CPI Student Health Center** *( & **Psychological Services Center**)* | Campus medical, optometry, audiology, and counseling clinic. | Where Ms. Higgins refers Jordan for independent optometry and audiology hardware evaluations in *Aubrie*. |\n| **University Bookstore (Volume Two / Campus Bookstore)** | **CPI Campus Bookstore** | Rotunda-shaped building at the edge of the academic district with escalators leading down to the basement textbook labyrinth. | Where Jessica, Paige, and Freddie purchase their HLTH 201 textbooks using the \"Avery Grant.\" |\n\n---\n\n## 3. Academic Buildings & The Engineering Quad\n\n> **CPI Course Code Standard:** All CPI courses across every narrative strictly use a **4-letter department prefix + 3-digit course number** (e.g., ASTR 101, PHYS 102, HIST 101, HIST 115, ENGL 102, MATH 112, HLTH 201, PSYC 101, JAPN 101).\n\n| :--- | :--- | :--- | :--- |\n| **Engineering Quad (Whittemore / Hancock / Randolph / Goodwin)** | **The Engineering Quad** | Northwest of **Commonwealth Green**, reached via steep Ironstone steps and high-grade ADA switchback ramps. | Core territory for CPI's engineering and computer science programs. |\n| **Whittemore / Durham Hall** | **Faraday Hall** | **Electrical & Systems Engineering** | Houses the **3rd-Floor Systems & Control Lab** where John works on his senior capstone telemetry arrays in *Before the Distance*. |\n| **Randolph / Goodwin Hall** | **Joule Hall** | **Mechanical, Aerospace & Materials Engineering** | Houses the wind tunnels, materials foundries, and structural truss labs on the Engineering Quad. |\n| **McBryde / Keystone CS Wing** | **Kelvin Hall** | **Computer Science & Symbolic Logic** | Houses the Unix/mainframe terminal labs and discrete math lecture halls. |\n| **McBryde Hall (General Lecture Amphitheater)** | **Archer Hall** | **General Undergraduate Lecture Hall** | Across **Commonwealth Green** from **Callahan Hall**; houses the large fluorescent-lit lecture halls where HLTH 201 (\"Dimensions of Human Sexuality\") is taught in *Paige* and HIST 115 (\"History of Ancient Rome\") is taught by Dr. Gable in *Aubrie*. |\n| **Robeson / Hahn Hall (Science Complex)** | **Copernicus Hall** *( & **The Science Complex**)* | **Physics, Astronomy & Earth Sciences** | Older brutalist concrete/Ironstone science building with a steep, tiered 200-seat amphitheater lecture hall (where wheelchair seating is restricted to the top rear row before SSD intervention). Houses **ASTR 101 (Introduction to Astronomy & Astrophysics)** and **PHYS 102 (University Physics II)** in both *Paige* and *Aubrie*, plus the CPI Geological Sciences seismograph. |\n| **Major Williams / Lane Hall** | **Carter Hall** | **History & Humanities** | Older brick building on the upper quad reached via a grueling, steep winding concrete incline; houses Dr. Gable's **HIST 101: Western Civilization I** class where Jordan meets Sarah Braithwaite in *Aubrie*. |\n| **Satellite Professional & Continuing Education Campus (Simmons Rd NE at Electric Way NE, Christiansburg)** | **Commonwealth Polytechnic Institute, Christiansburg Campus** *(**CPI Christiansburg Campus**, colloquially **\"the Law School\"**)* | **CPI School of Law, CPI School of Nursing, Undergraduate Overflow Sections, & Evening / Working-Adult / Graduate Education** | Located off **Simmons Road NE at Electric Way NE** in Christiansburg (served permanently by **Blue Ridge Transit Route 4**). Originated as the **CPI School of Law** and was later joined by the **CPI School of Nursing** (prompting the formal name **CPI Christiansburg Campus**), though students, Nursing majors, BRT riders, and Christiansburg locals universally call the entire site **\"the Law School\"** (*\"Where's your class tonight?\" \"At the Law School.\"*). Also houses general academic classrooms for overflow sections of main-campus courses not requiring specialized Blacksburg labs (business, accounting, finance, economics, math, English/composition, political science, psychology, general education, information systems) and heavy late-afternoon/evening working-adult, continuing-education, and classroom-oriented master's programs (100% CPI classes—never an inferior branch or community college). From **2010 through Summer 2012** (while Falling Branch was closed for VDOT redevelopment), part of the Christiansburg Campus parking lot served as **both the Temporary VDOT Park & Ride and the Temporary Multi-Agency Transfer Point** where all buses met (**Route 1** extended east via Roanoke St & Simmons Rd NE as **1 CPI CBURG**; **Route 4** truncated there as **4 CPI CBURG**—never CPI LAW SCHOOL; plus **RVT *Roanoke Express***, **Bluewater *Maroon Express***, and **1X** event shuttles). |\n\n---\n\n## 4. Residence Halls & Campus Dining\n\n| :--- | :--- | :--- | :--- |\n| **100% Fictional Residence Hall** *(inspired by West AJ / ",
       "relatedBookSlugs": [
         "stardust-engine",
         "aubrie",
@@ -47965,7 +47829,7 @@
       "region": "Christiansburg, Virginia",
       "debutNote": "Intermodal New River Valley bus transfer hub connecting Blue Ridge Transit's Two Town Trolley with regional commuter corridors.",
       "shortDescription": "Intermodal New River Valley bus transfer hub connecting Blue Ridge Transit's Two Town Trolley with regional commuter corridors.",
-      "bodyMarkdown": "# RaggieSoft Universe Canon Specification: Christiansburg Transit Center at Falling Branch\n\nThe **Christiansburg Transit Center** is **not** a different location from the existing **Falling Branch Park & Ride**. It is the redeveloped and greatly expanded version of the same VDOT facility at Falling Branch, located at the **Interstate 81 / US-460 interchange (Exit 118)** in Christiansburg, Virginia.\n\n* **Era A — The Original VDOT Surface-Lot Era (2003–2010):**\n  * Seen in earlier chronological narratives such as *Paige* (2003–2005) and *Before the Distance: The Story of John & Erin* (November 2004).\n  * In this era, the facility is known as **Falling Branch Park & Ride** / **Falling Branch P&R** / **Falling Branch**, outbound **Blue Ridge Transit Route 1** buses display **1 FALLING BRANCH**, and westbound **Route 4** buses (traveling from Woodland Drive via Roanoke Street and Simmons Road NE / **CPI Christiansburg Campus [\"the Law School\"]**) display **4 FALLING BRANCH**.\n  * **Event Shuttle Destination Signs (2003–2010):** Inbound event shuttles (Route 1X) alternate between **1X THE CRUCIBLE** / **CRUCIBLE SHUTTLE** (or **1X THE FURNACE** / **FURNACE SHUTTLE**) ↕ **GO FORGERS!**, while post-event return trips to the park-and-ride alternate between **FALLING BRANCH SHUTTLE** ↕ **GO FORGERS!**.\n  * **Physical Layout & Traffic Bottleneck:** It is a simple, single-level VDOT surface lot where **all traffic—private automobiles, Blue Ridge Transit buses, CPI Fleet Services shuttles, Roanoke Valley Transit (*Roanoke Express*) coaches, and Bluewater Transit (*The Maroon Express*) coaches—intermingles** in the same paved lot and must exit via **US-11 (Roanoke Street) / Falling Branch Road** through local surface-street traffic signals to get onto either **Interstate 81** or the **US-460 Bypass**. Its immediate popularity after opening in 2003 creates severe capacity pressure that prompts VDOT to plan a complete multimodal redevelopment.\n  * *(Do **not** blindly rename historical 2003–2010 references where the older name and surface-lot layout are chronologically appropriate).*\n* **Construction Interim — Falling Branch Closed; Temporary VDOT Park & Ride at CPI Christiansburg Campus (\"The Law School\", 2010–August 2012):**\n  * From **2010 through Summer 2012**, VDOT completely closes the Falling Branch site for demolition and construction of the 8-level garage, 8-bay bus terminal, and direct highway flyover ramps.\n  * Because the Park & Ride is too vital to vanish for two academic years, **CPI and VDOT** enter into a temporary agreement dedicating a portion of the large parking area at the **Commonwealth Polytechnic Institute, Christiansburg Campus** (**CPI Christiansburg Campus**, colloquially known across Christiansburg as **\"the Law School\"**, off **Simmons Road NE**) as a **Temporary VDOT Park & Ride** (while the School of Law, School of Nursing, daytime undergraduate overflow classes, and evening/working-adult classes continue operating normally).\n  * **Temporary Route 4 Truncation & Signage (2010–August 2012):** With Falling Branch closed, **Blue Ridge Transit Route 4** (which normally serves the Christiansburg Campus on Simmons Road NE as an intermediate stop) is truncated at the Christiansburg Campus as its temporary western terminus. During this 2010–2012 closure, westbound Route 4 buses **MUST** be signed **4 CPI CBURG** (**never** CPI LAW SCHOOL, even though riders and locals conversationally say *\"When Falling Branch was closed, they terminated the 4 at the Law School\"*).\n* **Era B — The Redeveloped Multimodal Complex Era (Opened August 2012 / Fall 2012 Semester Onward):**\n  * Following two years of heavy VDOT construction (2010–2012), the redeveloped **Christiansburg Transit Center** *(formally the **Christiansburg Transit Center at Falling Branch**)* opens in **August 2012** for CPI's Fall 2012 semester—two years before Jordan arrives at CPI in *Aubrie* (August 2014), and four years before the on-campus **CPI Transit Center** replaces the **Commonwealth Mall** curbside lineup in **2016**.\n  * The temporary VDOT Park & Ride at the **CPI Christiansburg Campus** closes, and **Route 4** resumes running past the Christiansburg Campus (Simmons Road NE) back to **Roanoke Street** to terminate at **Christiansburg Transit Center**, displaying **4 CBURG TRANS CTR** / **via ROANOKE ST**.\n  * Outbound **Blue Ridge Transit Route 1** buses now alternate their two-screen Luminator destination signs between **1 CBURG TRANS CTR** and **via S MAIN ST**.\n  * **Event Shuttle Destination Signs (August 2012+):** Inbound event shuttles (Route 1X) continue to alternate between **1X THE CRUCIBLE** / **CRUCIBLE SHUTTLE** (or **1X THE FURNACE** / **FURNACE SHUTTLE**) ↕ **GO FORGERS!**, while post-event return trips to the redeveloped transit center update to alternate between **CBURG TC SHUTTLE** *(Christiansburg Transit Center Shuttle)* ↕ **GO FORGERS!**.\n  * The historic/geographic name **Falling Branch** remains commonly understood and continues to appear informally in everyday conversation (*\"Where'd you park?\" \"Falling Branch.\"*), paired with **the Law School** for the **CPI Christiansburg Campus** (*\"I'm taking the 4 from Falling Branch to the Law School.\"*).\n\n---\n\n## 1. Location, Purpose, and Multi-Agency Service Hierarchy\n\nThe **Christiansburg Transit Center** is located at Falling Branch in Christiansburg, Virginia, at the major interchange (Exit 118) where **Interstate 81** meets the **US-460** corridor leading toward Blacksburg.\n\n| Operator | Service | Role at Falling Branch / Christiansburg Transit Center |\n| :--- | :--- | :--- |\n| **Blue Ridge Transit (BRT)** | **1 CPI** | Frequent 15-minute local service to **CPI** via **Business 460** (Roanoke St → Pepper Plaza TC → N. Franklin St → New River Valley Mall → S. Main St → CPI) |\n| **Blue Ridge Transit (BRT)** | **4 Woodland Dr** | Christiansburg local service (interlined with Route 1) via **Roanoke Street / US-11**, deviating onto **Simmons Road NE** to serve the **CPI Christiansburg Campus (\"the Law School\")** before continuing to **Motor Mile** and **Woodland Drive** |\n| **Blue Ridge Transit (BRT)** + **CPI Fleet Services** | **1X Express** (Crucible / Furnace Shuttle) | Special-event express to **The Crucible** or **The Furnace** via the **BUSES ONLY US-460 Bypass ramps** and **Southgate Drive** bus-priority corridor (**100% Zero-Fare / LOAD AND GO — No Poly Pass, no cash, no tickets, no transfers**) |\n| **Roanoke Valley Transit (RVT)** | **Roanoke Express** *(+ 2017+ ARTS Train Connector)* | In-universe analogue of Roanoke's *Valley Metro* operating a modified *Smart Way* regional 45-foot coach corridor linking **Roanoke** (**Campbell Court** in earlier eras → **3rd Street Station** in later eras), **Falling Branch / Christiansburg Transit Center**, **New River Valley Mall**, and **CPI** via I-81 and the US-460 Bypass |\n\nThis service hierarchy gives the **Christiansburg Transit Center** three distinct functions across three geographic scales:\n1. **Local New River Valley Hub (Blue Ridge Transit Routes 1 & 4):** Route 1 is the principal CPI corridor via Business 460, while Route 4 distributes passengers eastward through Christiansburg (serving the Exit 118C hotels, the **CPI Christiansburg Campus [\"the Law School\"]** on Simmons Road NE, Motor Mile, and Woodland Drive) without competing with Route 1.\n2. **CPI Event Gateway (Blue Ridge Transit 1X Express & CPI Fleet Services):** Physically separates local Business 460 service (Route 1) from nonstop event express service (Route 1X) using the dedicated **BUSES ONLY US-460 Bypass flyover ramps** and State Police-enforced **Southgate Drive** priority.\n3. **Regional Highway Interchange (Roanoke Valley Transit Northeast & Bluewater Transit Southwest):** Together with **CPI** (university anchor) and **New River Valley Mall** (commercial/regional interchange node touched by both regional express routes), Falling Branch functions as the highway-oriented regional gateway where passengers seamlessly transfer between **RVT's *Roanoke Express*** (northeast to Roanoke via I-81), **Bluewater Transit's *Maroon Express*** (southwest to Bluewater via I-81/I-77), and **Blue Ridge Transit** (1, 4, 1X).\n\n**Ownership vs. Operations:** The facility remains owned and operated by **VDOT**. **Blue Ridge Transit** (alongside independent partner agencies **Roanoke Valley Transit**, **Bluewater Transit**, and—during major stadium/arena events with the explicit permission of VDOT and Blue Ridge Transit—**CPI Fleet Services**) operates transit service from the terminal, while VDOT owns and maintains the parking structure and freeway ramps.\n\n---\n\n## 2. The 8-Level, ~6,000-Space Parking Garage (Opened August 2012)\n\nThe August 2012 redevelopment replaces the original surface-oriented lot (where cars and buses intermingled and queued at US-11 signals) with an intentionally massive, purpose-built parking structure designed for both weekday regional commuters and peak CPI event demand:\n* **Eight (8) parking levels** (Level 1 transit concourse/parking/services; Levels 2–8 structured parking);\n* Approximately **6,000 total automobile spaces** (~12,000 to 14,400 game-day spectators at ~2.4 fans per vehicle);\n* Accessible parking distributed near elevators and protected pedestrian routes;\n* Multiple high-capacity elevator banks and stair towers;\n* Electronic parking-availability matrices and internal floor/section wayfinding;\n* Direct, grade-separated pedestrian connections to the **Blue Ridge Transit & Regional Coach** concourse;\n* **Strict Modal Separation:** The bus terminal and automobile garage circulation are physically separated. **Buses never drive through the automobile garage**, and **private automobiles cannot enter the bus terminal or use the transit-only US-460 ramps**.\n\n---\n\n## 3. Direct Interstate 81 Automobile Access (I-81 ⇄ Garage = All Vehicles)\n\nWhereas the 2003–2010 surface lot forced drivers onto **US-11** to reach the highway, motorists at the redeveloped **Christiansburg Transit Center** (August 2012+) enter and leave the 6,000-space parking garage using **direct freeway ramps** connecting the facility straight to **Interstate 81** (North and South) without entering the local Christiansburg street network:\n\nOn major CPI football Saturdays, this intercepts thousands of automobiles directly at I-81 before they ever approach Blacksburg.\n\n---\n\n## 4. US-460 Bypass Transit-Only Direct Access (US-460 ⇄ Bus Terminal = BUSES ONLY)\n\nThe transit terminal features grade-separated, access-controlled direct flyover ramps connecting the bus bays directly to the **US-460 Bypass** toward Blacksburg. These ramps are strictly **BUSES ONLY**—used by **Blue Ridge Transit** (Crucible Shuttles / Route 1X), **Roanoke Valley Transit** (*Roanoke Express* & *ARTS Train Connector*), and **Bluewater Transit** (*The Maroon Express*). Private automobiles cannot use them as a shortcut between I-81 and US-460.\n\n**Inbound Movement:**\n\n**Outbound (Return) Movement:**\n\n---\n\n## 5. Blue Ridge Transit & Regional Coach Terminal Architecture\n\nThe ground-level transit facility is a high-throughput regional terminal engineered to load multiple 60-foot **Prairie Coachworks** articulated buses and 45-foot regional express coaches simultaneously:\n* **8 active articulated-bus / coach loading bays** (Bays 1–8), plus dedicated off-platform staging/queuing lanes;\n* Level/low-floor ADA ramp-compatible boarding curbs (and space for the mid-coach hydraulic ADA wheelchair lifts on 45-foot *Maroon Express* and *Roanoke Express* coaches), sheltered waiting areas, real-time departure displays, and deployable event crowd-control barriers;\n* Direct pedestrian concourses from the 8-level garage;\n* Controlled bus-only entrances/exits feeding both the **US-460 Bypass BUSES ONLY flyover ramps** (for express shuttles, *Roanoke Express*, and *Maroon Express*) and **US-11 / Roanoke Street** (for local **BRT Route 1** service into downtown Christiansburg and **Pepper Plaza Transit Center**).\n\n---\n\n## 6. Normal Weekday & Regional Transit Operation (Route 1, Route 2, Route 4, CPI Fleet Services, *Roanoke Express*, *Maroon Express*, & 2027+ Cambria Station Rail Link)\n\nDuring ordinary service days, the **Christiansburg Transit Center** is one of the most important multimodal nodes in the New River Valley:\n* **Blue Ridge Transit Route 1 (\"The Spine\" — Local Service via Business 460):**\n  * Operates every **15 minutes** along the US-11 → **Pepper Plaza Transit Center** (next to the Montgomery County Courthouse) → **North Franklin Street / South Main Street (Business 460)** corridor to **Commonwealth Polytechnic Institute** (**Commonwealth Mall** in 2003–2015; **CPI Transit Center** in 2016+).\n  * **Train-Timed Deviation to Christiansburg Cambria Station (800 Depot Street NE) (2027+ ARTS Passenger Rail Era):** Because the Norfolk Southern N-Line rail corridor passes through historic Cambria (800 Depot Street NE) rather than Exit 118, **select trips on Route 1** (timed to **ARTS *The Patriot*** train arrivals and departures) deviate off **North Franklin Street** onto **Mill Lane NE** (serving the **Blue Ridge Regional Aquatic Center / Christiansburg Aquatic Center**) → **left onto Depot Street NE** → **right at Cambria Street to stay on Depot Street NE** into the **Cambria Station** bus loop, and exit the exact same way (Depot St NE → Mill Ln NE → N. Franklin St) so 60-foot articulated Route 1 buses use the **grade-separated North Franklin Street railroad bridge** and never cross the railroad tracks at-grade on Cambria Street.\n  * **Route 1 Two-Screen Luminator Amber LED Destination Signs (August 2012+):**\n    * **INBOUND to CPI:**\n      * Screen 1: 1 CPI\n      * Screen 2: 1 via S MAIN ST *(Train-timed deviation: via CAMBRIA STA & S MAIN)*\n    * **OUTBOUND to Christiansburg Transit Center:**\n      * Screen 1: 1 CBURG TRANS CTR\n      * Screen 2: via S MAIN ST *(Train-timed deviation: via S MAIN & CAMBRIA STA)*\n    * *(Note: In pre-rede",
+      "bodyMarkdown": "# RaggieSoft Universe Canon Specification: Christiansburg Transit Center at Falling Branch\n\nThe **Christiansburg Transit Center** is **not** a different location from the **Falling Branch Park & Ride**. It is the redeveloped and greatly expanded version of the VDOT facility at Falling Branch, located at the **Interstate 81 / US-460 interchange (Exit 118)** in Christiansburg, Virginia.\n\n* **Origin (1981 School-Side 65-Space Lot → Early 1980s Relocation Across the Street onto VDOT's US-460 Bypass Staging Land):**\n  * **1981 Opening:** **Falling Branch Elementary School** and VDOT's original **65-space, ~1-acre commuter lot** directly beside the school opened together in **1981**.\n  * **Early-1980s Relocation Across the Street:** The school and VDOT quickly realized a 65-space commuter lot right next to an elementary school would never work—morning commuters were trying to enter the lot at the exact same time teachers and staff were arriving, parents were dropping off their children, and school buses were pulling in. As part of opening what became the **US-460 Bypass** in the **early 1980s**, VDOT relocated **Falling Branch Park & Ride** across the street onto the ~5.2-acre parcel (its present-day geographic site), repurposing **land VDOT had originally purchased to stage construction materials for the 460 Bypass**. Because VDOT already owned that entire staging tract outright, it later had the footprint needed for the 2010–2012 garage redevelopment.\n* **Era A — The Relocated VDOT Surface-Lot Era (Early 1980s–2010, Regional Expansion 2003–2010):**\n  * Served by local **Blue Ridge Transit** (Route 1 & Route 4, including Holly O'Connell's early-1990s J.D. era at CPI School of Law) and expanded in **2003–2010** with full multi-agency regional coach and stadium shuttle service—seen in *Paige* (2003–2005) and *Before the Distance: The Story of John & Erin* (November 2004).\n  * In this era, the facility is known as **Falling Branch Park & Ride** / **Falling Branch P&R** / **Falling Branch**, outbound **Blue Ridge Transit Route 1** buses display **1 FALLING BRANCH**, and westbound **Route 4** buses (traveling from Woodland Drive via Roanoke Street and Simmons Road NE / **CPI Christiansburg Campus [\"the Law School\"]**) display **4 FALLING BRANCH**.\n  * **Event Shuttle Destination Signs (2003–2010):** Inbound event shuttles (Route 1X) alternate between **1X THE CRUCIBLE** / **CRUCIBLE SHUTTLE** (or **1X THE FURNACE** / **FURNACE SHUTTLE**) ↕ **GO FORGERS!**, while post-event return trips to the park-and-ride alternate between **FALLING BRANCH SHUTTLE** ↕ **GO FORGERS!**.\n  * **Physical Layout & Traffic Bottleneck:** It is a simple, single-level VDOT surface lot where **all traffic—private automobiles, Blue Ridge Transit buses, CPI Fleet Services shuttles, Roanoke Valley Transit (*Roanoke Express*) coaches, and Bluewater Transit (*The Maroon Express*) coaches—intermingles** in the same paved lot and must exit via **US-11 (Roanoke Street) / Falling Branch Road** through local surface-street traffic signals to get onto either **Interstate 81** or the **US-460 Bypass**. Its immediate popularity after opening in 2003 creates severe capacity pressure that prompts VDOT to plan a complete multimodal redevelopment.\n  * *(Do **not** blindly rename historical 2003–2010 references where the older name and surface-lot layout are chronologically appropriate).*\n* **Construction Interim — Falling Branch Closed; Temporary VDOT Park & Ride & Unified All-Bus Transfer Point at CPI Christiansburg Campus (\"The Law School\", 2010–Summer 2012):**\n  * From **2010 through Summer 2012**, VDOT completely closes the Falling Branch site for demolition and construction of the 8-level garage, 8-bay bus terminal, and direct highway flyover ramps.\n  * Because the Park & Ride and regional bus interchange are too vital to vanish for two academic years, **CPI and VDOT** enter into a temporary agreement dedicating a portion of the large parking area at the **Commonwealth Polytechnic Institute, Christiansburg Campus** (**CPI Christiansburg Campus**, colloquially known across Christiansburg as **\"the Law School\"**, off **Simmons Road NE at Electric Way NE**) as **both the Temporary VDOT Park & Ride and the Temporary Multi-Agency Bus Transfer Point** where **all Falling Branch bus routes meet each other** (while the School of Law, School of Nursing, daytime undergraduate overflow classes, and evening/working-adult classes continue operating normally).\n  * **All-Bus Detour, Route 1 Extension, Route 4 Truncation, & Signage (2010–Summer 2012):**\n    * **BRT Route 1 (\"The Spine\" — Extended East to CPI Christiansburg Campus):** Instead of ending at Falling Branch, outbound **Route 1** continues east along **US-11 / Roanoke Street** past the closed Falling Branch construction zone, crosses the **I-81 Exit 118** overpass (past the Exit 118C hotels), and turns onto **Simmons Road NE** to terminate at the **CPI Christiansburg Campus temporary transfer point** (displaying **1 CPI CBURG** / via S MAIN ST), where it directly meets and interlines with **Route 4**.\n    * **BRT Route 4 (Woodland Dr — Truncated West at CPI Christiansburg Campus):** Truncated at the **CPI Christiansburg Campus temporary transfer point** as its temporary western terminus. During this 2010–2012 closure, westbound Route 4 buses **MUST** be signed **4 CPI CBURG** (**never** CPI LAW SCHOOL or CPI NURSING SCHOOL, even though riders and locals conversationally say *\"When Falling Branch was closed, they extended the 1 and terminated the 4 at the Law School\"*).\n    * **Bluewater Transit (*The Maroon Express*) & Roanoke Valley Transit (*The Roanoke Express*):** Both regional coach lines detour off **I-81 Exit 118B/118C** via **US-11 / Roanoke Street** onto **Simmons Road NE** to meet BRT Route 1 and Route 4 at the **CPI Christiansburg Campus temporary transfer point & VDOT Park & Ride**, then return via **Roanoke Street** onto the **US-460 Bypass** toward **New River Valley Mall** and **CPI**.\n    * **BRT Route 1X (+ CPI Fleet Services *Crucible / Furnace Event Shuttles*):** Stage and load at the **CPI Christiansburg Campus Temporary VDOT Park & Ride / Transfer Point** (Simmons Rd NE ↔ Roanoke St ↔ US-460 Bypass ↔ Southgate Dr), with post-event return shuttles alternating **CPI CBURG SHUTTLE** ↕ **GO FORGERS!** during the 2010 and 2011 seasons.\n* **Era B — The Redeveloped Multimodal Complex Era (Opened August 2012 / Fall 2012 Semester Onward):**\n  * Following two years of heavy VDOT construction (2010–2012), the redeveloped **Christiansburg Transit Center** *(formally the **Christiansburg Transit Center at Falling Branch**)* opens in **August 2012** for CPI's Fall 2012 semester—two years before Jordan arrives at CPI in *Aubrie* (August 2014), and four years before the on-campus **CPI Transit Center** replaces the **Commonwealth Mall** curbside lineup in **2016**.\n  * The temporary VDOT Park & Ride at the **CPI Christiansburg Campus** closes, and **Route 4** resumes running past the Christiansburg Campus (Simmons Road NE) back to **Roanoke Street** to terminate at **Christiansburg Transit Center**, displaying **4 CBURG TRANS CTR** / **via ROANOKE ST**.\n  * Outbound **Blue Ridge Transit Route 1** buses now alternate their two-screen Luminator destination signs between **1 CBURG TRANS CTR** and **via S MAIN ST**.\n  * **Event Shuttle Destination Signs (August 2012+):** Inbound event shuttles (Route 1X) continue to alternate between **1X THE CRUCIBLE** / **CRUCIBLE SHUTTLE** (or **1X THE FURNACE** / **FURNACE SHUTTLE**) ↕ **GO FORGERS!**, while post-event return trips to the redeveloped transit center update to alternate between **CBURG TC SHUTTLE** *(Christiansburg Transit Center Shuttle)* ↕ **GO FORGERS!**.\n  * The historic/geographic name **Falling Branch** remains commonly understood and continues to appear informally in everyday conversation (*\"Where'd you park?\" \"Falling Branch.\"*), paired with **the Law School** for the **CPI Christiansburg Campus** (*\"I'm taking the 4 from Falling Branch to the Law School.\"*).\n\n---\n\n## 1. Location, Purpose, and Multi-Agency Service Hierarchy\n\nThe **Christiansburg Transit Center** is located at Falling Branch in Christiansburg, Virginia, at the major interchange (Exit 118) where **Interstate 81** meets the **US-460** corridor leading toward Blacksburg.\n\n| Operator | Service | Role at Falling Branch / Christiansburg Transit Center |\n| :--- | :--- | :--- |\n| **Blue Ridge Transit (BRT)** | **1 CPI** | Frequent 15-minute local service to **CPI** via **Business 460** (Roanoke St → Pepper Plaza TC → N. Franklin St → New River Valley Mall → S. Main St → CPI) |\n| **Blue Ridge Transit (BRT)** | **4 Woodland Dr** | Christiansburg local service (interlined with Route 1) via **Roanoke Street / US-11**, deviating onto **Simmons Road NE** to serve the **CPI Christiansburg Campus (\"the Law School\")** before continuing to **Motor Mile** and **Woodland Drive** |\n| **Blue Ridge Transit (BRT)** + **CPI Fleet Services** | **1X Express** (Crucible / Furnace Shuttle) | Special-event express to **The Crucible** or **The Furnace** via the **BUSES ONLY US-460 Bypass ramps** and **Southgate Drive** bus-priority corridor (**100% Zero-Fare / LOAD AND GO — No Poly Pass, no cash, no tickets, no transfers**) |\n| **Roanoke Valley Transit (RVT)** | **Roanoke Express** *(+ 2017+ ARTS Train Connector)* | In-universe analogue of Roanoke's *Valley Metro* operating a modified *Smart Way* regional 45-foot coach corridor linking **Roanoke** (**Campbell Court** in earlier eras → **3rd Street Station** in later eras), **Falling Branch / Christiansburg Transit Center**, **New River Valley Mall**, and **CPI** via I-81 and the US-460 Bypass |\n\nThis service hierarchy gives the **Christiansburg Transit Center** three distinct functions across three geographic scales:\n1. **Local New River Valley Hub (Blue Ridge Transit Routes 1 & 4):** Route 1 is the principal CPI corridor via Business 460, while Route 4 distributes passengers eastward through Christiansburg (serving the Exit 118C hotels, the **CPI Christiansburg Campus [\"the Law School\"]** on Simmons Road NE, Motor Mile, and Woodland Drive) without competing with Route 1.\n2. **CPI Event Gateway (Blue Ridge Transit 1X Express & CPI Fleet Services):** Physically separates local Business 460 service (Route 1) from nonstop event express service (Route 1X) using the dedicated **BUSES ONLY US-460 Bypass flyover ramps** and State Police-enforced **Southgate Drive** priority.\n3. **Regional Highway Interchange (Roanoke Valley Transit Northeast & Bluewater Transit Southwest):** Together with **CPI** (university anchor) and **New River Valley Mall** (commercial/regional interchange node touched by both regional express routes), Falling Branch functions as the highway-oriented regional gateway where passengers seamlessly transfer between **RVT's *Roanoke Express*** (northeast to Roanoke via I-81), **Bluewater Transit's *Maroon Express*** (southwest to Bluewater via I-81/I-77), and **Blue Ridge Transit** (1, 4, 1X).\n\n**Ownership vs. Operations:** The facility remains owned and operated by **VDOT**. **Blue Ridge Transit** (alongside independent partner agencies **Roanoke Valley Transit**, **Bluewater Transit**, and—during major stadium/arena events with the explicit permission of VDOT and Blue Ridge Transit—**CPI Fleet Services**) operates transit service from the terminal, while VDOT owns and maintains the parking structure and freeway ramps.\n\n---\n\n## 2. The 8-Level, ~6,000-Space Parking Garage (Opened August 2012)\n\nThe August 2012 redevelopment replaces the original surface-oriented lot (where cars and buses intermingled and queued at US-11 signals) with an intentionally massive, purpose-built parking structure designed for both weekday regional commuters and peak CPI event demand:\n* **Eight (8) parking levels** (Level 1 transit concourse/parking/services; Levels 2–8 structured parking);\n* Approximately **6,000 total automobile spaces** (~12,000 to 14,400 game-day spectators at ~2.4 fans per vehicle);\n* Accessible parking distributed near elevators and protected pedestrian routes;\n* Multiple high-capacity elevator banks and stair towers;\n* Electronic parking-availability matrices and internal floor/section wayfinding;\n* Direct, grade-separated pedestrian connections to the **Blue Ridge Transit & Regional Coach** concourse;\n* **Strict Modal Separation:** The bus terminal and automobile garage circulation are physically separated. **Buses never drive through the automobile garage**, and **private automobiles cannot enter the bus terminal or use the transit-only US-460 ramps**.\n\n---\n\n## 3. Direct Interstate 81 Automobile Access (I-81 ⇄ Garage = All Vehicles)\n\nWhereas the 2003–2010 surface lot forced drivers onto **US-11** to reach the highway, motorists at the redeveloped **Christiansburg Transit Center** (August 2012+) enter and leave the 6,000-space parking garage using **direct freeway ramps** connecting the facility straight to **Interstate 81** (North and South) without entering the local Christiansburg street network:\n\nOn major CPI football Saturdays, this intercepts thousands of automobiles directly at I-81 before they ever approach Blacksburg.\n\n---\n\n## 4. US-460 Bypass Transit-Only Direct Access (US-460 ⇄ Bus Terminal = BUSES ONLY)\n\nThe transit terminal features grade-separated, access-controlled direct flyover ramps connecting the bus bays directly to the **US-460 Bypass** toward Blacksburg. These ramps are strictly **BUSES ONLY**—used by **Blue Ridge Transit** (Crucible Shuttles / Route 1X), **Roanoke Valley Transit** (*Roanoke Express* & *ARTS Train Connector*), and **Bluewater Transit** (*The Maroon Express*). Private automobiles cannot use them as a shortcut between I-81 and US-460.\n\n**Inbound Movement:**\n\n**Outbound (Return) Movement:**\n\n---\n\n## 5. Blue Ridge Transit & Regional Coach Terminal Architecture\n\nThe ground-level transit facility is a high-throughput regional terminal engineered",
       "relatedBookSlugs": [
         "aubrie",
         "paige",
@@ -50083,7 +49947,7 @@
           "year": "2003",
           "kind": "Later Storyline Era",
           "title": "Luna & Leo — Emerald Endings",
-          "summary": "2 chapters set across King Street Station, Seattle, WA, ARTS Empire Builder, Puget Sound, WA, ARTS Train",
+          "summary": "2 chapters set across King Street Station, Seattle, WA, ARTS Train, Newport News, VA",
           "internalHref": "/books/luna-leo",
           "externalUrl": "https://books.raggiesoft.com/luna-leo/emerald-endings",
           "externalLabel": "Open Era in Book Reader",
@@ -50263,7 +50127,7 @@
           "year": "2004",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — Delores",
-          "summary": "4 chapters set across Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia, Portsmouth & Hampton Roads, Virginia, Portsmouth, Virginia",
+          "summary": "4 chapters set across Norfolk International Airport, Virginia Beach, & Portsmouth, Virginia, Portsmouth & Hampton Roads, Virginia, Middletown, Newport, & Providence, Rhode Island",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/delores",
           "externalLabel": "Open Era in Book Reader",
@@ -50383,7 +50247,7 @@
           "year": "2006",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — The End of Hell",
-          "summary": "10 chapters set across Kent, Washington",
+          "summary": "9 chapters",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/the-end-of-hell",
           "externalLabel": "Open Era in Book Reader",
