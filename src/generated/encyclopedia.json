@@ -4327,7 +4327,7 @@
               "title": "Part 1: The Idaho Crossing & The Ride Free Area",
               "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-1-the-idaho-crossing-the-ride-free-area",
               "date": "2006-11-14",
-              "location": ""
+              "location": "Interstate 84, Pasco Intermodal Terminal, & Downtown Seattle, Washington"
             },
             {
               "title": "Part 2: King Street Station & Pizza Diplomacy",
@@ -8901,7 +8901,7 @@
       "debutDate": "1987-07-13",
       "debutLocation": "Carter Residence, Virginia Beach, Virginia",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
-      "appearanceCount": 118,
+      "appearanceCount": 120,
       "bandSlugs": [],
       "placeSlugs": [
         "northwood-high-school",
@@ -9268,16 +9268,28 @@
               "location": "Dominion Village, Norfolk & Lisa Court, Virginia Beach, Virginia"
             },
             {
-              "title": "Part 1: The Vacuum & Across the Country on a Pathfinder",
-              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-across-the-country-on-a-pathfinder",
+              "title": "Part 1: The Vacuum & The Thanksgiving Lie",
+              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie",
               "date": "2003-10-27",
-              "location": "CCHR Virginia Beach to Seattle, Washington (Pathfinder Coach)"
+              "location": "CCHR Virginia Beach, Lisa Court, & Portsmouth, Virginia"
             },
             {
-              "title": "Part 2: Welcome to Hell, Welcome to Kent",
-              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-welcome-to-hell-welcome-to-kent",
+              "title": "Part 2: Three Days Across a Continent",
+              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-three-days-across-a-continent",
+              "date": "2003-11-22",
+              "location": "Norfolk, Virginia Across the Appalachians, Midwest, & Rockies to Salt Lake City, Utah"
+            },
+            {
+              "title": "Part 3: The Pasco Lock & The Sign for Lynnwood",
+              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-3-the-pasco-lock-the-sign-for-lynnwood",
               "date": "2003-11-25",
-              "location": "Kent Station & Maple Avenue, Kent, Washington"
+              "location": "Pasco Intermodal Terminal Across the Cascades to Downtown Seattle, Washington"
+            },
+            {
+              "title": "Part 4: Welcome to Hell, Welcome to Kent",
+              "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-4-welcome-to-hell-welcome-to-kent",
+              "date": "2003-11-25",
+              "location": "Kent Station & 92 Maple Avenue, Kent, Washington"
             },
             {
               "title": "Part 1: The Desperate Call & Race to Kent",
@@ -11905,11 +11917,11 @@
       "firstChapterUrl": "https://books.raggiesoft.com/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
-        "readingHours": 20.7,
-        "storyPages": 1130,
+        "readingHours": 20.9,
+        "storyPages": 1138,
         "eraCount": 19,
         "chapterCount": 92,
-        "partCount": 145,
+        "partCount": 147,
         "illustrationCount": 62
       },
       "dateSpan": "1987–2057",
@@ -12896,7 +12908,7 @@
           "eraNum": 8,
           "title": "Separate Coast, Separate Lives",
           "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives",
-          "wordCount": 58480,
+          "wordCount": 60625,
           "illustrationCount": 5,
           "dateSpan": "2003-08-25 to 2004-01-05",
           "locations": [
@@ -13093,16 +13105,16 @@
               "chapNum": 5,
               "title": "The Longest Road",
               "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road",
-              "partCount": 2,
+              "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Vacuum & Across the Country on a Pathfinder",
-                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-across-the-country-on-a-pathfinder",
+                  "title": "Part 1: The Vacuum & The Thanksgiving Lie",
+                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-1-the-vacuum-the-thanksgiving-lie",
                   "date": "2003-10-27",
-                  "location": "CCHR Virginia Beach to Seattle, Washington (Pathfinder Coach)",
-                  "excerpt": "The Monday after his weekend at VDU felt like returning to a foreign country. Alex arrived on the CCHR campus with a new, fragile resolve. The escape hatch Megan had offered was a real, tangible thing, a bright…",
-                  "readingMinutes": 13,
+                  "location": "CCHR Virginia Beach, Lisa Court, & Portsmouth, Virginia",
+                  "excerpt": "Cool October air rushed through the automatic glass entrance doors of the Kempsville Building at CCHR Virginia Beach as Alex rolled across the threshold toward his nine-o'clock lecture, his shoulders braced for…",
+                  "readingMinutes": 6,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 8,
@@ -13112,12 +13124,42 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: Welcome to Hell, Welcome to Kent",
-                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-welcome-to-hell-welcome-to-kent",
+                  "title": "Part 2: Three Days Across a Continent",
+                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-2-three-days-across-a-continent",
+                  "date": "2003-11-22",
+                  "location": "Norfolk, Virginia Across the Appalachians, Midwest, & Rockies to Salt Lake City, Utah",
+                  "excerpt": "Diesel exhaust hung thick beneath the concrete canopy of the downtown Norfolk Pathfinder depot at quarter past seven on Saturday morning as the baggage handler slammed the underbelly bay door shut over Alex's…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 8,
+                  "eraTitle": "Separate Coast, Separate Lives",
+                  "chapNum": 5,
+                  "chapTitle": "The Longest Road"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Pasco Lock & The Sign for Lynnwood",
+                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-3-the-pasco-lock-the-sign-for-lynnwood",
                   "date": "2003-11-25",
-                  "location": "Kent Station & Maple Avenue, Kent, Washington",
-                  "excerpt": "Aunt Carol was waiting at the Kent Train Station. She was a woman who looked a little overwhelmed but managed a genuinely delighted smile when she saw Vera. \"Vera! My goodness, child! The last time I saw you…",
-                  "readingMinutes": 6,
+                  "location": "Pasco Intermodal Terminal Across the Cascades to Downtown Seattle, Washington",
+                  "excerpt": "Pale, colorless November daylight was filtering across the dry sagebrush hills along the Columbia River when the overnight coach out of Salt Lake City and Boise hissed into Bay Two of the Pasco Intermodal…",
+                  "readingMinutes": 8,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 8,
+                  "eraTitle": "Separate Coast, Separate Lives",
+                  "chapNum": 5,
+                  "chapTitle": "The Longest Road"
+                },
+                {
+                  "partNum": 4,
+                  "title": "Part 4: Welcome to Hell, Welcome to Kent",
+                  "url": "https://books.raggiesoft.com/alex-chloe/separate-coast-separate-lives/the-longest-road/part-4-welcome-to-hell-welcome-to-kent",
+                  "date": "2003-11-25",
+                  "location": "Kent Station & 92 Maple Avenue, Kent, Washington",
+                  "excerpt": "Cold rain rattled against the plexiglass bus shelter outside Kent Station when Aunt Carol pulled up to the curb in her compact silver Holt Astra sedan. Stepping out beneath an umbrella, the older woman looked…",
+                  "readingMinutes": 7,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 8,
@@ -39372,7 +39414,7 @@
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
         "readingHours": 33.4,
-        "storyPages": 1824,
+        "storyPages": 1823,
         "eraCount": 26,
         "chapterCount": 118,
         "partCount": 227,
@@ -42078,10 +42120,12 @@
           "eraNum": 15,
           "title": "The End of Hell",
           "url": "https://books.raggiesoft.com/rachel/the-end-of-hell",
-          "wordCount": 61977,
+          "wordCount": 61768,
           "illustrationCount": 11,
           "dateSpan": "2006-11-08 to 2006-11-18",
-          "locations": [],
+          "locations": [
+            "Interstate 84, Pasco Intermodal Terminal, & Downtown Seattle, Washington"
+          ],
           "chapters": [
             {
               "chapNum": 1,
@@ -42186,9 +42230,9 @@
                   "title": "Part 1: The Idaho Crossing & The Ride Free Area",
                   "url": "https://books.raggiesoft.com/rachel/the-end-of-hell/the-pasco-lock/part-1-the-idaho-crossing-the-ride-free-area",
                   "date": "2006-11-14",
-                  "location": "",
+                  "location": "Interstate 84, Pasco Intermodal Terminal, & Downtown Seattle, Washington",
                   "excerpt": "At exactly midnight, the air brakes hissed and the final bus of the cross-country Exodus pulled out of the Salt Lake City terminal. The digital marquee glowing above the windshield read SEATTLE. I sat in the…",
-                  "readingMinutes": 12,
+                  "readingMinutes": 11,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 15,
@@ -50247,7 +50291,7 @@
           "year": "2006",
           "kind": "Later Storyline Era",
           "title": "The Rachel Narrative — The End of Hell",
-          "summary": "9 chapters",
+          "summary": "9 chapters set across Interstate 84, Pasco Intermodal Terminal, & Downtown Seattle, Washington",
           "internalHref": "/books/rachel",
           "externalUrl": "https://books.raggiesoft.com/rachel/the-end-of-hell",
           "externalLabel": "Open Era in Book Reader",
