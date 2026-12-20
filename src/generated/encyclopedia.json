@@ -1710,7 +1710,7 @@
       "debutDate": "1978-09-05",
       "debutLocation": "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e002-c002-p001-acoustic-forest-shore.jpg",
-      "appearanceCount": 38,
+      "appearanceCount": 39,
       "bandSlugs": [
         "the-stardust-engine"
       ],
@@ -1821,10 +1821,16 @@
               "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL"
             },
             {
-              "title": "Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk",
+              "title": "Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
               "date": "1989-10-14",
-              "location": "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA"
+              "location": "The Midwest Horizon Arena, Chicago, IL"
+            },
+            {
+              "title": "Part 3: Route 4 from The Law School & The First Century City W-2 Envelope",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+              "date": "1990-09-10",
+              "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA"
             },
             {
               "title": "Part 1: Mile Marker 98 & Protocol T-10 (1990)",
@@ -46502,11 +46508,11 @@
       "stats": {
         "scaleLabel": "Full-Length Novel",
         "readingHours": 5,
-        "storyPages": 272,
+        "storyPages": 273,
         "eraCount": 7,
         "chapterCount": 17,
-        "partCount": 29,
-        "illustrationCount": 48
+        "partCount": 30,
+        "illustrationCount": 50
       },
       "dateSpan": "1978–2019",
       "debutDate": "1978-09-05",
@@ -46516,9 +46522,9 @@
         "Progress Street NE & Kincaid Hall (CPI), Blacksburg, VA",
         "Majestic Lot Soundstage 4, Burbank, CA",
         "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
-        "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
-        "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
-        "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA"
+        "The Midwest Horizon Arena, Chicago, IL",
+        "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
+        "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA"
       ],
       "relatedBands": [
         {
@@ -46646,12 +46652,13 @@
           "eraNum": 2,
           "title": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-          "wordCount": 12850,
-          "illustrationCount": 17,
+          "wordCount": 13059,
+          "illustrationCount": 19,
           "dateSpan": "1989-10-14 to 1991-03-02",
           "locations": [
             "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
-            "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
+            "The Midwest Horizon Arena, Chicago, IL",
+            "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
             "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
             "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA"
           ],
@@ -46660,7 +46667,7 @@
               "chapNum": 1,
               "title": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
               "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -46669,7 +46676,7 @@
                   "date": "1989-10-14",
                   "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
                   "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old…",
-                  "readingMinutes": 18,
+                  "readingMinutes": 19,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
                   "imageAlt": "October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright.",
                   "eraNum": 2,
@@ -46679,14 +46686,29 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk",
+                  "title": "Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
                   "date": "1989-10-14",
-                  "location": "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
+                  "location": "The Midwest Horizon Arena, Chicago, IL",
                   "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the…",
-                  "readingMinutes": 11,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-10-track5-stage-left-gordy-ray-mac-dispatch.jpg",
-                  "imageAlt": "Inside Stage-Left Monitor World beside the black stage curtain during Track 5, veteran Iron Ridge monitor engineer Gordy presses his cue headphone to his ear and hits the glowing Clear-Com call button to alert Holly while headliner Ray Dalton dispatches security chief Mac Kowalski down the backstage corridor.",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg",
+                  "imageAlt": "Outside the closed number 3 steel door of Dressing Room 3 in the fluorescent cinderblock corridor, six-foot-five Iron Ridge security chief Mac Kowalski folds his arms like a brick wall, stopping Apex representative Arthur Pembrook cold.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: Route 4 from The Law School & The First Century City W-2 Envelope",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+                  "date": "1990-09-10",
+                  "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
+                  "excerpt": "Bright early-autumn sunshine slanted across the asphalt turnaround loop at Falling Branch Park & Ride just off Interstate 81 Exit 118, warming the former US-460 Bypass construction staging parcel across the road…",
+                  "readingMinutes": 4,
+                  "image": null,
+                  "imageAlt": "",
                   "eraNum": 2,
                   "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
                   "chapNum": 1,
@@ -49129,7 +49151,7 @@
           "year": "1989",
           "kind": "Later Storyline Era",
           "title": "The Stardust Engine — Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
-          "summary": "2 chapters set across The Midwest Horizon Arena (Midwest Horizon), Chicago, IL, The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA, Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
+          "summary": "2 chapters set across The Midwest Horizon Arena (Midwest Horizon), Chicago, IL, The Midwest Horizon Arena, Chicago, IL, Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
           "internalHref": "/books/stardust-engine",
           "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
           "externalLabel": "Open Era in Book Reader",
