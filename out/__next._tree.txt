@@ -5,4 +5,4 @@
 :HL["/_next/static/media/Geist_LatinExt-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214b","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"PR2KzvOe-m6x0dxJaS65Y","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"pSnVAveHNVf7_ZbeMFm0C","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
