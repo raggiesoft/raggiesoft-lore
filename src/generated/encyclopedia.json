@@ -1758,10 +1758,10 @@
         },
         {
           "eraNum": 3,
-          "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+          "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City: Orbital Ward",
           "items": [
             {
-              "title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+              "title": "Moon 2, Star City: Orbital Ward & Reentry Plasma",
               "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma/moon-2-star-city-orbital-ward-reentry-plasma",
               "date": "",
               "location": "Moon 2 Roche Limit, Star City: Orbital Ward & Atmospheric Reentry"
@@ -2084,7 +2084,7 @@
         },
         {
           "eraNum": 3,
-          "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+          "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City: Orbital Ward",
           "items": [
             {
               "title": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit",
@@ -11324,7 +11324,7 @@
         },
         {
           "eraNum": 3,
-          "title": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+          "title": "Book 2: Twin Moons — Sanctuary Zero-G & Star City: Orbital Ward",
           "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward",
           "wordCount": 1889,
           "illustrationCount": 6,
@@ -11351,7 +11351,7 @@
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-06-anchors-weight-zero-g-skylight-piano.jpg",
                   "imageAlt": "Inside the U.S.S. Ad Astra's warm Burmese-teak midship observation lounge at 0.00G weightlessness beneath ten armored dorsal skylights framing distant sapphire Earth, Ryan and Cassidy float hand in hand beside her shock-mounted piano console above Ryan's empty four-point deck-strapped manual wheelchair.",
                   "eraNum": 3,
-                  "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+                  "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City: Orbital Ward",
                   "chapNum": 1,
                   "chapTitle": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit"
                 }
@@ -11359,13 +11359,13 @@
             },
             {
               "chapNum": 2,
-              "title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+              "title": "Moon 2, Star City: Orbital Ward & Reentry Plasma",
               "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+                  "title": "Moon 2, Star City: Orbital Ward & Reentry Plasma",
                   "url": "https://books.raggiesoft.com/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma/moon-2-star-city-orbital-ward-reentry-plasma",
                   "date": "",
                   "location": "Moon 2 Roche Limit, Star City: Orbital Ward & Atmospheric Reentry",
@@ -11374,9 +11374,9 @@
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-08-deep-pressure-stateroom-sensory-sanctuary.jpg",
                   "imageAlt": "Inside the warm seventy-degree Burmese-teak Family Stateroom aboard the U.S.S. Ad Astra at 0.88G after orbital recovery, Ryan rests with his arm around Cassidy beneath Aunt Martha's patchwork quilt beside his parked manual wheelchair and two steaming mugs of hot chocolate while Holly reads calmly and twins Evan and Tyler fingerpick an acoustic guitar on the adjacent King bed.",
                   "eraNum": 3,
-                  "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City Orbital Ward",
+                  "eraTitle": "Book 2: Twin Moons — Sanctuary Zero-G & Star City: Orbital Ward",
                   "chapNum": 2,
-                  "chapTitle": "Moon 2, Star City Orbital Ward & Reentry Plasma"
+                  "chapTitle": "Moon 2, Star City: Orbital Ward & Reentry Plasma"
                 }
               ]
             }
