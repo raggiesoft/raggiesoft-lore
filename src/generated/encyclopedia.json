@@ -1710,7 +1710,7 @@
       "debutDate": "1978-09-05",
       "debutLocation": "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e002-c002-p001-acoustic-forest-shore.jpg",
-      "appearanceCount": 39,
+      "appearanceCount": 40,
       "bandSlugs": [
         "the-stardust-engine"
       ],
@@ -1815,20 +1815,26 @@
           "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "items": [
             {
-              "title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
+              "title": "Part 1: Take Fourteen in the Brick Loft: The Afternoon Shoot for 'If You Walked Away'",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-take-fourteen-in-the-brick-loft-the-afternoon-shoot-for-if-you-walked-away",
+              "date": "1989-10-14",
+              "location": "Converted West Loop Brick Loft Warehouse, Chicago, IL"
+            },
+            {
+              "title": "Part 2: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
               "date": "1989-10-14",
               "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL"
             },
             {
-              "title": "Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
+              "title": "Part 3: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
               "date": "1989-10-14",
               "location": "The Midwest Horizon Arena, Chicago, IL"
             },
             {
-              "title": "Part 3: Route 4 from The Law School & The First Century City W-2 Envelope",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+              "title": "Part 4: Route 4 from The Law School & The First Century City W-2 Envelope",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
               "date": "1990-09-10",
               "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA"
             },
@@ -46507,12 +46513,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-1-the-noise-floor-september-1978/high-fidelity-safe-harbor-the-circuit",
       "stats": {
         "scaleLabel": "Full-Length Novel",
-        "readingHours": 5,
-        "storyPages": 274,
+        "readingHours": 5.4,
+        "storyPages": 292,
         "eraCount": 7,
         "chapterCount": 17,
-        "partCount": 30,
-        "illustrationCount": 52
+        "partCount": 31,
+        "illustrationCount": 95
       },
       "dateSpan": "1978–2019",
       "debutDate": "1978-09-05",
@@ -46521,10 +46527,10 @@
         "Draper Road, South Main Street & Progress Street NE, Blacksburg, VA",
         "Progress Street NE & Kincaid Hall (CPI), Blacksburg, VA",
         "Majestic Lot Soundstage 4, Burbank, CA",
+        "Converted West Loop Brick Loft Warehouse, Chicago, IL",
         "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
         "The Midwest Horizon Arena, Chicago, IL",
-        "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
-        "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA"
+        "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA"
       ],
       "relatedBands": [
         {
@@ -46652,33 +46658,33 @@
           "eraNum": 2,
           "title": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-          "wordCount": 13484,
-          "illustrationCount": 21,
+          "wordCount": 18465,
+          "illustrationCount": 64,
           "dateSpan": "1989-10-14 to 1991-03-02",
           "locations": [
+            "Converted West Loop Brick Loft Warehouse, Chicago, IL",
             "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
             "The Midwest Horizon Arena, Chicago, IL",
             "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
-            "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
-            "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA"
+            "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA"
           ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
               "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989",
-              "partCount": 3,
+              "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
+                  "title": "Part 1: Take Fourteen in the Brick Loft: The Afternoon Shoot for 'If You Walked Away'",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-take-fourteen-in-the-brick-loft-the-afternoon-shoot-for-if-you-walked-away",
                   "date": "1989-10-14",
-                  "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
-                  "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old…",
-                  "readingMinutes": 20,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg",
-                  "imageAlt": "October 14, 1989 at 4:45 PM inside a blacked-out Chicago brick loft warehouse during Take 14 of the daytime promotional video shoot for 'If You Walked Away': real tears glisten behind Cassidy O'Connell's round wire-frame glasses behind her matte-black synthesizer as Ryan's sunburst guitar sits abandoned on its floor stand and Ryan steps out through the open steel exit door into the gray alley.",
+                  "location": "Converted West Loop Brick Loft Warehouse, Chicago, IL",
+                  "excerpt": "Cold Lake Michigan rain water hissed off the garden-sprayer nozzles of two stagehands in rubber boots, leaving dark, mirror-slick puddles across the scarred concrete floor of the third-story West Loop brick…",
+                  "readingMinutes": 13,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg",
+                  "imageAlt": "October 14, 1989 at 1:30 PM inside a blacked-out Chicago brick warehouse loft showing a camera assistant holding a Take 1 clapperboard before a 35mm dolly camera while Cassidy behind her matte-black synthesizer and Ryan beside his guitar stand smile calmly in their eyeglasses.",
                   "eraNum": 2,
                   "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
                   "chapNum": 1,
@@ -46686,14 +46692,14 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
+                  "title": "Part 2: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
                   "date": "1989-10-14",
-                  "location": "The Midwest Horizon Arena, Chicago, IL",
-                  "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the…",
-                  "readingMinutes": 7,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg",
-                  "imageAlt": "Outside the closed number 3 steel door of Dressing Room 3 in the fluorescent cinderblock corridor, six-foot-five Iron Ridge security chief Mac Kowalski folds his arms like a brick wall, stopping Apex representative Arthur Pembrook cold.",
+                  "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
+                  "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the painted cinderblock wall of Dressing Room 3, Ryan could feel…",
+                  "readingMinutes": 28,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
+                  "imageAlt": "October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright, with vocal boom microphones at both Cassidy's synthesizer station and Ryan's center stand.",
                   "eraNum": 2,
                   "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
                   "chapNum": 1,
@@ -46701,8 +46707,23 @@
                 },
                 {
                   "partNum": 3,
-                  "title": "Part 3: Route 4 from The Law School & The First Century City W-2 Envelope",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+                  "title": "Part 3: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
+                  "date": "1989-10-14",
+                  "location": "The Midwest Horizon Arena, Chicago, IL",
+                  "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg",
+                  "imageAlt": "At 10:45 PM inside Ray Dalton's backstage production office in Chicago, forty-six-year-old Ray Dalton leans calmly beside a glowing red-LED speakerphone connecting Century City entertainment attorney David Gideon while Ryan stands beside twenty-year-old Holly writing Gideon's direct number on her yellow legal pad, pale Arthur Pembrook folds his Sunset Boulevard thermal fax in defeat, and Mac Kowalski blocks the closed door.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)"
+                },
+                {
+                  "partNum": 4,
+                  "title": "Part 4: Route 4 from The Law School & The First Century City W-2 Envelope",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
                   "date": "1990-09-10",
                   "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
                   "excerpt": "Bright early-autumn sunshine slanted across the asphalt turnaround loop at Falling Branch Park & Ride just off Interstate 81 Exit 118, warming the former US-460 Bypass construction staging parcel across the road…",
@@ -49151,7 +49172,7 @@
           "year": "1989",
           "kind": "Later Storyline Era",
           "title": "The Stardust Engine — Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
-          "summary": "2 chapters set across The Midwest Horizon Arena (Midwest Horizon), Chicago, IL, The Midwest Horizon Arena, Chicago, IL, Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
+          "summary": "2 chapters set across Converted West Loop Brick Loft Warehouse, Chicago, IL, The Midwest Horizon Arena (Midwest Horizon), Chicago, IL, The Midwest Horizon Arena, Chicago, IL",
           "internalHref": "/books/stardust-engine",
           "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
           "externalLabel": "Open Era in Book Reader",
