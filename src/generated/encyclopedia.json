@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "stats": {
     "totalEntries": 124,
     "characterCount": 32,
@@ -17126,7 +17126,7 @@
       "stats": {
         "scaleLabel": "Multi-Volume Omnibus",
         "readingHours": 27.6,
-        "storyPages": 1503,
+        "storyPages": 1504,
         "eraCount": 10,
         "chapterCount": 48,
         "partCount": 194,
@@ -18877,7 +18877,7 @@
           "eraNum": 4,
           "title": "Spring Semester 2015",
           "url": "https://books.raggiesoft.com/aubrie/spring-semester-2015",
-          "wordCount": 40068,
+          "wordCount": 40162,
           "illustrationCount": 6,
           "dateSpan": "2015-01-11 to 2015-05-15",
           "locations": [
@@ -19037,7 +19037,7 @@
                   "date": "2015-01-19",
                   "location": "Room 214, Bennett Hall, Commonwealth Polytechnic Institute, Blacksburg, Virginia",
                   "excerpt": "On Monday night, January nineteenth—the evening after their Sunday vinyl marathon at Geneva Street—Room 214 of Bennett Hall was bathed in the soft, low-sensory amber glow of Aubrie Jean’s desk lamp. Across the…",
-                  "readingMinutes": 11,
+                  "readingMinutes": 12,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 4,
@@ -46652,7 +46652,7 @@
           "eraNum": 2,
           "title": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-          "wordCount": 13401,
+          "wordCount": 13484,
           "illustrationCount": 21,
           "dateSpan": "1989-10-14 to 1991-03-02",
           "locations": [
