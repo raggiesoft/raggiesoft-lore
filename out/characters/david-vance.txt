@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 f:"/_next/static/chunks/08mika-44sn50.js"
 10:I[68027,["$f"],"default",1]
-:HL["/_next/static/chunks/41_an43_treqh.css","style"]
+:HL["/_next/static/chunks/2e82rkkn0l163.css","style"]
 :HL["/_next/static/media/GeistMono_Latin-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/GeistMono_LatinExt-s.p.1rgnod-3esatf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Geist_Latin-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -64,7 +64,7 @@ f:"/_next/static/chunks/08mika-44sn50.js"
 c:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Ld","p":false,"v":null}}]]
 a:[["children",{"s":{"n":"slug","t":"d","k":"david-vance","s":[]},"h":66048,"d":{"r":"$Lb","p":false,"v":"$9"},"c":"$Qc"}]]
 7:[["children",{"s":"characters","h":131584,"d":{"r":"$L8","p":false,"v":"$9"},"c":"$Qa"}]]
-0:{"P":null,"c":["","characters","david-vance"],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41_an43_treqh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"_0UxUiG_variable pNrIYa_variable antialiased","children":[["$","head",null,{"children":[["$","meta",null,{"property":"og:logo","content":"https://assets.raggiesoft.com/common/images/favicons/web-app-manifest-512x512.png"}],["$","meta",null,{"name":"color-scheme","content":"light dark"}],["$","script",null,{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5"]}],"$L6"]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":"$Le","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"DlY5O3c3MH28J8kdpA7UN"}
+0:{"P":null,"c":["","characters","david-vance"],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2e82rkkn0l163.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"_0UxUiG_variable pNrIYa_variable antialiased","children":[["$","head",null,{"children":[["$","meta",null,{"property":"og:logo","content":"https://assets.raggiesoft.com/common/images/favicons/web-app-manifest-512x512.png"}],["$","meta",null,{"name":"color-scheme","content":"light dark"}],["$","script",null,{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5"]}],"$L6"]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":"$Le","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"n3ns0Re7Xg2pbbcBEjsv1"}
 12:I[22016,["$f"],""]
 1c:I[39756,["$f"],"default"]
 1d:I[37457,["$f"],"default"]
@@ -83,7 +83,7 @@ a:[["children",{"s":{"n":"slug","t":"d","k":"david-vance","s":[]},"h":66048,"d":
 b:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1d",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 d:["$","$1","c",{"children":["$L1e",null,["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}]
 e:["$","$1","h",{"children":[null,["$","$L23",null,{"children":"$L24"}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":"$L27"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41_an43_treqh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2e82rkkn0l163.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 9:C
 13:["$","li",null,{"children":["$","$L12",null,{"href":"/","className":"lore-btn-secondary text-xs py-1.5 px-3","children":"✦ Constellation Map"}]}]
 14:["$","li",null,{"children":["$","$L12",null,{"href":"/characters","className":"lore-btn-secondary text-xs py-1.5 px-3","children":"● Characters"}]}]

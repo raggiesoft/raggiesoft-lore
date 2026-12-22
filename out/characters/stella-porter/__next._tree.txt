@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/41_an43_treqh.css","style"]
+:HL["/_next/static/chunks/2e82rkkn0l163.css","style"]
 :HL["/_next/static/media/GeistMono_Latin-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/GeistMono_LatinExt-s.p.1rgnod-3esatf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Geist_Latin-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"stella-porter","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"characters","h":131136,"c":"$Q2"}]]
-0:{"b":"DlY5O3c3MH28J8kdpA7UN","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"n3ns0Re7Xg2pbbcBEjsv1","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
