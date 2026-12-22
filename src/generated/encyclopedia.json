@@ -1710,7 +1710,7 @@
       "debutDate": "1978-09-05",
       "debutLocation": "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e002-c002-p001-acoustic-forest-shore.jpg",
-      "appearanceCount": 40,
+      "appearanceCount": 41,
       "bandSlugs": [
         "the-stardust-engine"
       ],
@@ -1833,8 +1833,14 @@
               "location": "The Midwest Horizon Arena, Chicago, IL"
             },
             {
-              "title": "Part 4: Route 4 from The Law School & The First Century City W-2 Envelope",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+              "title": "Part 4: Uncle Ray's Sunday Knock, The Fifteen Radio Stations & Cassidy's Sole Vote",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-uncle-ray-s-sunday-knock-the-fifteen-radio-stations-cassidy-s-sole-vote",
+              "date": "1989-10-15",
+              "location": "O'Hare Parkway Motor Hotel, Rosemont, IL"
+            },
+            {
+              "title": "Part 5: Route 4 from The Law School & The First Century City W-2 Envelope",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-5-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
               "date": "1990-09-10",
               "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA"
             },
@@ -8320,10 +8326,10 @@
       "primaryBookTitle": "The Quantum Directive: Kelly's Cut",
       "primaryBookUrl": "https://books.raggiesoft.com/quantum-directive-2-kelly",
       "firstAppearanceUrl": "https://books.raggiesoft.com/quantum-directive-2-kelly/the-anchor/a-fork-in-the-road/the-bulletin-board-pager-code-005-1",
-      "debutDate": "",
+      "debutDate": "2026-12-03",
       "debutLocation": "Unknown",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/quantum-directive-2-kelly.jpg",
-      "appearanceCount": 15,
+      "appearanceCount": 16,
       "bandSlugs": [],
       "placeSlugs": [
         "puget-sound-transit-taps"
@@ -8433,6 +8439,18 @@
               "url": "https://books.raggiesoft.com/quantum-directive-2-kelly/the-bidding-war-as-seen-on-devnet/choosing-a-future/all-the-offers-on-the-table",
               "date": "",
               "location": "Unknown"
+            }
+          ]
+        },
+        {
+          "eraNum": 4,
+          "eraTitle": "The Floorboards",
+          "items": [
+            {
+              "title": "Read Aloud & The OpenScribe Ghost",
+              "url": "https://books.raggiesoft.com/quantum-directive-2-kelly/the-floorboards/two-point-white-font/read-aloud-the-openscribe-ghost",
+              "date": "2026-12-03",
+              "location": "Capitol Hill, Seattle & Building Four, Quantum Campus, Redmond, WA"
             }
           ]
         }
@@ -37629,17 +37647,18 @@
       "firstChapterUrl": "https://books.raggiesoft.com/quantum-directive-2-kelly/the-anchor/a-fork-in-the-road/the-bulletin-board-pager-code-005-1",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 2,
-        "storyPages": 111,
-        "eraCount": 3,
-        "chapterCount": 11,
-        "partCount": 15,
+        "readingHours": 2.4,
+        "storyPages": 132,
+        "eraCount": 4,
+        "chapterCount": 12,
+        "partCount": 16,
         "illustrationCount": 0
       },
-      "dateSpan": "",
-      "debutDate": "",
+      "dateSpan": "2026–2026",
+      "debutDate": "2026-12-03",
       "primaryLocations": [
-        "Unknown"
+        "Unknown",
+        "Capitol Hill, Seattle & Building Four, Quantum Campus, Redmond, WA"
       ],
       "relatedBands": [],
       "backstageDossiers": [],
@@ -37991,6 +38010,42 @@
           "dateSpan": "",
           "locations": [],
           "chapters": []
+        },
+        {
+          "eraNum": 4,
+          "title": "The Floorboards",
+          "url": "https://books.raggiesoft.com/quantum-directive-2-kelly/the-floorboards",
+          "wordCount": 5838,
+          "illustrationCount": 0,
+          "dateSpan": "2026-12-03",
+          "locations": [
+            "Capitol Hill, Seattle & Building Four, Quantum Campus, Redmond, WA"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Two-Point White Font",
+              "url": "https://books.raggiesoft.com/quantum-directive-2-kelly/the-floorboards/two-point-white-font",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Read Aloud & The OpenScribe Ghost",
+                  "url": "https://books.raggiesoft.com/quantum-directive-2-kelly/the-floorboards/two-point-white-font/read-aloud-the-openscribe-ghost",
+                  "date": "2026-12-03",
+                  "location": "Capitol Hill, Seattle & Building Four, Quantum Campus, Redmond, WA",
+                  "excerpt": "Cold December rain ticked steadily against the triple-paned bedroom glass above Capitol Hill, soft and gray in the pre-dawn dark before the streetlamps flickered off. Under the heavy flannel duvet of their…",
+                  "readingMinutes": 24,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "The Floorboards",
+                  "chapNum": 1,
+                  "chapTitle": "Two-Point White Font"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -46513,12 +46568,12 @@
       "firstChapterUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-1-the-noise-floor-september-1978/high-fidelity-safe-harbor-the-circuit",
       "stats": {
         "scaleLabel": "Full-Length Novel",
-        "readingHours": 5.5,
-        "storyPages": 301,
+        "readingHours": 5.7,
+        "storyPages": 311,
         "eraCount": 7,
         "chapterCount": 17,
-        "partCount": 31,
-        "illustrationCount": 95
+        "partCount": 32,
+        "illustrationCount": 96
       },
       "dateSpan": "1978–2019",
       "debutDate": "1978-09-05",
@@ -46530,7 +46585,7 @@
         "Converted West Loop Brick Loft Warehouse, Chicago, IL",
         "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
         "The Midwest Horizon Arena, Chicago, IL",
-        "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA"
+        "O'Hare Parkway Motor Hotel, Rosemont, IL"
       ],
       "relatedBands": [
         {
@@ -46658,22 +46713,22 @@
           "eraNum": 2,
           "title": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-          "wordCount": 20412,
-          "illustrationCount": 64,
+          "wordCount": 23334,
+          "illustrationCount": 65,
           "dateSpan": "1989-10-14 to 1991-03-02",
           "locations": [
             "Converted West Loop Brick Loft Warehouse, Chicago, IL",
             "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
             "The Midwest Horizon Arena, Chicago, IL",
-            "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
-            "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA"
+            "O'Hare Parkway Motor Hotel, Rosemont, IL",
+            "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA"
           ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
               "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989",
-              "partCount": 4,
+              "partCount": 5,
               "parts": [
                 {
                   "partNum": 1,
@@ -46722,8 +46777,23 @@
                 },
                 {
                   "partNum": 4,
-                  "title": "Part 4: Route 4 from The Law School & The First Century City W-2 Envelope",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+                  "title": "Part 4: Uncle Ray's Sunday Knock, The Fifteen Radio Stations & Cassidy's Sole Vote",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-uncle-ray-s-sunday-knock-the-fifteen-radio-stations-cassidy-s-sole-vote",
+                  "date": "1989-10-15",
+                  "location": "O'Hare Parkway Motor Hotel, Rosemont, IL",
+                  "excerpt": "Pale mid-November-cool autumn sunlight filtered through the heavy beige drapes of Suite 414 at the O'Hare Parkway Motor Hotel, catching the quiet curl of steam rising off five ceramic mugs of hot chocolate…",
+                  "readingMinutes": 12,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s03-vip-skybox-15-radio-directors.jpg",
+                  "imageAlt": "Archival October 1989 photograph inside VIP Skybox Suite B at The Midwest Horizon Arena overlooking the floor seating and sixty-foot North End-Stage, where fifteen Midwest FM radio program directors—led by Chicago rock programmer Lou Kowalczyk—threw out Apex Records' fake newlywed press folders and pledged to champion The Stardust Engine on honest blood-family terms.",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)"
+                },
+                {
+                  "partNum": 5,
+                  "title": "Part 5: Route 4 from The Law School & The First Century City W-2 Envelope",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-5-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
                   "date": "1990-09-10",
                   "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
                   "excerpt": "Bright early-autumn sunshine slanted across the asphalt turnaround loop at Falling Branch Park & Ride just off Interstate 81 Exit 118, warming the former US-460 Bypass construction staging parcel across the road…",
@@ -48935,7 +49005,7 @@
       "meta": "Headquarters: 1 Quantum Way, Redmond, WA",
       "summary": "Lore Dossier: Quantum Corporation",
       "shortDescription": "Lore Dossier: Quantum Corporation",
-      "bodyMarkdown": "# Lore Dossier: Quantum Corporation\n\n**Headquarters:** 1 Quantum Way, Redmond, WA\n**Key Facilities:** Building 33 (Executive Suites)\n\n## Overview\nQuantum Corporation is the in-universe counterpart to Microsoft. It is a massive, global technology conglomerate headquartered in Redmond, Washington.\n\n## Campus Architecture (The Redmond Grid)\n**AI DIRECTIVE:** The Quantum Corporation campus in Redmond is a strict **1:1 architectural match** to the real-world Microsoft Redmond Campus. Any public knowledge regarding Microsoft's building numbers, layout, cafes, or shuttles applies directly to Quantum.\n\n**Notable Buildings & Landmarks:**\n*   **Building 33:** The Executive Suites. This is the traditional seat of power where the CEO and upper management reside. While Cassandra officially holds the top suite here, she frequently vacates it to work in the engineering bullpens.\n*   **Building 34:** Famous for its massive cafeteria and central gathering spaces. It serves as a major social and logistical hub for the engineers.\n*   **Building 35:** A major engineering hub and the specific operational base for **Jessica Ragsdale** (Quantum Senior Technical Program Manager).\n*   **Building 87 (The Hardware Labs):** Home to Quantum's hardware design divisions and the **Anechoic Chamber** (the quietest room on Earth). This is where hardware like the Quantum Zephyr was engineered and tested.\n*   **Building 92:** The Quantum Visitor Center and Company Store. This is the primary public-facing building for tourists and families.\n*   **Building 99:** Quantum Research (equivalent to Microsoft Research), housing the most advanced, theoretical, and unreleased projects.\n*   **Buildings 16 & 17:** The historic nerve centers for the core **Quantum OS** architecture teams.\n*   **Studio A, B, C, & D:** The sprawling creative and gaming hubs located near The Commons. This is where franchises like *Starfall 3* and *Iron Crusade 3* are managed and playtested.\n*   **The Commons:** The sprawling retail and dining complex at the heart of the campus.\n*   **Lake Keswick:** The central pond surrounded by the original 1980s 6-pack of buildings (Buildings 1-6). Named after founder William Keswick, it is steeped in early company lore.\n*   **The Treehouses:** A network of literal, high-end outdoor treehouse workspaces built into the Pacific Northwest canopy on campus. These provide incredibly grounded, sensory-friendly outdoor meeting spaces that perfectly align with Cassandra's \"Mountain Vanguard\" sensibilities.\n*   **RedWest Campus:** A massive satellite campus extension located just across the highway, operating as a self-contained hub for various cloud and web services teams.\n\n## Leadership Timeline\n*   **William Keswick:** The visionary founder of Quantum, acting as the in-universe counterpart to Bill Gates. Keswick laid the original foundation for the empire and established the core culture that Cassandra would later inherit and protect. Note: Cassandra is not a 1:1 stand-in for any real person; she is an original character who brings her own unique, ground-level sovereign leadership to the throne.\n*   **Arthur Alden:** The brilliant co-founder of Quantum, acting as the in-universe counterpart to Paul Allen. He famously coined the original company name and architected its earliest foundational software. He left active daily operations in 1983 due to health issues, but retained his board seat and leveraged his massive billionaire fortune to become a legendary Seattle philanthropist, funding major aerospace initiatives, sports teams, and science museums (like the eventual Nebula Museum).\n*   **Steve Ballantine:** The legendary, high-kinetic CEO who led Quantum through the 2000s, acting as the in-universe counterpart to Steve Ballmer. He famously held the line and protected the empire until his mandate was complete, formally handing the keys to Building 33 to Cassandra in 2014. He is a proud alumni of Northwest Pacific University (NPU), and Quantum maintains a massive presence at the NPU Open House every year in large part due to his ongoing loyalty to the school (and the fact that his own children attended).\n    *   **The CEO Wardrobe Mandate:** When the Board of Directors tapped Cassandra to become the next CEO, they understood that significant physical accommodations had to be made for her wheelchair and complex medical needs. Working directly with the Board, Cassandra used this requirement to institute a radical, top-down policy for the entire company: *Wear What's Comfortable*. She notoriously ditched executive business wear entirely in favor of blue jeans, simple t-shirts, and practical raincoats. This aggressively casual shift—born out of necessary medical accommodation—received the full backing of the Board, and Wall Street responded by sending Quantum's stock surging, viewing her hyper-pragmatic focus as a massive strategic advantage.\n\n## Security, Access & Key Engineering Veterans (\"The Floorboards\")\n*   **The Badge System:** Quantum uses a strict, color-coded RFID badge system to control access across its massive campus.\n    *   **Blue Badges:** Full-Time Employees (FTE). Cassandra holds a Blue badge with absolute, unrestricted access to all facilities, including the highly secure Building 33.\n    *   **Orange Badges:** Contractors and Vendors.\n    *   **The David Anomaly:** David (Cassandra's younger brother and Licensed Practical Nurse) holds an Orange contractor badge. However, because his medical duty requires him to be by Cassandra's side 24/7 to keep her alive, his Orange badge is hardcoded with a massive security override. It perfectly mirrors Cassandra's Blue badge permissions, allowing an Orange badge contractor unprecedented, unrestricted access to the highest levels of Building 33.\n*   **Jessica Taylor (*The Quantum Directive: Jessica's Cut*, books/quantum-directive-1-jessica):**\n    *   Legendary cross-platform systems engineer and Distinguished Architect (born ~1973; age 24 in Summer 1997, age 41 at Cassandra Vance's February 2014 CEO handover, age 53 in 2026). Navigates Seattle and the Redmond campus via TAPS buses in her power wheelchair.\n    *   Pioneered the 1997 Aurora Presenter cross-platform bridge between Quantum OS and MagnaOS (MagnaWorld Expo '97) and leads core cross-platform rendering, document schema (.qdocx), and interoperability engineering within Quantum Suite. Mentor and fiercely protective adoptive \"big sister\" to twins Kelly and Ryan Madsen since 1997.\n*   **Kelly Madsen & Ryan Madsen (*The Quantum Directive: Kelly's Cut*, books/quantum-directive-2-kelly):**\n    *   Fraternal twin systems architects (born ~1978–1979; 18-year-old interns rescued from Evan Rothwell's exploitative Aurora Systems in Summer 1997, 35-year-old Senior Architects acknowledged from the stage at Cassandra Vance's February 2014 CEO handover, and 47-year-old Principal Systems Architects by 2026).\n    *   Recruited to Quantum in 1997 under William Keswick's personal **Founder's Grant**, which included Keswick's direct commitment to design and build their **dedicated, two-person accessible workspace** (accommodating Ryan's mobility needs and providing full power-wheelchair clearance whenever Jessica Taylor rolls in to collaborate).\n    *   **Immutable Lifelong Twin Tenure Rule:** Kelly and Ryan Madsen **always stick together** across every decade, product cycle, and organizational shift—working side-by-side in upgraded generations of their shared two-person accessible engineering suite—and **stay with Quantum Corporation together until the day they retire together**.\n*   **Jessica Ragsdale (books/rachel & books/quantum-directive-3-casey):**\n    *   1999–2000 Quantum Catalyst Initiative winner (following her November 1999 Black Friday paralysis), Senior Technical Program Manager in **Building 35**, and East Coast Defense Integration Director. One of Cassandra Vance's most trusted ground-truth engineering leads for security, deterministic builds, and enterprise/defense deployments.\n\n## 2020s Generative AI, Provenance & Enterprise Recruiting Architecture (2024–2026+)\n*   **Quantum Navigator (*In-Universe Microsoft Copilot*):** Quantum's built-in generative AI assistant integrated across **Quantum OS 11**, **Quantum Suite** (**WritePad**, **Calculation**, **Presentation**, **Organizer**), **Quantum Code (QCode)**, and **Quantum Studio 2026**.\n    *   **Document Provenance Telemetry:** Under CEO Cassandra Vance's ground-truth engineering standards, whenever Quantum Navigator generates or rewrites text inside WritePad (.qdocx), WritePad embeds structured provenance metadata (<q:navigatorProvenance generated=\"true\" .../>) in the underlying XML document schema alongside the WritePad producer header on exported PDFs.\n\n# The Quantum Catalyst Initiative\n\n**Sponsor:** Quantum Corporation (in partnership with Northwest Pacific University)\n**Founder:** Initiated under the leadership of CEO William Keswick\n\n## Overview\nThe Quantum Catalyst Initiative is a highly prestigious, nationwide annual competition and scholarship program designed to identify the next generation of elite software engineers and systems architects. It targets high school juniors and seniors across the United States who demonstrate extraordinary technical, engineering, or architectural aptitude in computing.\n\n## The Grand Prize\nWinners of the Catalyst Initiative receive:\n- **Full-Ride Scholarship:** Complete tuition coverage for four years at Northwest Pacific University (NPU) in Seattle.\n- **The Quantum Pipeline:** A guaranteed, fast-tracked internship and employment pipeline directly into Quantum Corporation upon graduation.\n\n## Application Cycle & Timeline\nThe Catalyst Initiative operates on a strict annual cycle tied to the high school academic calendar:\n- **Application Window:** Opens in the late summer / early fall.\n- **Submission Deadline:** **March 1st**.\n- **Notification (\"The Call\"):** Winners are typically notified via an official corporate packet and a personal phone call from Quantum executives in mid-to-late **April**. If a Junior wins, the scholarship is deferred and held in escrow until their high school graduation.\n\n## Judging Committee\nThe judging committee consists of senior Quantum executives (including Steve Ballantine and William Keswick) and NPU computer science faculty.\n- **Strict Blind Review:** The committee operates under strict non-disclosure agreements (NDAs). To ensure absolute fairness, executives who interact with candidates prior to the deadline cannot explicitly promise positions or discuss the candidate's entry in a way that violates the neutrality of the judging process.\n- **Rolling Review:** The committee internally reviews submissions as they arrive. Exceptional early submissions can establish a candidate as the front-runner, though judges are required to keep an open mind until the March 1st deadline formally closes the cycle.\n\n## Known Winners & Submissions\n\n### Cassandra Vance (1995–1996 Cycle)\n- **Submission Date:** August 1995 (more than six months ahead of the deadline).\n- **The Project:** A bare-metal 3D rendering engine written in hybrid Assembly that utilized time-delta loops and manual cache flushing to forcefully render 3D polygons without a math coprocessor.\n- **Status:** Cassandra established such a massive lead early in the cycle that the judging committee was practically just waiting for the deadline to pass. She received her acceptance call in April 1996.\n\n### Jessica Ragsdale (1999–2000 Cycle)\n- **Submission Date:** February 2000.\n- **The Project:** [Details to be expanded in Rachel's storyline].\n- **Status:** Jessica submitted her online application while still undergoing outpatient physical therapy following a catastrophic accident. She did not request ADA accommodations in her housing application because her permanent medical prognosis was not yet final. She received the Quantum Packet on April 21, 2000, setting her up to move into NPU housing that Fall.",
+      "bodyMarkdown": "# Lore Dossier: Quantum Corporation\n\n**Headquarters:** 1 Quantum Way, Redmond, WA\n**Key Facilities:** Building 33 (Executive Suites)\n\n## Overview\nQuantum Corporation is the in-universe counterpart to Microsoft. It is a massive, global technology conglomerate headquartered in Redmond, Washington.\n\n## Campus Architecture (The Redmond Grid)\n**AI DIRECTIVE:** The Quantum Corporation campus in Redmond is a strict **1:1 architectural match** to the real-world Microsoft Redmond Campus. Any public knowledge regarding Microsoft's building numbers, layout, cafes, or shuttles applies directly to Quantum.\n\n**Notable Buildings & Landmarks:**\n*   **Building 33:** The Executive Suites. This is the traditional seat of power where the CEO and upper management reside. While Cassandra officially holds the top suite here, she frequently vacates it to work in the engineering bullpens.\n*   **Building 34:** Famous for its massive cafeteria and central gathering spaces. It serves as a major social and logistical hub for the engineers.\n*   **Building 35:** A major engineering hub and the specific operational base for **Jessica Ragsdale** (Quantum Senior Technical Program Manager).\n*   **Building 87 (The Hardware Labs):** Home to Quantum's hardware design divisions and the **Anechoic Chamber** (the quietest room on Earth). This is where hardware like the Quantum Zephyr was engineered and tested.\n*   **Building 92:** The Quantum Visitor Center and Company Store. This is the primary public-facing building for tourists and families.\n*   **Building 99:** Quantum Research (equivalent to Microsoft Research), housing the most advanced, theoretical, and unreleased projects.\n*   **Buildings 16 & 17:** The historic nerve centers for the core **Quantum OS** architecture teams.\n*   **Studio A, B, C, & D:** The sprawling creative and gaming hubs located near The Commons. This is where franchises like *Starfall 3* and *Iron Crusade 3* are managed and playtested.\n*   **The Commons:** The sprawling retail and dining complex at the heart of the campus.\n*   **Lake Keswick:** The central pond surrounded by the original 1980s 6-pack of buildings (Buildings 1-6). Named after founder William Keswick, it is steeped in early company lore.\n*   **The Treehouses:** A network of literal, high-end outdoor treehouse workspaces built into the Pacific Northwest canopy on campus. These provide incredibly grounded, sensory-friendly outdoor meeting spaces that perfectly align with Cassandra's \"Mountain Vanguard\" sensibilities.\n*   **RedWest Campus:** A massive satellite campus extension located just across the highway, operating as a self-contained hub for various cloud and web services teams.\n\n## Leadership Timeline\n*   **William Keswick:** The visionary founder of Quantum, acting as the in-universe counterpart to Bill Gates. Keswick laid the original foundation for the empire and established the core culture that Cassandra would later inherit and protect. Note: Cassandra is not a 1:1 stand-in for any real person; she is an original character who brings her own unique, ground-level sovereign leadership to the throne.\n*   **Arthur Alden:** The brilliant co-founder of Quantum, acting as the in-universe counterpart to Paul Allen. He famously coined the original company name and architected its earliest foundational software. He left active daily operations in 1983 due to health issues, but retained his board seat and leveraged his massive billionaire fortune to become a legendary Seattle philanthropist, funding major aerospace initiatives, sports teams, and science museums (like the eventual Nebula Museum).\n*   **Steve Ballantine:** The legendary, high-kinetic CEO who led Quantum through the 2000s, acting as the in-universe counterpart to Steve Ballmer. He famously held the line and protected the empire until his mandate was complete, formally handing the keys to Building 33 to Cassandra in 2014. He is a proud alumni of Northwest Pacific University (NPU), and Quantum maintains a massive presence at the NPU Open House every year in large part due to his ongoing loyalty to the school (and the fact that his own children attended).\n    *   **The CEO Wardrobe Mandate:** When the Board of Directors tapped Cassandra to become the next CEO, they understood that significant physical accommodations had to be made for her wheelchair and complex medical needs. Working directly with the Board, Cassandra used this requirement to institute a radical, top-down policy for the entire company: *Wear What's Comfortable*. She notoriously ditched executive business wear entirely in favor of blue jeans, simple t-shirts, and practical raincoats. This aggressively casual shift—born out of necessary medical accommodation—received the full backing of the Board, and Wall Street responded by sending Quantum's stock surging, viewing her hyper-pragmatic focus as a massive strategic advantage.\n\n## Security, Access & Key Engineering Veterans (\"The Floorboards\")\n*   **The Badge System:** Quantum uses a strict, color-coded RFID badge system to control access across its massive campus.\n    *   **Blue Badges:** Full-Time Employees (FTE). Cassandra holds a Blue badge with absolute, unrestricted access to all facilities, including the highly secure Building 33.\n    *   **Orange Badges:** Contractors and Vendors.\n    *   **The David Anomaly:** David (Cassandra's younger brother and Licensed Practical Nurse) holds an Orange contractor badge. However, because his medical duty requires him to be by Cassandra's side 24/7 to keep her alive, his Orange badge is hardcoded with a massive security override. It perfectly mirrors Cassandra's Blue badge permissions, allowing an Orange badge contractor unprecedented, unrestricted access to the highest levels of Building 33.\n*   **Jessica Taylor (*The Quantum Directive: Jessica's Cut*, books/quantum-directive-1-jessica):**\n    *   Legendary cross-platform systems engineer and Distinguished Architect (born ~1973; age 24 in Summer 1997, age 41 at Cassandra Vance's February 2014 CEO handover, age 53 in 2026). Navigates Seattle and the Redmond campus via TAPS buses in her power wheelchair.\n    *   Pioneered the 1997 Aurora Presenter cross-platform bridge between Quantum OS and MagnaOS (MagnaWorld Expo '97) and leads core cross-platform rendering, document schema (.qdocx), and interoperability engineering within Quantum Suite. Mentor and fiercely protective adoptive \"big sister\" to twins Kelly and Ryan Madsen since 1997.\n*   **Kelly Madsen & Ryan Madsen (*The Quantum Directive: Kelly's Cut*, books/quantum-directive-2-kelly):**\n    *   Fraternal twin systems architects (born ~1978–1979; 18-year-old interns rescued from Evan Rothwell's exploitative Aurora Systems in Summer 1997, 35-year-old Senior Architects acknowledged from the stage at Cassandra Vance's February 2014 CEO handover, and 47-year-old Principal Systems Architects by 2026).\n    *   Recruited to Quantum in 1997 under William Keswick's personal **Founder's Grant**, which included Keswick's direct commitment to design and build their **dedicated, two-person accessible workspace** (accommodating Ryan's mobility needs and providing full power-wheelchair clearance whenever Jessica Taylor rolls in to collaborate).\n    *   **Immutable Lifelong Twin Tenure, Open-Source Contributions, & Domestic Continuity Rule:** Kelly and Ryan Madsen **always stick together** across every decade, product cycle, and organizational shift—working side-by-side in upgraded generations of their shared two-person accessible engineering suite in Building Four—and **stay with Quantum Corporation together until the day they retire together**. On their own weekend time (formally cleared in writing through Quantum Legal's open-source contribution review under Cassandra Vance's interoperability mandate), Kelly and Ryan personally authored and upstreamed **OpenScribe Writer's Hybrid PDF (/AdditionalStreams & /DocChecksum)** C++ round-trip feature to *The Open Document Collective*. At home in Seattle, their lifelong twin bond carries zero artificial privacy barriers: even in their late forties (2026+), they continue sharing one king-sized bed, washing together in their roll-in accessible shower, helping each other with Ryan's left-hip mobility and daily routines, and getting dressed side-by-side without shyness or separation.\n*   **Jessica Ragsdale (books/rachel & books/quantum-directive-3-casey):**\n    *   1999–2000 Quantum Catalyst Initiative winner (following her November 1999 Black Friday paralysis), Senior Technical Program Manager in **Building 35**, and East Coast Defense Integration Director. One of Cassandra Vance's most trusted ground-truth engineering leads for security, deterministic builds, and enterprise/defense deployments.\n\n## 2020s Generative AI, Provenance & Enterprise Recruiting Architecture (2024–2026+)\n*   **Quantum Navigator (*In-Universe Microsoft Copilot*):** Quantum's built-in generative AI assistant integrated across **Quantum OS 11**, **Quantum Suite** (**WritePad**, **Calculation**, **Presentation**, **Organizer**), **Quantum Code (QCode)**, and **Quantum Studio 2026**.\n    *   **Document Provenance Telemetry:** Under CEO Cassandra Vance's ground-truth engineering standards, whenever Quantum Navigator generates or rewrites text inside WritePad (.qdocx), WritePad embeds structured provenance metadata (<q:navigatorProvenance generated=\"true\" .../>) in the underlying XML document schema alongside the WritePad producer header on exported PDFs.\n\n# The Quantum Catalyst Initiative\n\n**Sponsor:** Quantum Corporation (in partnership with Northwest Pacific University)\n**Founder:** Initiated under the leadership of CEO William Keswick\n\n## Overview\nThe Quantum Catalyst Initiative is a highly prestigious, nationwide annual competition and scholarship program designed to identify the next generation of elite software engineers and systems architects. It targets high school juniors and seniors across the United States who demonstrate extraordinary technical, engineering, or architectural aptitude in computing.\n\n## The Grand Prize\nWinners of the Catalyst Initiative receive:\n- **Full-Ride Scholarship:** Complete tuition coverage for four years at Northwest Pacific University (NPU) in Seattle.\n- **The Quantum Pipeline:** A guaranteed, fast-tracked internship and employment pipeline directly into Quantum Corporation upon graduation.\n\n## Application Cycle & Timeline\nThe Catalyst Initiative operates on a strict annual cycle tied to the high school academic calendar:\n- **Application Window:** Opens in the late summer / early fall.\n- **Submission Deadline:** **March 1st**.\n- **Notification (\"The Call\"):** Winners are typically notified via an official corporate packet and a personal phone call from Quantum executives in mid-to-late **April**. If a Junior wins, the scholarship is deferred and held in escrow until their high school graduation.\n\n## Judging Committee\nThe judging committee consists of senior Quantum executives (including Steve Ballantine and William Keswick) and NPU computer science faculty.\n- **Strict Blind Review:** The committee operates under strict non-disclosure agreements (NDAs). To ensure absolute fairness, executives who interact with candidates prior to the deadline cannot explicitly promise positions or discuss the candidate's entry in a way that violates the neutrality of the judging process.\n- **Rolling Review:** The committee internally reviews submissions as they arrive. Exceptional early submissions can establish a candidate as the front-runner, though judges are required to keep an open mind until the March 1st deadline formally closes the cycle.\n\n## Known Winners & Submissions\n\n### Cassandra Vance (1995–1996 Cycle)\n- **Submission Date:** August 1995 (more than six months ahead of the deadline).\n- **The Project:** A bare-metal 3D rendering engine written in hybrid Assembly that utilized time-delta loops and manual cache flushing to forcefully render 3D polygons without a math coproces",
       "parentSlug": null,
       "relatedBookSlugs": [
         "quantum-directive-1-jessica",
@@ -51443,6 +51513,18 @@
           "isSpoiler": true
         },
         {
+          "id": "book-quantum-directive-2-kelly-e4",
+          "date": "2026-12-03",
+          "year": "2026",
+          "kind": "Later Storyline Era",
+          "title": "The Quantum Directive: Kelly's Cut — The Floorboards",
+          "summary": "1 chapters set across Capitol Hill, Seattle & Building Four, Quantum Campus, Redmond, WA",
+          "internalHref": "/books/quantum-directive-2-kelly",
+          "externalUrl": "https://books.raggiesoft.com/quantum-directive-2-kelly/the-floorboards",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-alex-chloe-e18",
           "date": "2030-08-20",
           "year": "2030",
@@ -52321,7 +52403,7 @@
         "externalUrl": "https://books.raggiesoft.com/quantum-directive-2-kelly",
         "externalLabel": "Open in Book Reader",
         "summary": "The Ravenna branch of the Seattle Public Library was a quiet sanctuary for Kelly and Ryan Madsen. It was early summer, just weeks after their high school graduation, and the library offered a peaceful escape…",
-        "subtitle": "Novella • 3 Eras"
+        "subtitle": "Novella • 4 Eras"
       },
       {
         "id": "book:quantum-directive-3-casey",
