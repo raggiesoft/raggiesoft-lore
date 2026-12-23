@@ -1710,7 +1710,7 @@
       "debutDate": "1978-09-05",
       "debutLocation": "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e002-c002-p001-acoustic-forest-shore.jpg",
-      "appearanceCount": 42,
+      "appearanceCount": 43,
       "bandSlugs": [
         "the-stardust-engine"
       ],
@@ -1893,8 +1893,14 @@
               "location": "Engine Room Warehouse Studio, Blacksburg, VA"
             },
             {
-              "title": "Part 2: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium",
+              "title": "Part 2: Exit 150 (Daleville), The Quick Pick Pattern & 'Build Us a Fortress'",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-exit-150-daleville-the-quick-pick-pattern-build-us-a-fortress",
+              "date": "1996-04-27",
+              "location": "Interstate 81 Exit 150 (Daleville, Botetourt County) & Progress Street NE, Blacksburg, VA"
+            },
+            {
+              "title": "Part 3: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-3-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium",
               "date": "1996-05-18",
               "location": "Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA"
             },
@@ -46574,11 +46580,11 @@
       "firstChapterUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-1-the-noise-floor-september-1978/high-fidelity-safe-harbor-the-circuit",
       "stats": {
         "scaleLabel": "Full-Length Novel",
-        "readingHours": 6.2,
-        "storyPages": 340,
+        "readingHours": 6.5,
+        "storyPages": 353,
         "eraCount": 7,
         "chapterCount": 17,
-        "partCount": 33,
+        "partCount": 34,
         "illustrationCount": 96
       },
       "dateSpan": "1978–2019",
@@ -46933,11 +46939,12 @@
           "eraNum": 4,
           "title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004",
-          "wordCount": 10080,
+          "wordCount": 13474,
           "illustrationCount": 6,
           "dateSpan": "1995-11-14 to 2004-06-14",
           "locations": [
             "Engine Room Warehouse Studio, Blacksburg, VA",
+            "Interstate 81 Exit 150 (Daleville, Botetourt County) & Progress Street NE, Blacksburg, VA",
             "Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA",
             "Progress Street NE & The Fortress (Industrial Park Road), Blacksburg, VA",
             "Progress Street NE, Blacksburg, VA"
@@ -46947,7 +46954,7 @@
               "chapNum": 1,
               "title": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995–1997)",
               "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -46966,8 +46973,23 @@
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium",
+                  "title": "Part 2: Exit 150 (Daleville), The Quick Pick Pattern & 'Build Us a Fortress'",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-exit-150-daleville-the-quick-pick-pattern-build-us-a-fortress",
+                  "date": "1996-04-27",
+                  "location": "Interstate 81 Exit 150 (Daleville, Botetourt County) & Progress Street NE, Blacksburg, VA",
+                  "excerpt": "\"Twenty-one minutes before the Saturday machine locks out, folks—anybody else want a shot at two billion before I pull the drawer?\" the night clerk behind the laminate counter called out cheerfully as the…",
+                  "readingMinutes": 14,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 4,
+                  "eraTitle": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995–1997)"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-3-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium",
                   "date": "1996-05-18",
                   "location": "Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA",
                   "excerpt": "\"Read line fourteen on the Richmond wire confirmation one more time, Hols,\" Evan said, leaning both elbows against the tailgate of the family station wagon parked on the gravel shoulder of Industrial Park Road…",
@@ -49608,7 +49630,7 @@
           "year": "1995",
           "kind": "Later Storyline Era",
           "title": "The Stardust Engine — Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
-          "summary": "3 chapters set across Engine Room Warehouse Studio, Blacksburg, VA, Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA, Progress Street NE & The Fortress (Industrial Park Road), Blacksburg, VA",
+          "summary": "3 chapters set across Engine Room Warehouse Studio, Blacksburg, VA, Interstate 81 Exit 150 (Daleville, Botetourt County) & Progress Street NE, Blacksburg, VA, Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA",
           "internalHref": "/books/stardust-engine",
           "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004",
           "externalLabel": "Open Era in Book Reader",
