@@ -44528,28 +44528,33 @@
       "slug": "rebecca",
       "title": "Rebecca to the Rescue",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/rebecca.jpg",
-      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-rainy-arrival-tree-elevator.jpg",
-      "heroImageAlt": "In pouring Appalachian twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
-      "debutIntro": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and wild mountain ferns as Rebecca pushed her brother's wheelchair…",
-      "debutSettingNote": "Opens in Book 1: Sanctuary in the Clouds (2024-09-28) in Fletcher Beanstalk Sanctuary, Appalachian Mountains West of Roanoke, Virginia",
-      "shortDescription": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and…",
-      "fullSeriesSynopsis": "Deep in a secluded Appalachian mountain hollow west of Roanoke, twenty-three-year-old Rebecca Fletcher has built an off-grid sanctuary two thousand eight hundred fifty feet in the clouds—complete with a commercial traction elevator inside a colossal ancient beanstalk-tree, whole-home visual smart-light alerts, honeybee hives, and a warm geothermal mineral spring pond. When she rescues her nineteen-year-old brother Preston Fletcher from an abusive relationship on a pouring September evening, a tearful confession halfway up the six-and-a-half-minute elevator ascent reveals a stunning connection: Preston was treated as a secret sidepiece by Kendra Sloane, whose real partner in Roanoke is none other than Rebecca's estranged husband, Matt Caldwell. Air-gapped high above the storm clouds, brother and sister lock out the people who hurt them—soothing Preston's cerebral palsy in warm mineral spring water, trading his isolated flip phone for an mPhone digital wallet key, and launching his fresh start at Roanoke Valley Community College.",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-back-garden-raised-beds-siblings.jpg",
+      "heroImageAlt": "On the smooth wheelchair-accessible stone aisles of the Fletcher family's backyard fruit and vegetable garden behind their single-story sage-green craftsman ranch house, thirteen-year-old Preston Fletcher sits in his chrome folding manual wheelchair holding a freshly picked strawberry over a colander on his lap while seventeen-year-old Rebecca crouches warmly beside him with a trowel, pointing out a wild brown cottontail rabbit nibbling clover on the sunlit lawn.",
+      "debutIntro": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
+      "debutSettingNote": "Opens in Book 1: Sanctuary in the Clouds (2019-06-15) in Fletcher Residence, Suburban Eldridge County, Washington",
+      "shortDescription": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index…",
+      "fullSeriesSynopsis": "Out in a secluded rainforest hollow on the outer fringe of Eldridge County, Washington, twenty-three-year-old Rebecca Fletcher has built an off-grid sanctuary two thousand eight hundred fifty feet in the clouds—complete with a commercial traction elevator inside a colossal ancient beanstalk-tree, whole-home visual smart-light alerts, honeybee hives, and a warm geothermal mineral spring pond. When her nineteen-year-old brother Preston Fletcher places a desperate call from four stories underground inside Mount Horeb Tabernacle up State Route 20—where his high-school classmate Kendra Sloane lured him at eighteen under the guise of an affordable church apartment before his family's adult guardianship and conservatorship were finalized—Rebecca races into early-season mountain snow to bring him home. Halfway up the six-and-a-half-minute beanstalk ascent, a tearful confession reveals a stunning double betrayal: Kendra is pregnant inside an underground procreation cult, and the father is none other than Rebecca's estranged husband, Matt Caldwell. Air-gapped high above the clouds and connected by an hourly Meridian Transit Authority bus and Metro train straight to Meridian Community College inside Sterling Plaza, brother and sister lock out the people who used them and launch Preston's fresh start.",
       "bookReaderUrl": "https://books.raggiesoft.com/rebecca",
       "tocUrl": "https://books.raggiesoft.com/rebecca/toc",
-      "firstChapterUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
+      "firstChapterUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder/raised-beds-and-thunder",
       "stats": {
         "scaleLabel": "Short Fiction",
-        "readingHours": 0.2,
-        "storyPages": 12,
+        "readingHours": 0.9,
+        "storyPages": 48,
         "eraCount": 1,
-        "chapterCount": 1,
-        "partCount": 1,
-        "illustrationCount": 4
+        "chapterCount": 5,
+        "partCount": 7,
+        "illustrationCount": 13
       },
-      "dateSpan": "2024–2024",
-      "debutDate": "2024-09-28",
+      "dateSpan": "2019–2024",
+      "debutDate": "2019-06-15",
       "primaryLocations": [
-        "Fletcher Beanstalk Sanctuary, Appalachian Mountains West of Roanoke, Virginia"
+        "Fletcher Residence, Suburban Eldridge County, Washington",
+        "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
+        "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+        "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+        "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Interstate 296, Eldridge County, Washington",
+        "Fletcher Beanstalk Sanctuary, Outer Eldridge County, Washington"
       ],
       "relatedBands": [],
       "backstageDossiers": [],
@@ -44558,33 +44563,159 @@
           "eraNum": 1,
           "title": "Book 1: Sanctuary in the Clouds",
           "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
-          "wordCount": 3244,
-          "illustrationCount": 4,
-          "dateSpan": "2024-09-28",
+          "wordCount": 13252,
+          "illustrationCount": 13,
+          "dateSpan": "2019-06-15 to 2024-09-28",
           "locations": [
-            "Fletcher Beanstalk Sanctuary, Appalachian Mountains West of Roanoke, Virginia"
+            "Fletcher Residence, Suburban Eldridge County, Washington",
+            "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
+            "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+            "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+            "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Interstate 296, Eldridge County, Washington"
           ],
           "chapters": [
             {
               "chapNum": 1,
-              "title": "Chapter 1: Two Thousand Eight Hundred Fifty Feet",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-two-thousand-eight-hundred-fifty-feet",
+              "title": "Raised Beds and Thunder",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Raised Beds and Thunder",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder/raised-beds-and-thunder",
+                  "date": "2019-06-15",
+                  "location": "Fletcher Residence, Suburban Eldridge County, Washington",
+                  "excerpt": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
+                  "readingMinutes": 10,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-back-garden-raised-beds-siblings.jpg",
+                  "imageAlt": "On the smooth wheelchair-accessible stone aisles of the Fletcher family's backyard fruit and vegetable garden behind their single-story sage-green craftsman ranch house, thirteen-year-old Preston Fletcher sits in his chrome folding manual wheelchair holding a freshly picked strawberry over a colander on his lap while seventeen-year-old Rebecca crouches warmly beside him with a trowel, pointing out a wild brown cottontail rabbit nibbling clover on the sunlit lawn.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 1,
+                  "chapTitle": "Raised Beds and Thunder"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Chapter 1: Lab Partners",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-lab-partners",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Front Table by the Aisle",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-lab-partners/front-table-by-the-aisle",
+                  "date": "2020-10-15",
+                  "location": "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
+                  "excerpt": "Two sophomores in letterman jackets cut the corner too tight around the front biology table, catching the left push-rim of Preston's wheelchair with a swinging canvas gym bag that spun his front caster three…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p001-tenth-grade-biology-lab-partners.jpg",
+                  "imageAlt": "Inside a bright Eldridge High School biology classroom with rain-misted Douglas firs outside the windows, fifteen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair at the wheelchair-accessible front black-epoxy lab table smiling gratefully at fifteen-year-old Kendra Sloane in her plum t-shirt and jeans as she steadies a wooden box of glass microscope slides beside his microscope.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 1: Lab Partners"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 2: Affordable Apartments",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Eighteen and Moving Out",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments/part-1-eighteen-and-moving-out",
+                  "date": "2023-09-16",
+                  "location": "Fletcher Residence, Suburban Eldridge County, Washington",
+                  "excerpt": "Steam drifted up from six ceramic mugs beneath the amber Mission stained-glass lamp while late-summer rain pattered softly across the backyard stone terrace and the raised cedar vegetable beds outside her…",
+                  "readingMinutes": 5,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p001-kendra-affordable-apartment-pitch.jpg",
+                  "imageAlt": "Around the warm honey-oak craftsman dining table in front of the wide flush glass patio doors overlooking the backyard stone terrace, BBQ grill, and raised cedar vegetable garden in Eldridge County, eighteen-year-old Kendra Sloane in her plum t-shirt and jeans leans forward with a warm, respectful smile beside Preston Fletcher in his folding chrome wheelchair while pitching affordable church apartments to Evelyn and Martin Fletcher, twenty-two-year-old Rebecca, and Matt Caldwell in his tight light-blue dress shirt.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 2: Affordable Apartments"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Behind the Brass Key",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments/part-2-behind-the-brass-key",
+                  "date": "2023-09-17",
+                  "location": "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+                  "excerpt": "Ten minutes past Birdsview, four lanes of Interstate 96 East vanished into two narrow ribbons of wet blacktop, and the green-and-silver Meridian Transit Authority bus shelters disappeared completely from the…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p002-arrival-cinderblock-faux-gold-room.jpg",
+                  "imageAlt": "Inside a windowless light-grey painted 1960s cinderblock basement room with a cheap faux-gold plastic bed sitting on cracked raw concrete and stacked suitcases topped with electric LED candles, eighteen-year-old Preston Fletcher sits bewildered in his chrome hospital folding wheelchair while Kendra Sloane—changed into a pink cardigan and ankle-length dark church skirt—stands by the door with arms crossed and a cold, bitter scowl.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 2: Affordable Apartments"
+                }
+              ]
+            },
+            {
+              "chapNum": 4,
+              "title": "Chapter 3: Star Recall",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: The First of the High Honors",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall/part-1-the-first-of-the-high-honors",
+                  "date": "2024-09-28",
+                  "location": "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+                  "excerpt": "Four stories beneath the mountain hemlocks, every afternoon looked identical to midnight. Nineteen-year-old Preston sat with his wheel locks set on the hairline-cracked concrete floor between the imitation-gold…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-honeypot-flip-phone-distress-call.jpg",
+                  "imageAlt": "Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 3: Star Recall"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Star Recall",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall/part-2-star-recall",
+                  "date": "2024-09-28",
+                  "location": "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Interstate 296, Eldridge County, Washington",
+                  "excerpt": "Rain turned to wind-whipped sleet at four thousand feet on the granite switchbacks above State Route 20, and by the time Rebecca's all-wheel-drive SUV crested the five-thousand-two-hundred-foot bench ten miles…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-gold-elevator-ground-lobby-escape.jpg",
+                  "imageAlt": "Inside the open-air 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle, the single gleaming gold-plated passenger elevator stands open at the Star Ground landing as nineteen-year-old Preston Fletcher propels his chrome hospital folding wheelchair urgently across the crimson carpet beneath the glowing red left-pointing American EXIT sign.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 3: Star Recall"
+                }
+              ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 4: Two Thousand Eight Hundred Fifty Feet",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-two-thousand-eight-hundred-fifty-feet",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Rebecca to the Rescue",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
                   "date": "2024-09-28",
-                  "location": "Fletcher Beanstalk Sanctuary, Appalachian Mountains West of Roanoke, Virginia",
-                  "excerpt": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and wild mountain ferns as Rebecca pushed her brother's wheelchair…",
-                  "readingMinutes": 13,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-rainy-arrival-tree-elevator.jpg",
-                  "imageAlt": "In pouring Appalachian twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
+                  "location": "Fletcher Beanstalk Sanctuary, Outer Eldridge County, Washington",
+                  "excerpt": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns as Rebecca pushed her brother's wheelchair…",
+                  "readingMinutes": 16,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-rainy-arrival-tree-elevator.jpg",
+                  "imageAlt": "In pouring Pacific Northwest twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
-                  "chapNum": 1,
-                  "chapTitle": "Chapter 1: Two Thousand Eight Hundred Fifty Feet"
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 4: Two Thousand Eight Hundred Fifty Feet"
                 }
               ]
             }
@@ -51157,6 +51288,18 @@
           "externalUrl": "https://music.raggiesoft.com/firelight/2017-silver-gauntlet-of-aethel-book-iii",
           "externalLabel": "Listen in The Listening Room",
           "isSpoiler": false
+        },
+        {
+          "id": "book-rebecca-e1",
+          "date": "2019-06-15",
+          "year": "2019",
+          "kind": "Series Debut Era",
+          "title": "Rebecca to the Rescue — Book 1: Sanctuary in the Clouds",
+          "summary": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
+          "internalHref": "/books/rebecca",
+          "externalUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
         }
       ],
       "spoilerEvents": [
@@ -51499,18 +51642,6 @@
           "summary": "The deep, heavy rumble of his fatherâ€™s oversized pickup truck pulling into the driveway vibrated right through the floorboards, but up here, behind a closed door, the noise was at least tolerable. Donald let…",
           "internalHref": "/books/ashley-tower",
           "externalUrl": "https://books.raggiesoft.com/ashley-tower/book-1-the-ascent",
-          "externalLabel": "Read Opening Era",
-          "isSpoiler": false
-        },
-        {
-          "id": "book-rebecca-e1",
-          "date": "2024-09-28",
-          "year": "2024",
-          "kind": "Series Debut Era",
-          "title": "Rebecca to the Rescue — Book 1: Sanctuary in the Clouds",
-          "summary": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and wild mountain ferns as Rebecca pushed her brother's wheelchair…",
-          "internalHref": "/books/rebecca",
-          "externalUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
           "externalLabel": "Read Opening Era",
           "isSpoiler": false
         },
@@ -52562,7 +52693,7 @@
         "href": "/books/rebecca",
         "externalUrl": "https://books.raggiesoft.com/rebecca",
         "externalLabel": "Open in Book Reader",
-        "summary": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and wild mountain ferns as Rebecca pushed her brother's wheelchair…",
+        "summary": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
         "subtitle": "Short Fiction • 1 Eras"
       },
       {
