@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "stats": {
-    "totalEntries": 124,
+    "totalEntries": 125,
     "characterCount": 32,
     "bandCount": 8,
     "albumCount": 40,
-    "bookCount": 37,
+    "bookCount": 38,
     "placeCount": 22,
     "organizationCount": 25,
-    "graphNodeCount": 124,
+    "graphNodeCount": 125,
     "graphEdgeCount": 316
   },
   "characters": [
@@ -44525,6 +44525,74 @@
       ]
     },
     {
+      "slug": "rebecca",
+      "title": "Rebecca to the Rescue",
+      "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/rebecca.jpg",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-rainy-arrival-tree-elevator.jpg",
+      "heroImageAlt": "In pouring Appalachian twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
+      "debutIntro": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and wild mountain ferns as Rebecca pushed her brother's wheelchair…",
+      "debutSettingNote": "Opens in Book 1: Sanctuary in the Clouds (2024-09-28) in Fletcher Beanstalk Sanctuary, Appalachian Mountains West of Roanoke, Virginia",
+      "shortDescription": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and…",
+      "fullSeriesSynopsis": "Deep in a secluded Appalachian mountain hollow west of Roanoke, twenty-three-year-old Rebecca Fletcher has built an off-grid sanctuary two thousand eight hundred fifty feet in the clouds—complete with a commercial traction elevator inside a colossal ancient beanstalk-tree, whole-home visual smart-light alerts, honeybee hives, and a warm geothermal mineral spring pond. When she rescues her nineteen-year-old brother Preston Fletcher from an abusive relationship on a pouring September evening, a tearful confession halfway up the six-and-a-half-minute elevator ascent reveals a stunning connection: Preston was treated as a secret sidepiece by Kendra Sloane, whose real partner in Roanoke is none other than Rebecca's estranged husband, Matt Caldwell. Air-gapped high above the storm clouds, brother and sister lock out the people who hurt them—soothing Preston's cerebral palsy in warm mineral spring water, trading his isolated flip phone for an mPhone digital wallet key, and launching his fresh start at Roanoke Valley Community College.",
+      "bookReaderUrl": "https://books.raggiesoft.com/rebecca",
+      "tocUrl": "https://books.raggiesoft.com/rebecca/toc",
+      "firstChapterUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
+      "stats": {
+        "scaleLabel": "Short Fiction",
+        "readingHours": 0.2,
+        "storyPages": 12,
+        "eraCount": 1,
+        "chapterCount": 1,
+        "partCount": 1,
+        "illustrationCount": 4
+      },
+      "dateSpan": "2024–2024",
+      "debutDate": "2024-09-28",
+      "primaryLocations": [
+        "Fletcher Beanstalk Sanctuary, Appalachian Mountains West of Roanoke, Virginia"
+      ],
+      "relatedBands": [],
+      "backstageDossiers": [],
+      "eras": [
+        {
+          "eraNum": 1,
+          "title": "Book 1: Sanctuary in the Clouds",
+          "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
+          "wordCount": 3244,
+          "illustrationCount": 4,
+          "dateSpan": "2024-09-28",
+          "locations": [
+            "Fletcher Beanstalk Sanctuary, Appalachian Mountains West of Roanoke, Virginia"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Chapter 1: Two Thousand Eight Hundred Fifty Feet",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-two-thousand-eight-hundred-fifty-feet",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Rebecca to the Rescue",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
+                  "date": "2024-09-28",
+                  "location": "Fletcher Beanstalk Sanctuary, Appalachian Mountains West of Roanoke, Virginia",
+                  "excerpt": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and wild mountain ferns as Rebecca pushed her brother's wheelchair…",
+                  "readingMinutes": 13,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-rainy-arrival-tree-elevator.jpg",
+                  "imageAlt": "In pouring Appalachian twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Two Thousand Eight Hundred Fifty Feet"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "ruby-mountain",
       "title": "Ruby Mountain",
       "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/ruby-mountain.jpg",
@@ -51435,6 +51503,18 @@
           "isSpoiler": false
         },
         {
+          "id": "book-rebecca-e1",
+          "date": "2024-09-28",
+          "year": "2024",
+          "kind": "Series Debut Era",
+          "title": "Rebecca to the Rescue — Book 1: Sanctuary in the Clouds",
+          "summary": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and wild mountain ferns as Rebecca pushed her brother's wheelchair…",
+          "internalHref": "/books/rebecca",
+          "externalUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
+        },
+        {
           "id": "book-early-train-home-e1",
           "date": "2031-10-19",
           "year": "2031",
@@ -52472,6 +52552,18 @@
         "externalLabel": "Open in Book Reader",
         "summary": "The house on Delaney Street vibrated with the frantic, overlapping energy of a Saturday morning cartoon. The bright, chaotic synthesizer intro of the Puppet Pals theme song played on a loop from the television…",
         "subtitle": "Multi-Volume Omnibus • 26 Eras"
+      },
+      {
+        "id": "book:rebecca",
+        "slug": "rebecca",
+        "name": "Rebecca to the Rescue",
+        "group": "book",
+        "val": 9,
+        "href": "/books/rebecca",
+        "externalUrl": "https://books.raggiesoft.com/rebecca",
+        "externalLabel": "Open in Book Reader",
+        "summary": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and wild mountain ferns as Rebecca pushed her brother's wheelchair…",
+        "subtitle": "Short Fiction • 1 Eras"
       },
       {
         "id": "book:ruby-mountain",
