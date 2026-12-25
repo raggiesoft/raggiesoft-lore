@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "stats": {
     "totalEntries": 125,
     "characterCount": 32,
@@ -1710,7 +1710,7 @@
       "debutDate": "1978-09-05",
       "debutLocation": "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e002-c002-p001-acoustic-forest-shore.jpg",
-      "appearanceCount": 43,
+      "appearanceCount": 46,
       "bandSlugs": [
         "the-stardust-engine"
       ],
@@ -1947,20 +1947,38 @@
           "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
           "items": [
             {
-              "title": "Part 1: The Blue Ridge Regional Aquatic Center, The $150M Refusal & The Birth of Neon on the Huckleberry Trail",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-our-own-frequency-the-blue-ridge-regional-aquatic-center-virginia-transit-legislative-day-2008-2016/part-1-the-blue-ridge-regional-aquatic-center-the-150m-refusal-the-birth-of-neon-on-the-huckleberry-trail",
+              "title": "Part 1: Forty-Five Thousand Pounds of Steel: Unbundling Engine Room Records & The Ironwood Collective (2005–2007)",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-cutting-the-bridges-unbundling-the-catalog-the-ironwood-collective-buying-century-city-2005-2009/part-1-forty-five-thousand-pounds-of-steel-unbundling-engine-room-records-the-ironwood-collective-2005-2007",
+              "date": "2005-03-14",
+              "location": "Stardust Studios ('The Fortress'), Industrial Park Road & Blacksburg, VA"
+            },
+            {
+              "title": "Part 2: Our Own Frequency, The 2009 Crash & Forty Stories on Avenue of the Stars",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-cutting-the-bridges-unbundling-the-catalog-the-ironwood-collective-buying-century-city-2005-2009/part-2-our-own-frequency-the-2009-crash-forty-stories-on-avenue-of-the-stars",
+              "date": "2009-05-19",
+              "location": "The Progress Street Residence, Progress Street NE, Blacksburg, VA"
+            },
+            {
+              "title": "Part 1: The Blue Ridge Regional Aquatic Center, The $150M Warning Shot & The Birth of Neon on the Huckleberry Trail",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015/part-1-the-blue-ridge-regional-aquatic-center-the-150m-warning-shot-the-birth-of-neon-on-the-huckleberry-trail",
               "date": "2014-10-21",
               "location": "Blue Ridge Regional Aquatic Center (Christiansburg, VA) & The Huckleberry Trail to Progress Street NE (Blacksburg, VA)"
             },
             {
               "title": "Part 2: Forty-One Degrees in the Rain, The RLFD30 Kneeling Ramp & Ninety-Five Point Five in The Cove",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-our-own-frequency-the-blue-ridge-regional-aquatic-center-virginia-transit-legislative-day-2008-2016/part-2-forty-one-degrees-in-the-rain-the-rlfd30-kneeling-ramp-ninety-five-point-five-in-the-cove",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015/part-2-forty-one-degrees-in-the-rain-the-rlfd30-kneeling-ramp-ninety-five-point-five-in-the-cove",
               "date": "2014-11-18",
               "location": "Progress Street NE (Blacksburg, VA) to Blue Ridge Regional Aquatic Center (Christiansburg, VA)"
             },
             {
-              "title": "Part 3: Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663, & Seven Wheelchairs in Room 518",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-our-own-frequency-the-blue-ridge-regional-aquatic-center-virginia-transit-legislative-day-2008-2016/part-3-virginia-transit-legislative-day-protocol-t-10-vs-house-bill-663-seven-wheelchairs-in-room-518",
+              "title": "Part 3: The Bridge at Stardust Studios, Aethelgard Holdings & The Delaware Migration",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015/part-3-the-bridge-at-stardust-studios-aethelgard-holdings-the-delaware-migration",
+              "date": "2015-08-12",
+              "location": "The Bridge & Studio A, Stardust Studios ('The Fortress'), Industrial Park Road, Blacksburg, VA"
+            },
+            {
+              "title": "Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663 & Seven Wheelchairs in Room 518",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-3-virginia-transit-legislative-day-protocol-t-10-vs-house-bill-663-seven-wheelchairs-in-room-518-february-4-2016/virginia-transit-legislative-day-protocol-t-10-vs-house-bill-663-seven-wheelchairs-in-room-518",
               "date": "2016-02-04",
               "location": "Virginia State Capitol & Room 518, General Assembly Building, Richmond, VA"
             }
@@ -17059,7 +17077,7 @@
           "eraNum": 2,
           "title": "Book 2: The Sterling Inheritance",
           "url": "https://books.raggiesoft.com/ashley-tower/book-2-the-sterling-inheritance",
-          "wordCount": 9525,
+          "wordCount": 9555,
           "illustrationCount": 0,
           "dateSpan": "2021-02-20 to 2021-02-22",
           "locations": [
@@ -44536,15 +44554,15 @@
       "fullSeriesSynopsis": "From the wheelchair-accessible gardens and converted childhood playroom of their family ranch home in Eldridge County, Washington, twenty-three-year-old Rebecca Fletcher and her younger brother Preston share an unbreakable sibling bond. Lured forty miles up State Route 20 at eighteen into the underground concrete dormitories of Mount Horeb Tabernacle before his family's adult guardianship and conservatorship were finalized, nineteen-year-old Preston places a desperate distress call ahead of a coerced procreation ceremony—sending Rebecca racing into early-season mountain snow to bring him home to her off-grid cottage perched two thousand eight hundred fifty feet in the clouds atop a colossal beanstalk-tree. Armed with joint-and-several family guardianship, federal fraud referrals, and court-compelled divorce discovery that exposes her steroid-abusing estranged husband Matt Caldwell's secret double life inside the cult, Rebecca reclaims her maiden surname and enrolls right alongside Preston at Meridian Community College inside downtown Meridian City's 135-story Sterling Plaza.",
       "bookReaderUrl": "https://books.raggiesoft.com/rebecca",
       "tocUrl": "https://books.raggiesoft.com/rebecca/toc",
-      "firstChapterUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder/raised-beds-and-thunder",
+      "firstChapterUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 1.3,
-        "storyPages": 71,
+        "readingHours": 1.8,
+        "storyPages": 97,
         "eraCount": 1,
-        "chapterCount": 8,
-        "partCount": 10,
-        "illustrationCount": 18
+        "chapterCount": 9,
+        "partCount": 13,
+        "illustrationCount": 37
       },
       "dateSpan": "2019–2025",
       "debutDate": "2019-06-15",
@@ -44552,11 +44570,11 @@
         "Fletcher Residence, Suburban Eldridge County, Washington",
         "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
         "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+        "Levels B4 & B1, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+        "Level B2 Liturgical Hall, Covenant Banquet Hall & The Garden of Eden, Mount Horeb Tabernacle, Eldridge County, Washington",
+        "Star Ground Shipping & Receiving Bay and Level B4 East Utility Corridor, Mount Horeb Tabernacle, Eldridge County, Washington",
         "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-        "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Interstate 296, Eldridge County, Washington",
-        "Fletcher Beanstalk Sanctuary, Outer Eldridge County, Washington",
-        "Fletcher Beanstalk Sanctuary & Meridian City, Eldridge County, Washington",
-        "Lindqvist & Associates & Eldridge County Superior Court, Meridian City, Washington"
+        "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Whitney Way & Interstate 296, Eldridge County, Washington"
       ],
       "relatedBands": [],
       "backstageDossiers": [],
@@ -44565,27 +44583,27 @@
           "eraNum": 1,
           "title": "Book 1: Sanctuary in the Clouds",
           "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
-          "wordCount": 19528,
-          "illustrationCount": 18,
+          "wordCount": 26770,
+          "illustrationCount": 37,
           "dateSpan": "2019-06-15 to 2025-01-06",
           "locations": [
             "Fletcher Residence, Suburban Eldridge County, Washington",
             "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
             "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-            "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-            "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Interstate 296, Eldridge County, Washington"
+            "Levels B4 & B1, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+            "Level B2 Liturgical Hall, Covenant Banquet Hall & The Garden of Eden, Mount Horeb Tabernacle, Eldridge County, Washington"
           ],
           "chapters": [
             {
               "chapNum": 1,
-              "title": "Raised Beds and Thunder",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder",
+              "title": "Chapter 1: Raised Beds and Thunder",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Raised Beds and Thunder",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder/raised-beds-and-thunder",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder",
                   "date": "2019-06-15",
                   "location": "Fletcher Residence, Suburban Eldridge County, Washington",
                   "excerpt": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
@@ -44595,20 +44613,20 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 1,
-                  "chapTitle": "Raised Beds and Thunder"
+                  "chapTitle": "Chapter 1: Raised Beds and Thunder"
                 }
               ]
             },
             {
               "chapNum": 2,
-              "title": "Chapter 1: Lab Partners",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-lab-partners",
+              "title": "Chapter 2: Lab Partners",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Front Table by the Aisle",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-lab-partners/front-table-by-the-aisle",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/front-table-by-the-aisle",
                   "date": "2020-10-15",
                   "location": "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
                   "excerpt": "Two sophomores in letterman jackets cut the corner too tight around the front biology table, catching the left push-rim of Preston's wheelchair with a swinging canvas gym bag that spun his front caster three…",
@@ -44618,20 +44636,20 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 2,
-                  "chapTitle": "Chapter 1: Lab Partners"
+                  "chapTitle": "Chapter 2: Lab Partners"
                 }
               ]
             },
             {
               "chapNum": 3,
-              "title": "Chapter 2: Affordable Apartments",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments",
+              "title": "Chapter 3: Affordable Apartments",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments",
               "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Part 1: Eighteen and Moving Out",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments/part-1-eighteen-and-moving-out",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-1-eighteen-and-moving-out",
                   "date": "2023-09-16",
                   "location": "Fletcher Residence, Suburban Eldridge County, Washington",
                   "excerpt": "Steam drifted up from six ceramic mugs beneath the amber Mission stained-glass lamp while late-summer rain pattered softly across the backyard stone terrace and the raised cedar vegetable beds outside her…",
@@ -44641,152 +44659,205 @@
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 2: Affordable Apartments"
+                  "chapTitle": "Chapter 3: Affordable Apartments"
                 },
                 {
                   "partNum": 2,
                   "title": "Part 2: Behind the Brass Key",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments/part-2-behind-the-brass-key",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-2-behind-the-brass-key",
                   "date": "2023-09-17",
                   "location": "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-                  "excerpt": "Ten minutes past Birdsview, four lanes of Interstate 96 East vanished into two narrow ribbons of wet blacktop, and the green-and-silver Meridian Transit Authority bus shelters disappeared completely from the…",
+                  "excerpt": "Ten minutes past Birdsview, four lanes of Interstate 96 East vanished into two narrow ribbons of wet blacktop, and the green-and-silver Eldridge-Meridian Transit Authority bus shelters disappeared completely…",
                   "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p002-arrival-cinderblock-faux-gold-room.jpg",
                   "imageAlt": "Inside a windowless light-grey painted 1960s cinderblock basement room with a cheap faux-gold plastic bed sitting on cracked raw concrete and stacked suitcases topped with electric LED candles, eighteen-year-old Preston Fletcher sits bewildered in his chrome hospital folding wheelchair while Kendra Sloane—changed into a pink cardigan and ankle-length dark church skirt—stands by the door with arms crossed and a cold, bitter scowl.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 3,
-                  "chapTitle": "Chapter 2: Affordable Apartments"
+                  "chapTitle": "Chapter 3: Affordable Apartments"
                 }
               ]
             },
             {
               "chapNum": 4,
-              "title": "Chapter 3: Star Recall",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall",
-              "partCount": 2,
+              "title": "Chapter 4: Plastic Daisies and Brass Keys",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys",
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The First of the High Honors",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall/part-1-the-first-of-the-high-honors",
-                  "date": "2024-09-28",
-                  "location": "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-                  "excerpt": "Four stories beneath the mountain hemlocks, every afternoon looked identical to midnight. Nineteen-year-old Preston sat with his wheel locks set on the hairline-cracked concrete floor between the imitation-gold…",
-                  "readingMinutes": 6,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-honeypot-flip-phone-distress-call.jpg",
-                  "imageAlt": "Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.",
+                  "title": "Part 1: Zero Dollars and Checkerboard Tile",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                  "date": "2023-10-30",
+                  "location": "Levels B4 & B1, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+                  "excerpt": "The white hollow-core door of Room B4-14 slammed inward hard enough to rattle its brass latch plate against the cinderblock frame without a single knock first. Preston flinched in his chrome folding wheelchair…",
+                  "readingMinutes": 10,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-b1-checkerboard-kitchen-potato-prep.jpg",
+                  "imageAlt": "Alone during the late-evening prep shift inside the 1960s grey-and-white checkerboard tiled Main Commercial Kitchen on Level B1 of Mount Horeb Tabernacle, eighteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair wearing a white canvas kitchen apron beside a stainless-steel prep island, a burlap sack of russet potatoes on a rolling dolly, and a deep metal pan of peeled potatoes while gazing wistfully across the tiles toward the warm amber-lit enclosed wooden service staircase he cannot climb.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 4,
-                  "chapTitle": "Chapter 3: Star Recall"
+                  "chapTitle": "Chapter 4: Plastic Daisies and Brass Keys"
                 },
                 {
                   "partNum": 2,
-                  "title": "Part 2: Star Recall",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall/part-2-star-recall",
-                  "date": "2024-09-28",
-                  "location": "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Interstate 296, Eldridge County, Washington",
-                  "excerpt": "Rain turned to wind-whipped sleet at four thousand feet on the granite switchbacks above State Route 20, and by the time Rebecca's all-wheel-drive wheelchair van crested the five-thousand-two-hundred-foot bench…",
-                  "readingMinutes": 6,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-gold-elevator-ground-lobby-escape.jpg",
-                  "imageAlt": "Inside the open-air 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle, the single gleaming gold-plated passenger elevator stands open at the Star Ground landing as nineteen-year-old Preston Fletcher propels his chrome hospital folding wheelchair urgently across the crimson carpet beneath the glowing red left-pointing American EXIT sign.",
+                  "title": "Part 2: Plastic Daisies Under Fluorescent Cans",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-2-plastic-daisies-under-fluorescent-cans",
+                  "date": "2024-02-18",
+                  "location": "Level B2 Liturgical Hall, Covenant Banquet Hall & The Garden of Eden, Mount Horeb Tabernacle, Eldridge County, Washington",
+                  "excerpt": "By the third Sunday of February, Preston had not felt outdoor wind on his face or seen a real cloud in one hundred fifty-four days. Ten minutes after the eleven o'clock pipe-organ prelude began reverberating…",
+                  "readingMinutes": 9,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-b2-tall-escalator-hall-wheelchair-barrier.jpg",
+                  "imageAlt": "At the base of the soaring Level B2 Tall Escalators of Mount Horeb Tabernacle—framed by ochre-yellow gold-trimmed walls, ornate filigree metal sconces, and the glass partition wall looking into Covenant Banquet Hall—eighteen-year-old Preston Fletcher pauses in his chrome hospital folding wheelchair gazing steeply up the twin 1960s cream-enamel moving stairways while silver-haired Elder Hollis stands watch on the right holding his tubular brass elevator key.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 4,
-                  "chapTitle": "Chapter 3: Star Recall"
+                  "chapTitle": "Chapter 4: Plastic Daisies and Brass Keys"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: The Door With the Hazard Stripes",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-3-the-door-with-the-hazard-stripes",
+                  "date": "2024-08-24",
+                  "location": "Star Ground Shipping & Receiving Bay and Level B4 East Utility Corridor, Mount Horeb Tabernacle, Eldridge County, Washington",
+                  "excerpt": "Preston turned nineteen years old on a Wednesday in late August without a birthday card, a slice of chocolate sheet cake, or a three-minute phone call from home. When he asked Elder Hollis quietly outside the…",
+                  "readingMinutes": 10,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-shipping-receiving-freight-elevator-chores.jpg",
+                  "imageAlt": "Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: Plastic Daisies and Brass Keys"
                 }
               ]
             },
             {
               "chapNum": 5,
-              "title": "Chapter 4: Two Thousand Eight Hundred Fifty Feet",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-two-thousand-eight-hundred-fifty-feet",
-              "partCount": 1,
+              "title": "Chapter 5: Star Recall",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall",
+              "partCount": 2,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Rebecca to the Rescue",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
+                  "title": "Part 1: The First of the High Honors",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-1-the-first-of-the-high-honors",
                   "date": "2024-09-28",
-                  "location": "Fletcher Beanstalk Sanctuary, Outer Eldridge County, Washington",
-                  "excerpt": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns as Rebecca pushed her brother's wheelchair…",
-                  "readingMinutes": 16,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-rainy-arrival-tree-elevator.jpg",
-                  "imageAlt": "In pouring Pacific Northwest twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
+                  "location": "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+                  "excerpt": "Four stories beneath the mountain hemlocks, every afternoon looked identical to midnight. Nineteen-year-old Preston sat with his wheel locks set on the hairline-cracked concrete floor between the imitation-gold…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-honeypot-flip-phone-distress-call.jpg",
+                  "imageAlt": "Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 5,
-                  "chapTitle": "Chapter 4: Two Thousand Eight Hundred Fifty Feet"
+                  "chapTitle": "Chapter 5: Star Recall"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Star Recall",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-star-recall",
+                  "date": "2024-09-28",
+                  "location": "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Whitney Way & Interstate 296, Eldridge County, Washington",
+                  "excerpt": "Rain turned to wind-whipped sleet at four thousand feet on the granite switchbacks above State Route 20, and by the time Rebecca's all-wheel-drive wheelchair van crested the five-thousand-two-hundred-foot bench…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-gold-elevator-ground-lobby-escape.jpg",
+                  "imageAlt": "Inside the open-air 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle, the single gleaming gold-plated passenger elevator stands open at the Star Ground landing as nineteen-year-old Preston Fletcher propels his chrome hospital folding wheelchair urgently across the crimson carpet beneath the glowing red left-pointing American EXIT sign.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Star Recall"
                 }
               ]
             },
             {
               "chapNum": 6,
-              "title": "Warm Springs and Joint Authority",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/warm-springs-and-joint-authority",
+              "title": "Chapter 6: Two Thousand Eight Hundred Fifty Feet",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Warm Springs and Joint Authority",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/warm-springs-and-joint-authority/warm-springs-and-joint-authority",
-                  "date": "2024-09-29",
-                  "location": "Fletcher Beanstalk Sanctuary & Meridian City, Eldridge County, Washington",
-                  "excerpt": "Thin ribbons of white mineral steam curled off the emerald water into blinding September sunshine, drifting past purple water-lily pads before vanishing over the forty-two-inch steel-cable cliff guardrail into…",
-                  "readingMinutes": 10,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg",
-                  "imageAlt": "On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench.",
+                  "title": "Rebecca to the Rescue",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
+                  "date": "2024-09-28",
+                  "location": "Fletcher Beanstalk Sanctuary, Outer Eldridge County, Washington",
+                  "excerpt": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns as Rebecca pushed her brother's wheelchair…",
+                  "readingMinutes": 16,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-rainy-arrival-tree-elevator.jpg",
+                  "imageAlt": "In pouring Pacific Northwest twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 6,
-                  "chapTitle": "Warm Springs and Joint Authority"
+                  "chapTitle": "Chapter 6: Two Thousand Eight Hundred Fifty Feet"
                 }
               ]
             },
             {
               "chapNum": 7,
-              "title": "The Subpoenaed Ledger and the Maiden Name",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/the-subpoenaed-ledger-and-the-maiden-name",
+              "title": "Chapter 7: Warm Springs and Joint Authority",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "The Subpoenaed Ledger and the Maiden Name",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/the-subpoenaed-ledger-and-the-maiden-name/the-subpoenaed-ledger-and-the-maiden-name",
-                  "date": "2024-11-12",
-                  "location": "Lindqvist & Associates & Eldridge County Superior Court, Meridian City, Washington",
-                  "excerpt": "Cold November rain slanted past the towering hundred-thirty-five-story concrete piers of Sterling Plaza three blocks east, casting steel-grey daylight across two white cardboard bankers' boxes stacked at the…",
-                  "readingMinutes": 8,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-divorce-discovery-matt-truth-revealed.jpg",
-                  "imageAlt": "Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell—with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer—stares down in defeat.",
+                  "title": "Warm Springs and Joint Authority",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/warm-springs-and-joint-authority",
+                  "date": "2024-09-29",
+                  "location": "Fletcher Beanstalk Sanctuary & Meridian City, Eldridge County, Washington",
+                  "excerpt": "Thin ribbons of white mineral steam curled off the emerald water into blinding September sunshine, drifting past purple water-lily pads before vanishing over the forty-two-inch steel-cable cliff guardrail into…",
+                  "readingMinutes": 10,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-geothermal-spring-pond-hydrotherapy.jpg",
+                  "imageAlt": "On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 7,
-                  "chapTitle": "The Subpoenaed Ledger and the Maiden Name"
+                  "chapTitle": "Chapter 7: Warm Springs and Joint Authority"
                 }
               ]
             },
             {
               "chapNum": 8,
-              "title": "Bank A to Floor Eight",
-              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/bank-a-to-floor-eight",
+              "title": "Chapter 8: The Subpoenaed Ledger and the Maiden Name",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "The Subpoenaed Ledger and the Maiden Name",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/the-subpoenaed-ledger-and-the-maiden-name",
+                  "date": "2024-11-12",
+                  "location": "Lindqvist & Associates & Eldridge County Superior Court, Meridian City, Washington",
+                  "excerpt": "Cold November rain slanted past the towering hundred-thirty-five-story concrete piers of Sterling Plaza three blocks east, casting steel-grey daylight across two white cardboard bankers' boxes stacked at the…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-divorce-discovery-matt-truth-revealed.jpg",
+                  "imageAlt": "Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell—with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer—stares down in defeat.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 8,
+                  "chapTitle": "Chapter 8: The Subpoenaed Ledger and the Maiden Name"
+                }
+              ]
+            },
+            {
+              "chapNum": 9,
+              "title": "Chapter 9: Bank A to Floor Eight",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight",
               "partCount": 1,
               "parts": [
                 {
                   "partNum": 1,
                   "title": "Bank A to Floor Eight",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/bank-a-to-floor-eight/bank-a-to-floor-eight",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight/bank-a-to-floor-eight",
                   "date": "2025-01-06",
-                  "location": "Forest Point Drive NE (MTA Route 348) to Mt. Eldridge Transit Center & Sterling Plaza (Levels B9, B8, Floor 1, Floor 6 & Floor 8), Eldridge County, Washington",
-                  "excerpt": "Air brakes hissed cleanly on wet January asphalt after the forty-foot green-and-silver Meridian Transit Authority city bus completed its clockwise turnaround block off Northeast 144th Street and pulled alongside…",
-                  "readingMinutes": 9,
-                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg",
+                  "location": "26218 Forest Point Drive NE to Stop 8 (Forest Point Drive NE & 264th Avenue NE), Mt. Eldridge Transit Center & Sterling Plaza, Eldridge County, Washington",
+                  "excerpt": "Three minutes after rolling out through the timber arbor gate at 26218 Forest Point Drive Northeast and turning left onto the continuous five-foot concrete sidewalk along the north side of the road, Preston and…",
+                  "readingMinutes": 10,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b8-concourse-bank-a-mcc-elevators.jpg",
                   "imageAlt": "Inside the monumental 1974 board-formed brutalist concrete and warm brushed-brass Level B8 Metro Transit Concourse beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in a warm winter jacket rolls his chrome folding manual wheelchair cleanly past the glass ADA fare gates checking his new mPhone while twenty-three-year-old Rebecca Fletcher—wearing her own college backpack right beside him—smiles and gestures toward the four gleaming brushed-brass Bank A Meridian Community College elevators.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
-                  "chapNum": 8,
-                  "chapTitle": "Bank A to Floor Eight"
+                  "chapNum": 9,
+                  "chapTitle": "Chapter 9: Bank A to Floor Eight"
                 }
               ]
             }
@@ -46850,11 +46921,11 @@
       "firstChapterUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-1-the-noise-floor-september-1978/high-fidelity-safe-harbor-the-circuit",
       "stats": {
         "scaleLabel": "Full-Length Novel",
-        "readingHours": 6.5,
-        "storyPages": 353,
+        "readingHours": 6.8,
+        "storyPages": 370,
         "eraCount": 7,
-        "chapterCount": 17,
-        "partCount": 34,
+        "chapterCount": 19,
+        "partCount": 37,
         "illustrationCount": 96
       },
       "dateSpan": "1978–2019",
@@ -47209,7 +47280,7 @@
           "eraNum": 4,
           "title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004",
-          "wordCount": 13474,
+          "wordCount": 13534,
           "illustrationCount": 6,
           "dateSpan": "1995-11-14 to 2004-06-14",
           "locations": [
@@ -47325,40 +47396,80 @@
           "eraNum": 5,
           "title": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016",
-          "wordCount": 5402,
+          "wordCount": 10045,
           "illustrationCount": 1,
-          "dateSpan": "2014-10-21 to 2016-02-04",
+          "dateSpan": "2005-03-14 to 2016-02-04",
           "locations": [
+            "Stardust Studios ('The Fortress'), Industrial Park Road & Blacksburg, VA",
+            "The Progress Street Residence, Progress Street NE, Blacksburg, VA",
             "Blue Ridge Regional Aquatic Center (Christiansburg, VA) & The Huckleberry Trail to Progress Street NE (Blacksburg, VA)",
             "Progress Street NE (Blacksburg, VA) to Blue Ridge Regional Aquatic Center (Christiansburg, VA)",
-            "Virginia State Capitol & Room 518, General Assembly Building, Richmond, VA"
+            "The Bridge & Studio A, Stardust Studios ('The Fortress'), Industrial Park Road, Blacksburg, VA"
           ],
           "chapters": [
             {
               "chapNum": 1,
-              "title": "Chapter 1: Our Own Frequency, The Blue Ridge Regional Aquatic Center & Virginia Transit Legislative Day (2008–2016)",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-our-own-frequency-the-blue-ridge-regional-aquatic-center-virginia-transit-legislative-day-2008-2016",
+              "title": "Chapter 1: Cutting the Bridges: Unbundling the Catalog, The Ironwood Collective & Buying Century City (2005–2009)",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-cutting-the-bridges-unbundling-the-catalog-the-ironwood-collective-buying-century-city-2005-2009",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: Forty-Five Thousand Pounds of Steel: Unbundling Engine Room Records & The Ironwood Collective (2005–2007)",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-cutting-the-bridges-unbundling-the-catalog-the-ironwood-collective-buying-century-city-2005-2009/part-1-forty-five-thousand-pounds-of-steel-unbundling-engine-room-records-the-ironwood-collective-2005-2007",
+                  "date": "2005-03-14",
+                  "location": "Stardust Studios ('The Fortress'), Industrial Park Road & Blacksburg, VA",
+                  "excerpt": "\"Put one hand against that rear drive axle, Ry, and tell me how much she weighs fully loaded,\" thirty-six-year-old Holly O'Connell said, setting three thick color-tabbed stacks of Virginia corporate transfer…",
+                  "readingMinutes": 8,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 5,
+                  "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Cutting the Bridges: Unbundling the Catalog, The Ironwood Collective & Buying Century City (2005–2009)"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Our Own Frequency, The 2009 Crash & Forty Stories on Avenue of the Stars",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-cutting-the-bridges-unbundling-the-catalog-the-ironwood-collective-buying-century-city-2005-2009/part-2-our-own-frequency-the-2009-crash-forty-stories-on-avenue-of-the-stars",
+                  "date": "2009-05-19",
+                  "location": "The Progress Street Residence, Progress Street NE, Blacksburg, VA",
+                  "excerpt": "\"Hols,\" forty-four-year-old Ryan O'Connell said very carefully, setting his warm ceramic mug of hot chocolate down beside his unbolted right wheelchair armrest on the low oak coffee table on Progress Street NE…",
+                  "readingMinutes": 5,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 5,
+                  "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Cutting the Bridges: Unbundling the Catalog, The Ironwood Collective & Buying Century City (2005–2009)"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Chapter 2: The Aquatic Center, The $150M Warning Shot & Submerging the Iceberg in Delaware (2014–2015)",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015",
               "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Part 1: The Blue Ridge Regional Aquatic Center, The $150M Refusal & The Birth of Neon on the Huckleberry Trail",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-our-own-frequency-the-blue-ridge-regional-aquatic-center-virginia-transit-legislative-day-2008-2016/part-1-the-blue-ridge-regional-aquatic-center-the-150m-refusal-the-birth-of-neon-on-the-huckleberry-trail",
+                  "title": "Part 1: The Blue Ridge Regional Aquatic Center, The $150M Warning Shot & The Birth of Neon on the Huckleberry Trail",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015/part-1-the-blue-ridge-regional-aquatic-center-the-150m-warning-shot-the-birth-of-neon-on-the-huckleberry-trail",
                   "date": "2014-10-21",
                   "location": "Blue Ridge Regional Aquatic Center (Christiansburg, VA) & The Huckleberry Trail to Progress Street NE (Blacksburg, VA)",
                   "excerpt": "For the first five years of their ten-year Burnout Hiatus (2005–2015), Ryan, Cassidy, Evan, Tyler, and Holly barely left Montgomery County. In 2008, with the tour buses parked in climate-controlled storage and…",
-                  "readingMinutes": 9,
+                  "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper/bk08-00-middle-aged-studio-intro.jpg",
-                  "imageAlt": "Inside the warm wood-slat live room of Studio A at The Fortress in Blacksburg during the hiatus years, middle-aged Ryan O'Connell sits in his manual wheelchair with the right armrest removed cradling his cedar-top acoustic guitar beside Cassidy O'Connell at Aunt Martha's honey-walnut family upright piano.",
+                  "imageAlt": "Inside the warm wood-slat live room of Studio A at Stardust Studios ('The Fortress') in Blacksburg during the hiatus years, middle-aged Ryan O'Connell sits in his manual wheelchair with the right armrest removed cradling his cedar-top acoustic guitar beside Cassidy O'Connell at Aunt Martha's honey-walnut family upright piano.",
                   "eraNum": 5,
                   "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
-                  "chapNum": 1,
-                  "chapTitle": "Chapter 1: Our Own Frequency, The Blue Ridge Regional Aquatic Center & Virginia Transit Legislative Day (2008–2016)"
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: The Aquatic Center, The $150M Warning Shot & Submerging the Iceberg in Delaware (2014–2015)"
                 },
                 {
                   "partNum": 2,
                   "title": "Part 2: Forty-One Degrees in the Rain, The RLFD30 Kneeling Ramp & Ninety-Five Point Five in The Cove",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-our-own-frequency-the-blue-ridge-regional-aquatic-center-virginia-transit-legislative-day-2008-2016/part-2-forty-one-degrees-in-the-rain-the-rlfd30-kneeling-ramp-ninety-five-point-five-in-the-cove",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015/part-2-forty-one-degrees-in-the-rain-the-rlfd30-kneeling-ramp-ninety-five-point-five-in-the-cove",
                   "date": "2014-11-18",
                   "location": "Progress Street NE (Blacksburg, VA) to Blue Ridge Regional Aquatic Center (Christiansburg, VA)",
                   "excerpt": "Four weeks after the golden October sunset that had given birth to \"Neon on the Huckleberry Trail\", November arrived in Montgomery County with teeth. At 15:15 on Tuesday, November 18, 2014, a cold, driving…",
@@ -47367,13 +47478,36 @@
                   "imageAlt": "",
                   "eraNum": 5,
                   "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
-                  "chapNum": 1,
-                  "chapTitle": "Chapter 1: Our Own Frequency, The Blue Ridge Regional Aquatic Center & Virginia Transit Legislative Day (2008–2016)"
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: The Aquatic Center, The $150M Warning Shot & Submerging the Iceberg in Delaware (2014–2015)"
                 },
                 {
                   "partNum": 3,
-                  "title": "Part 3: Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663, & Seven Wheelchairs in Room 518",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-our-own-frequency-the-blue-ridge-regional-aquatic-center-virginia-transit-legislative-day-2008-2016/part-3-virginia-transit-legislative-day-protocol-t-10-vs-house-bill-663-seven-wheelchairs-in-room-518",
+                  "title": "Part 3: The Bridge at Stardust Studios, Aethelgard Holdings & The Delaware Migration",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015/part-3-the-bridge-at-stardust-studios-aethelgard-holdings-the-delaware-migration",
+                  "date": "2015-08-12",
+                  "location": "The Bridge & Studio A, Stardust Studios ('The Fortress'), Industrial Park Road, Blacksburg, VA",
+                  "excerpt": "The heavy acoustic security door to The Bridge clicked shut behind Tyler's shoulder, sealing off the last faint summer chatter of families walking back to their cars across the outer plaza after the…",
+                  "readingMinutes": 7,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 5,
+                  "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: The Aquatic Center, The $150M Warning Shot & Submerging the Iceberg in Delaware (2014–2015)"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 3: Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663 & Seven Wheelchairs in Room 518 (February 4, 2016)",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-3-virginia-transit-legislative-day-protocol-t-10-vs-house-bill-663-seven-wheelchairs-in-room-518-february-4-2016",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663 & Seven Wheelchairs in Room 518",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-3-virginia-transit-legislative-day-protocol-t-10-vs-house-bill-663-seven-wheelchairs-in-room-518-february-4-2016/virginia-transit-legislative-day-protocol-t-10-vs-house-bill-663-seven-wheelchairs-in-room-518",
                   "date": "2016-02-04",
                   "location": "Virginia State Capitol & Room 518, General Assembly Building, Richmond, VA",
                   "excerpt": "\"Watch that brass threshold strip, Cass,\" Ryan O'Connell said quietly over his left shoulder as he pressed his palms forward along the anodized titanium handrims of his twenty-four-inch rear wheels, guiding his…",
@@ -47382,8 +47516,8 @@
                   "imageAlt": "",
                   "eraNum": 5,
                   "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
-                  "chapNum": 1,
-                  "chapTitle": "Chapter 1: Our Own Frequency, The Blue Ridge Regional Aquatic Center & Virginia Transit Legislative Day (2008–2016)"
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Virginia Transit Legislative Day, Protocol T-10 vs. House Bill 663 & Seven Wheelchairs in Room 518 (February 4, 2016)"
                 }
               ]
             }
@@ -48816,7 +48950,7 @@
       "region": "Skagit County, Washington",
       "debutNote": "Pacific Northwest urban hub anchored by the 135-story Sterling Plaza tower.",
       "shortDescription": "Pacific Northwest urban hub anchored by the 135-story Sterling Plaza tower.",
-      "bodyMarkdown": "# Lore Dossier: Meridian, Washington\n\n**Anchors:** The I-5 / I-96 Interchange, Sterling Plaza\n\n## Overview\nMeridian City is a major fictional metropolis located in the Pacific Northwest, nestled in a valley floor. It is completely defined by its towering vertical architecture and massive transit infrastructure.\n\n## The I-96 Infrastructure Anomaly\nMeridian is geographically anchored by one of the largest concrete interchanges in the Pacific Northwest: the massive, sweeping intersection where North-South Interstate 5 meets East-West Interstate 96.\n\n**Interstate 96 (The Unfinished Federal Dream):**\n- **The Origin:** I-96 does not start in a traditional downtown grid. It starts directly at the water at the Anacortes Ferry Terminal (Evergreen Marine). It was designed specifically to pull heavy island/international vehicle traffic directly out of the port and shoot it east.\n- **The Route:** From the ferry terminal, it runs east through the massive urban canyons of Meridian City, crosses I-5, and pushes into the Skagit Gorge.\n- **The Bottleneck:** Originally, I-96 was slated to blast entirely through the North Cascades and stretch all the way to Duluth, Minnesota (acting as a northern I-90). However, it was killed by environmental protections and geographic reality. Instead, just past Meridian City, the multi-lane federal highway abruptly ends near Birdsview and Rasar State Park, seamlessly bottlenecking and merging into the rural, two-lane asphalt of State Route 20 (SR-20).\n\n## The Vance-Whitaker Crossover (Johnny's Extraction)\nThis highway infrastructure is critical for the Ruby Mountain lore. When Johnny is dragged off the mountain to Friday Harbor, he doesn't realize he is actively dying—his lungs cannot process the sea-level altitude without his specialized breathing apparatus. When he escapes and boards the eastbound Evergreen Marine ferry, the vehicle waiting for him at the Anacortes docks is not just a standard transport.\n\nIt is a highly specialized, medical-grade **Ridgeback (Quigley 4x4 van)**. Its cabin is heavily retrofitted and pressurized to artificially stabilize his breathing the second they load him into the back. The Vanguard secures him, merges immediately onto I-96 East, and executes a high-speed, multi-lane burn straight through Meridian City (bypassing I-5). The Ridgeback's specialized environment keeps him alive as they ride I-96 until it bottlenecks into SR-20, taking them the rest of the way up into the Air-Gap at The Prospector's Keep.\n\n# Lore Dossier: Sterling Plaza\n\n**Location:** Meridian, Washington\n**Height:** 135 Stories\n**Owner:** Arthur Sterling / The Sterling Family\n\n## Overview\nBecause Meridian City sits in a valley floor, Arthur Sterling’s 135-story vertical city is visible for dozens of miles in every direction. It casts a massive shadow over the I-5/I-96 interchange, serving as an inescapable navigational beacon for anyone driving through the county.\n\nIt is a masterpiece of vertical integration, holding corporate offices, luxury residential condos, and heavy transit infrastructure (The Sterling Pass / Orange Line).\n\n## AI Directive: The Crown Point Connection (The Towering Inferno)\nIn this universe, the real-world 1974 disaster film *The Towering Inferno* was never made. Instead, the events of that film are treated as established, historical fact: on December 16, 1974, a catastrophic electrical fire destroyed the newly built 135-story **Crown Point Tower in San Francisco**.\n\nWhile the media and the San Francisco developers manufactured a fierce West Coast skyscraper \"arms race,\" Arthur Sterling completely ignored it. He paid absolutely no attention to Crown Point, focusing entirely on over-engineering Sterling Plaza into an unyielding fortress to protect his disabled children. It wasn't until Arthur saw the evening news broadcasting a fire breaking out on Crown Point's 81st floor that the connection was forged. Because the San Francisco developers cut corners for speed, their tower burned, while Sterling Plaza survived.\n\nWhen major Hollywood studios refused to touch the San Francisco tragedy, Arthur Sterling personally stepped in and funded two separate films: a terrifyingly dry, feature-length documentary (which became mandatory viewing in engineering ethics classes) and a massive Hollywood drama based on the event. When writing scenes involving the scale or architecture of Sterling Plaza, the AI should heavily reference the tone and cinematic architectural dread of the real-world *Towering Inferno*. The Plaza feels like a living, breathing machine of glass and steel that dwarfs the humans inside it—the surviving, over-engineered sister tower to the one that burned.\n\n## The Vance-Whitaker Crossover (Ruby Mountain)\nDespite their sovereign isolation at 7,000 feet, Victoria Vance utilizes Sterling Plaza as the Vanguard's primary lowland anchor:\n*   **The Corporate Office:** The official, legal corporate headquarters for The Prospector's Keep LLC is located inside Sterling Plaza. This allows Victoria to conduct high-level financial and legal warfare (like managing the Klondike Trust) from a legitimate, imposing urban fortress rather than a snowy mountain peak.\n*   **The Pressurized Condo:** Victoria maintains a highly specialized, luxury residential condo within the Plaza. This condo is custom-pressurized. Because Johnny suffers from severe high-altitude respiratory issues and usually requires a breathing apparatus, this pressurized sea-level environment allows him to exist comfortably on the coast without his medical gear whenever the pack needs to operate in the lowlands.\n\n## Meridian Community College (MCC) Vertical Campus & Shared Architectural Set-Piece Baselines (/books/ashley-tower & /books/rebecca)\nAbove the triple-height **Grand Atrium (Floors 1–3)** and below **Sterling Enterprises Corporate HQ (Floors 15–16)**, **Meridian Community College (MCC)** occupies **Floors 4–10 and Floors 12–14** (straddling **Floor 11**, the tower's first dedicated Mechanical Buffer & water break-tank floor).\n*   **Public Bank A Campus Local Elevators:** Accessible directly from both **Level B8 Metro Transit Concourse** (twenty paces past the wide 42-inch glass ADA fare gates after rising from the **Levels B9/B10 Sterling Plaza Metro Station** platforms via Arthur Sterling's oversized center-platform ADA Transit Elevator) and the public right wing of the **Floor 1 Grand Atrium** (before the corporate biometric turnstiles).\n*   **Canonical 16:9 Architectural Set-Piece Baselines (~/Developer/ai-staging/raw-images/story-cinema-baselines/sets/):**\n    *   set-sterling-plaza-01-b9-metro-platform-and-ada-elevator.jpg: Level B9 vaulted 1974 board-formed brutalist concrete heavy-rail platform with modern glass platform screen doors and oversized center-platform stainless-and-brass ADA Transit Elevator (↑ ELEVATOR TO B8 CONCOURSE & MERIDIAN COMMUNITY COLLEGE).\n    *   set-sterling-plaza-02-b8-transit-concourse-and-campus-elevator-lobby.jpg: Level B8 Metro Transit Concourse with B9/B10 Platform Elevator, ramped ↑ B5–B7 UNDER-MALL gallery, wide 42-inch glass ADA fare gates, and four brushed-brass BANK A — MERIDIAN COMMUNITY COLLEGE (FLOORS 4–10, 12–14) elevators.\n    *   set-sterling-plaza-03-grand-atrium-triple-height-1970s-lobby.jpg: Floors 1–3 triple-height 1974 Grand Atrium cavern with bush-hammered concrete piers, coffered ceilings, vintage amber-glass and brass chandeliers, dark-marble Concierge & Security Desk with biometric turnstiles and exterior gold-tinted Scenic Elevators, and the public right-wing BANK A and ↓ B5–B7 UNDER-MALL & B8 METRO CONCOURSE portals.\n    *   set-sterling-plaza-04-mcc-floor6-student-commons-and-admissions.jpg: Floor 6 MCC Student Commons & Admissions Atrium with lowered 30-inch accessible counter, wood ceiling baffles, open wheelchair study bays, and skyscraper views over Downtown Meridian City and Eldridge Bay.\n    *   set-sterling-plaza-05-mcc-floor8-horticulture-and-smart-systems-lab.jpg: Floor 8 (Room 804) Accessible Environmental Horticulture & Smart-Systems Lab featuring purpose-built front-center side-by-side roll-under ADA wheelchair + companion seating workstations and hydroponic plant-science terrariums.",
+      "bodyMarkdown": "# Lore Dossier: Meridian, Washington\n\n**Anchors:** The I-5 / I-96 Interchange, Sterling Plaza\n\n## Overview\nMeridian City is a major fictional metropolis located in the Pacific Northwest, nestled in a valley floor. It is completely defined by its towering vertical architecture and massive transit infrastructure.\n\n## The I-96 Infrastructure Anomaly\nMeridian is geographically anchored by one of the largest concrete interchanges in the Pacific Northwest: the massive, sweeping intersection where North-South Interstate 5 meets East-West Interstate 96.\n\n**Interstate 96 (The Unfinished Federal Dream):**\n- **The Origin:** I-96 does not start in a traditional downtown grid. It starts directly at the water at the Anacortes Ferry Terminal (Evergreen Marine). It was designed specifically to pull heavy island/international vehicle traffic directly out of the port and shoot it east.\n- **The Route:** From the ferry terminal, it runs east through the massive urban canyons of Meridian City, crosses I-5, and pushes into the Skagit Gorge.\n- **The Bottleneck:** Originally, I-96 was slated to blast entirely through the North Cascades and stretch all the way to Duluth, Minnesota (acting as a northern I-90). However, it was killed by environmental protections and geographic reality. Instead, just past Meridian City, the multi-lane federal highway abruptly ends near Birdsview and Rasar State Park, seamlessly bottlenecking and merging into the rural, two-lane asphalt of State Route 20 (SR-20).\n\n## The Vance-Whitaker Crossover (Johnny's Extraction)\nThis highway infrastructure is critical for the Ruby Mountain lore. When Johnny is dragged off the mountain to Friday Harbor, he doesn't realize he is actively dying—his lungs cannot process the sea-level altitude without his specialized breathing apparatus. When he escapes and boards the eastbound Evergreen Marine ferry, the vehicle waiting for him at the Anacortes docks is not just a standard transport.\n\nIt is a highly specialized, medical-grade **Ridgeback (Quigley 4x4 van)**. Its cabin is heavily retrofitted and pressurized to artificially stabilize his breathing the second they load him into the back. The Vanguard secures him, merges immediately onto I-96 East, and executes a high-speed, multi-lane burn straight through Meridian City (bypassing I-5). The Ridgeback's specialized environment keeps him alive as they ride I-96 until it bottlenecks into SR-20, taking them the rest of the way up into the Air-Gap at The Prospector's Keep.\n\n# Lore Dossier: Sterling Plaza\n\n**Location:** Meridian, Washington\n**Height:** 135 Stories\n**Owner:** Arthur Sterling / The Sterling Family\n\n## Overview\nBecause Meridian City sits in a valley floor, Arthur Sterling’s 135-story vertical city is visible for dozens of miles in every direction. It casts a massive shadow over the I-5/I-96 interchange, serving as an inescapable navigational beacon for anyone driving through the county.\n\nIt is a masterpiece of vertical integration, holding corporate offices, luxury residential condos, and heavy transit infrastructure (The Sterling Pass / Orange Line).\n\n## AI Directive: The Crown Point Connection (The Towering Inferno)\nIn this universe, the real-world 1974 disaster film *The Towering Inferno* was never made. Instead, the events of that film are treated as established, historical fact: on December 16, 1974, a catastrophic electrical fire destroyed the newly built 135-story **Crown Point Tower in San Francisco**.\n\nWhile the media and the San Francisco developers manufactured a fierce West Coast skyscraper \"arms race,\" Arthur Sterling completely ignored it. He paid absolutely no attention to Crown Point, focusing entirely on over-engineering Sterling Plaza into an unyielding fortress to protect his disabled children. It wasn't until Arthur saw the evening news broadcasting a fire breaking out on Crown Point's 81st floor that the connection was forged. Because the San Francisco developers cut corners for speed, their tower burned, while Sterling Plaza survived.\n\nWhen major Hollywood studios refused to touch the San Francisco tragedy, Arthur Sterling personally stepped in and funded two separate films: a terrifyingly dry, feature-length documentary (which became mandatory viewing in engineering ethics classes) and a massive Hollywood drama based on the event. When writing scenes involving the scale or architecture of Sterling Plaza, the AI should heavily reference the tone and cinematic architectural dread of the real-world *Towering Inferno*. The Plaza feels like a living, breathing machine of glass and steel that dwarfs the humans inside it—the surviving, over-engineered sister tower to the one that burned.\n\n## The Vance-Whitaker Crossover (Ruby Mountain)\nDespite their sovereign isolation at 7,000 feet, Victoria Vance utilizes Sterling Plaza as the Vanguard's primary lowland anchor:\n*   **The Corporate Office:** The official, legal corporate headquarters for The Prospector's Keep LLC is located inside Sterling Plaza. This allows Victoria to conduct high-level financial and legal warfare (like managing the Klondike Trust) from a legitimate, imposing urban fortress rather than a snowy mountain peak.\n*   **The Pressurized Condo:** Victoria maintains a highly specialized, luxury residential condo within the Plaza. This condo is custom-pressurized. Because Johnny suffers from severe high-altitude respiratory issues and usually requires a breathing apparatus, this pressurized sea-level environment allows him to exist comfortably on the coast without his medical gear whenever the pack needs to operate in the lowlands.\n\n## Meridian Community College (MCC) Vertical Campus & Shared Architectural Set-Piece Baselines (/books/ashley-tower & /books/rebecca)\nAbove the triple-height **Grand Atrium (Floors 1–3)** and below **Sterling Enterprises Corporate HQ (Floors 15–16)**, **Meridian Community College (MCC)** occupies **Floors 4–10 and Floors 12–14** (straddling **Floor 11**, the tower's first dedicated Mechanical Buffer & water break-tank floor).\n*   **Public Bank A Campus Local Elevators:** Accessible directly from both **Level B8 Metro Transit Concourse** (twenty paces past the wide 42-inch glass ADA fare gates after rising from the **Levels B9/B10 Sterling Plaza Metro Station** platforms via Arthur Sterling's oversized center-platform ADA Transit Elevator) and the public right wing of the **Floor 1 Grand Atrium** (before the corporate biometric turnstiles).\n*   **Canonical 16:9 Architectural Set-Piece Baselines (~/Developer/ai-staging/raw-images/story-cinema-baselines/sets/):**\n    *   set-sterling-plaza-01-b9-metro-platform-and-ada-elevator.jpg: Level B9 vaulted 1974 board-formed brutalist concrete heavy-rail platform with modern glass platform screen doors and oversized center-platform stainless-and-brass ADA Transit Elevator (↑ ELEVATOR TO B8 CONCOURSE & MERIDIAN COMMUNITY COLLEGE).\n    *   set-sterling-plaza-02-b8-transit-concourse-and-campus-elevator-lobby.jpg: Level B8 Metro Transit Concourse with B9/B10 Platform Elevator, ramped ↑ B5–B7 UNDER-MALL gallery, wide 42-inch glass ADA fare gates, and four brushed-brass BANK A — MERIDIAN COMMUNITY COLLEGE (FLOORS 4–10, 12–14) elevators.\n    *   set-sterling-plaza-03-grand-atrium-triple-height-1970s-lobby.jpg: Floors 1–3 triple-height 1974 Grand Atrium cavern with bush-hammered concrete piers, coffered ceilings, vintage amber-glass and brass chandeliers, dark-marble Concierge & Security Desk with biometric turnstiles and exterior gold-tinted Scenic Elevators, and the public right-wing BANK A and ↓ B5–B7 UNDER-MALL & B8 METRO CONCOURSE portals.\n    *   set-sterling-plaza-04-mcc-floor6-student-commons-and-admissions.jpg: Floor 6 MCC Student Commons & Admissions Atrium with lowered 30-inch accessible counter, wood ceiling baffles, open wheelchair study bays, and skyscraper views over Downtown Meridian City and Eldridge Bay.\n    *   set-sterling-plaza-05-mcc-floor8-horticulture-and-smart-systems-lab.jpg: Floor 8 (Room 804) Accessible Environmental Horticulture & Smart-Systems Lab featuring purpose-built front-center side-by-side roll-under ADA wheelchair + companion seating workstations and hydroponic plant-science terrariums.\n    *   set-sterling-plaza-06-meridian-bay-skyline-and-135-story-tower.jpg: Wide panoramic waterfront skyline of **Meridian City, Washington** viewed across the silver-blue waters of **Eldridge Bay** (Salish Sea) toward the snow-dusted **North Cascades** mountains, dominated organically in the Financial District core by Arthur Sterling's 135-story 1974 bundled-tube stepped warm-grey granite-concrete and dark-bronze glass supertall.\n    *   set-sterling-plaza-07-ground-level-plaza-and-grand-atrium-portal.jpg: Street-level sprawling multi-block granite-and-concrete **Ground-Level Plaza** sitting over the horizontal Levels B5–B7 Under-Mall (with glass-block Under-Mall skylight lightwells, fern-and-heather concrete planters, brushed-brass STERLING PLAZA monument sign, a **100% straight full-block granite curb with zero bus pull-out pocket** served by a dedicated **BUS & TAXI ONLY right-hand thru transit lane** [RIGHT LANE MUST TURN RIGHT — EXCEPT BUSES & TAXIS so multiple 40-foot and 60-foot EMTA coaches stop nose-to-tail without merging out of a cutout; heavy freight descends off-street ramps into the subterranean B3/B4 loading docks while street-level courier drop-offs use another block], and the towering three-story bronze-and-glass entrance facade of the Floors 1–3 Grand Atrium below the bundled-tube granite-and-bronze Campus tiers and Floor 11 horizontal mechanical louver band).",
       "relatedBookSlugs": [
         "quantum-directive-1-jessica",
         "quantum-directive-2-kelly",
@@ -49187,13 +49321,13 @@
       "externalUrl": "https://corporate.raggiesoft.com"
     },
     {
-      "slug": "the-fortress",
-      "name": "The Fortress",
-      "role": "Private Residence (Progress Street)",
-      "meta": "",
+      "slug": "stardust-studios-the-fortress",
+      "name": "Stardust Studios (\"The Fortress\")",
+      "role": "Global HQ, Studios & Public Planetarium",
+      "meta": "Industrial Park Rd (Est. 1996; Expanded 2013)",
       "summary": "",
-      "shortDescription": "Private Residence (Progress Street)",
-      "bodyMarkdown": "*Note: The Fortress is a fictitious in-universe organization within the RaggieSoft narrative universe.*",
+      "shortDescription": "Global HQ, Studios & Public Planetarium",
+      "bodyMarkdown": "*Note: Stardust Studios (\"The Fortress\") is a fictitious in-universe organization within the RaggieSoft narrative universe.*",
       "parentSlug": "stardust-strategic-assets-llc",
       "relatedBookSlugs": [
         "stardust-engine",
@@ -49205,13 +49339,13 @@
       "externalUrl": "https://corporate.raggiesoft.com"
     },
     {
-      "slug": "stardust-studios",
-      "name": "Stardust Studios",
-      "role": "Global HQ (Est. 2013)",
+      "slug": "the-progress-street-residence",
+      "name": "The Progress Street Residence",
+      "role": "Private Barrier-Free Farmhouse (Progress St NE)",
       "meta": "",
       "summary": "",
-      "shortDescription": "Global HQ (Est. 2013)",
-      "bodyMarkdown": "*Note: Stardust Studios is a fictitious in-universe organization within the RaggieSoft narrative universe.*",
+      "shortDescription": "Private Barrier-Free Farmhouse (Progress St NE)",
+      "bodyMarkdown": "*Note: The Progress Street Residence is a fictitious in-universe organization within the RaggieSoft narrative universe.*",
       "parentSlug": "stardust-strategic-assets-llc",
       "relatedBookSlugs": [
         "stardust-engine",
@@ -50971,6 +51105,18 @@
           "isSpoiler": true
         },
         {
+          "id": "book-stardust-engine-e5",
+          "date": "2005-03-14",
+          "year": "2005",
+          "kind": "Later Storyline Era",
+          "title": "The Stardust Engine — Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
+          "summary": "3 chapters set across Stardust Studios ('The Fortress'), Industrial Park Road & Blacksburg, VA, The Progress Street Residence, Progress Street NE, Blacksburg, VA, Blue Ridge Regional Aquatic Center (Christiansburg, VA) & The Huckleberry Trail to Progress Street NE (Blacksburg, VA)",
+          "internalHref": "/books/stardust-engine",
+          "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016",
+          "externalLabel": "Open Era in Book Reader",
+          "isSpoiler": true
+        },
+        {
           "id": "book-luna-leo-e15",
           "date": "2005-10-18",
           "year": "2005",
@@ -51479,18 +51625,6 @@
           "summary": "3 chapters set across Silicon Valley, CA, Arlington, VA, Washington, D.C.",
           "internalHref": "/books/quantum-directive-3-casey",
           "externalUrl": "https://books.raggiesoft.com/quantum-directive-3-casey/book-6-the-sovereign-autonomy",
-          "externalLabel": "Open Era in Book Reader",
-          "isSpoiler": true
-        },
-        {
-          "id": "book-stardust-engine-e5",
-          "date": "2014-10-21",
-          "year": "2014",
-          "kind": "Later Storyline Era",
-          "title": "The Stardust Engine — Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
-          "summary": "1 chapters set across Blue Ridge Regional Aquatic Center (Christiansburg, VA) & The Huckleberry Trail to Progress Street NE (Blacksburg, VA), Progress Street NE (Blacksburg, VA) to Blue Ridge Regional Aquatic Center (Christiansburg, VA), Virginia State Capitol & Room 518, General Assembly Building, Richmond, VA",
-          "internalHref": "/books/stardust-engine",
-          "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016",
           "externalLabel": "Open Era in Book Reader",
           "isSpoiler": true
         },
@@ -53260,28 +53394,28 @@
         "subtitle": "Corporate Infrastructure & Fleet"
       },
       {
-        "id": "org:the-fortress",
-        "slug": "the-fortress",
-        "name": "The Fortress",
+        "id": "org:stardust-studios-the-fortress",
+        "slug": "stardust-studios-the-fortress",
+        "name": "Stardust Studios (\"The Fortress\")",
         "group": "organization",
         "val": 8,
-        "href": "/organizations/the-fortress",
+        "href": "/organizations/stardust-studios-the-fortress",
         "externalUrl": "https://corporate.raggiesoft.com",
         "externalLabel": "Visit Official Portal",
         "summary": "",
-        "subtitle": "Private Residence (Progress Street)"
+        "subtitle": "Global HQ, Studios & Public Planetarium"
       },
       {
-        "id": "org:stardust-studios",
-        "slug": "stardust-studios",
-        "name": "Stardust Studios",
+        "id": "org:the-progress-street-residence",
+        "slug": "the-progress-street-residence",
+        "name": "The Progress Street Residence",
         "group": "organization",
         "val": 8,
-        "href": "/organizations/stardust-studios",
+        "href": "/organizations/the-progress-street-residence",
         "externalUrl": "https://corporate.raggiesoft.com",
         "externalLabel": "Visit Official Portal",
         "summary": "",
-        "subtitle": "Global HQ (Est. 2013)"
+        "subtitle": "Private Barrier-Free Farmhouse (Progress St NE)"
       },
       {
         "id": "org:the-vault",
@@ -55093,36 +55227,36 @@
       },
       {
         "source": "org:stardust-strategic-assets-llc",
-        "target": "org:the-fortress",
+        "target": "org:stardust-studios-the-fortress",
         "type": "subsidiary",
         "context": "In-universe corporate/trust structure."
       },
       {
-        "source": "org:the-fortress",
+        "source": "org:stardust-studios-the-fortress",
         "target": "book:stardust-engine",
         "type": "featured-in",
         "context": "Appears in stardust-engine."
       },
       {
-        "source": "org:the-fortress",
+        "source": "org:stardust-studios-the-fortress",
         "target": "book:ad-astra",
         "type": "featured-in",
         "context": "Appears in ad-astra."
       },
       {
         "source": "org:stardust-strategic-assets-llc",
-        "target": "org:stardust-studios",
+        "target": "org:the-progress-street-residence",
         "type": "subsidiary",
         "context": "In-universe corporate/trust structure."
       },
       {
-        "source": "org:stardust-studios",
+        "source": "org:the-progress-street-residence",
         "target": "book:stardust-engine",
         "type": "featured-in",
         "context": "Appears in stardust-engine."
       },
       {
-        "source": "org:stardust-studios",
+        "source": "org:the-progress-street-residence",
         "target": "book:ad-astra",
         "type": "featured-in",
         "context": "Appears in ad-astra."
