@@ -1134,7 +1134,7 @@ const CHARACTER_SPECS = [
     name: "Ryan O'Connell",
     role: "Co-Lead Vocalist, Lead Guitarist & Lyricist — The Stardust Engine",
     debutSummary:
-      "Born in 1964 and raised in Blacksburg, Virginia alongside his sisters Cassidy and Holly and twin cousins Evan and Tyler Wright, Ryan O'Connell is the co-lead vocalist, electric guitarist, and primary lyricist of The Stardust Engine. An autistic T10 paraplegic manual wheelchair user whose rear push-handles serve as Cassidy's steady walking support, Ryan anchors both The Stardust Engine and Escape Velocity: Ad Astra.",
+      "Born in 1964 and raised in Blacksburg, Virginia alongside his sisters Cassidy and Holly and twin cousins Evan and Tyler Wright, Ryan O'Connell is the co-lead vocalist, electric guitarist, and primary lyricist of The Stardust Engine. An autistic T10 paraplegic manual wheelchair user following the December 10, 1990 I-81 crash (who no longer drives post-injury, propelling his own push-rims while his rear push-handles serve as Cassidy's steady rolling walker), Ryan anchors both The Stardust Engine and Escape Velocity: Ad Astra.",
     bookKeys: ["stardust-engine::ryan", "ad-astra::ryan o"],
     primaryBookSlug: "stardust-engine",
     bandSlugs: ["the-stardust-engine"],
@@ -1146,7 +1146,7 @@ const CHARACTER_SPECS = [
     name: "Cassidy O'Connell",
     role: "Co-Lead Vocalist, Analog Synthesizer Architect & Composer — The Stardust Engine",
     debutSummary:
-      "Born in 1967 in Blacksburg, Virginia, Cassidy O'Connell is the co-lead vocalist, analog synthesizer architect, and composer of The Stardust Engine's Cosmic Tidal Lock Sound™ and 'Escape Velocity (Ad Astra).' Living with cerebral palsy and autism, Cassidy walks using the rear push-handles on her brother Ryan's manual wheelchair.",
+      "Born in 1967 in Blacksburg, Virginia, Cassidy O'Connell is the co-lead vocalist, analog synthesizer architect, and composer of The Stardust Engine's Cosmic Tidal Lock Sound™ and 'Escape Velocity (Ad Astra).' Living with cerebral palsy and autism—and never medically cleared to drive—Cassidy walks using the rear push-handles on her brother Ryan's manual wheelchair.",
     bookKeys: ["ad-astra::cassidy o", "stardust-engine::cassidy"],
     primaryBookSlug: "stardust-engine",
     bandSlugs: ["the-stardust-engine"],
@@ -1156,9 +1156,9 @@ const CHARACTER_SPECS = [
   {
     slug: "holly-oconnell",
     name: "Holly O'Connell, J.D., CFA",
-    role: "Band Manager, General Counsel & In-Universe Founder of Engine Room Records, LLC",
+    role: "Band Manager, General Counsel, Class A CDL Driver & Certified Mechanic",
     debutSummary:
-      "Born in 1969 as the youngest O'Connell sibling on Progress Street NE in Blacksburg, Holly O'Connell serves as The Stardust Engine's fiercely protective day-to-day manager, general counsel, Class A CDL co-driver, and in-universe founder of Engine Room Records, LLC.",
+      "Born in 1969 as the youngest O'Connell sibling in Blacksburg, Holly O'Connell serves as The Stardust Engine's fiercely protective day-to-day manager, general counsel, Class A CDL co-driver, ASE-certified heavy-vehicle mechanic, and in-universe founder of Engine Room Records, LLC.",
     bookKeys: ["ad-astra::holly o", "stardust-engine::holly"],
     primaryBookSlug: "stardust-engine",
     bandSlugs: ["the-stardust-engine", "the-hoshizora-ensemble"],
@@ -1168,9 +1168,9 @@ const CHARACTER_SPECS = [
   {
     slug: "evan-wright",
     name: "Evan Wright",
-    role: "Bassist, Sub-Bass Synth Architect & Systems Engineer — The Stardust Engine",
+    role: "Bassist, Sub-Bass Synth Architect, Class A CDL Co-Driver & Certified Mechanic",
     debutSummary:
-      "Born October 31, 1967, Evan Wright is Tyler Wright's identical twin brother and maternal cousin to Ryan, Cassidy, and Holly O'Connell—anchoring The Stardust Engine's low-end synth-bass architecture and Class A touring logistics from Blacksburg to Caelum-IV.",
+      "Born October 31, 1967, Evan Wright is Tyler Wright's identical twin brother and maternal cousin to Ryan, Cassidy, and Holly O'Connell—anchoring The Stardust Engine's low-end synth-bass architecture while serving as a Class A CDL co-driver and certified heavy-vehicle/hydraulic-lift mechanic alongside Tyler and Holly.",
     bookKeys: ["stardust-engine::evan"],
     primaryBookSlug: "stardust-engine",
     bandSlugs: ["the-stardust-engine"],
@@ -1180,9 +1180,9 @@ const CHARACTER_SPECS = [
   {
     slug: "tyler-wright",
     name: "Tyler Wright",
-    role: "Drummer, Percussionist & Lead Fleet Driver — The Stardust Engine",
+    role: "Drummer, Percussionist, Lead Class A CDL Driver & Certified Mechanic",
     debutSummary:
-      "Born October 31, 1967, Tyler Wright is Evan Wright's identical twin brother and maternal cousin to the O'Connell siblings—driving both The Stardust Engine's acoustic/electronic rhythm section and their custom accessible touring fleet.",
+      "Born October 31, 1967, Tyler Wright is Evan Wright's identical twin brother and maternal cousin to the O'Connell siblings—commanding The Stardust Engine's acoustic/electronic rhythm section and serving as lead Class A CDL driver and certified heavy-diesel/motorcoach mechanic for their accessible fleet.",
     bookKeys: ["stardust-engine::tyler"],
     primaryBookSlug: "stardust-engine",
     bandSlugs: ["the-stardust-engine"],

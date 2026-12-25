@@ -1700,7 +1700,7 @@
       "slug": "ryan-oconnell",
       "name": "Ryan O'Connell",
       "role": "Co-Lead Vocalist, Lead Guitarist & Lyricist — The Stardust Engine",
-      "debutSummary": "Born in 1964 and raised in Blacksburg, Virginia alongside his sisters Cassidy and Holly and twin cousins Evan and Tyler Wright, Ryan O'Connell is the co-lead vocalist, electric guitarist, and primary lyricist of The Stardust Engine. An autistic T10 paraplegic manual wheelchair user whose rear push-handles serve as Cassidy's steady walking support, Ryan anchors both The Stardust Engine and Escape Velocity: Ad Astra.",
+      "debutSummary": "Born in 1964 and raised in Blacksburg, Virginia alongside his sisters Cassidy and Holly and twin cousins Evan and Tyler Wright, Ryan O'Connell is the co-lead vocalist, electric guitarist, and primary lyricist of The Stardust Engine. An autistic T10 paraplegic manual wheelchair user following the December 10, 1990 I-81 crash (who no longer drives post-injury, propelling his own push-rims while his rear push-handles serve as Cassidy's steady rolling walker), Ryan anchors both The Stardust Engine and Escape Velocity: Ad Astra.",
       "shortDescription": "Born in 1964 and raised in Blacksburg, Virginia alongside his sisters Cassidy and Holly and twin cousins Evan and Tyler Wright, Ryan O'Connell is…",
       "extendedBioMarkdown": "",
       "primaryBookSlug": "stardust-engine",
@@ -2074,7 +2074,7 @@
       "slug": "cassidy-oconnell",
       "name": "Cassidy O'Connell",
       "role": "Co-Lead Vocalist, Analog Synthesizer Architect & Composer — The Stardust Engine",
-      "debutSummary": "Born in 1967 in Blacksburg, Virginia, Cassidy O'Connell is the co-lead vocalist, analog synthesizer architect, and composer of The Stardust Engine's Cosmic Tidal Lock Sound™ and 'Escape Velocity (Ad Astra).' Living with cerebral palsy and autism, Cassidy walks using the rear push-handles on her brother Ryan's manual wheelchair.",
+      "debutSummary": "Born in 1967 in Blacksburg, Virginia, Cassidy O'Connell is the co-lead vocalist, analog synthesizer architect, and composer of The Stardust Engine's Cosmic Tidal Lock Sound™ and 'Escape Velocity (Ad Astra).' Living with cerebral palsy and autism—and never medically cleared to drive—Cassidy walks using the rear push-handles on her brother Ryan's manual wheelchair.",
       "shortDescription": "Born in 1967 in Blacksburg, Virginia, Cassidy O'Connell is the co-lead vocalist, analog synthesizer architect, and composer of The Stardust Engine's…",
       "extendedBioMarkdown": "",
       "primaryBookSlug": "stardust-engine",
@@ -2183,9 +2183,9 @@
     {
       "slug": "holly-oconnell",
       "name": "Holly O'Connell, J.D., CFA",
-      "role": "Band Manager, General Counsel & In-Universe Founder of Engine Room Records, LLC",
-      "debutSummary": "Born in 1969 as the youngest O'Connell sibling on Progress Street NE in Blacksburg, Holly O'Connell serves as The Stardust Engine's fiercely protective day-to-day manager, general counsel, Class A CDL co-driver, and in-universe founder of Engine Room Records, LLC.",
-      "shortDescription": "Born in 1969 as the youngest O'Connell sibling on Progress Street NE in Blacksburg, Holly O'Connell serves as The Stardust Engine's fiercely…",
+      "role": "Band Manager, General Counsel, Class A CDL Driver & Certified Mechanic",
+      "debutSummary": "Born in 1969 as the youngest O'Connell sibling in Blacksburg, Holly O'Connell serves as The Stardust Engine's fiercely protective day-to-day manager, general counsel, Class A CDL co-driver, ASE-certified heavy-vehicle mechanic, and in-universe founder of Engine Room Records, LLC.",
+      "shortDescription": "Born in 1969 as the youngest O'Connell sibling in Blacksburg, Holly O'Connell serves as The Stardust Engine's fiercely protective day-to-day…",
       "extendedBioMarkdown": "",
       "primaryBookSlug": "stardust-engine",
       "primaryBookTitle": "The Stardust Engine",
@@ -2234,8 +2234,8 @@
     {
       "slug": "evan-wright",
       "name": "Evan Wright",
-      "role": "Bassist, Sub-Bass Synth Architect & Systems Engineer — The Stardust Engine",
-      "debutSummary": "Born October 31, 1967, Evan Wright is Tyler Wright's identical twin brother and maternal cousin to Ryan, Cassidy, and Holly O'Connell—anchoring The Stardust Engine's low-end synth-bass architecture and Class A touring logistics from Blacksburg to Caelum-IV.",
+      "role": "Bassist, Sub-Bass Synth Architect, Class A CDL Co-Driver & Certified Mechanic",
+      "debutSummary": "Born October 31, 1967, Evan Wright is Tyler Wright's identical twin brother and maternal cousin to Ryan, Cassidy, and Holly O'Connell—anchoring The Stardust Engine's low-end synth-bass architecture while serving as a Class A CDL co-driver and certified heavy-vehicle/hydraulic-lift mechanic alongside Tyler and Holly.",
       "shortDescription": "Born October 31, 1967, Evan Wright is Tyler Wright's identical twin brother and maternal cousin to Ryan, Cassidy, and Holly O'Connell—anchoring The…",
       "extendedBioMarkdown": "",
       "primaryBookSlug": "stardust-engine",
@@ -2265,9 +2265,9 @@
     {
       "slug": "tyler-wright",
       "name": "Tyler Wright",
-      "role": "Drummer, Percussionist & Lead Fleet Driver — The Stardust Engine",
-      "debutSummary": "Born October 31, 1967, Tyler Wright is Evan Wright's identical twin brother and maternal cousin to the O'Connell siblings—driving both The Stardust Engine's acoustic/electronic rhythm section and their custom accessible touring fleet.",
-      "shortDescription": "Born October 31, 1967, Tyler Wright is Evan Wright's identical twin brother and maternal cousin to the O'Connell siblings—driving both The Stardust…",
+      "role": "Drummer, Percussionist, Lead Class A CDL Driver & Certified Mechanic",
+      "debutSummary": "Born October 31, 1967, Tyler Wright is Evan Wright's identical twin brother and maternal cousin to the O'Connell siblings—commanding The Stardust Engine's acoustic/electronic rhythm section and serving as lead Class A CDL driver and certified heavy-diesel/motorcoach mechanic for their accessible fleet.",
+      "shortDescription": "Born October 31, 1967, Tyler Wright is Evan Wright's identical twin brother and maternal cousin to the O'Connell siblings—commanding The Stardust…",
       "extendedBioMarkdown": "",
       "primaryBookSlug": "stardust-engine",
       "primaryBookTitle": "The Stardust Engine",
@@ -10052,27 +10052,27 @@
         {
           "name": "Ryan O'Connell",
           "role": "Co-Lead Vocals, Lead Electric Guitar & Lyricist",
-          "notes": "T10 paraplegic wheelchair user following the December 1990 I-81 black-ice crash; Cassidy's brother and safe person."
+          "notes": "T10 paraplegic manual wheelchair user (unable to drive post-December 1990 I-81 crash); Cassidy's brother and safe person."
         },
         {
           "name": "Cassidy O'Connell",
           "role": "Co-Lead Vocals, Analog Synthesizers, Piano & Chief Audio Architect",
-          "notes": "Pioneer of The Cosmic Tidal Lock Sound™ and composer of the 15-minute magnum opus \"Escape Velocity (Ad Astra).\""
+          "notes": "Pioneer of The Cosmic Tidal Lock Sound™ and composer of \"Escape Velocity (Ad Astra)\"; living with cerebral palsy and autism (never medically cleared to drive)."
         },
         {
           "name": "Holly O'Connell, J.D., CFA",
           "role": "Manager, CEO (Engine Room Records, LLC) & Legal Architect",
-          "notes": "Architect of the 1992 Friction walkout, the 1994 Apex settlement, and the $2.4B O'Connell Family Revocable Trust; Class A CDL co-driver."
+          "notes": "Architect of the 1992 Friction walkout and the $2.4B O'Connell Family Revocable Trust; Class A CDL co-driver & certified heavy-vehicle mechanic."
         },
         {
           "name": "Evan Wright",
           "role": "Bass Guitar, Fretless Bass, Sub-Bass Synth Pedals & Systems",
-          "notes": "Identical twin maternal cousin; joined Ryan and Cassidy at CPI in 1986; Class A CDL co-driver."
+          "notes": "Identical twin maternal cousin; joined Ryan and Cassidy at CPI in 1986; Class A CDL co-driver & certified heavy-vehicle/hydraulic-lift mechanic."
         },
         {
           "name": "Tyler Wright",
           "role": "Acoustic/Electronic Drums, Percussion & Fleet Logistics",
-          "notes": "Identical twin maternal cousin; joined Ryan and Cassidy at CPI in 1986; Class A CDL lead driver of The Iron Horse & RLFD30."
+          "notes": "Identical twin maternal cousin; joined Ryan and Cassidy at CPI in 1986; Class A CDL lead driver & certified heavy-diesel/motorcoach mechanic."
         }
       ],
       "lorePillars": [
@@ -44583,7 +44583,7 @@
           "eraNum": 1,
           "title": "Book 1: Sanctuary in the Clouds",
           "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
-          "wordCount": 26770,
+          "wordCount": 26805,
           "illustrationCount": 37,
           "dateSpan": "2019-06-15 to 2025-01-06",
           "locations": [
@@ -46922,7 +46922,7 @@
       "stats": {
         "scaleLabel": "Full-Length Novel",
         "readingHours": 6.8,
-        "storyPages": 370,
+        "storyPages": 371,
         "eraCount": 7,
         "chapterCount": 19,
         "partCount": 37,
@@ -47082,7 +47082,7 @@
           "eraNum": 2,
           "title": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-          "wordCount": 28511,
+          "wordCount": 28675,
           "illustrationCount": 65,
           "dateSpan": "1989-10-14 to 1991-03-02",
           "locations": [
@@ -47189,7 +47189,7 @@
                   "date": "1990-12-10",
                   "location": "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
                   "excerpt": "Fourteen months after that night backstage at The Midwest Horizon Arena in Chicago—having kept his vow to Cassidy through every remaining tour stop of 1989 and 1990 by flatly refusing to put \"If You Walked Away\"…",
-                  "readingMinutes": 36,
+                  "readingMinutes": 37,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p001/dec-14-90-cassidy-overnight-anchor.jpg",
                   "imageAlt": "December 14, 1990 (DEC 14 '90) at Star City General Hospital in Roanoke: on the first night Ryan is cleared for an overnight visitor, twenty-three-year-old Cassidy O'Connell (right, in her Burnt Orange CPI sweatshirt beside the brown vinyl overnight sleeper-recliner and folded patchwork quilt from home) leans in to kiss and hold her twenty-six-year-old brother Ryan O'Connell (left) as snow falls outside the night window.",
                   "eraNum": 2,
@@ -47204,7 +47204,7 @@
                   "date": "1991-03-02",
                   "location": "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA",
                   "excerpt": "\"Watch the upper manual against the doorjamb, Ev—two inches left,\" Tyler grunted from four steps down inside the narrow stairwell, his knuckles white around the anodized aluminum end-cheeks of Cassidy's heavy…",
-                  "readingMinutes": 9,
+                  "readingMinutes": 10,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/kitchen-stairs-studio-move-1991.jpg",
                   "imageAlt": "Inside Aunt Martha Wright's sunlit honey-oak kitchen on Progress Street NE in March 1991: identical twin cousins Evan and Tyler Wright carry Cassidy's heavy eight-voice analog synthesizer up out of the thirty-six-inch stone-walled wooden basement staircase doorway across the linoleum kitchen floor while Ryan O'Connell watches from his brushed-titanium manual wheelchair beside the oak table.",
                   "eraNum": 2,
@@ -47280,7 +47280,7 @@
           "eraNum": 4,
           "title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004",
-          "wordCount": 13534,
+          "wordCount": 13754,
           "illustrationCount": 6,
           "dateSpan": "1995-11-14 to 2004-06-14",
           "locations": [
@@ -47396,7 +47396,7 @@
           "eraNum": 5,
           "title": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016",
-          "wordCount": 10045,
+          "wordCount": 10060,
           "illustrationCount": 1,
           "dateSpan": "2005-03-14 to 2016-02-04",
           "locations": [
@@ -49377,10 +49377,10 @@
     {
       "slug": "the-iron-horse-fleet-archive",
       "name": "The Iron Horse & Fleet Archive",
-      "role": "Heavy Touring & Shuttle Fleet",
+      "role": "Heavy Touring & Shuttle Fleet (CDL & In-House Mechanics: Tyler, Evan & Holly)",
       "meta": "Sainte-Claire 45H3 & Prairie RLFD30",
       "summary": "",
-      "shortDescription": "Heavy Touring & Shuttle Fleet",
+      "shortDescription": "Heavy Touring & Shuttle Fleet (CDL & In-House Mechanics: Tyler, Evan & Holly)",
       "bodyMarkdown": "*Note: The Iron Horse & Fleet Archive is a fictitious in-universe organization within the RaggieSoft narrative universe.*",
       "parentSlug": "stardust-strategic-assets-llc",
       "relatedBookSlugs": [
@@ -52070,7 +52070,7 @@
         "href": "/characters/ryan-oconnell",
         "externalUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-2-the-acoustic-forest-basaltic-shore-stardate-49601-4/the-acoustic-forest-basaltic-shore",
         "externalLabel": "Read Debut Chapter",
-        "summary": "Born in 1964 and raised in Blacksburg, Virginia alongside his sisters Cassidy and Holly and twin cousins Evan and Tyler Wright, Ryan O'Connell is the co-lead vocalist, electric guitarist, and primary lyricist of The Stardust Engine. An autistic T10 paraplegic manual wheelchair user whose rear push-handles serve as Cassidy's steady walking support, Ryan anchors both The Stardust Engine and Escape Velocity: Ad Astra.",
+        "summary": "Born in 1964 and raised in Blacksburg, Virginia alongside his sisters Cassidy and Holly and twin cousins Evan and Tyler Wright, Ryan O'Connell is the co-lead vocalist, electric guitarist, and primary lyricist of The Stardust Engine. An autistic T10 paraplegic manual wheelchair user following the December 10, 1990 I-81 crash (who no longer drives post-injury, propelling his own push-rims while his rear push-handles serve as Cassidy's steady rolling walker), Ryan anchors both The Stardust Engine and Escape Velocity: Ad Astra.",
         "subtitle": "Co-Lead Vocalist, Lead Guitarist & Lyricist — The Stardust Engine"
       },
       {
@@ -52082,7 +52082,7 @@
         "href": "/characters/cassidy-oconnell",
         "externalUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-1-aft-cargo-hatch-open-stardate-49601-0/aft-cargo-hatch-open",
         "externalLabel": "Read Debut Chapter",
-        "summary": "Born in 1967 in Blacksburg, Virginia, Cassidy O'Connell is the co-lead vocalist, analog synthesizer architect, and composer of The Stardust Engine's Cosmic Tidal Lock Sound™ and 'Escape Velocity (Ad Astra).' Living with cerebral palsy and autism, Cassidy walks using the rear push-handles on her brother Ryan's manual wheelchair.",
+        "summary": "Born in 1967 in Blacksburg, Virginia, Cassidy O'Connell is the co-lead vocalist, analog synthesizer architect, and composer of The Stardust Engine's Cosmic Tidal Lock Sound™ and 'Escape Velocity (Ad Astra).' Living with cerebral palsy and autism—and never medically cleared to drive—Cassidy walks using the rear push-handles on her brother Ryan's manual wheelchair.",
         "subtitle": "Co-Lead Vocalist, Analog Synthesizer Architect & Composer — The Stardust Engine"
       },
       {
@@ -52094,8 +52094,8 @@
         "href": "/characters/holly-oconnell",
         "externalUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-3-hailing-frequencies-at-120-bpm-stardate-49601-8/hailing-frequencies-at-120-bpm",
         "externalLabel": "Read Debut Chapter",
-        "summary": "Born in 1969 as the youngest O'Connell sibling on Progress Street NE in Blacksburg, Holly O'Connell serves as The Stardust Engine's fiercely protective day-to-day manager, general counsel, Class A CDL co-driver, and in-universe founder of Engine Room Records, LLC.",
-        "subtitle": "Band Manager, General Counsel & In-Universe Founder of Engine Room Records, LLC"
+        "summary": "Born in 1969 as the youngest O'Connell sibling in Blacksburg, Holly O'Connell serves as The Stardust Engine's fiercely protective day-to-day manager, general counsel, Class A CDL co-driver, ASE-certified heavy-vehicle mechanic, and in-universe founder of Engine Room Records, LLC.",
+        "subtitle": "Band Manager, General Counsel, Class A CDL Driver & Certified Mechanic"
       },
       {
         "id": "char:evan-wright",
@@ -52106,8 +52106,8 @@
         "href": "/characters/evan-wright",
         "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-1-the-noise-floor-september-1978/high-fidelity-safe-harbor-the-circuit",
         "externalLabel": "Read Debut Chapter",
-        "summary": "Born October 31, 1967, Evan Wright is Tyler Wright's identical twin brother and maternal cousin to Ryan, Cassidy, and Holly O'Connell—anchoring The Stardust Engine's low-end synth-bass architecture and Class A touring logistics from Blacksburg to Caelum-IV.",
-        "subtitle": "Bassist, Sub-Bass Synth Architect & Systems Engineer — The Stardust Engine"
+        "summary": "Born October 31, 1967, Evan Wright is Tyler Wright's identical twin brother and maternal cousin to Ryan, Cassidy, and Holly O'Connell—anchoring The Stardust Engine's low-end synth-bass architecture while serving as a Class A CDL co-driver and certified heavy-vehicle/hydraulic-lift mechanic alongside Tyler and Holly.",
+        "subtitle": "Bassist, Sub-Bass Synth Architect, Class A CDL Co-Driver & Certified Mechanic"
       },
       {
         "id": "char:tyler-wright",
@@ -52118,8 +52118,8 @@
         "href": "/characters/tyler-wright",
         "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-1-the-noise-floor-september-1978/high-fidelity-safe-harbor-the-circuit",
         "externalLabel": "Read Debut Chapter",
-        "summary": "Born October 31, 1967, Tyler Wright is Evan Wright's identical twin brother and maternal cousin to the O'Connell siblings—driving both The Stardust Engine's acoustic/electronic rhythm section and their custom accessible touring fleet.",
-        "subtitle": "Drummer, Percussionist & Lead Fleet Driver — The Stardust Engine"
+        "summary": "Born October 31, 1967, Tyler Wright is Evan Wright's identical twin brother and maternal cousin to the O'Connell siblings—commanding The Stardust Engine's acoustic/electronic rhythm section and serving as lead Class A CDL driver and certified heavy-diesel/motorcoach mechanic for their accessible fleet.",
+        "subtitle": "Drummer, Percussionist, Lead Class A CDL Driver & Certified Mechanic"
       },
       {
         "id": "char:claire-manning",
@@ -53439,7 +53439,7 @@
         "externalUrl": "https://corporate.raggiesoft.com",
         "externalLabel": "Visit Official Portal",
         "summary": "",
-        "subtitle": "Heavy Touring & Shuttle Fleet"
+        "subtitle": "Heavy Touring & Shuttle Fleet (CDL & In-House Mechanics: Tyler, Evan & Holly)"
       },
       {
         "id": "org:pacific-rim-properties-llc",
