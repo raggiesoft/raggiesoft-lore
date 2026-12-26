@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "stats": {
-    "totalEntries": 125,
+    "totalEntries": 126,
     "characterCount": 32,
     "bandCount": 8,
-    "albumCount": 40,
-    "bookCount": 38,
+    "albumCount": 44,
+    "bookCount": 39,
     "placeCount": 22,
     "organizationCount": 25,
-    "graphNodeCount": 125,
+    "graphNodeCount": 126,
     "graphEdgeCount": 316
   },
   "characters": [
@@ -1710,7 +1710,7 @@
       "debutDate": "1978-09-05",
       "debutLocation": "Basaltic Crescent Beach & Bilateral Shoreline Groves, Caelum-IV (Kepler-442c)",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e002-c002-p001-acoustic-forest-shore.jpg",
-      "appearanceCount": 46,
+      "appearanceCount": 49,
       "bandSlugs": [
         "the-stardust-engine"
       ],
@@ -1845,8 +1845,20 @@
               "location": "O'Hare Parkway Motor Hotel, Rosemont, IL"
             },
             {
-              "title": "Part 5: Route 4 from The Law School & The First Century City W-2 Envelope",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-5-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+              "title": "Part 5: Northern Lakes Arena, The Secret Behind the Curtain & David Gideon at the Barricade",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-5-northern-lakes-arena-the-secret-behind-the-curtain-david-gideon-at-the-barricade",
+              "date": "1989-10-17",
+              "location": "Northern Lakes Arena, Minneapolis, MN"
+            },
+            {
+              "title": "Part 6: Live in Minneapolis: Fifteen Thousand Voices Waiting & Breaking the Thirty-Minute Cage",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-6-live-in-minneapolis-fifteen-thousand-voices-waiting-breaking-the-thirty-minute-cage",
+              "date": "1989-10-17",
+              "location": "Northern Lakes Arena, Minneapolis, MN"
+            },
+            {
+              "title": "Part 7: Route 4 from The Law School & The First Century City W-2 Envelope",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-7-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
               "date": "1990-09-10",
               "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA"
             },
@@ -1959,6 +1971,12 @@
               "location": "The Progress Street Residence, Progress Street NE, Blacksburg, VA"
             },
             {
+              "title": "Part 3: Twenty Years Free: Unsealing the Apex Vaults (September 19, 2012)",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-cutting-the-bridges-unbundling-the-catalog-the-ironwood-collective-buying-century-city-2005-2009/part-3-twenty-years-free-unsealing-the-apex-vaults-september-19-2012",
+              "date": "2012-09-19",
+              "location": "Studio A Mastering Suite, Stardust Studios ('The Fortress'), Industrial Park Road, Blacksburg, VA"
+            },
+            {
               "title": "Part 1: The Blue Ridge Regional Aquatic Center, The $150M Warning Shot & The Birth of Neon on the Huckleberry Trail",
               "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015/part-1-the-blue-ridge-regional-aquatic-center-the-150m-warning-shot-the-birth-of-neon-on-the-huckleberry-trail",
               "date": "2014-10-21",
@@ -2055,9 +2073,9 @@
               "location": "Omni-Global HQ (Century City), Westwood, Santa Monica & Pacific Science Center, CA"
             },
             {
-              "title": "The Summit, The Retrofit, The Sting & The ARTS Sleeper Problem (September 14–27, 2018)",
-              "url": "https://books.raggiesoft.com/stardust-engine/book-7-the-nine-figure-refusal-the-jessica-miller-center-2018-2019/chapter-3-the-summit-the-retrofit-the-sting-operation-september-14-25-2018/the-summit-the-retrofit-the-sting-the-arts-sleeper-problem-september-14-27-2018",
-              "date": "2018-09-14",
+              "title": "The Summit, The Retrofit, The Sting & The ARTS Sleeper Problem (September 15–27, 2018)",
+              "url": "https://books.raggiesoft.com/stardust-engine/book-7-the-nine-figure-refusal-the-jessica-miller-center-2018-2019/chapter-3-the-summit-the-retrofit-the-sting-operation-september-14-25-2018/the-summit-the-retrofit-the-sting-the-arts-sleeper-problem-september-15-27-2018",
+              "date": "2018-09-15",
               "location": "Dogtown Coffee, Santa Monica Proper, Westwood, Valley Regional Airport & Roanoke, VA"
             },
             {
@@ -10289,6 +10307,50 @@
           "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2011-starfield-calibration"
         },
         {
+          "slug": "2012-electric-color-deluxe-edition",
+          "title": "Electric Color (Deluxe Edition)",
+          "subtitle": "20th-Anniversary Emancipation 2-Disc Deluxe Edition",
+          "releaseDate": "",
+          "year": "2012",
+          "genre": "80s Synth-Rock",
+          "trackCount": 36,
+          "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
+          "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-electric-color-deluxe-edition"
+        },
+        {
+          "slug": "2012-from-plastic-sky-to-emancipation",
+          "title": "From Plastic Sky to Emancipation",
+          "subtitle": "The Complete Songwriting, Major-Label & Reclamation Archives (1979–1992)",
+          "releaseDate": "",
+          "year": "2012",
+          "genre": "80s Synth-Rock, AOR, Live Arena Rock, Archival Box Set",
+          "trackCount": 73,
+          "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
+          "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-from-plastic-sky-to-emancipation"
+        },
+        {
+          "slug": "2012-live-in-minneapolis",
+          "title": "Live in Minneapolis",
+          "subtitle": "October 17, 1989 — Northern Lakes Arena (20th-Anniversary Emancipation Hiatus Release)",
+          "releaseDate": "",
+          "year": "2012",
+          "genre": "Live Arena Rock / 1980s Synth-Rock / AOR",
+          "trackCount": 7,
+          "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
+          "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-live-in-minneapolis"
+        },
+        {
+          "slug": "2012-neon-hearts-deluxe-edition",
+          "title": "Neon Hearts (Deluxe Edition)",
+          "subtitle": "20th-Anniversary Emancipation 2-Disc Deluxe Edition",
+          "releaseDate": "",
+          "year": "2012",
+          "genre": "80s Synth-Pop",
+          "trackCount": 23,
+          "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
+          "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-neon-hearts-deluxe-edition"
+        },
+        {
           "slug": "2015-reignition",
           "title": "Reignition",
           "subtitle": "The 2015 Post-Hiatus Comeback Studio Album",
@@ -16818,10 +16880,18 @@
       "dateSpan": "2021–2021",
       "debutDate": "2021-02-09",
       "primaryLocations": [
-        "Unknown"
+        "Unknown",
+        "Eldridge Field (EBF) Metro Station & Sterling Plaza, Meridian City, Washington"
       ],
       "relatedBands": [],
-      "backstageDossiers": [],
+      "backstageDossiers": [
+        {
+          "title": "135 Stories Above, 10 Levels Below: Sterling Plaza's 1974 Bundled-Tube Skyline Integration, Straight BUS & TAXI ONLY Curb Lane & Vertical Campus",
+          "subtitle": "How One 1974 Granite-and-Bronze Supertall Unites Fortress in the Clouds and Rebecca to the Rescue Without a Single Stair Barrier",
+          "date": "2021-02-14",
+          "url": "https://backstage.raggiesoft.com/books/ashley-tower/sterling-plaza-135-story-bundled-tube-and-day-one-elevators"
+        }
+      ],
       "eras": [
         {
           "eraNum": 1,
@@ -17081,6 +17151,7 @@
           "illustrationCount": 0,
           "dateSpan": "2021-02-20 to 2021-02-22",
           "locations": [
+            "Eldridge Field (EBF) Metro Station & Sterling Plaza, Meridian City, Washington",
             "Unknown"
           ],
           "chapters": [
@@ -17095,7 +17166,7 @@
                   "title": "Part 1: Arrival at EBF – 10:45 AM & The Hearth – 12:28 PM",
                   "url": "https://books.raggiesoft.com/ashley-tower/book-2-the-sterling-inheritance/chapter-1-the-longest-mile-saturday-february-20-2021/part-1-arrival-at-ebf-10-45-am-the-hearth-12-28-pm",
                   "date": "2021-02-20",
-                  "location": "Unknown",
+                  "location": "Eldridge Field (EBF) Metro Station & Sterling Plaza, Meridian City, Washington",
                   "excerpt": "The air at Eldridge Field smelled like salt and pineâ€”a sharp, bracing departure from the metallic, recycled atmosphere of the jet cabin. Victoria Vance stood on the tarmac, her coat buttoned against the biting…",
                   "readingMinutes": 13,
                   "image": null,
@@ -20733,6 +20804,198 @@
                   "eraTitle": "Fall Semester 2016",
                   "chapNum": 1,
                   "chapTitle": "A Familiar Face & The Hug Four Years in the Making"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bare-rock",
+      "title": "Bare Rock",
+      "coverImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/bare-rock.jpg",
+      "heroImage": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c001-p001-hazard-door-llc-deed.jpg",
+      "heroImageAlt": "Inside the Level B4 white-painted cinderblock detention cell with its green vinyl air mattresses, meal-slot steel door, and steamer-trunk rabbit-ear CRT television, a Washington State Patrol trooper stands inside the open rust-orange hazard-striped door while attorney Walter Sato holds open the Dougan Mountain Properties LLC operating agreement and hands the ring of fourteen brass elevator keys to twenty-four-year-old Taylor Dougan beside Andy in his hospital wheelchair, Cindy, and Cassie.",
+      "debutIntro": "Andy Dougan noticed the silence twelve minutes before any of his three sisters realized the building above their heads had missed its morning beat. Sitting barefoot in his chrome hospital folding wheelchair near…",
+      "debutSettingNote": "Opens in Book 1: Down to Bare Rock (2024-12-06) in Level B4 East Detention Quarters, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+      "shortDescription": "Andy Dougan noticed the silence twelve minutes before any of his three sisters realized the building above their heads had missed its morning beat…",
+      "fullSeriesSynopsis": "Four stories beneath the snow-swept North Cascades granite of State Route 20 at Milepost 124, sisters Taylor, Cindy, and Cassie Dougan and their non-verbal, autistic wheelchair-using brother Andy have spent eighteen months locked barefoot behind a hazard-striped steel detention door—surviving on stale banquet junk-food scraps and canned starch for refusing their parents' and seventy-six-year-old grandparents' underground procreation church. When an overnight black-ice crash sixteen miles down the highway claims both older generations, the founders' greed backfires: because they held the five-level mid-century building inside a private family property company rather than the church charity, all four grandchildren wake up owning one hundred percent of the concrete above their heads. Evicting the elders, stripping the brass keylocks off the gold elevator so Andy can roll freely across every floor, handing certified paternity ledgers to departing single mothers, glazing the open-air 1960s concrete breeze blocks, shutting down four power-hungry 1964 escalators, and rebuilding Level B3 around a wheelchair-accessible family home gym and a shared nine-by-nine-foot Alaskan King bed, the four siblings reclaim their health and turn Mount Horeb Tabernacle into Milepost 124 Outpost.",
+      "bookReaderUrl": "https://books.raggiesoft.com/bare-rock",
+      "tocUrl": "https://books.raggiesoft.com/bare-rock/toc",
+      "firstChapterUrl": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-1-milepost-one-hundred-eight/milepost-one-hundred-eight",
+      "stats": {
+        "scaleLabel": "Short Fiction",
+        "readingHours": 0.7,
+        "storyPages": 39,
+        "eraCount": 1,
+        "chapterCount": 6,
+        "partCount": 6,
+        "illustrationCount": 7
+      },
+      "dateSpan": "2024–2025",
+      "debutDate": "2024-12-06",
+      "primaryLocations": [
+        "Level B4 East Detention Quarters, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+        "Level B4 Administrative Filing Office & Level B1 Founders Commons, Mount Horeb Tabernacle, Eldridge County, Washington",
+        "Level B2 Covenant Banquet Hall & Star Ground Breeze-Block Entrance, Milepost 124, Eldridge County, Washington",
+        "Level B4 Workshop, Level B3 Founders Suite & Star Ground Shipping and Receiving Bay, Milepost 124, Eldridge County, Washington",
+        "Star Ground Glazed Breeze-Block Pavilion & Level B3 Home Gym and Cedar Family Loft, Milepost 124 Outpost, Eldridge County, Washington",
+        "Star Ground Milepost 124 Coffee & Provisions and Level B2 Underground Greens Conservatory, Eldridge County, Washington"
+      ],
+      "relatedBands": [],
+      "backstageDossiers": [],
+      "eras": [
+        {
+          "eraNum": 1,
+          "title": "Book 1: Down to Bare Rock",
+          "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock",
+          "wordCount": 10604,
+          "illustrationCount": 7,
+          "dateSpan": "2024-12-06 to 2025-03-29",
+          "locations": [
+            "Level B4 East Detention Quarters, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+            "Level B4 Administrative Filing Office & Level B1 Founders Commons, Mount Horeb Tabernacle, Eldridge County, Washington",
+            "Level B2 Covenant Banquet Hall & Star Ground Breeze-Block Entrance, Milepost 124, Eldridge County, Washington",
+            "Level B4 Workshop, Level B3 Founders Suite & Star Ground Shipping and Receiving Bay, Milepost 124, Eldridge County, Washington",
+            "Star Ground Glazed Breeze-Block Pavilion & Level B3 Home Gym and Cedar Family Loft, Milepost 124 Outpost, Eldridge County, Washington"
+          ],
+          "chapters": [
+            {
+              "chapNum": 1,
+              "title": "Chapter 1: Milepost One Hundred Eight",
+              "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-1-milepost-one-hundred-eight",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Milepost One Hundred Eight",
+                  "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-1-milepost-one-hundred-eight/milepost-one-hundred-eight",
+                  "date": "2024-12-06",
+                  "location": "Level B4 East Detention Quarters, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+                  "excerpt": "Andy Dougan noticed the silence twelve minutes before any of his three sisters realized the building above their heads had missed its morning beat. Sitting barefoot in his chrome hospital folding wheelchair near…",
+                  "readingMinutes": 10,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c001-p001-hazard-door-llc-deed.jpg",
+                  "imageAlt": "Inside the Level B4 white-painted cinderblock detention cell with its green vinyl air mattresses, meal-slot steel door, and steamer-trunk rabbit-ear CRT television, a Washington State Patrol trooper stands inside the open rust-orange hazard-striped door while attorney Walter Sato holds open the Dougan Mountain Properties LLC operating agreement and hands the ring of fourteen brass elevator keys to twenty-four-year-old Taylor Dougan beside Andy in his hospital wheelchair, Cindy, and Cassie.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Down to Bare Rock",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Milepost One Hundred Eight"
+                }
+              ]
+            },
+            {
+              "chapNum": 2,
+              "title": "Chapter 2: Notice to Quit",
+              "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-2-notice-to-quit",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Notice to Quit",
+                  "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-2-notice-to-quit/notice-to-quit",
+                  "date": "2024-12-06",
+                  "location": "Level B4 Administrative Filing Office & Level B1 Founders Commons, Mount Horeb Tabernacle, Eldridge County, Washington",
+                  "excerpt": "Cindy Dougan pulled the bright magenta-purple laces of her brand-new grey winter high-top hikers snug around her ankles, stamped both rubber soles firmly onto the deep crimson carpet of Level B1's Founders…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c002-p001-b4-filing-office-ledger-seizure.jpg",
+                  "imageAlt": "Wearing brand-new winter footwear inside the Level B4 cinderblock administrative filing office, twenty-one-year-old Cindy Dougan in her black rectangular glasses and twenty-four-year-old Taylor Dougan inspect the black Elevated Fruitfulness ledger pulled from Brother Gable's abandoned canvas mail sack beside the walnut desk while twenty-two-year-old Andy sits alertly beside the desk in his chrome hospital wheelchair and nineteen-year-old Cassie holds an evidence box in her royal-blue beanie.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Down to Bare Rock",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: Notice to Quit"
+                }
+              ]
+            },
+            {
+              "chapNum": 3,
+              "title": "Chapter 3: Certified Copies and Child Support",
+              "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-3-certified-copies-and-child-support",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Certified Copies and Child Support",
+                  "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-3-certified-copies-and-child-support/certified-copies-and-child-support",
+                  "date": "2024-12-10",
+                  "location": "Level B2 Covenant Banquet Hall & Star Ground Breeze-Block Entrance, Milepost 124, Eldridge County, Washington",
+                  "excerpt": "Four days after the twelve elders drove down the granite switchbacks in their dark sedans, Covenant Banquet Hall smelled like roasted vegetable broth, fresh-baked whole-wheat rolls, and hot photocopy toner…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-banquet-hall-fresh-start-packets.jpg",
+                  "imageAlt": "Inside Covenant Banquet Hall with the founders' gilded portrait removed from the bare cream-and-walnut wainscoted wall behind them, nineteen-year-old Cassie Dougan—very heavily built in her royal-blue knit beanie and oatmeal wool sweater—slides a manila fresh-start envelope and notarized paternity ledger sheet across a white-draped table toward a humbled Kendra Sloane in a blue denim jacket with two suitcases beside her chair while county social workers assist departing young women behind them.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Down to Bare Rock",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Certified Copies and Child Support"
+                }
+              ]
+            },
+            {
+              "chapNum": 4,
+              "title": "Chapter 4: Tiger Fur in the Freight Shaft",
+              "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-4-tiger-fur-in-the-freight-shaft",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Tiger Fur in the Freight Shaft",
+                  "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-4-tiger-fur-in-the-freight-shaft/tiger-fur-in-the-freight-shaft",
+                  "date": "2024-12-14",
+                  "location": "Level B4 Workshop, Level B3 Founders Suite & Star Ground Shipping and Receiving Bay, Milepost 124, Eldridge County, Washington",
+                  "excerpt": "Three solid blows of Taylor Dougan's steel drift punch popped the top hinge pin clean out of the rust-orange detention door frame with a ring like an anvil bell. Standing five feet eleven inches tall on the raw…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c004-p001-peelle-freight-bay-tiger-fur-cleanout.jpg",
+                  "imageAlt": "Inside the concrete Star Ground Shipping and Receiving Bay with the 1964 Peelle vertical bi-parting steel freight elevator open on the left and snowy December pines gleaming outside the open loading dock on the right, Taylor and Cindy Dougan push a heavy wooden flatbed dolly loaded with the rolled synthetic tiger-stripe bedspread, leopard-print rug, unplugged alpine lightbox, and gold headboard past the vintage dial scale while Andy rolls alongside in his hospital wheelchair and Cassie guides rolled banners behind them.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Down to Bare Rock",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: Tiger Fur in the Freight Shaft"
+                }
+              ]
+            },
+            {
+              "chapNum": 5,
+              "title": "Chapter 5: Glazed Concrete and Nine Feet by Nine",
+              "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-5-glazed-concrete-and-nine-feet-by-nine",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Glazed Concrete and Nine Feet by Nine",
+                  "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-5-glazed-concrete-and-nine-feet-by-nine/glazed-concrete-and-nine-feet-by-nine",
+                  "date": "2025-01-18",
+                  "location": "Star Ground Glazed Breeze-Block Pavilion & Level B3 Home Gym and Cedar Family Loft, Milepost 124 Outpost, Eldridge County, Washington",
+                  "excerpt": "Outside on the five-thousand-two-hundred-foot granite bench, a fierce January snow squall whipped white powder sideways through the subalpine hemlocks at thirty miles an hour—and two inches inside the 1960s…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c005-p001-b3-alaskan-king-cedar-loft.jpg",
+                  "imageAlt": "Inside their rebuilt Level B3 Douglas-fir and exposed North Cascades granite loft with the retired thirteen-inch rabbit-ear CRT television resting on the cedar bookshelf, Taylor, Andy, Cindy, and Cassie Dougan—visibly heavy-set and dressed warmly in full long-sleeved cotton and flannel loungewear, with Andy's chrome hospital wheelchair parked at easy transfer height right beside the bed—sit smiling side by side across their massive custom nine-foot-by-nine-foot solid white-oak Alaskan King bed beneath a thick cream down comforter.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Down to Bare Rock",
+                  "chapNum": 5,
+                  "chapTitle": "Chapter 5: Glazed Concrete and Nine Feet by Nine"
+                }
+              ]
+            },
+            {
+              "chapNum": 6,
+              "title": "Chapter 6: Real Strawberries Under Level B2",
+              "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-6-real-strawberries-under-level-b2",
+              "partCount": 1,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Real Strawberries Under Level B2",
+                  "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-6-real-strawberries-under-level-b2/real-strawberries-under-level-b2",
+                  "date": "2025-03-29",
+                  "location": "Star Ground Milepost 124 Coffee & Provisions and Level B2 Underground Greens Conservatory, Eldridge County, Washington",
+                  "excerpt": "Warm steam hissed off the commercial espresso wand right as three state highway avalanche-plow operators stomped snowy boots clean inside the glass entry vestibule of Milepost 124 Coffee and Provisions. Behind…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-b2-real-strawberries-underground-greens.jpg",
+                  "imageAlt": "Inside the rebuilt Level B2 Underground Greens Conservatory where thirty-inch western-red-cedar raised soil beds have replaced the old plastic daisies beneath full-spectrum ceiling lights, nineteen-year-old Preston Fletcher and twenty-two-year-old Andy Dougan sit beaming in their chrome hospital folding wheelchairs beside twenty-three-year-old Rebecca Fletcher, Cassie Dougan in her royal-blue beanie and baker's apron, Taylor Dougan, and Cindy Dougan as Preston plants a living white-blossomed alpine strawberry runner into dark organic soil.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Down to Bare Rock",
+                  "chapNum": 6,
+                  "chapTitle": "Chapter 6: Real Strawberries Under Level B2"
                 }
               ]
             }
@@ -44551,18 +44814,18 @@
       "debutIntro": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
       "debutSettingNote": "Opens in Book 1: Sanctuary in the Clouds (2019-06-15) in Fletcher Residence, Suburban Eldridge County, Washington",
       "shortDescription": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index…",
-      "fullSeriesSynopsis": "From the wheelchair-accessible gardens and converted childhood playroom of their family ranch home in Eldridge County, Washington, twenty-three-year-old Rebecca Fletcher and her younger brother Preston share an unbreakable sibling bond. Lured forty miles up State Route 20 at eighteen into the underground concrete dormitories of Mount Horeb Tabernacle before his family's adult guardianship and conservatorship were finalized, nineteen-year-old Preston places a desperate distress call ahead of a coerced procreation ceremony—sending Rebecca racing into early-season mountain snow to bring him home to her off-grid cottage perched two thousand eight hundred fifty feet in the clouds atop a colossal beanstalk-tree. Armed with joint-and-several family guardianship, federal fraud referrals, and court-compelled divorce discovery that exposes her steroid-abusing estranged husband Matt Caldwell's secret double life inside the cult, Rebecca reclaims her maiden surname and enrolls right alongside Preston at Meridian Community College inside downtown Meridian City's 135-story Sterling Plaza.",
+      "fullSeriesSynopsis": "From the wheelchair-accessible gardens and converted childhood playroom of their family ranch home in Eldridge County, Washington, twenty-three-year-old Rebecca Fletcher and her non-verbal younger brother Preston share an unbreakable sibling bond. Lured forty miles up State Route 20 at eighteen into the underground concrete dormitories of Mount Horeb Tabernacle before his family's adult guardianship and conservatorship were finalized, nineteen-year-old Preston signals a desperate six-tap distress call ahead of a coerced procreation ceremony—sending Rebecca racing into early-season mountain snow to bring him home to her off-grid cottage perched two thousand eight hundred fifty feet in the clouds atop a colossal beanstalk-tree. Armed with joint-and-several family guardianship, an APS-compliant converted sunroom second bedroom, federal fraud referrals, and court-compelled divorce discovery that exposes her steroid-abusing estranged husband Matt Caldwell's secret double life inside the cult, Rebecca reclaims her maiden surname across every card in her wallet, upgrades Preston to a custom scissor-arm manual wheelchair and MagnaBook Pro direct AAC voice, and enrolls right alongside him at Meridian Community College inside downtown Meridian City's 135-story Sterling Plaza.",
       "bookReaderUrl": "https://books.raggiesoft.com/rebecca",
       "tocUrl": "https://books.raggiesoft.com/rebecca/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder",
       "stats": {
         "scaleLabel": "Novella",
-        "readingHours": 1.8,
-        "storyPages": 97,
+        "readingHours": 2.6,
+        "storyPages": 144,
         "eraCount": 1,
-        "chapterCount": 9,
-        "partCount": 13,
-        "illustrationCount": 37
+        "chapterCount": 10,
+        "partCount": 19,
+        "illustrationCount": 47
       },
       "dateSpan": "2019–2025",
       "debutDate": "2019-06-15",
@@ -44577,15 +44840,52 @@
         "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Whitney Way & Interstate 296, Eldridge County, Washington"
       ],
       "relatedBands": [],
-      "backstageDossiers": [],
+      "backstageDossiers": [
+        {
+          "title": "Leaving Meridian & The Post-Office-Box Firewall",
+          "subtitle": "August 14, 2024 — Six Weeks Before Preston's Escape: Why Rebecca Walked Out on Matt Caldwell Before Knowing About Level B3, and How She Kept 26218 Forest Point Drive NE Off Every Ledger",
+          "date": "2024-08-14",
+          "url": "https://backstage.raggiesoft.com/books/rebecca/august-2024-leaving-meridian-and-the-pobox-firewall"
+        },
+        {
+          "title": "The Other Side of the Wire Grate: How Taylor, Andy, Cindy, and Cassie Dougan Built Preston Fletcher's Escape Blueprint",
+          "subtitle": "August 24, 2024 — Inside Level B4's Stark White Cinderblock Detention Cell on the Night Bare Rock and Rebecca to the Rescue Intersected",
+          "date": "2024-08-24",
+          "url": "https://backstage.raggiesoft.com/books/rebecca/august-24-2024-the-other-side-of-the-wire-grate"
+        },
+        {
+          "title": "Two Thousand Eight Hundred Fifty Feet Up: Beanstalk Traction Hoist Engineering, The Taproot Grotto & Whole-House Coded Light Alerts",
+          "subtitle": "From Evelyn & Martin Fletcher's Zero-Step Childhood Ranch Floor Plan to Atmospheric Rain-Cloud Ceilings and Synchronized Smart-Home Accessibility",
+          "date": "2024-09-28",
+          "url": "https://backstage.raggiesoft.com/books/rebecca/beanstalk-traction-hoistway-and-smart-light-architecture"
+        },
+        {
+          "title": "Notice to Quit & Seven Simultaneous Child-Support Summonses: How Dougan Mountain Properties, LLC Evicted the Cult and Crushed Matt Caldwell",
+          "subtitle": "December 6–12, 2024 — The Commercial Lease Termination, Certified Level B4 Filing-Cabinet Transmittal & Washington DSHS Paternity Cascade Bridging Rebecca to the Rescue Into Bare Rock",
+          "date": "2024-12-10",
+          "url": "https://backstage.raggiesoft.com/books/rebecca/dougan-llc-lease-termination-and-dshs-paternity-cascade"
+        },
+        {
+          "title": "Restoring Fletcher & Slamming the Door on Kendra Sloane: The 48-Hour Name-Change Domino Chain, RCW 7.105 Protection Orders & The APS Sunroom Bedroom",
+          "subtitle": "Why Social Security Must Precede Driver Licensing by 48 Hours, Every Document Updated After Maiden-Name Restoration, How RCW 11.130 + RCW 7.105 Lock Out Predators, and Why the Sunroom Needed a Locking Door for Adult Protective Services",
+          "date": "2024-11-21",
+          "url": "https://backstage.raggiesoft.com/books/rebecca/maiden-name-restoration-and-aps-sunroom-fortress"
+        },
+        {
+          "title": "The Zero-Dollar Felony Paper Trail: SSA-OIG Form SSA-11 Referral, Washington RCW 11.130.050 Joint-and-Several Order & Exhibit G",
+          "subtitle": "Inside the Subpoenaed Court Filings That Protected Preston Fletcher, Triggered a Federal Grand-Jury Audit of Mount Horeb Tabernacle, and Ended Matt Caldwell's Defense",
+          "date": "2024-11-12",
+          "url": "https://backstage.raggiesoft.com/books/rebecca/ssa-oig-zero-dollar-fraud-and-rcw-11-130-filings"
+        }
+      ],
       "eras": [
         {
           "eraNum": 1,
           "title": "Book 1: Sanctuary in the Clouds",
           "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
-          "wordCount": 26805,
-          "illustrationCount": 37,
-          "dateSpan": "2019-06-15 to 2025-01-06",
+          "wordCount": 39683,
+          "illustrationCount": 47,
+          "dateSpan": "2019-06-15 to 2025-01-13",
           "locations": [
             "Fletcher Residence, Suburban Eldridge County, Washington",
             "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
@@ -44607,7 +44907,7 @@
                   "date": "2019-06-15",
                   "location": "Fletcher Residence, Suburban Eldridge County, Washington",
                   "excerpt": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
-                  "readingMinutes": 10,
+                  "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-back-garden-raised-beds-siblings.jpg",
                   "imageAlt": "On the smooth wheelchair-accessible stone aisles of the Fletcher family's backyard fruit and vegetable garden behind their single-story sage-green craftsman ranch house, thirteen-year-old Preston Fletcher sits in his chrome folding manual wheelchair holding a freshly picked strawberry over a colander on his lap while seventeen-year-old Rebecca crouches warmly beside him with a trowel, pointing out a wild brown cottontail rabbit nibbling clover on the sunlit lawn.",
                   "eraNum": 1,
@@ -44630,7 +44930,7 @@
                   "date": "2020-10-15",
                   "location": "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
                   "excerpt": "Two sophomores in letterman jackets cut the corner too tight around the front biology table, catching the left push-rim of Preston's wheelchair with a swinging canvas gym bag that spun his front caster three…",
-                  "readingMinutes": 7,
+                  "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p001-tenth-grade-biology-lab-partners.jpg",
                   "imageAlt": "Inside a bright Eldridge High School biology classroom with rain-misted Douglas firs outside the windows, fifteen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair at the wheelchair-accessible front black-epoxy lab table smiling gratefully at fifteen-year-old Kendra Sloane in her plum t-shirt and jeans as she steadies a wooden box of glass microscope slides beside his microscope.",
                   "eraNum": 1,
@@ -44653,7 +44953,7 @@
                   "date": "2023-09-16",
                   "location": "Fletcher Residence, Suburban Eldridge County, Washington",
                   "excerpt": "Steam drifted up from six ceramic mugs beneath the amber Mission stained-glass lamp while late-summer rain pattered softly across the backyard stone terrace and the raised cedar vegetable beds outside her…",
-                  "readingMinutes": 5,
+                  "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p001-kendra-affordable-apartment-pitch.jpg",
                   "imageAlt": "Around the warm honey-oak craftsman dining table in front of the wide flush glass patio doors overlooking the backyard stone terrace, BBQ grill, and raised cedar vegetable garden in Eldridge County, eighteen-year-old Kendra Sloane in her plum t-shirt and jeans leans forward with a warm, respectful smile beside Preston Fletcher in his folding chrome wheelchair while pitching affordable church apartments to Evelyn and Martin Fletcher, twenty-two-year-old Rebecca, and Matt Caldwell in his tight light-blue dress shirt.",
                   "eraNum": 1,
@@ -44668,7 +44968,7 @@
                   "date": "2023-09-17",
                   "location": "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
                   "excerpt": "Ten minutes past Birdsview, four lanes of Interstate 96 East vanished into two narrow ribbons of wet blacktop, and the green-and-silver Eldridge-Meridian Transit Authority bus shelters disappeared completely…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p002-arrival-cinderblock-faux-gold-room.jpg",
                   "imageAlt": "Inside a windowless light-grey painted 1960s cinderblock basement room with a cheap faux-gold plastic bed sitting on cracked raw concrete and stacked suitcases topped with electric LED candles, eighteen-year-old Preston Fletcher sits bewildered in his chrome hospital folding wheelchair while Kendra Sloane—changed into a pink cardigan and ankle-length dark church skirt—stands by the door with arms crossed and a cold, bitter scowl.",
                   "eraNum": 1,
@@ -44720,8 +45020,8 @@
                   "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-3-the-door-with-the-hazard-stripes",
                   "date": "2024-08-24",
                   "location": "Star Ground Shipping & Receiving Bay and Level B4 East Utility Corridor, Mount Horeb Tabernacle, Eldridge County, Washington",
-                  "excerpt": "Preston turned nineteen years old on a Wednesday in late August without a birthday card, a slice of chocolate sheet cake, or a three-minute phone call from home. When he asked Elder Hollis quietly outside the…",
-                  "readingMinutes": 10,
+                  "excerpt": "Preston turned nineteen years old on a Wednesday in late August without a birthday card, a slice of chocolate sheet cake, or a three-minute phone call from home. When he tapped Elder Hollis's sleeve gently…",
+                  "readingMinutes": 12,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-shipping-receiving-freight-elevator-chores.jpg",
                   "imageAlt": "Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed.",
                   "eraNum": 1,
@@ -44744,7 +45044,7 @@
                   "date": "2024-09-28",
                   "location": "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
                   "excerpt": "Four stories beneath the mountain hemlocks, every afternoon looked identical to midnight. Nineteen-year-old Preston sat with his wheel locks set on the hairline-cracked concrete floor between the imitation-gold…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-honeypot-flip-phone-distress-call.jpg",
                   "imageAlt": "Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.",
                   "eraNum": 1,
@@ -44782,7 +45082,7 @@
                   "date": "2024-09-28",
                   "location": "Fletcher Beanstalk Sanctuary, Outer Eldridge County, Washington",
                   "excerpt": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns as Rebecca pushed her brother's wheelchair…",
-                  "readingMinutes": 16,
+                  "readingMinutes": 17,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-rainy-arrival-tree-elevator.jpg",
                   "imageAlt": "In pouring Pacific Northwest twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
                   "eraNum": 1,
@@ -44796,18 +45096,48 @@
               "chapNum": 7,
               "title": "Chapter 7: Warm Springs and Joint Authority",
               "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority",
-              "partCount": 1,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Warm Springs and Joint Authority",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/warm-springs-and-joint-authority",
+                  "title": "Part 1: Ninety-Eight Degrees and Emergency Letters",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-1-ninety-eight-degrees-and-emergency-letters",
                   "date": "2024-09-29",
-                  "location": "Fletcher Beanstalk Sanctuary & Meridian City, Eldridge County, Washington",
+                  "location": "Fletcher Beanstalk Sanctuary & Downtown Meridian City, Eldridge County, Washington",
                   "excerpt": "Thin ribbons of white mineral steam curled off the emerald water into blinding September sunshine, drifting past purple water-lily pads before vanishing over the forty-two-inch steel-cable cliff guardrail into…",
-                  "readingMinutes": 10,
+                  "readingMinutes": 11,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-geothermal-spring-pond-hydrotherapy.jpg",
                   "imageAlt": "On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 7,
+                  "chapTitle": "Chapter 7: Warm Springs and Joint Authority"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: A Door and Curtains on the Sunroom",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-2-a-door-and-curtains-on-the-sunroom",
+                  "date": "2024-10-05",
+                  "location": "Fletcher Beanstalk Sanctuary (2,850 Feet), 26218 Forest Point Drive NE, Eldridge County, Washington",
+                  "excerpt": "Two thousand eight hundred fifty feet above the rain-washed cedars of Forest Point Drive Northeast, the brushed-steel upper doors of the beanstalk hoistway glided open into cool October cloud mist—and Martin…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-sunroom-bedroom-conversion-door-and-curtains.jpg",
+                  "imageAlt": "Inside the newly converted sunroom bedroom of Rebecca's 2,850-foot sky-cottage, nineteen-year-old Preston sits beaming in his chrome folding wheelchair beside his new nineteen-inch oak Queen bed and open thirty-six-inch locking white beadboard door while twenty-three-year-old Rebecca tests the wrap-around forest-green thermal blackout curtains on their bronze track and Evelyn and Martin Fletcher arrange fresh sweaters in his oak dresser.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 7,
+                  "chapTitle": "Chapter 7: Warm Springs and Joint Authority"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: Unfounded in the Clouds",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-3-unfounded-in-the-clouds",
+                  "date": "2024-10-17",
+                  "location": "Fletcher Beanstalk Sanctuary (2,850 Feet), 26218 Forest Point Drive NE, Eldridge County, Washington",
+                  "excerpt": "Henrik Lindqvist's prediction missed by less than thirty-six hours. On Monday, October fourteenth, process servers delivered Judge Takahashi's court-compelled financial and clinic subpoenas directly to Mount…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p003-aps-and-court-visitor-sunroom-bedroom-inspection.jpg",
+                  "imageAlt": "At the open thirty-six-inch locking white beadboard doorway of his newly converted sunroom bedroom inside Rebecca's 2,850-foot sky-cottage, nineteen-year-old Preston sits proudly in his chrome folding wheelchair gesturing to demonstrate the interior privacy lock, wrap-around forest-green blackout curtains, and nineteen-inch oak Queen bed to smiling Superior Court Visitor Marisol Vega and DSHS Adult Protective Services Investigator Arthur Chen while twenty-three-year-old Rebecca stands warmly beside him.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 7,
@@ -44819,18 +45149,48 @@
               "chapNum": 8,
               "title": "Chapter 8: The Subpoenaed Ledger and the Maiden Name",
               "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name",
-              "partCount": 1,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "The Subpoenaed Ledger and the Maiden Name",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/the-subpoenaed-ledger-and-the-maiden-name",
+                  "title": "Part 1: Seven Names Below Level B2",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-1-seven-names-below-level-b2",
                   "date": "2024-11-12",
-                  "location": "Lindqvist & Associates & Eldridge County Superior Court, Meridian City, Washington",
-                  "excerpt": "Cold November rain slanted past the towering hundred-thirty-five-story concrete piers of Sterling Plaza three blocks east, casting steel-grey daylight across two white cardboard bankers' boxes stacked at the…",
-                  "readingMinutes": 8,
+                  "location": "Lindqvist & Associates, P.S., Downtown Meridian City, Eldridge County, Washington",
+                  "excerpt": "Cold November rain slanted past the towering hundred-thirty-five-story concrete piers of Sterling Plaza three blocks west, casting steel-grey daylight across two white cardboard bankers' boxes stacked at the…",
+                  "readingMinutes": 7,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-divorce-discovery-matt-truth-revealed.jpg",
                   "imageAlt": "Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell—with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer—stares down in defeat.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 8,
+                  "chapTitle": "Chapter 8: The Subpoenaed Ledger and the Maiden Name"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Decree of Dissolution and the Iron Door",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-2-decree-of-dissolution-and-the-iron-door",
+                  "date": "2024-11-18",
+                  "location": "Eldridge County Superior Court, Downtown Meridian City, Washington",
+                  "excerpt": "Sunlight slanted crisp and silver through the tall fifth-floor windows of Eldridge County Superior Court on Monday morning as the courtroom clerk called Calendar Item Four on the uncontested family-law docket…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p002-vapo-kendra-door-slammed-shut.jpg",
+                  "imageAlt": "Inside the walnut-paneled fifth-floor courtroom of Eldridge County Superior Court, Judge Elaine Takahashi signs the Permanent Plenary Co-Guardianship, Co-Conservatorship, and Five-Year Vulnerable Adult Protection Order slamming the legal door shut on Kendra Sloane and Mount Horeb Tabernacle while newly restored twenty-three-year-old Rebecca Evelyn Fletcher stands tall beside nineteen-year-old Preston in his chrome wheelchair, Evelyn and Martin Fletcher, and attorney Henrik Lindqvist.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 8,
+                  "chapTitle": "Chapter 8: The Subpoenaed Ledger and the Maiden Name"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: Every Card in Her Wallet",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-3-every-card-in-her-wallet",
+                  "date": "2024-11-20",
+                  "location": "Social Security Field Office, Eldridge County Administration Building, WA Department of Licensing & Puget Marine Credit Union, Meridian City, Washington",
+                  "excerpt": "Nobody ever tells you before a divorce how many invisible filing cabinets own pieces of your last name—or the strict domino order in which the federal and state computers refuse to budge if you visit the wrong…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p003-wa-dol-fletcher-driver-license-restored.jpg",
+                  "imageAlt": "At the lowered thirty-inch accessible Station 3 counter inside the Washington Driver Licensing & ID Services center in Downtown Meridian City, twenty-three-year-old Rebecca Evelyn Fletcher beams as she signs Rebecca E. Fletcher on the digital signature pad beside her gold-seal Superior Court divorce decree and her hole-punched voided Caldwell card while nineteen-year-old Preston sits grinning beside her in his chrome folding wheelchair holding his brand-new temporary Washington Enhanced ID receipt.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 8,
@@ -44851,13 +45211,51 @@
                   "date": "2025-01-06",
                   "location": "26218 Forest Point Drive NE to Stop 8 (Forest Point Drive NE & 264th Avenue NE), Mt. Eldridge Transit Center & Sterling Plaza, Eldridge County, Washington",
                   "excerpt": "Three minutes after rolling out through the timber arbor gate at 26218 Forest Point Drive Northeast and turning left onto the continuous five-foot concrete sidewalk along the north side of the road, Preston and…",
-                  "readingMinutes": 10,
+                  "readingMinutes": 12,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b8-concourse-bank-a-mcc-elevators.jpg",
-                  "imageAlt": "Inside the monumental 1974 board-formed brutalist concrete and warm brushed-brass Level B8 Metro Transit Concourse beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in a warm winter jacket rolls his chrome folding manual wheelchair cleanly past the glass ADA fare gates checking his new mPhone while twenty-three-year-old Rebecca Fletcher—wearing her own college backpack right beside him—smiles and gestures toward the four gleaming brushed-brass Bank A Meridian Community College elevators.",
+                  "imageAlt": "On Level B8 beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher rolls his chrome folding manual wheelchair out through the wide glass ADA fare-control gate beside twenty-three-year-old Rebecca Fletcher—standing right at the architectural threshold where raw 1974 board-formed brutalist concrete and the brushed-brass EMTA Express Elevator to the Ground Floor Lobby meet the bright teal-tile, white space-frame, neon-cove, and indoor-ficus 1990s Mall Food Court.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 9,
                   "chapTitle": "Chapter 9: Bank A to Floor Eight"
+                }
+              ]
+            },
+            {
+              "chapNum": 10,
+              "title": "Chapter 10: Scissor Arm and Direct Voice",
+              "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice",
+              "partCount": 2,
+              "parts": [
+                {
+                  "partNum": 1,
+                  "title": "Part 1: A Desktop in the Clouds and Two Queen Beds",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice/part-1-a-desktop-in-the-clouds-and-two-queen-beds",
+                  "date": "2025-01-11",
+                  "location": "Fletcher Beanstalk Sanctuary (2,850 Feet), 26218 Forest Point Drive NE, Eldridge County, Washington",
+                  "excerpt": "On the westbound Orange Line train ride home from their very first Monday at Meridian Community College, Preston had opened his spiral horticulture notebook across his knees, tapped Rebecca's elbow, and pointed…",
+                  "readingMinutes": 8,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c010-p001-sunroom-desk-magnabook-dock-and-new-wheelchair.jpg",
+                  "imageAlt": "Inside Preston's sun-bright converted sunroom bedroom suspended 2,850 feet in open mid-air—looking out past the floating rock lawn's white paper birches, blue hydrangeas, stone birdbath, wooden porch swing, and pitched-roof wooden birdhouse post visited by songbirds and a soaring V-formation of white Trumpeter Swans in the open blue sky beyond the forty-two-inch safety fence—nineteen-year-old Preston sits in his new matte-charcoal manual wheelchair at his thirty-inch oak window desk working on his twenty-seven-inch external display with his space-silver MagnaBook Pro closed in clamshell mode while twenty-three-year-old Rebecca shows the dedicated second power cord and travel mouse packed inside his navy college backpack.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 10,
+                  "chapTitle": "Chapter 10: Scissor Arm and Direct Voice"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Scissor Arm and Direct Voice",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-10-scissor-arm-and-direct-voice/part-2-scissor-arm-and-direct-voice",
+                  "date": "2025-01-13",
+                  "location": "26218 Forest Point Drive NE to Sterling Plaza Floor 8 (Room 804) & Level B8 Mall Food Court, Meridian City, Washington",
+                  "excerpt": "Packing for Week Two of Winter Quarter took Preston less than twelve seconds. Rolled up in his warm charcoal winter parka beneath the thirty-inch oak window desk in his sunroom bedroom while pink pre-dawn…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c010-p002-mcc-room804-scissor-arm-magnabook-aac.jpg",
+                  "imageAlt": "Inside Room 804 on Floor 8 of Sterling Plaza's Meridian Community College horticulture lab overlooking Downtown Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits in his new matte-charcoal manual wheelchair with the brushed-aluminum scissor-arm tray table deployed dead-level across his lap holding his open space-silver MagnaBook Pro and wireless travel mouse, speaking directly via synthesized AAC output with smiling Professor Morales and neighboring classmates across the cedar-cutting terrarium bench while twenty-three-year-old Rebecca sits beaming proudly beside him.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 10,
+                  "chapTitle": "Chapter 10: Scissor Arm and Direct Voice"
                 }
               ]
             }
@@ -46920,12 +47318,12 @@
       "tocUrl": "https://books.raggiesoft.com/stardust-engine/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-1-the-noise-floor-september-1978/high-fidelity-safe-harbor-the-circuit",
       "stats": {
-        "scaleLabel": "Full-Length Novel",
-        "readingHours": 6.8,
-        "storyPages": 371,
+        "scaleLabel": "Epic Novel",
+        "readingHours": 7.4,
+        "storyPages": 406,
         "eraCount": 7,
         "chapterCount": 19,
-        "partCount": 37,
+        "partCount": 40,
         "illustrationCount": 96
       },
       "dateSpan": "1978–2019",
@@ -46958,7 +47356,7 @@
           "eraNum": 1,
           "title": "Book 1: Analog Heart & Teenager in the Valley (1978–1989)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989",
-          "wordCount": 11206,
+          "wordCount": 13302,
           "illustrationCount": 3,
           "dateSpan": "1978-09-05 to 1989-07-18",
           "locations": [
@@ -47005,7 +47403,7 @@
                   "date": "1979-02-12",
                   "location": "Draper Road, South Main Street & Progress Street NE, Blacksburg, VA",
                   "excerpt": "The house on Draper Road breathed in shifts. With ten people and one bathroom under a single roof, oxygen and floor space were finite resources. In the back bedroom, the air was heavy with the smell of sleep and…",
-                  "readingMinutes": 11,
+                  "readingMinutes": 16,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 1,
@@ -47028,7 +47426,7 @@
                   "date": "1986-11-14",
                   "location": "Progress Street NE & Kincaid Hall (CPI), Blacksburg, VA",
                   "excerpt": "In the spring of 1986, when the Commonwealth Polytechnic Institute Student Union posted flyers across the Ironstone arches of Kincaid Hall for the annual campus Battle of the Bands, Ryan, Cassidy, Evan, and…",
-                  "readingMinutes": 10,
+                  "readingMinutes": 14,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-00-down-the-basement-stairs-1986.jpg",
                   "imageAlt": "Inside Aunt Martha's Progress Street NE farmhouse basement recording studio, Holly in her olive utility vest leads standing Ryan and Cassidy—warmly holding hands off the bottom tread of the thirty-six-inch open-riser wooden stairs—followed by twins Evan carrying five mugs of hot chocolate and Tyler holding drumsticks beside Aunt Martha's walnut upright piano, drum kit, and analog synthesizers.",
                   "eraNum": 1,
@@ -47082,7 +47480,7 @@
           "eraNum": 2,
           "title": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-          "wordCount": 28675,
+          "wordCount": 35062,
           "illustrationCount": 65,
           "dateSpan": "1989-10-14 to 1991-03-02",
           "locations": [
@@ -47090,14 +47488,14 @@
             "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
             "The Midwest Horizon Arena, Chicago, IL",
             "O'Hare Parkway Motor Hotel, Rosemont, IL",
-            "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA"
+            "Northern Lakes Arena, Minneapolis, MN"
           ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
               "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989",
-              "partCount": 5,
+              "partCount": 7,
               "parts": [
                 {
                   "partNum": 1,
@@ -47161,8 +47559,38 @@
                 },
                 {
                   "partNum": 5,
-                  "title": "Part 5: Route 4 from The Law School & The First Century City W-2 Envelope",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-5-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+                  "title": "Part 5: Northern Lakes Arena, The Secret Behind the Curtain & David Gideon at the Barricade",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-5-northern-lakes-arena-the-secret-behind-the-curtain-david-gideon-at-the-barricade",
+                  "date": "1989-10-17",
+                  "location": "Northern Lakes Arena, Minneapolis, MN",
+                  "excerpt": "Four gleaming chime-like electric-piano bell notes rang out from the forty-foot main line arrays, sailed clear across the empty navy-and-gold stadium seats of Northern Lakes Arena, and came back off the curved…",
+                  "readingMinutes": 9,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)"
+                },
+                {
+                  "partNum": 6,
+                  "title": "Part 6: Live in Minneapolis: Fifteen Thousand Voices Waiting & Breaking the Thirty-Minute Cage",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-6-live-in-minneapolis-fifteen-thousand-voices-waiting-breaking-the-thirty-minute-cage",
+                  "date": "1989-10-17",
+                  "location": "Northern Lakes Arena, Minneapolis, MN",
+                  "excerpt": "Thick theater-weight black velour masking drapes—hung double-fold from the forty-foot steel PA tower down to the rubberized stage deck to deaden side-wing bleed—muffled the main arena floor ahead of the…",
+                  "readingMinutes": 17,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 2,
+                  "eraTitle": "Book 2: Live in Chicago & Mile Marker 98 (1989–1990)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Live in Chicago — The Thirty-Minute Box & The Backstage Vow (October 14, 1989)"
+                },
+                {
+                  "partNum": 7,
+                  "title": "Part 7: Route 4 from The Law School & The First Century City W-2 Envelope",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-7-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
                   "date": "1990-09-10",
                   "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
                   "excerpt": "Bright early-autumn sunshine slanted across the asphalt turnaround loop at Falling Branch Park & Ride just off Interstate 81 Exit 118, warming the former US-460 Bypass construction staging parcel across the road…",
@@ -47220,7 +47648,7 @@
           "eraNum": 3,
           "title": "Book 3: The Friction Narrative & The Warehouse Tapes (1992–1995)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995",
-          "wordCount": 5478,
+          "wordCount": 5442,
           "illustrationCount": 0,
           "dateSpan": "1992-09-18 to 1992-09-19",
           "locations": [
@@ -47264,7 +47692,7 @@
                   "date": "1992-09-19",
                   "location": "Century City & Criminal Courts Building (Los Angeles, CA) / Progress Street NE (Blacksburg, VA)",
                   "excerpt": "At nine o'clock the next morning, Ryan sat beside Cassidy, Evan, and Tyler in the Century City conference room of California entertainment attorney David Gideon, wrapping his cold fingers around a paper cup of…",
-                  "readingMinutes": 11,
+                  "readingMinutes": 10,
                   "image": null,
                   "imageAlt": "",
                   "eraNum": 3,
@@ -47280,7 +47708,7 @@
           "eraNum": 4,
           "title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995–2004)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004",
-          "wordCount": 13754,
+          "wordCount": 13714,
           "illustrationCount": 6,
           "dateSpan": "1995-11-14 to 2004-06-14",
           "locations": [
@@ -47304,7 +47732,7 @@
                   "date": "1995-11-14",
                   "location": "Engine Room Warehouse Studio, Blacksburg, VA",
                   "excerpt": "The kerosene space heater in the corner of the rented Blacksburg warehouse clicked and rattled against the November chill, barely keeping the concrete floor above fifty degrees, yet Ryan O'Connell had sweat…",
-                  "readingMinutes": 6,
+                  "readingMinutes": 5,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-01-fluorescent-cage-control-room.jpg",
                   "imageAlt": "Inside the brick-walled Blacksburg warehouse recording studio control room in November 1995, Ryan O'Connell sits in his manual wheelchair with his hardshell guitar case across his lap beside the secondhand twenty-four-track analog mixing console and the ribbon-tied handwritten score of Escape Velocity (Ad Astra) while Cassidy O'Connell stands beside him resting her hand gently over his.",
                   "eraNum": 4,
@@ -47396,22 +47824,22 @@
           "eraNum": 5,
           "title": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016",
-          "wordCount": 10060,
+          "wordCount": 11132,
           "illustrationCount": 1,
           "dateSpan": "2005-03-14 to 2016-02-04",
           "locations": [
             "Stardust Studios ('The Fortress'), Industrial Park Road & Blacksburg, VA",
             "The Progress Street Residence, Progress Street NE, Blacksburg, VA",
+            "Studio A Mastering Suite, Stardust Studios ('The Fortress'), Industrial Park Road, Blacksburg, VA",
             "Blue Ridge Regional Aquatic Center (Christiansburg, VA) & The Huckleberry Trail to Progress Street NE (Blacksburg, VA)",
-            "Progress Street NE (Blacksburg, VA) to Blue Ridge Regional Aquatic Center (Christiansburg, VA)",
-            "The Bridge & Studio A, Stardust Studios ('The Fortress'), Industrial Park Road, Blacksburg, VA"
+            "Progress Street NE (Blacksburg, VA) to Blue Ridge Regional Aquatic Center (Christiansburg, VA)"
           ],
           "chapters": [
             {
               "chapNum": 1,
               "title": "Chapter 1: Cutting the Bridges: Unbundling the Catalog, The Ironwood Collective & Buying Century City (2005–2009)",
               "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-cutting-the-bridges-unbundling-the-catalog-the-ironwood-collective-buying-century-city-2005-2009",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -47442,6 +47870,21 @@
                   "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
                   "chapNum": 1,
                   "chapTitle": "Chapter 1: Cutting the Bridges: Unbundling the Catalog, The Ironwood Collective & Buying Century City (2005–2009)"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: Twenty Years Free: Unsealing the Apex Vaults (September 19, 2012)",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-1-cutting-the-bridges-unbundling-the-catalog-the-ironwood-collective-buying-century-city-2005-2009/part-3-twenty-years-free-unsealing-the-apex-vaults-september-19-2012",
+                  "date": "2012-09-19",
+                  "location": "Studio A Mastering Suite, Stardust Studios ('The Fortress'), Industrial Park Road, Blacksburg, VA",
+                  "excerpt": "The strip of yellowed quarter-inch white splicing tape adhered across the hub of the May 1989 Apex Records promotion reel was dry enough to flake when forty-three-year-old Holly O'Connell lifted the aluminum lid…",
+                  "readingMinutes": 5,
+                  "image": null,
+                  "imageAlt": "",
+                  "eraNum": 5,
+                  "eraTitle": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
+                  "chapNum": 1,
+                  "chapTitle": "Chapter 1: Cutting the Bridges: Unbundling the Catalog, The Ironwood Collective & Buying Century City (2005–2009)"
                 }
               ]
             },
@@ -47457,8 +47900,8 @@
                   "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016/chapter-2-the-aquatic-center-the-150m-warning-shot-submerging-the-iceberg-in-delaware-2014-2015/part-1-the-blue-ridge-regional-aquatic-center-the-150m-warning-shot-the-birth-of-neon-on-the-huckleberry-trail",
                   "date": "2014-10-21",
                   "location": "Blue Ridge Regional Aquatic Center (Christiansburg, VA) & The Huckleberry Trail to Progress Street NE (Blacksburg, VA)",
-                  "excerpt": "For the first five years of their ten-year Burnout Hiatus (2005–2015), Ryan, Cassidy, Evan, Tyler, and Holly barely left Montgomery County. In 2008, with the tour buses parked in climate-controlled storage and…",
-                  "readingMinutes": 10,
+                  "excerpt": "BEEP, BEEP, BEEP, BEEP, BEEP. Five blue plastic barcode keytags scanned in crisp succession across the front counter of the Blue Ridge Regional Aquatic Center off Mill Lane NE in Christiansburg as…",
+                  "readingMinutes": 9,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper/bk08-00-middle-aged-studio-intro.jpg",
                   "imageAlt": "Inside the warm wood-slat live room of Studio A at Stardust Studios ('The Fortress') in Blacksburg during the hiatus years, middle-aged Ryan O'Connell sits in his manual wheelchair with the right armrest removed cradling his cedar-top acoustic guitar beside Cassidy O'Connell at Aunt Martha's honey-walnut family upright piano.",
                   "eraNum": 5,
@@ -47672,7 +48115,7 @@
           "eraNum": 7,
           "title": "Book 7: The Nine-Figure Refusal & The Jessica Miller Center (2018–2019)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-7-the-nine-figure-refusal-the-jessica-miller-center-2018-2019",
-          "wordCount": 17376,
+          "wordCount": 17369,
           "illustrationCount": 8,
           "dateSpan": "2018-09-13 to 2019-02-14",
           "locations": [
@@ -47736,9 +48179,9 @@
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "The Summit, The Retrofit, The Sting & The ARTS Sleeper Problem (September 14–27, 2018)",
-                  "url": "https://books.raggiesoft.com/stardust-engine/book-7-the-nine-figure-refusal-the-jessica-miller-center-2018-2019/chapter-3-the-summit-the-retrofit-the-sting-operation-september-14-25-2018/the-summit-the-retrofit-the-sting-the-arts-sleeper-problem-september-14-27-2018",
-                  "date": "2018-09-14",
+                  "title": "The Summit, The Retrofit, The Sting & The ARTS Sleeper Problem (September 15–27, 2018)",
+                  "url": "https://books.raggiesoft.com/stardust-engine/book-7-the-nine-figure-refusal-the-jessica-miller-center-2018-2019/chapter-3-the-summit-the-retrofit-the-sting-operation-september-14-25-2018/the-summit-the-retrofit-the-sting-the-arts-sleeper-problem-september-15-27-2018",
+                  "date": "2018-09-15",
                   "location": "Dogtown Coffee, Santa Monica Proper, Westwood, Valley Regional Airport & Roanoke, VA",
                   "excerpt": "Morning marine-layer fog still hung cool and gray over Main Street in Santa Monica when Ryan spotted a clean, well-kept beige 2009 Takamura Estate minivan with peeling clear-coat on the hood parallel-parking…",
                   "readingMinutes": 20,
@@ -48933,7 +49376,7 @@
       "region": "Braxton, Providence & Newport, Rhode Island",
       "debutNote": "Northeastern coastal metropolis and statewide blue-and-white bus network bridging Braxton, Providence, and Newport.",
       "shortDescription": "Northeastern coastal metropolis and statewide blue-and-white bus network bridging Braxton, Providence, and Newport.",
-      "bodyMarkdown": "# Rhode Island & Southern New England Transit — Three Separate Agency Passes (BTA, OSTA, & BSTA)\n\nUnlike unified smart-card grids such as Puget Sound's TAPS or the Bay Area's BayPass, **Rhode Island requires riders to carry three separate, non-interchangeable transit passes depending on which agency operates their vehicle**:\n\n1. **BTA (*Braxton Transit Authority* — Greater Braxton, Narragansett Bay, & South Shore):**\n   * **Fare Media:** **BTA LinkPass** (and Braxton State University's student **Bull Pass**). Through the federal **BTA Overlay** shared-track agreement, a valid LinkPass or Bull Pass is also honored in Coach Class aboard **ARTS *The Patriot*** strictly between **Iron Point** and **Regalis Park** (never on high-speed **ARTS *The Velocity***).\n   * **Modes:** BTA Regional Rail (*North Shore Line* terminating north at Wickford Junction), BTA Metro (*Red, Blue, & Silver Lines*), BTA Local Buses (including Route 99 up Mount Regalis), and the hydraulic-gangway **BTA Harbor Ferry** (*The Newport Flyer* connecting Newport's Perrotti Park to Narraganset Esplanade Station).\n2. **OSTA (*Ocean State Transit Authority* — East Bay, Aquidneck Island, & South County Bus Spine):**\n   * **Fare Media:** Separate **OSTA passes** . OSTA and BTA operate as institutional *\"frenemies\"*—**OSTA passes do NOT work on BTA trains or subways, and BTA LinkPasses do NOT work on OSTA coaches**.\n   * **Modes:** Regional express and island surface coaches bridging the *\"Wickford Void\"* between Braxton, Newport/Middletown, Warwick (PVD T. F. Green Airport), and Providence Kennedy Plaza.\n3. **BSTA (*Bay State Transit Authority* — Providence Line Commuter Rail & Greater Boston):**\n\n---\n\n## OSTA East Bay & South County Core Routes\n\n### The Hub: Jamestown Bridge Park & Ride\n**Location:** I-895 at Route 1A (*corresponds to the real-life Route 138 at Route 1A interchange / North Kingstown Park & Ride*).\n**Function:** The critical transfer point and border checkpoint where regional routes converge.\n\n### OSTA Route 14: The Braxton Express\n* **Route:** Braxton Central Terminal ↔ Jamestown Bridge Park & Ride ↔ PVD Airport ↔ Kennedy Plaza (Providence).\n* **Service Pattern:** Operates **Express** from Braxton Central Terminal to the Jamestown Bridge Park & Ride, then **Local** straight up the US-1 corridor to PVD Airport and Providence Kennedy Plaza.\n\n### OSTA Route 12: The Newport/Providence Link\n* **Route:** Newport Gateway Center ↔ Jamestown Bridge Park & Ride ↔ PVD Airport ↔ Kennedy Plaza (Providence).\n* **Service Pattern:** Operates **Express** out of Newport across both the Newport Pell Bridge and Jamestown Bridge (I-895) to Jamestown Bridge Park & Ride, then turns north to operate **Local** up US-1 to PVD and Providence.\n\n### OSTA Route 60: Aquidneck Island / West Main Road Spine\n* **Route:** Newport Gateway Center ↔ Middletown (West Main Road) ↔ Portsmouth, RI ↔ Providence Kennedy Plaza (blue-and-white accessible surface coaches featured in *The Rachel Narrative* and *Katie & Nathaniel*).\n\n### OSTA Route 64: The Kingston Connector\n\nBraxton: World Bible\n1. Overview & Geography\n\t•\tThe Valley & The Point (The Public): The city center and the public university sit on a flat, expansive peninsula jutting into the Narraganset Bay. This area is modern, accessible, and integrated with transit.\n\t•\tThe Hill (The Elite): To the North, a steep ridge known as Mount Regalis (locally \"The Knob\") looms over the city. This is where the old money lives, physically looking down on the rest of the population.\n\t•\tThe South Shore (The Retreat): Far to the south, separated by the river delta and industrial zones, are the quiet, spacious coastal suburbs where the Fortress resides.\n2. The Universities: \"Built vs. Bought\"\nBraxton State University (BSU)\n\t•\tNickname: \"The Bulls.\"\n\t•\tLocation: Beacon Point Peninsula. A massive, modern campus at the water's edge.\n\t•\tMotto: Ex Terra Vires (Strength from the Earth).\n\t•\tIdentity: Public, diverse, gritty, and universally accessible.\n\t•\tThe Campus: A \"Universal Design\" paradise. Automatic doors, ramps integrated into architecture, and the car-free Esplanade waterfront park.\nKing’s College\n\t•\tNickname: \"The Royals.\"\n\t•\tRival Name for BSU: \"Bull S**t U\" or \"The Barn.\"\n\t•\tLocation: The summit of Mount Regalis.\n\t•\tMotto: Corona Non Cadit (The Crown Does Not Fall).\n\t•\tIdentity: Private, snobby, pre-Revolutionary (founded 1755).\n\t•\tAthletics: Known for \"The King’s Fellowship\"—a legal loophole used to \"buy\" star athletes with massive endowments. They send scouts (\"King's Men\") to high schools to recruit talent.\n\t•\tAccess: A gated fortress of privilege, accessible primarily by luxury cars.\n3. The Braxton Transit Authority (BTA)\nNickname: \"Better Take Alternatives\" or \"Broken Train Again.\"\nThe maps are logical, the system is extensive, and it is his path to independence.\nA. The Metro (Subway/Heavy Rail)\n\t•\tAccessibility: 100% Universal. All stations have elevators.\n\t•\tThe Blue Line (East-West Spine):\n\t•\tConnects Narraganset Esplanade (BSU) to Beacon Central (Downtown) and the western suburbs.\n\t•\tThe Red Line (The \"J-Loop\"):\n\t•\tRoute: Starts North at Regalis Park (base of King's College hill), runs South along the coast to BSU, turns inland to Downtown, then hooks Southwest to the Airport.\n\t•\tSpeed: Slow/Local. 55 minutes from BSU to Airport.\n\t•\tFunction: Neighborhood hopper.\nB. The Regional Rail (The Express)\n\t•\tLine: The South Shore Line.\n\t•\tEquipment: BiLevel Coaches with \"Low Floor\" boarding (roll-on/roll-off).\n\t•\tRoute: A diagonal \"Hypotenuse\" express track.\n\t•\tStops: Iron Point (Home) --> BCI Airport --> Beacon Central --> Narraganset Esplanade (BSU).\n\t•\tSpeed: 22 minutes from Airport to Campus.\n\t•\tFunction: The \"Teleporter.\"\nC. The Bus Network\n\t•\tThe Core Network: Key routes in the city center run 24 Hours a Day, 7 Days a Week. High frequency (every 10-15 mins).\n\t•\tRoute 99 (The Scrub Bus): The only bus that goes near King’s College. It stops outside the gate. Used exclusively by service staff.\nD. The Hub: Narraganset Esplanade Station\nLocated on the BSU campus.\n\t•\tLevel 2 (Elevated): Regional Rail (South Shore Line). Beautiful view of Narraganset Bay and the Newport Bridge.\n\t•\tLevel 1 (Street Level Plaza): Bus Terminal & The Esplanade (Car-free zone).\n\t•\tLevel B-M (Underground 1): Blue Line Metro.\n\t•\tLevel B-R (Underground 2): Red Line Metro.\nBraxton Transit Authority (BTA)\nOfficial Tariff & Fare Guide\nEffective Date: July 1, 2006\n1. Fare Categories\n\t•\tAdult Fare: Standard pricing for riders ages 18–64.\n\t•\tReduced Fare: Available to Seniors (65+), Medicare Card Holders, Persons with Disabilities, and Youth (5–17).\n\t•\tCalculation Rule: 50% of Adult Fare, rounded DOWN to the nearest $0.25.\n\t•\tID Requirement: Proof of age or BTA Reduced Fare ID required upon request.\n\t•\tStudent Fare: FREE. Valid K-12 Public School ID or Braxton State University ID required.\n2. Urban Services (Fixed Route)\nPay-Per-Ride Fares. Transfers valid for 2 hours.\nService Mode\nAdult Fare\nReduced Fare\nNotes\nLocal Bus\n$2.00\n$1.00\nIncludes \"The Bull Run\" (if no ID).\nMetro Subway\n$2.75\n$1.25\nBlue, Red, Silver Lines.\nExpress Bus\n$3.00\n$1.50\nHighway commuter routes.\nHarbor Ferry\n$4.00\n$2.00\nPortside & Navy Yard.\nBTA MOBILITY\n$4.00\n$4.00\nParatransit. No discount.\n\n3. Regional Rail (Zone Fares)\nFares are One-Way based on distance from Braxton Central (Zone 1).\nPeak Hours: 06:00 AM – 09:30 AM | 04:00 PM – 07:00 PM (Weekdays).\nOff-Peak: All other times, Weekends, and Holidays.\nZone\nDestination Example\nAdult Off-Peak\nAdult Peak\nReduced (Flat)*\nZone 1\nNarraganset Esplanade\n$4.00\n$5.00\n$2.00\nZone 2\nBCI Airport\n$6.00\n$7.50\n$3.00\nZone 4\nRegalis Park\n$9.25\n$11.50\n$4.50\nZone 6\nIron Point\n$12.50\n$15.00\n$6.25\nZone 15\nPort Wyndham\n$25.00\n$30.00\n$12.50\n*Note: Reduced Fare riders do not pay Peak Surcharges.\n4. Monthly Passes (LinkPass Products)\nAll monthly passes include unlimited travel for 31 days.\nA. StreetLink (Bus Only)\n\t•\tCost: $55.00 (Adult) / $27.50 (Reduced).\n\t•\tValid On: Local Bus, Express Bus.\n\t•\tNOT Valid: Metro, Rail, Ferry.\nB. UrbanLink (The \"City Key\")\n\t•\tCost: $75.00 (Adult) / $37.50 (Reduced).\n\t•\tValid On:\n\t•\tAll Buses.\n\t•\tAll Metro Lines.\n\t•\tHarbor Ferries.\n\t•\tRegional Rail (Zone 1 & Zone 2 Airport ONLY).\n\t•\tNote: This pass covers the Airport Flyer and South Shore Line to BCI.\nC. RegionLink (The Commuter)\nIncludes all UrbanLink benefits + Travel up to the selected Zone.\nPass Zone\nCost (Monthly)\nReduced Monthly\nZone 4 (Regalis)\n$260.00\n$130.00\nZone 6 (Iron Point)\n$395.00\n$197.50\nZone 15 (The End)\n$585.00\n$292.50\n\n5. Transfer Policy (The \"Smart\" Rules)\nThe Window: Transfers are valid for 120 Minutes (2 Hours) from initial Tap On.\nRule A: Lateral Transfer (Same or Lower Price)\n\t•\tExample: Bus ($2.00) --> Bus ($2.00).\n\t•\tCost: Free.\n\t•\tTime: The 2-hour clock continues counting down. It does not reset.\nRule B: Step-Up Transfer (Higher Price)\n\t•\tExample: Bus ($2.00) --> Metro ($2.75).\n\t•\tCost: Pay the difference ($0.75).\n\t•\tTime: The 2-hour clock RESETS to zero.\n\t•\tWhy: Because you paid \"New Money\" into the system, you get \"New Time.\"\nRule C: The \"Ghost\" Penalty (Rail Only)\n\t•\tYou must Tap On and Tap Off for Regional Rail.\n\t•\tFailure to Tap Off: The system assumes you rode to Zone 15.\n\t•\tPenalty Charge: $30.00 (Maximum Peak Fare) deducted from LinkPass balance.\n\nBTA / BSU Policy: The \"Bull Pass\" Identity\n1. What is it?\n\t•\tOfficial Name: The Braxton State University Identification Card.\n\t•\tColloquial Name: \"The Bull Pass.\"\n\t•\tFunction: It is a 4-in-1 Smart Card.\n\t•\tBuilding Key: Access to dorms, labs, and practice rooms.\n\t•\tMeal Plan: Swipe for dining halls.\n\t•\tLibrary Card: Check out materials.\n\t•\tTransit Pass: Hard-coded as a Zone 15 Unlimited LinkPass.\n2. Activation\n\t•\tStatus: Instant.\n\t•\tThe Process: The moment the card is printed at the ID Office and handed to the student/staff member, the RFID chip is live. You can walk out of the office, walk onto a bus, and it works.\n3. The \"Lost Card\" Penalty\nBecause the card is worth roughly $600/month in transit value alone, losing it is a crisis.\n\t•\tReplacement Fee: $25.00 (University Fee).\n\t•\tThe Real Cost: You have to pay standard BTA fares (cash or vanilla LinkPass) until you get the new one.\n\n4. Key Locations\n\nBraxton International Airport (BCI)\n\t•\tLocation: 25 miles Southwest of the city.\n\t•\tTransit: Served by both the Red Line (Local/Underground) and South Shore Line (Express/Elevated).\n\t•\tFeatures: The \"Transfer Core\"—glass elevators connecting the two rail systems.\nLocation Profile: Narraganset Esplanade Station\n1. Overview\n\t•\tOfficial Name: Narraganset Esplanade Transit Center.\n\t•\tRank: #2 Busiest Station in the BTA System (behind Braxton Central).\n\t•\tNickname: \"The Lantern\" or \"The Point.\"\n\t•\tLocation: The eastern tip of the Braxton Point Peninsula, marking the boundary between the Braxton State University (BSU) campus and Narraganset Bay.\n\t•\tArchitectural Style: Marine Modernism.\n\t•\tDesign: Soaring white tensile fabric roofs (evoking sails) and floor-to-ceiling glass walls facing the Narraganset. At night, it glows like a beacon visible from ships entering the harbor.\n\t•\tSignificance: It is the primary interchange for the Eastern Zone of the metropolis. It doesn't just serve students; it serves tourists, festival-goers, and commuters transferring from the ferries.\n2. The Layout: \"The Stack\"\nThe station is a masterclass in density, built into the slope of the reclaimed parkland to allow seamless transitions between levels.\nLevel 2: The Sky Platform (Regional Rail Terminus)\n\t•\tStructure: An elevated viaduct running parallel to the coastline.\n\t•\tService:\n\t•\tThe South Shore Line: (The Fortress Commute). Terminates here.\n\t•\tThe North Coast Line: Terminates here.\n\t•\tCapacity: 4 Tracks. It handles the volume of a major city terminal.\n\t•\tThe Experience: Waiting for the train means staring out at the open Narraganset. Leo loves this platform because on stormy days, he can watch the waves crash against the sea wall from the safety of the heated glass shelter.\n\t•\tAccessibility: 100% Level Boarding. The platform is raised to match the floor height of the BiLevel coaches perfectly.\nLevel 1: The Plaza & Bus Terminal (Street Level)\n\t•\tThe Hub: A semi-circular, covered bus port with 12 Bays.\n\t•\tService:\n\t•\tBTA City Bus: Eastern routes connecting the beach neighborhoods.\n\t•\tThe Bull Run: The BSU campus circulator shuttles (Routes 80, 81, 82).\n\t•\tThe \"No Car\" Zone: The plaza opens directly onto the Esplanade. No private cars are allowed within 500 feet of the station entrance. It is a pedestrian fortress.\nLevel C: The Concourse (Underground)\n\t•\tFunction: The ticket hall, retail promenade, and BSU Welcome Center.\n\t•\tThe Feature: \"The Reclamation Wall.\" A massive mural depicting the history of the site—from the toxic fires of the Braxton Steel Works to the green park of today.\n\t•\tThe Meeting Point: \"The Bull Pen.\" A bronze statue of the BSU Bull near the fare gates where the Fortress meets up.\nLevel M: The Deep (Metro Terminus, also underground)\n\t•\tService:\n\t•\t(Level M-B, upper level Metro) Blue Line: Terminates here (East-West Spine to Downtown).\n\t•\t(Level M-RS, lower level Metro) Red Line / Silver Line: Through-service (North-South).\n\t•\tDesign: Features a massive \"light well\"—a glass skylight in the plaza above that lets natural daylight filter down 60 feet to the subway platform.\n3. The Ferry Dock: \"The Sea Gate\"\nIntegrated directly into the station’s sea wall is the BTA Harbor Ferry Terminal.\n\t•\tRoutes:\n\t•\tNavy Yard Shuttle: Connects BSU Engineering students to internships at the shipyard across the river.\n\t•\tPortside Connector: Connects to the industrial district.\n\t•\tNewport Flyer: Connects to Perotti Park in Newport, RI\n\t•\tThe Vibe: It smells of diesel and salt water. The gangways are hydraulic and perfectly level (to the best of the BTA’s ability given we are on the Narraganset Bay).\n4. Audio Script: The \"End of the Line\"\nBecause this is a major terminus, the announcements carry a sense of finality and transition.\nContext: On board the South",
+      "bodyMarkdown": "# Rhode Island & Southern New England Transit — Three Separate Agency Passes (BTA, OSTA, & BSTA)\n\nUnlike unified smart-card grids such as Puget Sound's TAPS or the Bay Area's BayPass, **Rhode Island requires riders to carry three separate, non-interchangeable transit passes depending on which agency operates their vehicle**:\n\n1. **BTA (*Braxton Transit Authority* — Greater Braxton, Narragansett Bay, & South Shore):**\n   * **Fare Media:** **BTA LinkPass** (and Braxton State University's student **Bull Pass**). Through the federal **BTA Overlay** shared-track agreement, a valid LinkPass or Bull Pass is also honored in Coach Class aboard **ARTS *The Patriot*** strictly between **Iron Point** and **Regalis Park** (never on high-speed **ARTS *The Velocity***).\n2. **OSTA (*Ocean State Transit Authority* — East Bay, Aquidneck Island, & South County Bus Spine):**\n   * **Fare Media:** Separate **OSTA passes** . OSTA and BTA operate as institutional *\"frenemies\"*—**OSTA passes do NOT work on BTA trains or subways, and BTA LinkPasses do NOT work on OSTA coaches**.\n   * **Modes:** Regional express and island surface coaches bridging the *\"Wickford Void\"* between Braxton, Newport/Middletown, Warwick (PVD T. F. Green Airport), and Providence Kennedy Plaza.\n3. **BSTA (*Bay State Transit Authority* — Providence Line Commuter Rail & Greater Boston):**\n\n---\n\n## OSTA East Bay & South County Core Routes\n\n### The Hub: Jamestown Bridge Park & Ride\n**Location:** I-895 at Route 1A (*corresponds to the real-life Route 138 at Route 1A interchange / North Kingstown Park & Ride*).\n**Function:** The critical transfer point and border checkpoint where regional routes converge.\n\n### OSTA Route 14: The Braxton Express\n* **Route:** Braxton Central Terminal ↔ Jamestown Bridge Park & Ride ↔ PVD Airport ↔ Kennedy Plaza (Providence).\n* **Service Pattern:** Operates **Express** from Braxton Central Terminal to the Jamestown Bridge Park & Ride, then **Local** straight up the US-1 corridor to PVD Airport and Providence Kennedy Plaza.\n\n### OSTA Route 12: The Newport/Providence Link\n* **Route:** Newport Gateway Center ↔ Jamestown Bridge Park & Ride ↔ PVD Airport ↔ Kennedy Plaza (Providence).\n* **Service Pattern:** Operates **Express** out of Newport across both the Newport Pell Bridge and Jamestown Bridge (I-895) to Jamestown Bridge Park & Ride, then turns north to operate **Local** up US-1 to PVD and Providence.\n\n### OSTA Route 60: Aquidneck Island / West Main Road Spine\n* **Route:** Newport Gateway Center ↔ Middletown (West Main Road) ↔ Portsmouth, RI ↔ Providence Kennedy Plaza (blue-and-white accessible surface coaches featured in *The Rachel Narrative* and *Katie & Nathaniel*).\n\n### OSTA Route 64: The Kingston Connector\n\nBraxton: World Bible\n1. Overview & Geography\n\t•\tThe Valley & The Point (The Public): The city center and the public university sit on a flat, expansive peninsula jutting into the Narraganset Bay. This area is modern, accessible, and integrated with transit.\n\t•\tThe Hill (The Elite): To the North, a steep ridge known as Mount Regalis (locally \"The Knob\") looms over the city. This is where the old money lives, physically looking down on the rest of the population.\n\t•\tThe South Shore (The Retreat): Far to the south, separated by the river delta and industrial zones, are the quiet, spacious coastal suburbs where the Fortress resides.\n2. The Universities: \"Built vs. Bought\"\nBraxton State University (BSU)\n\t•\tNickname: \"The Bulls.\"\n\t•\tLocation: Beacon Point Peninsula. A massive, modern campus at the water's edge.\n\t•\tMotto: Ex Terra Vires (Strength from the Earth).\n\t•\tIdentity: Public, diverse, gritty, and universally accessible.\n\t•\tThe Campus: A \"Universal Design\" paradise. Automatic doors, ramps integrated into architecture, and the car-free Esplanade waterfront park.\nKing’s College\n\t•\tNickname: \"The Royals.\"\n\t•\tRival Name for BSU: \"Bull S**t U\" or \"The Barn.\"\n\t•\tLocation: The summit of Mount Regalis.\n\t•\tMotto: Corona Non Cadit (The Crown Does Not Fall).\n\t•\tIdentity: Private, snobby, pre-Revolutionary (founded 1755).\n\t•\tAthletics: Known for \"The King’s Fellowship\"—a legal loophole used to \"buy\" star athletes with massive endowments. They send scouts (\"King's Men\") to high schools to recruit talent.\n\t•\tAccess: A gated fortress of privilege, accessible primarily by luxury cars.\n3. The Braxton Transit Authority (BTA)\nNickname: \"Better Take Alternatives\" or \"Broken Train Again.\"\nThe maps are logical, the system is extensive, and it is his path to independence.\nA. The Metro (Subway/Heavy Rail)\n\t•\tAccessibility: 100% Universal. All stations have elevators.\n\t•\tThe Blue Line (East-West Spine):\n\t•\tConnects Narraganset Esplanade (BSU) to Beacon Central (Downtown) and the western suburbs.\n\t•\tThe Red Line (The \"J-Loop\"):\n\t•\tRoute: Starts North at Regalis Park (base of King's College hill), runs South along the coast to BSU, turns inland to Downtown, then hooks Southwest to the Airport.\n\t•\tSpeed: Slow/Local. 55 minutes from BSU to Airport.\n\t•\tFunction: Neighborhood hopper.\nB. The Regional Rail (The Express)\n\t•\tLine: The South Shore Line.\n\t•\tEquipment: BiLevel Coaches with \"Low Floor\" boarding (roll-on/roll-off).\n\t•\tRoute: A diagonal \"Hypotenuse\" express track.\n\t•\tStops: Iron Point (Home) --> BCI Airport --> Beacon Central --> Narraganset Esplanade (BSU).\n\t•\tSpeed: 22 minutes from Airport to Campus.\n\t•\tFunction: The \"Teleporter.\"\nC. The Bus Network\n\t•\tThe Core Network: Key routes in the city center run 24 Hours a Day, 7 Days a Week. High frequency (every 10-15 mins).\n\t•\tRoute 99 (The Scrub Bus): The only bus that goes near King’s College. It stops outside the gate. Used exclusively by service staff.\nD. The Hub: Narraganset Esplanade Station\nLocated on the BSU campus.\n\t•\tLevel 2 (Elevated): Regional Rail (South Shore Line). Beautiful view of Narraganset Bay and the Newport Bridge.\n\t•\tLevel 1 (Street Level Plaza): Bus Terminal & The Esplanade (Car-free zone).\n\t•\tLevel B-M (Underground 1): Blue Line Metro.\n\t•\tLevel B-R (Underground 2): Red Line Metro.\nBraxton Transit Authority (BTA)\nOfficial Tariff & Fare Guide\nEffective Date: July 1, 2006\n1. Fare Categories\n\t•\tAdult Fare: Standard pricing for riders ages 18–64.\n\t•\tReduced Fare: Available to Seniors (65+), Medicare Card Holders, Persons with Disabilities, and Youth (5–17).\n\t•\tCalculation Rule: 50% of Adult Fare, rounded DOWN to the nearest $0.25.\n\t•\tID Requirement: Proof of age or BTA Reduced Fare ID required upon request.\n\t•\tStudent Fare: FREE. Valid K-12 Public School ID or Braxton State University ID required.\n2. Urban Services (Fixed Route)\nPay-Per-Ride Fares. Transfers valid for 2 hours.\nService Mode\nAdult Fare\nReduced Fare\nNotes\nLocal Bus\n$2.00\n$1.00\nIncludes \"The Bull Run\" (if no ID).\nMetro Subway\n$2.75\n$1.25\nBlue, Red, Silver Lines.\nExpress Bus\n$3.00\n$1.50\nHighway commuter routes.\nHarbor Ferry\n$4.00\n$2.00\nPortside & Navy Yard.\nBTA MOBILITY\n$4.00\n$4.00\nParatransit. No discount.\n\n3. Regional Rail (Zone Fares)\nFares are One-Way based on distance from Braxton Central (Zone 1).\nPeak Hours: 06:00 AM – 09:30 AM | 04:00 PM – 07:00 PM (Weekdays).\nOff-Peak: All other times, Weekends, and Holidays.\nZone\nDestination Example\nAdult Off-Peak\nAdult Peak\nReduced (Flat)*\nZone 1\nNarraganset Esplanade\n$4.00\n$5.00\n$2.00\nZone 2\nBCI Airport\n$6.00\n$7.50\n$3.00\nZone 4\nRegalis Park\n$9.25\n$11.50\n$4.50\nZone 6\nIron Point\n$12.50\n$15.00\n$6.25\nZone 15\nPort Wyndham\n$25.00\n$30.00\n$12.50\n*Note: Reduced Fare riders do not pay Peak Surcharges.\n4. Monthly Passes (LinkPass Products)\nAll monthly passes include unlimited travel for 31 days.\nA. StreetLink (Bus Only)\n\t•\tCost: $55.00 (Adult) / $27.50 (Reduced).\n\t•\tValid On: Local Bus, Express Bus.\n\t•\tNOT Valid: Metro, Rail, Ferry.\nB. UrbanLink (The \"City Key\")\n\t•\tCost: $75.00 (Adult) / $37.50 (Reduced).\n\t•\tValid On:\n\t•\tAll Buses.\n\t•\tAll Metro Lines.\n\t•\tHarbor Ferries.\n\t•\tRegional Rail (Zone 1 & Zone 2 Airport ONLY).\n\t•\tNote: This pass covers the Airport Flyer and South Shore Line to BCI.\nC. RegionLink (The Commuter)\nIncludes all UrbanLink benefits + Travel up to the selected Zone.\nPass Zone\nCost (Monthly)\nReduced Monthly\nZone 4 (Regalis)\n$260.00\n$130.00\nZone 6 (Iron Point)\n$395.00\n$197.50\nZone 15 (The End)\n$585.00\n$292.50\n\n5. Transfer Policy (The \"Smart\" Rules)\nThe Window: Transfers are valid for 120 Minutes (2 Hours) from initial Tap On.\nRule A: Lateral Transfer (Same or Lower Price)\n\t•\tExample: Bus ($2.00) --> Bus ($2.00).\n\t•\tCost: Free.\n\t•\tTime: The 2-hour clock continues counting down. It does not reset.\nRule B: Step-Up Transfer (Higher Price)\n\t•\tExample: Bus ($2.00) --> Metro ($2.75).\n\t•\tCost: Pay the difference ($0.75).\n\t•\tTime: The 2-hour clock RESETS to zero.\n\t•\tWhy: Because you paid \"New Money\" into the system, you get \"New Time.\"\nRule C: The \"Ghost\" Penalty (Rail Only)\n\t•\tYou must Tap On and Tap Off for Regional Rail.\n\t•\tFailure to Tap Off: The system assumes you rode to Zone 15.\n\t•\tPenalty Charge: $30.00 (Maximum Peak Fare) deducted from LinkPass balance.\n\nBTA / BSU Policy: The \"Bull Pass\" Identity\n1. What is it?\n\t•\tOfficial Name: The Braxton State University Identification Card.\n\t•\tColloquial Name: \"The Bull Pass.\"\n\t•\tFunction: It is a 4-in-1 Smart Card.\n\t•\tBuilding Key: Access to dorms, labs, and practice rooms.\n\t•\tMeal Plan: Swipe for dining halls.\n\t•\tLibrary Card: Check out materials.\n\t•\tTransit Pass: Hard-coded as a Zone 15 Unlimited LinkPass.\n2. Activation\n\t•\tStatus: Instant.\n\t•\tThe Process: The moment the card is printed at the ID Office and handed to the student/staff member, the RFID chip is live. You can walk out of the office, walk onto a bus, and it works.\n3. The \"Lost Card\" Penalty\nBecause the card is worth roughly $600/month in transit value alone, losing it is a crisis.\n\t•\tReplacement Fee: $25.00 (University Fee).\n\t•\tThe Real Cost: You have to pay standard BTA fares (cash or vanilla LinkPass) until you get the new one.\n\n4. Key Locations\n\nBraxton International Airport (BCI)\n\t•\tLocation: 25 miles Southwest of the city.\n\t•\tTransit: Served by both the Red Line (Local/Underground) and South Shore Line (Express/Elevated).\n\t•\tFeatures: The \"Transfer Core\"—glass elevators connecting the two rail systems.\nLocation Profile: Narraganset Esplanade Station\n1. Overview\n\t•\tOfficial Name: Narraganset Esplanade Transit Center.\n\t•\tRank: #2 Busiest Station in the BTA System (behind Braxton Central).\n\t•\tNickname: \"The Lantern\" or \"The Point.\"\n\t•\tLocation: The eastern tip of the Braxton Point Peninsula, marking the boundary between the Braxton State University (BSU) campus and Narraganset Bay.\n\t•\tArchitectural Style: Marine Modernism.\n\t•\tDesign: Soaring white tensile fabric roofs (evoking sails) and floor-to-ceiling glass walls facing the Narraganset. At night, it glows like a beacon visible from ships entering the harbor.\n\t•\tSignificance: It is the primary interchange for the Eastern Zone of the metropolis. It doesn't just serve students; it serves tourists, festival-goers, and commuters transferring from the ferries.\n2. The Layout: \"The Stack\"\nThe station is a masterclass in density, built into the slope of the reclaimed parkland to allow seamless transitions between levels.\nLevel 2: The Sky Platform (Regional Rail Terminus)\n\t•\tStructure: An elevated viaduct running parallel to the coastline.\n\t•\tService:\n\t•\tThe South Shore Line: (The Fortress Commute). Terminates here.\n\t•\tThe North Coast Line: Terminates here.\n\t•\tCapacity: 4 Tracks. It handles the volume of a major city terminal.\n\t•\tThe Experience: Waiting for the train means staring out at the open Narraganset. Leo loves this platform because on stormy days, he can watch the waves crash against the sea wall from the safety of the heated glass shelter.\n\t•\tAccessibility: 100% Level Boarding. The platform is raised to match the floor height of the BiLevel coaches perfectly.\nLevel 1: The Plaza & Bus Terminal (Street Level)\n\t•\tThe Hub: A semi-circular, covered bus port with 12 Bays.\n\t•\tService:\n\t•\tBTA City Bus: Eastern routes connecting the beach neighborhoods.\n\t•\tThe Bull Run: The BSU campus circulator shuttles (Routes 80, 81, 82).\n\t•\tThe \"No Car\" Zone: The plaza opens directly onto the Esplanade. No private cars are allowed within 500 feet of the station entrance. It is a pedestrian fortress.\nLevel C: The Concourse (Underground)\n\t•\tFunction: The ticket hall, retail promenade, and BSU Welcome Center.\n\t•\tThe Feature: \"The Reclamation Wall.\" A massive mural depicting the history of the site—from the toxic fires of the Braxton Steel Works to the green park of today.\n\t•\tThe Meeting Point: \"The Bull Pen.\" A bronze statue of the BSU Bull near the fare gates where the Fortress meets up.\nLevel M: The Deep (Metro Terminus, also underground)\n\t•\tService:\n\t•\t(Level M-B, upper level Metro) Blue Line: Terminates here (East-West Spine to Downtown).\n\t•\t(Level M-RS, lower level Metro) Red Line / Silver Line: Through-service (North-South).\n\t•\tDesign: Features a massive \"light well\"—a glass skylight in the plaza above that lets natural daylight filter down 60 feet to the subway platform.\n3. The Ferry Dock: \"The Sea Gate\"\nIntegrated directly into the station’s sea wall is the BTA Harbor Ferry Terminal.\n\t•\tRoutes:\n\t•\tNavy Yard Shuttle: Connects BSU Engineering students to internships at the shipyard across the river.\n\t•\tPortside Connector: Connects to the industrial district.\n\t•\tNewport Flyer: Connects to Perotti Park in Newport, RI\n\t•\tThe Vibe: It smells of diesel and salt water. The gangways are hydraulic and perfectly level (to the best of the BTA’s ability given we are on the Narraganset Bay).\n4. Audio Script: The \"End of the Line\"\nBecause this is a major terminus, the announcements carry a sense of finality and transition.\nContext: On board the South Shore Line as it glides into the elevated station. The bay fills the windows.\nThe Announcement:\n(Ding-Dong)\n\"Now arriving at... Narraganset Esplanade.\n\"This is the final stop for this train. Please check around for personal belongings.\n\"Transfer here for Blue, Red, and Silver Metro lines.\n\"Connection to BTA Local Bus and Harbo",
       "relatedBookSlugs": [
         "katie",
         "quantum-directive-3-casey",
@@ -48967,7 +49410,7 @@
       "region": "Seattle, Tacoma & Puget Sound, Washington",
       "debutNote": "Unified Puget Sound bus, rail, and passenger ferry network connecting Seattle, Redmond, Tacoma, and Kitsap County.",
       "shortDescription": "Unified Puget Sound bus, rail, and passenger ferry network connecting Seattle, Redmond, Tacoma, and Kitsap County.",
-      "bodyMarkdown": "# Lore Dossier: TAPS (Transit Authority of the Puget Sound)\n\n## Overview\n\n## Route Naming Convention\nTAPS [jurisdiction] Route [number]\n*   **Jurisdiction options:** Pierce County, King County, Snohomish County, or Everett (since Everett Transit is historically separate from Community Transit).\n*   *Example:* Jessica lives on TAPS King County Route 105 (the in-universe representation of the real-life KC Metro Route 105).\n\n## Fare Media\n*   **Cascade Card:** The regional smart card (the 1:1 ORCA card counterpart).\n    *   *Lore Note:* The joint transit board initially pitched \"e-pass\" (Electronic Pass) during brainstorming, but the TAPS legal team immediately shot it down. After researching the trademark, TAPS legal realized it was too close to **ExpressToll (e-toll)**—the massive East Coast tolling system—and they did not want to invite a lawsuit from the **ETN (Eastern Toll Network)**.\n*   **TAPS Pass:** The hard plastic monthly pass, or stored value, that is loaded onto the Cascade Card (equivalent to the real-life PugetPass).\n*   **Regional Reduced Fare Permit (RRFP):** A specialized photo ID card issued to seniors (65+) and persons with disabilities. It acts as universal proof of eligibility for reduced fares across all TAPS agencies. Out-of-state visitors without an RRFP (even if visibly disabled or using wheelchairs) must pay full adult fare unless they apply for a temporary RRFP.\n\n## Fleet & Visual Identity\n*   **Fleet Vehicles:**\n    *   **Prairie Coachworks C40LF:** 40-foot low-floor CNG bus .\n    *   **Prairie Coachworks C60LF:** 60-foot articulated low-floor CNG bus .\n    *   **Atlas Motorcoach:** Over-the-road commuter coach. For use ONLY on routes operated out of Pierce County (Routes 574, 586, 590, 591, 592, 594, 595), which directly reflects real-life operations out of the Pierce Transit garage in Lakewood, WA.\n\n## Critical Narrative Points (The Quantum Tax District)\n\nQuantum enters into a specialized municipal tax district, directly funding and integrating the TAPS light rail expansion right into the heart of the Redmond campus. Cassandra is fiercely committed to public transit over private jets/motorcades, viewing a robust public grid as the ultimate equalizer and the true mark of a functioning empire. When she commutes, she actively uses her wheelchair ramp on TAPS buses.\n\n## The TAPS Rail Network\n\n*   **TAPS East Corridor**  ➔ Everyday name: **TAPS East**\n*   **TAPS Central Corridor**  ➔ Everyday name: **TAPS South**\n*   **TAPS Central Corridor Airport Extension** ➔ Everyday name: **TAPS Airport**\n*   **TAPS North Corridor** (Northgate, Lynnwood, Everett) ➔ Everyday name: **TAPS North**\n*   **TAPS Tacoma Corridor** (Tacoma Link) ➔ Everyday name: **TAPS Tacoma**\n\n## Historical Timeline: The Central Corridor & Airport Delay\nA critical piece of TAPS operational lore is the staggered opening of its foundational line. Mirroring real-world events, the launch of the TAPS Central Corridor (TAPS South) did not initially reach the airport.\n\n*   **July 2009:** The initial 14-mile segment of the **TAPS Central Corridor** officially opens, running from downtown Seattle down to Tukwila.\n*   **December 2009:** Exactly five months later, the **TAPS Central Corridor Airport Extension** finally opens. This final 1.7-mile segment provides the crucial, highly anticipated direct rail connection into the SeaTac/Airport Station. During the five-month gap, riders were forced to disembark at Tukwila and rely on shuttle buses to reach the airport terminals.\n\n## Narrative Tributes & Easter Eggs\n### Zack \"BusDude\" Whitmore and the Centaurus I\n\nZack is a close personal friend of Quantum CEO Cassandra Vance. Because Cassandra famously rejects armored corporate motorcades in favor of utilizing the municipal transit grid, she and Zack quickly bonded over their shared dedication to accessibility and public infrastructure. Whenever Quantum requires a specialized charter for executive engineering retreats, Cassandra refuses to hire luxury private coaches; instead, she personally charters Zack's perfectly maintained Centaurus I, taking full advantage of its modernized mechanical wheelchair lift. He is a guardian of transit history and an unwavering advocate for the accessibility and connectivity of the grid.\n\nTragically, Zack's life was cut short in December 2017 during the ARTS Cascades train derailment near DuPont. His passing sent shockwaves through both the TAPS network and the executive floors of Quantum. Following his death, Zack's family ensured the Centaurus I passed directly into Cassandra's care. Rather than locking the historic bus away in a museum, Cassandra honors his legacy by utilizing it as her primary personal vehicle. To legally operate the heavy-duty transit coach, both her brother David and his wife Liz acquired Class B Commercial Driver's Licenses (CDLs) complete with Passenger and Air Brake endorsements, ensuring Zack's beloved bus remains actively rolling on the Puget Sound grid.\n\n### Tom Tierney and the Tacoma Corridor\n\n## TAPS Pierce County Division: Lakewood Transit Center, Fort Steilacoom Community College (FSCC), & The 212A vs. 214 Rule\nOperating across Tacoma, Lakewood, Steilacoom, and University Place in **bright green and blue geometric wave livery on a white base**, the **TAPS Pierce County Division** anchors key student and retail corridors in *The Rachel Narrative*:\n*   **Route 3 (*Tacoma Mall ↔ Lakewood Transit Center*):** Connects the Tacoma Mall retail district south to the bus bays at **Lakewood Transit Center** (directly across the parking lot from ***The Spot***).\n*   **Route 2 (*University Place / Bridgeport Way ↔ Lakewood Transit Center*):** Connects **Franklin's Market** and **Chambers Creek Estates** in University Place directly south into **Lakewood Transit Center**.\n*   **Kristin's Lakewood Island Rule — *\"Take the 212A, Never Take the 214\"***:\n    *   Both **Route 212A** and **Route 214** serve **Fort Steilacoom Community College (FSCC)**  out of **Lakewood Transit Center**, but only locals know the trap: **Route 214** wanders the long, circuitous way via the **VA Hospital**, whereas **Route 212A** is the fast straight shot directly down **Steilacoom Boulevard** into the college bus loop.\n    *   **Sidewalk-Level Side Entrance & Elevator to the Testing Center:** Because FSCC's sprawling, multi-level hillside concrete building presents a steep main exterior staircase at the front entrance, mobility-conscious commuters (such as Kristin guiding Rachel—and Michael on the Unified-Custody Crossroads!) walk in through the **level side entrance right off the sidewalk**, which leads directly to an **elevator up to the main floor** outside the **Testing Center**, restrooms, and student cafeteria.\n\n# Lore Dossier: Evergreen Marine\n\n## Overview\n\n## Fares & Integration (The CASCADE Anomaly)\nWhile the TAPS network (buses and light rail) operates seamlessly on the CASCADE smart card system, the State of Washington fiercely protects its maritime vehicle boarding revenue.\n*   **Passenger Fares:** Walk-on passengers can tap their CASCADE card (or Sterling Pass) to board an Evergreen Marine vessel seamlessly.\n*   **Vehicle Fares:** The CASCADE system is **not** accepted for vehicle boarding. Drivers are forced into massive, archaic tollbooth lines at the terminals where they must pay separate state fares. This causes massive bottlenecks, specifically at major terminals like Anacortes.\n\n## The Anacortes Terminal & Route 96\nThe Anacortes ferry terminal serves as the westernmost origin point for the unfinished **Interstate 96**. This terminal is specifically designed to swallow up heavy international and island vehicle traffic and shoot it east. It is here that Johnny Vance makes landfall when escaping Friday Harbor, where the Vance Vanguard's Ridgebacks wait to extract him.\n\n# KCTA (Kitsap County Transit Authority)\n\n**Overview**\nThe Kitsap County Transit Authority (KCTA) operates the public transportation network across the Kitsap Peninsula, including Bremerton, Silverdale, and Poulsbo. Unlike TAPS (which covers the eastern side of the Puget Sound), KCTA is an entirely independent agency.\n\n**Fleet and Aesthetics**\nKCTA coaches are painted in a distinctive green-and-white livery. The primary transit hub is the Bremerton Transportation Center, located immediately outside the Evergreen Marine Ferry Terminal, allowing for seamless transfers from the cross-sound ferries to inland peninsula routes.\n\n**Fare Media & Accessibility**\n*   **No TAPS Integration:** Because KCTA is independent, it does *not* accept TAPS Passes, nor does it recognize the Quantum Blue Badge for subsidized fare. Passengers arriving from Seattle must pay with cash, debit, or a distinct KCTA transit card.\n*   **RRFP Acceptance:** Like all Washington State transit agencies, KCTA legally honors the **Regional Reduced Fare Permit (RRFP)** for seniors and persons with disabilities. Cassandra Vance and David Vance utilize their RRFPs when crossing into Kitsap County.\n*   **Accessibility:** All KCTA coaches are fully equipped with kneeling suspensions and ramps, and feature federal dual-tie-down bays for wheelchair users.",
+      "bodyMarkdown": "# Lore Dossier: TAPS (Transit Authority of the Puget Sound)\n\n## Overview\n\n## Route Naming Convention\nTAPS [jurisdiction] Route [number]\n*   **Jurisdiction options:** Pierce County, King County, Snohomish County, or Everett (since Everett Transit is historically separate from Community Transit).\n*   *Example:* Jessica lives on TAPS King County Route 105 (the in-universe representation of the real-life KC Metro Route 105).\n\n## Fare Media\n*   **Cascade Card:** The regional smart card (the 1:1 ORCA card counterpart).\n    *   *Lore Note:* The joint transit board initially pitched \"e-pass\" (Electronic Pass) during brainstorming, but the TAPS legal team immediately shot it down. After researching the trademark, TAPS legal realized it was too close to **ExpressToll (e-toll)**—the massive East Coast tolling system—and they did not want to invite a lawsuit from the **ETN (Eastern Toll Network)**.\n*   **TAPS Pass:** The hard plastic monthly pass, or stored value, that is loaded onto the Cascade Card (equivalent to the real-life PugetPass).\n*   **Regional Reduced Fare Permit (RRFP):** A specialized photo ID card issued to seniors (65+) and persons with disabilities. It acts as universal proof of eligibility for reduced fares across all TAPS agencies. Out-of-state visitors without an RRFP (even if visibly disabled or using wheelchairs) must pay full adult fare unless they apply for a temporary RRFP.\n\n## Fleet & Visual Identity\n*   **Fleet Vehicles:**\n    *   **Prairie Coachworks C40LF:** 40-foot low-floor CNG bus .\n    *   **Prairie Coachworks C60LF:** 60-foot articulated low-floor CNG bus .\n    *   **Atlas Motorcoach:** Over-the-road commuter coach. For use ONLY on routes operated out of Pierce County (Routes 574, 586, 590, 591, 592, 594, 595), which directly reflects real-life operations out of the Pierce Transit garage in Lakewood, WA.\n\n## Critical Narrative Points (The Quantum Tax District)\n\nQuantum enters into a specialized municipal tax district, directly funding and integrating the TAPS light rail expansion right into the heart of the Redmond campus. Cassandra is fiercely committed to public transit over private jets/motorcades, viewing a robust public grid as the ultimate equalizer and the true mark of a functioning empire. When she commutes, she actively uses her wheelchair ramp on TAPS buses.\n\n## The TAPS Rail Network\n\n*   **TAPS East Corridor**  ➔ Everyday name: **TAPS East**\n*   **TAPS Central Corridor**  ➔ Everyday name: **TAPS South**\n*   **TAPS Central Corridor Airport Extension** ➔ Everyday name: **TAPS Airport**\n*   **TAPS North Corridor** (Northgate, Lynnwood, Everett) ➔ Everyday name: **TAPS North**\n*   **TAPS Tacoma Corridor** (Tacoma Link) ➔ Everyday name: **TAPS Tacoma**\n\n## Historical Timeline: The Central Corridor & Airport Delay\nA critical piece of TAPS operational lore is the staggered opening of its foundational line. Mirroring real-world events, the launch of the TAPS Central Corridor (TAPS South) did not initially reach the airport.\n\n*   **July 2009:** The initial 14-mile segment of the **TAPS Central Corridor** officially opens, running from downtown Seattle down to Tukwila.\n*   **December 2009:** Exactly five months later, the **TAPS Central Corridor Airport Extension** finally opens. This final 1.7-mile segment provides the crucial, highly anticipated direct rail connection into the SeaTac/Airport Station. During the five-month gap, riders were forced to disembark at Tukwila and rely on shuttle buses to reach the airport terminals.\n\n## Narrative Tributes & Easter Eggs\n### Zack \"BusDude\" Whitmore and the Centaurus I\n\nZack is a close personal friend of Quantum CEO Cassandra Vance. Because Cassandra famously rejects armored corporate motorcades in favor of utilizing the municipal transit grid, she and Zack quickly bonded over their shared dedication to accessibility and public infrastructure. Whenever Quantum requires a specialized charter for executive engineering retreats, Cassandra refuses to hire luxury private coaches; instead, she personally charters Zack's perfectly maintained Centaurus I, taking full advantage of its modernized mechanical wheelchair lift. He is a guardian of transit history and an unwavering advocate for the accessibility and connectivity of the grid.\n\nTragically, Zack's life was cut short in December 2017 during the ARTS Cascades train derailment near DuPont. His passing sent shockwaves through both the TAPS network and the executive floors of Quantum. Following his death, Zack's family ensured the Centaurus I passed directly into Cassandra's care. Rather than locking the historic bus away in a museum, Cassandra honors his legacy by utilizing it as her primary personal vehicle. To legally operate the heavy-duty transit coach, both her brother David and his wife Liz acquired Class B Commercial Driver's Licenses (CDLs) complete with Passenger and Air Brake endorsements, ensuring Zack's beloved bus remains actively rolling on the Puget Sound grid.\n\n### Tom Tierney and the Tacoma Corridor\n\n## TAPS Pierce County Division: Lakewood Transit Center, Fort Steilacoom Community College (FSCC), & The 212A vs. 214 Rule\nOperating across Tacoma, Lakewood, Steilacoom, and University Place in **bright green and blue geometric wave livery on a white base**, the **TAPS Pierce County Division** anchors key student and retail corridors in *The Rachel Narrative*:\n*   **Route 3 (*Tacoma Mall ↔ Lakewood Transit Center*):** Connects the Tacoma Mall retail district south to the bus bays at **Lakewood Transit Center** (directly across the parking lot from ***The Spot***).\n*   **Route 2 (*University Place / Bridgeport Way ↔ Lakewood Transit Center*):** Connects **Franklin's Market** and **Chambers Creek Estates** in University Place directly south into **Lakewood Transit Center**.\n*   **Kristin's Lakewood Island Rule — *\"Take the 212A, Never Take the 214\"***:\n    *   Both **Route 212A** and **Route 214** serve **Fort Steilacoom Community College (FSCC)**  out of **Lakewood Transit Center**, but only locals know the trap: **Route 214** wanders the long, circuitous way via the **VA Hospital**, whereas **Route 212A** is the fast straight shot directly down **Steilacoom Boulevard** into the college bus loop.\n    *   **Sidewalk-Level Side Entrance & Elevator to the Testing Center:** Because FSCC's sprawling, multi-level hillside concrete building presents a steep main exterior staircase at the front entrance, mobility-conscious commuters (such as Kristin guiding Rachel—and Michael on the Unified-Custody Crossroads!) walk in through the **level side entrance right off the sidewalk**, which leads directly to an **elevator up to the main floor** outside the **Testing Center**, restrooms, and student cafeteria.\n\n# Lore Dossier: Evergreen Marine\n\n## Overview\n\n## Fares & Integration (The CASCADE Anomaly)\nWhile the TAPS network (buses and light rail) operates seamlessly on the CASCADE smart card system, the State of Washington fiercely protects its maritime vehicle boarding revenue.\n*   **Passenger Fares:** Walk-on passengers can tap their CASCADE card (or Sterling Pass) to board an Evergreen Marine vessel seamlessly.\n*   **Vehicle Fares:** The CASCADE system is **not** accepted for vehicle boarding. Drivers are forced into massive, archaic tollbooth lines at the terminals where they must pay separate state fares. This causes massive bottlenecks, specifically at major terminals like Anacortes.\n\n## The Anacortes Intermodal Maritime Terminal (Evergreen Marine, Pacific Crown Ferries, EMTA Orange Line, & I-96)\nLocated at **Ship Harbor** on the northwest tip of **Fidalgo Island** (~3.8 miles west of historic **Downtown Anacortes**, which has its own underground EMTA Orange Line subway station), the **Anacortes Ferry Terminal** is a dual-flag international maritime and heavy-rail gateway serving as the western origin of both **EMTA Orange Line Metro** and unfinished **Interstate 96**:\n*   **Evergreen Marine (*Domestic San Juan Islands Slips — Green & White Fleet*):** Operates domestic roll-on/roll-off car and walk-on passenger vessels to **Lopez Island**, **Shaw Island**, **Orcas Island**, and **Friday Harbor (San Juan Island)**. (It is here that Johnny Vance makes landfall when escaping Friday Harbor, where the Vance Vanguard's Ridgebacks wait to extract him.)\n*   **Pacific Crown Ferries (*In-Universe BC Ferries — International Cross-Border Slip, Pacific Blue & White Crown Fleet*):** British Columbia's provincial Crown ferry operator runs 3–4 daily year-round (5–6 summer peak) international cross-border sailings between **Sidney / Victoria (Vancouver Island)**, the **Southern Gulf Islands**, and **Anacortes**, processed through an integrated **U.S. Customs & Border Protection (CBP) / CBSA Pre-Clearance Hall** linking walk-on passengers and cyclists straight up the glass elevator and escalators to the elevated +25 ft **Anacortes Ferry Terminal Station** platform and ground-level 400-series **EMTA Anacortes local bus loop** (~3,800–4,800 weekday / ~5,750–7,250 summer peak EMTA boardings arriving in concentrated multi-vessel *\"boat pulses\"*).\n\n# KCTA (Kitsap County Transit Authority)\n\n**Overview**\nThe Kitsap County Transit Authority (KCTA) operates the public transportation network across the Kitsap Peninsula, including Bremerton, Silverdale, and Poulsbo. Unlike TAPS (which covers the eastern side of the Puget Sound), KCTA is an entirely independent agency.\n\n**Fleet and Aesthetics**\nKCTA coaches are painted in a distinctive green-and-white livery. The primary transit hub is the Bremerton Transportation Center, located immediately outside the Evergreen Marine Ferry Terminal, allowing for seamless transfers from the cross-sound ferries to inland peninsula routes.\n\n**Fare Media & Accessibility**\n*   **No TAPS Integration:** Because KCTA is independent, it does *not* accept TAPS Passes, nor does it recognize the Quantum Blue Badge for subsidized fare. Passengers arriving from Seattle must pay with cash, debit, or a distinct KCTA transit card.\n*   **RRFP Acceptance:** Like all Washington State transit agencies, KCTA legally honors the **Regional Reduced Fare Permit (RRFP)** for seniors and persons with disabilities. Cassandra Vance and David Vance utilize their RRFPs when crossing into Kitsap County.\n*   **Accessibility:** All KCTA coaches are fully equipped with kneeling suspensions and ramps, and feature federal dual-tie-down bays for wheelchair users.",
       "relatedBookSlugs": [
         "luna-leo",
         "quantum-directive-1-jessica",
@@ -51110,7 +51553,7 @@
           "year": "2005",
           "kind": "Later Storyline Era",
           "title": "The Stardust Engine — Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
-          "summary": "3 chapters set across Stardust Studios ('The Fortress'), Industrial Park Road & Blacksburg, VA, The Progress Street Residence, Progress Street NE, Blacksburg, VA, Blue Ridge Regional Aquatic Center (Christiansburg, VA) & The Huckleberry Trail to Progress Street NE (Blacksburg, VA)",
+          "summary": "3 chapters set across Stardust Studios ('The Fortress'), Industrial Park Road & Blacksburg, VA, The Progress Street Residence, Progress Street NE, Blacksburg, VA, Studio A Mastering Suite, Stardust Studios ('The Fortress'), Industrial Park Road, Blacksburg, VA",
           "internalHref": "/books/stardust-engine",
           "externalUrl": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016",
           "externalLabel": "Open Era in Book Reader",
@@ -51419,6 +51862,54 @@
           "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 14 tracks",
           "internalHref": "/bands/the-stardust-engine",
           "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2011-starfield-calibration",
+          "externalLabel": "Listen in The Listening Room",
+          "isSpoiler": false
+        },
+        {
+          "id": "album-the-stardust-engine-2012-electric-color-deluxe-edition",
+          "date": "2012-01-01",
+          "year": "2012",
+          "kind": "Music Release",
+          "title": "The Stardust Engine — Electric Color (Deluxe Edition)",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 36 tracks",
+          "internalHref": "/bands/the-stardust-engine",
+          "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-electric-color-deluxe-edition",
+          "externalLabel": "Listen in The Listening Room",
+          "isSpoiler": false
+        },
+        {
+          "id": "album-the-stardust-engine-2012-from-plastic-sky-to-emancipation",
+          "date": "2012-01-01",
+          "year": "2012",
+          "kind": "Music Release",
+          "title": "The Stardust Engine — From Plastic Sky to Emancipation",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 73 tracks",
+          "internalHref": "/bands/the-stardust-engine",
+          "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-from-plastic-sky-to-emancipation",
+          "externalLabel": "Listen in The Listening Room",
+          "isSpoiler": false
+        },
+        {
+          "id": "album-the-stardust-engine-2012-live-in-minneapolis",
+          "date": "2012-01-01",
+          "year": "2012",
+          "kind": "Music Release",
+          "title": "The Stardust Engine — Live in Minneapolis",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 7 tracks",
+          "internalHref": "/bands/the-stardust-engine",
+          "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-live-in-minneapolis",
+          "externalLabel": "Listen in The Listening Room",
+          "isSpoiler": false
+        },
+        {
+          "id": "album-the-stardust-engine-2012-neon-hearts-deluxe-edition",
+          "date": "2012-01-01",
+          "year": "2012",
+          "kind": "Music Release",
+          "title": "The Stardust Engine — Neon Hearts (Deluxe Edition)",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 23 tracks",
+          "internalHref": "/bands/the-stardust-engine",
+          "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-neon-hearts-deluxe-edition",
           "externalLabel": "Listen in The Listening Room",
           "isSpoiler": false
         },
@@ -51851,6 +52342,18 @@
           "isSpoiler": false
         },
         {
+          "id": "book-bare-rock-e1",
+          "date": "2024-12-06",
+          "year": "2024",
+          "kind": "Series Debut Era",
+          "title": "Bare Rock — Book 1: Down to Bare Rock",
+          "summary": "Andy Dougan noticed the silence twelve minutes before any of his three sisters realized the building above their heads had missed its morning beat. Sitting barefoot in his chrome hospital folding wheelchair near…",
+          "internalHref": "/books/bare-rock",
+          "externalUrl": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock",
+          "externalLabel": "Read Opening Era",
+          "isSpoiler": false
+        },
+        {
           "id": "book-early-train-home-e1",
           "date": "2031-10-19",
           "year": "2031",
@@ -51930,7 +52433,7 @@
           "year": "2021",
           "kind": "Later Storyline Era",
           "title": "Fortress in the Clouds — Book 2: The Sterling Inheritance",
-          "summary": "2 chapters set across Unknown",
+          "summary": "2 chapters set across Eldridge Field (EBF) Metro Station & Sterling Plaza, Meridian City, Washington, Unknown",
           "internalHref": "/books/ashley-tower",
           "externalUrl": "https://books.raggiesoft.com/ashley-tower/book-2-the-sterling-inheritance",
           "externalLabel": "Open Era in Book Reader",
@@ -52590,6 +53093,18 @@
         "subtitle": "Multi-Volume Omnibus • 10 Eras"
       },
       {
+        "id": "book:bare-rock",
+        "slug": "bare-rock",
+        "name": "Bare Rock",
+        "group": "book",
+        "val": 9,
+        "href": "/books/bare-rock",
+        "externalUrl": "https://books.raggiesoft.com/bare-rock",
+        "externalLabel": "Open in Book Reader",
+        "summary": "Andy Dougan noticed the silence twelve minutes before any of his three sisters realized the building above their heads had missed its morning beat. Sitting barefoot in his chrome hospital folding wheelchair near…",
+        "subtitle": "Short Fiction • 1 Eras"
+      },
+      {
         "id": "book:bob-emily",
         "slug": "bob-emily",
         "name": "The Heart-Hum",
@@ -52947,7 +53462,7 @@
         "externalUrl": "https://books.raggiesoft.com/stardust-engine",
         "externalLabel": "Open in Book Reader",
         "summary": "The world did not sound like people said it did. To Ryan O’Connell, the world was not made of words or conversations. It was made of frequencies. Standing at the edge of the bus loop, clutching the strap of a…",
-        "subtitle": "Full-Length Novel • 7 Eras"
+        "subtitle": "Epic Novel • 7 Eras"
       },
       {
         "id": "book:water-planet",
