@@ -4,7 +4,7 @@
     "totalEntries": 126,
     "characterCount": 32,
     "bandCount": 8,
-    "albumCount": 44,
+    "albumCount": 47,
     "bookCount": 39,
     "placeCount": 22,
     "organizationCount": 25,
@@ -10307,13 +10307,24 @@
           "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2011-starfield-calibration"
         },
         {
+          "slug": "2012-draper-and-progress-blueprints",
+          "title": "Draper & Progress Blueprints",
+          "subtitle": "Draper Road & Progress Street Early Worktapes & Rejected Songs (20th-Anniversary Emancipation Release)",
+          "releaseDate": "",
+          "year": "2012",
+          "genre": "80s Synth-Rock",
+          "trackCount": 17,
+          "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
+          "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-draper-and-progress-blueprints"
+        },
+        {
           "slug": "2012-electric-color-deluxe-edition",
           "title": "Electric Color (Deluxe Edition)",
           "subtitle": "20th-Anniversary Emancipation 2-Disc Deluxe Edition",
           "releaseDate": "",
           "year": "2012",
           "genre": "80s Synth-Rock",
-          "trackCount": 36,
+          "trackCount": 35,
           "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
           "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-electric-color-deluxe-edition"
         },
@@ -10324,7 +10335,7 @@
           "releaseDate": "",
           "year": "2012",
           "genre": "80s Synth-Rock, AOR, Live Arena Rock, Archival Box Set",
-          "trackCount": 73,
+          "trackCount": 72,
           "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
           "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-from-plastic-sky-to-emancipation"
         },
@@ -10349,6 +10360,28 @@
           "trackCount": 23,
           "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
           "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-neon-hearts-deluxe-edition"
+        },
+        {
+          "slug": "2012-sunset-boulevard-neon",
+          "title": "Sunset Boulevard Neon",
+          "subtitle": "Singles, Radio Edits & Extended Mixes (20th-Anniversary Emancipation Release)",
+          "releaseDate": "",
+          "year": "2012",
+          "genre": "80s Synth-Pop",
+          "trackCount": 8,
+          "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
+          "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-sunset-boulevard-neon"
+        },
+        {
+          "slug": "2012-without-the-leash",
+          "title": "Without the Leash",
+          "subtitle": "Uncensored Mixes & The Emancipation Vault (20th-Anniversary Emancipation Release)",
+          "releaseDate": "",
+          "year": "2012",
+          "genre": "80s Arena Rock",
+          "trackCount": 10,
+          "coverUrl": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg?v=64fded8b",
+          "listeningRoomUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-without-the-leash"
         },
         {
           "slug": "2015-reignition",
@@ -44819,25 +44852,25 @@
       "tocUrl": "https://books.raggiesoft.com/rebecca/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder",
       "stats": {
-        "scaleLabel": "Novella",
-        "readingHours": 2.6,
-        "storyPages": 144,
+        "scaleLabel": "Compact Novel",
+        "readingHours": 2.8,
+        "storyPages": 152,
         "eraCount": 1,
         "chapterCount": 10,
-        "partCount": 19,
-        "illustrationCount": 47
+        "partCount": 21,
+        "illustrationCount": 49
       },
       "dateSpan": "2019–2025",
       "debutDate": "2019-06-15",
       "primaryLocations": [
         "Fletcher Residence, Suburban Eldridge County, Washington",
         "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
+        "Eldridge High School & Fletcher Residence Backyard Garden, Eldridge County, Washington",
+        "Fletcher Residence Backyard Terrace, Suburban Eldridge County, Washington",
         "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
         "Levels B4 & B1, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
         "Level B2 Liturgical Hall, Covenant Banquet Hall & The Garden of Eden, Mount Horeb Tabernacle, Eldridge County, Washington",
-        "Star Ground Shipping & Receiving Bay and Level B4 East Utility Corridor, Mount Horeb Tabernacle, Eldridge County, Washington",
-        "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-        "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Whitney Way & Interstate 296, Eldridge County, Washington"
+        "Star Ground Shipping & Receiving Bay and Level B4 East Utility Corridor, Mount Horeb Tabernacle, Eldridge County, Washington"
       ],
       "relatedBands": [],
       "backstageDossiers": [
@@ -44883,15 +44916,15 @@
           "eraNum": 1,
           "title": "Book 1: Sanctuary in the Clouds",
           "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
-          "wordCount": 39683,
-          "illustrationCount": 47,
+          "wordCount": 41834,
+          "illustrationCount": 49,
           "dateSpan": "2019-06-15 to 2025-01-13",
           "locations": [
             "Fletcher Residence, Suburban Eldridge County, Washington",
             "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
-            "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-            "Levels B4 & B1, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-            "Level B2 Liturgical Hall, Covenant Banquet Hall & The Garden of Eden, Mount Horeb Tabernacle, Eldridge County, Washington"
+            "Eldridge High School & Fletcher Residence Backyard Garden, Eldridge County, Washington",
+            "Fletcher Residence Backyard Terrace, Suburban Eldridge County, Washington",
+            "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington"
           ],
           "chapters": [
             {
@@ -44921,18 +44954,48 @@
               "chapNum": 2,
               "title": "Chapter 2: Lab Partners",
               "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners",
-              "partCount": 1,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
-                  "title": "Front Table by the Aisle",
-                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/front-table-by-the-aisle",
+                  "title": "Part 1: Front Table by the Aisle",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-1-front-table-by-the-aisle",
                   "date": "2020-10-15",
                   "location": "Eldridge High School & Fletcher Residence, Eldridge County, Washington",
                   "excerpt": "Two sophomores in letterman jackets cut the corner too tight around the front biology table, catching the left push-rim of Preston's wheelchair with a swinging canvas gym bag that spun his front caster three…",
                   "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p001-tenth-grade-biology-lab-partners.jpg",
                   "imageAlt": "Inside a bright Eldridge High School biology classroom with rain-misted Douglas firs outside the windows, fifteen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair at the wheelchair-accessible front black-epoxy lab table smiling gratefully at fifteen-year-old Kendra Sloane in her plum t-shirt and jeans as she steadies a wooden box of glass microscope slides beside his microscope.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: Lab Partners"
+                },
+                {
+                  "partNum": 2,
+                  "title": "Part 2: Tomato Stakes and Two Taps",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-2-tomato-stakes-and-two-taps",
+                  "date": "2022-05-13",
+                  "location": "Eldridge High School & Fletcher Residence Backyard Garden, Eldridge County, Washington",
+                  "excerpt": "By the spring of eleventh grade, Kendra Sloane knew almost as many of Preston's hand signs and armrest rhythms as his big sister Rebecca did. Nobody had assigned her to learn them, and she had never treated it…",
+                  "readingMinutes": 6,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p002-eleventh-grade-dignity-and-nonverbal-fluency.jpg",
+                  "imageAlt": "Inside the bright Eldridge High School science classroom on a sunny May afternoon, sixteen-year-old Kendra Sloane in a soft teal cardigan over a plum tee stands calmly and loyally beside sixteen-year-old Preston Fletcher's chrome folding wheelchair at the accessible front black-epoxy lab table, gesturing toward Preston's hand-plotted titration graph as an older male substitute teacher with a clipboard looks down in respectful realization.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 2,
+                  "chapTitle": "Chapter 2: Lab Partners"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: Caps on the Backyard Terrace",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-3-caps-on-the-backyard-terrace",
+                  "date": "2023-06-10",
+                  "location": "Fletcher Residence Backyard Terrace, Suburban Eldridge County, Washington",
+                  "excerpt": "June sunshine poured warm gold across the flagstones of the backyard terrace, glinting off the silver 2023 tassels hanging from two matching navy-blue graduation mortarboards. Two hours earlier inside the packed…",
+                  "readingMinutes": 3,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p003-senior-graduation-backyard-terrace-bbq.jpg",
+                  "imageAlt": "Out on the sunny zero-step flagstone backyard terrace of the Fletchers' sage-green craftsman ranch house beside the stainless barbecue grill and lush raised cedar vegetable beds, seventeen-year-old Preston Fletcher in his chrome folding wheelchair and seventeen-year-old Kendra Sloane wear matching navy-and-silver Eldridge High School graduation caps and gowns, beaming arm-in-arm behind a strawberry graduation cake on the wooden patio table while twenty-two-year-old Rebecca snaps their photo and proud parents Evelyn and Martin Fletcher applaud.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 2,
@@ -44955,7 +45018,7 @@
                   "excerpt": "Steam drifted up from six ceramic mugs beneath the amber Mission stained-glass lamp while late-summer rain pattered softly across the backyard stone terrace and the raised cedar vegetable beds outside her…",
                   "readingMinutes": 6,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p001-kendra-affordable-apartment-pitch.jpg",
-                  "imageAlt": "Around the warm honey-oak craftsman dining table in front of the wide flush glass patio doors overlooking the backyard stone terrace, BBQ grill, and raised cedar vegetable garden in Eldridge County, eighteen-year-old Kendra Sloane in her plum t-shirt and jeans leans forward with a warm, respectful smile beside Preston Fletcher in his folding chrome wheelchair while pitching affordable church apartments to Evelyn and Martin Fletcher, twenty-two-year-old Rebecca, and Matt Caldwell in his tight light-blue dress shirt.",
+                  "imageAlt": "Around the warm honey-oak craftsman dining table in front of the wide flush glass patio doors overlooking the backyard stone terrace, BBQ grill, and raised cedar vegetable garden in Eldridge County, eighteen-year-old Kendra Sloane in her plum t-shirt and jeans leans forward with a warm, respectful smile beside Preston Fletcher in his folding chrome wheelchair while sharing plans for their first apartment together with Evelyn and Martin Fletcher, twenty-two-year-old Rebecca, and Matt Caldwell.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 3,
@@ -47320,7 +47383,7 @@
       "stats": {
         "scaleLabel": "Epic Novel",
         "readingHours": 7.6,
-        "storyPages": 416,
+        "storyPages": 417,
         "eraCount": 7,
         "chapterCount": 19,
         "partCount": 40,
@@ -47824,7 +47887,7 @@
           "eraNum": 5,
           "title": "Book 5: Burnout Hiatus, Our Own Frequency & Neon on the Huckleberry Trail (2005–2016)",
           "url": "https://books.raggiesoft.com/stardust-engine/book-5-burnout-hiatus-our-own-frequency-neon-on-the-huckleberry-trail-2005-2016",
-          "wordCount": 11368,
+          "wordCount": 11409,
           "illustrationCount": 1,
           "dateSpan": "2005-03-14 to 2016-02-04",
           "locations": [
@@ -51866,12 +51929,24 @@
           "isSpoiler": false
         },
         {
+          "id": "album-the-stardust-engine-2012-draper-and-progress-blueprints",
+          "date": "2012-01-01",
+          "year": "2012",
+          "kind": "Music Release",
+          "title": "The Stardust Engine — Draper & Progress Blueprints",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 17 tracks",
+          "internalHref": "/bands/the-stardust-engine",
+          "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-draper-and-progress-blueprints",
+          "externalLabel": "Listen in The Listening Room",
+          "isSpoiler": false
+        },
+        {
           "id": "album-the-stardust-engine-2012-electric-color-deluxe-edition",
           "date": "2012-01-01",
           "year": "2012",
           "kind": "Music Release",
           "title": "The Stardust Engine — Electric Color (Deluxe Edition)",
-          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 36 tracks",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 35 tracks",
           "internalHref": "/bands/the-stardust-engine",
           "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-electric-color-deluxe-edition",
           "externalLabel": "Listen in The Listening Room",
@@ -51883,7 +51958,7 @@
           "year": "2012",
           "kind": "Music Release",
           "title": "The Stardust Engine — From Plastic Sky to Emancipation",
-          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 73 tracks",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 72 tracks",
           "internalHref": "/bands/the-stardust-engine",
           "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-from-plastic-sky-to-emancipation",
           "externalLabel": "Listen in The Listening Room",
@@ -51910,6 +51985,30 @@
           "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 23 tracks",
           "internalHref": "/bands/the-stardust-engine",
           "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-neon-hearts-deluxe-edition",
+          "externalLabel": "Listen in The Listening Room",
+          "isSpoiler": false
+        },
+        {
+          "id": "album-the-stardust-engine-2012-sunset-boulevard-neon",
+          "date": "2012-01-01",
+          "year": "2012",
+          "kind": "Music Release",
+          "title": "The Stardust Engine — Sunset Boulevard Neon",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 8 tracks",
+          "internalHref": "/bands/the-stardust-engine",
+          "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-sunset-boulevard-neon",
+          "externalLabel": "Listen in The Listening Room",
+          "isSpoiler": false
+        },
+        {
+          "id": "album-the-stardust-engine-2012-without-the-leash",
+          "date": "2012-01-01",
+          "year": "2012",
+          "kind": "Music Release",
+          "title": "The Stardust Engine — Without the Leash",
+          "summary": "80s Synth-Pop / Arena Rock / 80s Cosmic Pop • 10 tracks",
+          "internalHref": "/bands/the-stardust-engine",
+          "externalUrl": "https://music.raggiesoft.com/the-stardust-engine/2012-without-the-leash",
           "externalLabel": "Listen in The Listening Room",
           "isSpoiler": false
         },
@@ -53414,7 +53513,7 @@
         "externalUrl": "https://books.raggiesoft.com/rebecca",
         "externalLabel": "Open in Book Reader",
         "summary": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
-        "subtitle": "Novella • 1 Eras"
+        "subtitle": "Compact Novel • 1 Eras"
       },
       {
         "id": "book:ruby-mountain",
