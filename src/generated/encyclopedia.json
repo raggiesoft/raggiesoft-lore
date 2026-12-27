@@ -20914,7 +20914,7 @@
       "firstChapterUrl": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate/the-welcome-table-and-the-wire-grate",
       "stats": {
         "scaleLabel": "Short Fiction",
-        "readingHours": 1,
+        "readingHours": 1.1,
         "storyPages": 57,
         "eraCount": 1,
         "chapterCount": 8,
@@ -20940,7 +20940,7 @@
           "eraNum": 1,
           "title": "Book 1: Down to Bare Rock",
           "url": "https://books.raggiesoft.com/bare-rock/book-1-down-to-bare-rock",
-          "wordCount": 15695,
+          "wordCount": 15777,
           "illustrationCount": 16,
           "dateSpan": "2023-06-04 to 2025-10-14",
           "locations": [
@@ -21102,7 +21102,7 @@
                   "date": "2025-03-29",
                   "location": "Star Ground Milepost 124 Coffee & Provisions and Level B2 Underground Greens Conservatory, Eldridge County, Washington",
                   "excerpt": "Warm steam hissed off the commercial espresso wand right as three state highway avalanche-plow operators stomped snowy boots clean inside the glass entry vestibule of Milepost 124 Coffee and Provisions. Behind…",
-                  "readingMinutes": 8,
+                  "readingMinutes": 9,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-b2-real-strawberries-underground-greens.jpg",
                   "imageAlt": "Inside the rebuilt Level B2 Underground Greens Conservatory where thirty-inch western-red-cedar raised soil beds have replaced the old plastic daisies beneath full-spectrum ceiling lights, nineteen-year-old Preston Fletcher in his everyday manual wheelchair and twenty-two-year-old Andy Dougan in his chrome hospital folding wheelchair sit beaming side by side beside twenty-three-year-old Rebecca Fletcher, Cassie Dougan in her royal-blue beanie and baker's apron, Taylor Dougan, and Cindy Dougan as Preston plants a living white-blossomed alpine strawberry runner into dark organic soil.",
                   "eraNum": 1,
@@ -44955,13 +44955,13 @@
       "tocUrl": "https://books.raggiesoft.com/rebecca/toc",
       "firstChapterUrl": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder",
       "stats": {
-        "scaleLabel": "Compact Novel",
-        "readingHours": 4.4,
-        "storyPages": 242,
+        "scaleLabel": "Full-Length Novel",
+        "readingHours": 4.9,
+        "storyPages": 265,
         "eraCount": 1,
         "chapterCount": 11,
-        "partCount": 34,
-        "illustrationCount": 75
+        "partCount": 36,
+        "illustrationCount": 82
       },
       "dateSpan": "2019–2025",
       "debutDate": "2019-06-15",
@@ -44986,7 +44986,7 @@
         {
           "title": "The Seven-Week Step Back: August 12, 2024, Hannah's Chore Assignment, and Why Kendra Realized Too Late What She Lost",
           "subtitle": "Off-Camera Inside Mount Horeb Tabernacle Between August 12 and September 28, 2024 — How Elder Hollis Ordered Kendra Sloane to Make Room for Hannah Peterson, and Why Preston Never Looked Back",
-          "date": "2024-08-27",
+          "date": "2024-09-10",
           "url": "https://backstage.raggiesoft.com/books/rebecca/august-2024-the-seven-week-step-back-and-too-late"
         },
         {
@@ -45025,8 +45025,8 @@
           "eraNum": 1,
           "title": "Book 1: Sanctuary in the Clouds",
           "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds",
-          "wordCount": 66517,
-          "illustrationCount": 75,
+          "wordCount": 72826,
+          "illustrationCount": 82,
           "dateSpan": "2019-06-15 to 2025-10-14",
           "locations": [
             "Fletcher Residence, Suburban Eldridge County, Washington",
@@ -45266,7 +45266,7 @@
               "chapNum": 3,
               "title": "Chapter 3: Affordable Apartments",
               "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments",
-              "partCount": 2,
+              "partCount": 3,
               "parts": [
                 {
                   "partNum": 1,
@@ -45297,6 +45297,21 @@
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 3,
                   "chapTitle": "Chapter 3: Affordable Apartments"
+                },
+                {
+                  "partNum": 3,
+                  "title": "Part 3: Without Prejudice in Founders Commons",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-3-without-prejudice-in-founders-commons",
+                  "date": "2023-10-15",
+                  "location": "Level B1 Founders Commons, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+                  "excerpt": "Crisp thirty-nine-degree October pine air blew straight through the open-air 1960s concrete breeze blocks of Star Ground—where Mount Horeb Gift and Coffee was strictly a walk-up retail counter and pair of…",
+                  "readingMinutes": 7,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p003-curated-coffee-shop-supervised-visit.jpg",
+                  "imageAlt": "Down on the heated crimson carpet of Level B1 Founders Commons beneath the woven peacock tapestry and ochre-yellow gold-trimmed walls, eighteen-year-old Preston Fletcher sits in his chrome folding wheelchair in a pressed light-blue button-down shirt with a clip-on trainee badge holding a mug of steaming hot chocolate right in front of the tufted cognac-brown leather sofa where his smiling sister Rebecca Fletcher—with an open notarized agreement folder on her lap—and Kendra Sloane sit conversing warmly while silver-haired Elder Hollis stands watch six feet behind them in front of the elementary school doors.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 3,
+                  "chapTitle": "Chapter 3: Affordable Apartments"
                 }
               ]
             },
@@ -45304,7 +45319,7 @@
               "chapNum": 4,
               "title": "Chapter 4: Plastic Daisies and Brass Keys",
               "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys",
-              "partCount": 3,
+              "partCount": 4,
               "parts": [
                 {
                   "partNum": 1,
@@ -45313,7 +45328,7 @@
                   "date": "2023-10-30",
                   "location": "Levels B4 & B1, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
                   "excerpt": "The white hollow-core door of Room B4-14 slammed inward hard enough to rattle its brass latch plate against the cinderblock frame without a single knock first. Preston flinched in his chrome folding wheelchair…",
-                  "readingMinutes": 10,
+                  "readingMinutes": 12,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-b1-checkerboard-kitchen-potato-prep.jpg",
                   "imageAlt": "Alone during the late-evening prep shift inside the 1960s grey-and-white checkerboard tiled Main Commercial Kitchen on Level B1 of Mount Horeb Tabernacle, eighteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair wearing a white canvas kitchen apron beside a stainless-steel prep island, a burlap sack of russet potatoes on a rolling dolly, and a deep metal pan of peeled potatoes while gazing wistfully across the tiles toward the warm amber-lit enclosed wooden service staircase he cannot climb.",
                   "eraNum": 1,
@@ -45328,7 +45343,7 @@
                   "date": "2024-02-18",
                   "location": "Level B2 Liturgical Hall, Covenant Banquet Hall & The Garden of Eden, Mount Horeb Tabernacle, Eldridge County, Washington",
                   "excerpt": "By the third Sunday of February, Preston had not felt outdoor wind on his face or seen a real cloud in one hundred fifty-four days. Ten minutes after the eleven o'clock pipe-organ prelude began reverberating…",
-                  "readingMinutes": 9,
+                  "readingMinutes": 12,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-b2-tall-escalator-hall-wheelchair-barrier.jpg",
                   "imageAlt": "At the base of the soaring Level B2 Tall Escalators of Mount Horeb Tabernacle—framed by ochre-yellow gold-trimmed walls, ornate filigree metal sconces, and the glass partition wall looking into Covenant Banquet Hall—eighteen-year-old Preston Fletcher pauses in his chrome hospital folding wheelchair gazing steeply up the twin 1960s cream-enamel moving stairways while silver-haired Elder Hollis stands watch on the right holding his tubular brass elevator key.",
                   "eraNum": 1,
@@ -45342,10 +45357,25 @@
                   "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-3-the-door-with-the-hazard-stripes",
                   "date": "2024-08-24",
                   "location": "Star Ground Shipping & Receiving Bay and Level B4 East Utility Corridor, Mount Horeb Tabernacle, Eldridge County, Washington",
-                  "excerpt": "Everything in Preston's underground routine shifted during the second week of August—seven weeks before the end of September—without anybody down on Level B4 explaining a single reason why. Starting Monday…",
-                  "readingMinutes": 17,
+                  "excerpt": "Preston turned nineteen years old on Wednesday, August twenty-first, without a birthday card, a slice of chocolate sheet cake, or a three-minute phone call from home. Starting Monday evening, August twelfth—nine…",
+                  "readingMinutes": 16,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-shipping-receiving-freight-elevator-chores.jpg",
                   "imageAlt": "Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed.",
+                  "eraNum": 1,
+                  "eraTitle": "Book 1: Sanctuary in the Clouds",
+                  "chapNum": 4,
+                  "chapTitle": "Chapter 4: Plastic Daisies and Brass Keys"
+                },
+                {
+                  "partNum": 4,
+                  "title": "Part 4: Simply Keep Each Other Warm",
+                  "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-4-simply-keep-each-other-warm",
+                  "date": "2024-08-31",
+                  "location": "Room B4-14 & Level B1 Main Commercial Kitchen, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+                  "excerpt": "Seven days after Taylor and Cindy Dougan whispered their freight-elevator warning through the wire grate, the white hollow-core door of Room B4-14 swung open after lunch—and a stony-faced Level B3 dormitory…",
+                  "readingMinutes": 15,
+                  "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-kendra-moves-out-of-b4-14.jpg",
+                  "imageAlt": "Inside windowless painted-cinderblock basement Room B4-14 beside the half-emptied white wardrobe and stripped Hollywood lightbulb vanity mirror, an upset nineteen-year-old Kendra Sloane—wearing stiff black flats half a size too small, her pastel-pink cardigan, and dark ankle-length skirt—loads her zipped pink cosmetic case and folded sweaters onto a rolling dormitory luggage cart with her face turned unhappily away while bewildered nineteen-year-old Preston Fletcher watches from his chrome hospital folding wheelchair.",
                   "eraNum": 1,
                   "eraTitle": "Book 1: Sanctuary in the Clouds",
                   "chapNum": 4,
@@ -45365,7 +45395,7 @@
                   "url": "https://books.raggiesoft.com/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-1-the-first-of-the-high-honors",
                   "date": "2024-09-28",
                   "location": "Level B2 Synthetic Garden of Eden & Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-                  "excerpt": "All morning down in Room B4-14, something strange had been going on that nobody bothered to explain to Preston. Right after breakfast, a stony-faced laundry matron from Level B3 had knocked once, rolled a canvas…",
+                  "excerpt": "For four quiet weeks inside Room B4-14—ever since Kendra packed her sweaters onto a hallway cart on August thirty-first without a backward glance and Elder Hollis moved barefoot, terrified eighteen-year-old…",
                   "readingMinutes": 13,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-honeypot-flip-phone-distress-call.jpg",
                   "imageAlt": "Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.",
@@ -45457,7 +45487,7 @@
                   "date": "2024-10-05",
                   "location": "Fletcher Beanstalk Sanctuary (2,850 Feet), 26218 Forest Point Drive NE, Eldridge County, Washington",
                   "excerpt": "Two thousand eight hundred fifty feet above the rain-washed cedars of Forest Point Drive Northeast, the brushed-steel upper doors of the beanstalk hoistway glided open into cool October cloud mist—and Martin…",
-                  "readingMinutes": 14,
+                  "readingMinutes": 15,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-sunroom-bedroom-conversion-door-and-curtains.jpg",
                   "imageAlt": "Inside the newly converted sunroom bedroom of Rebecca's 2,850-foot sky-cottage, nineteen-year-old Preston sits beaming in his chrome folding wheelchair beside his new nineteen-inch oak Queen bed and open thirty-six-inch locking white beadboard door while twenty-three-year-old Rebecca tests the wrap-around forest-green thermal blackout curtains on their bronze track and Evelyn and Martin Fletcher arrange fresh sweaters in his oak dresser.",
                   "eraNum": 1,
@@ -45609,7 +45639,7 @@
                   "date": "2025-03-29",
                   "location": "Milepost 124 Outpost (Star Ground & Level B2 Underground Greens Conservatory), State Route 20 Milepost 124, Eldridge County, Washington",
                   "excerpt": "Six months to the weekend after sprinting out across freezing crimson carpet with a church security guard lunging four inches behind his tires, Preston Fletcher rolled back through the narrow 1960s…",
-                  "readingMinutes": 7,
+                  "readingMinutes": 8,
                   "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-outpost-lobby-two-wheelchairs-reunion.jpg",
                   "imageAlt": "Out on the sunlit crimson carpet of Milepost 124 Outpost's storm-glazed Star Ground lobby in front of the sword-fern-capped dormant escalators, updated walnut directory, and unkeyed gold passenger elevator, nineteen-year-old Preston Fletcher—seated in his matte-charcoal manual wheelchair with his fourteen-inch space-silver MagnaBook Pro deployed on his scissor-arm tray—and twenty-two-year-old Andy Dougan in his chrome hospital wheelchair meet wheel to wheel in a joyful fist-bump flanked by Rebecca Fletcher holding a clear soil-sensor box and Professor Elena Morales on the left and Taylor, Cindy, and baker's-aproned Cassie Dougan on the right.",
                   "eraNum": 1,
@@ -53885,7 +53915,7 @@
         "externalUrl": "https://books.raggiesoft.com/rebecca",
         "externalLabel": "Open in Book Reader",
         "summary": "A fat golden bumblebee droned lazily out of a purple spike of English lavender, brushed right past the knuckle of thirteen-year-old Preston's index finger, and settled onto a bright orange French marigold six…",
-        "subtitle": "Compact Novel • 1 Eras"
+        "subtitle": "Full-Length Novel • 1 Eras"
       },
       {
         "id": "book:ruby-mountain",
