@@ -301,7 +301,7 @@ export default function RootLayout({
                   </li>
                   <li>
                     <a href="https://music.raggiesoft.com">
-                      🎧 The Listening Room
+                      🎧 RaggieSoft Engine Room
                     </a>
                   </li>
                   <li>
@@ -481,7 +481,7 @@ export default function RootLayout({
                 RaggieSoft Book Reader ↗
               </a>
               <a href="https://music.raggiesoft.com" className="lore-link">
-                The Listening Room ↗
+                RaggieSoft Engine Room ↗
               </a>
               <a href="https://backstage.raggiesoft.com" className="lore-link">
                 Backstage Archives ↗

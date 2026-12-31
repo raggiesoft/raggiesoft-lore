@@ -48,7 +48,7 @@ export default function Home() {
       symbol: "◆",
       title: `Bands & Music (${stats.bandCount} Artists • ${stats.albumCount} Albums)`,
       description:
-        "Band histories, member lineups, and direct links to stream every album in The Listening Room.",
+        "Band histories, member lineups, and direct links to stream every album in RaggieSoft Engine Room.",
     },
     {
       href: "/books",

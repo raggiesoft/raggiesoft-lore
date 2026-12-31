@@ -1612,7 +1612,7 @@ for (const band of bands) {
       summary: `${band.primaryGenre}${album.trackCount ? ` • ${album.trackCount} tracks` : ""}`,
       internalHref: `/bands/${band.slug}`,
       externalUrl: album.listeningRoomUrl,
-      externalLabel: "Listen in The Listening Room",
+      externalLabel: "Listen in RaggieSoft Engine Room",
       isSpoiler: false,
     });
   }
@@ -1727,7 +1727,7 @@ for (const b of bands) {
     val: 11,
     href: `/bands/${b.slug}`,
     externalUrl: b.listeningRoomUrl,
-    externalLabel: "Listen in The Listening Room",
+    externalLabel: "Listen in RaggieSoft Engine Room",
     summary: b.summary,
     subtitle: b.primaryGenre,
   });

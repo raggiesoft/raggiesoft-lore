@@ -15,7 +15,7 @@
  *   - WHAT UI IT PRODUCES: Breadcrumb navigation, an accessible page `<header>`,
  *     and our progressive-enhancement `<DirectoryFilter />` grid—letting visitors
  *     browse every band in static HTML and filter live by name, genre, or hometown
- *     in the browser, with direct links to stream in The Listening Room.
+ *     in the browser, with direct links to stream in RaggieSoft Engine Room.
  * ============================================================================
  */
 
@@ -99,7 +99,7 @@ export default function BandsIndexPage() {
           in-universe story history with real-world albums you can stream with
           synchronized lyrics in{" "}
           <a href="https://music.raggiesoft.com" className="lore-link font-semibold">
-            The Listening Room
+            RaggieSoft Engine Room
           </a>
           .
         </p>

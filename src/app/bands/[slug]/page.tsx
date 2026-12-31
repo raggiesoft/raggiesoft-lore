@@ -254,7 +254,7 @@ export default async function BandDetailPage({
 
         <div className="flex flex-wrap gap-3 pt-2">
           <a href={band.listeningRoomUrl} className="lore-btn-primary text-sm">
-            🎧 Stream {band.name} in The Listening Room ↗
+            🎧 Stream {band.name} in RaggieSoft Engine Room ↗
           </a>
           {band.imprintUrl && (
             <a href={band.imprintUrl} className="lore-btn-secondary text-sm">
@@ -362,7 +362,7 @@ export default async function BandDetailPage({
                     href={album.listeningRoomUrl}
                     className="lore-link text-sm font-semibold"
                   >
-                    Listen &amp; Read Lyrics in The Listening Room ↗
+                    Listen &amp; Read Lyrics in RaggieSoft Engine Room ↗
                   </a>
                 </div>
               </li>

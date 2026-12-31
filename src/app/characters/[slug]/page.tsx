@@ -267,7 +267,7 @@ export default async function CharacterDetailPage({
               href={relatedBands[0].listeningRoomUrl}
               className="lore-btn-secondary text-sm"
             >
-              🎧 Listen in The Listening Room ↗
+              🎧 Listen in RaggieSoft Engine Room ↗
             </a>
           )}
         </div>

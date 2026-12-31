@@ -53,7 +53,7 @@ export interface LoreGraphNode {
   val: number; // Relative visual weight/importance used by the force-graph layout
   href: string; // Internal Lore Encyclopedia route (e.g., `"/characters/katie-prairie"`)
   externalUrl: string | null; // Optional cross-property URL (`string | null` means either text OR `null`)
-  externalLabel: string | null; // Button text for `externalUrl` (e.g., `"Listen in The Listening Room"`)
+  externalLabel: string | null; // Button text for `externalUrl` (e.g., `"Listen in RaggieSoft Engine Room"`)
   summary: string; // Spoiler-safe description shown in the slide-over inspector drawer
   subtitle: string; // Secondary role/genre/region badge line
 }
