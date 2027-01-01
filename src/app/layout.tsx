@@ -539,7 +539,22 @@ export default function RootLayout({
 
             {/* Copyright & Dual Licensing Notice (CC BY-SA 4.0 for creative content, MIT for source code) */}
             <p className="text-xs" style={{ color: "var(--lore-text-muted)" }}>
-              © {new Date().getFullYear()} Michael P. Ragsdale (RaggieSoft). Creative
+              ©{" "}
+              <span data-rs-copyright-start="2026">
+                {(() => {
+                  const nyYr = Number.parseInt(
+                    new Intl.DateTimeFormat("en-US", {
+                      timeZone: "America/New_York",
+                      year: "numeric",
+                    }).format(new Date()),
+                    10
+                  );
+                  return Number.isFinite(nyYr) && nyYr > 2026
+                    ? `2026–${nyYr}`
+                    : "2026";
+                })()}
+              </span>{" "}
+              Michael P. Ragsdale (RaggieSoft). Creative
               stories, character profiles, and lore guides are licensed under{" "}
               <a
                 href="https://creativecommons.org/licenses/by-sa/4.0/"
